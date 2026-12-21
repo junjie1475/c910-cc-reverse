@@ -111,6 +111,8 @@ static void *worker(void*a){
   return 0;
 }
 
+static volatile long flag __attribute__((aligned(64)))=0; static long ppN;
+static void *pong(void*a){ (void)a; for(long i=0;i<ppN;i++){ while(flag!=2*i+1); flag=2*i+2; } return 0; }
 int main(int argc,char**argv){
   setvbuf(stdout,NULL,_IOLBF,0);
   const char*mode=argv[1];
@@ -166,8 +168,7 @@ int main(int argc,char**argv){
     return 0;
   }
   if(!strcmp(mode,"pp")){ /* ping-pong on a shared line: two threads */
-    static volatile long flag __attribute__((aligned(64)))=0; long N=atol(argv[2]);
-    void *pong(void*a){ (void)a; for(long i=0;i<N;i++){ while(flag!=2*i+1); flag=2*i+2; } return 0; }
+    ppN=atol(argv[2]); long N=ppN;
     pthread_t th; pthread_create(&th,NULL,pong,NULL);
     for(int w=0;w<1;w++){}
     uint64_t n0=nsnow(),c0=rdcycle();
