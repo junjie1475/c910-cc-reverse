@@ -1,0 +1,171 @@
+== platform id (identification only) ==
+Linux riscv-runner-20 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
+4
+      4 isa		: rv64imafdcsu
+      1 processor	: 0
+      1 processor	: 1
+      1 processor	: 2
+      1 processor	: 3
+      4 ondemand
+1848000
+1848000
+1848000
+1848000
+core 0 add-chain GHz 1.805
+core 1 add-chain GHz 1.787
+core 2 add-chain GHz 1.802
+core 3 add-chain GHz 1.770
+== pin test core 4 (should fail) ==
+pin: Invalid argument
+== single-core latency ==
+core 0 GHz~1.745
+LAT core=0 kb=4 ns=1.69 (min 1.67 max 1.89)
+LAT core=0 kb=8 ns=1.71 (min 1.70 max 1.73)
+LAT core=0 kb=16 ns=1.74 (min 1.70 max 1.79)
+LAT core=0 kb=24 ns=1.79 (min 1.75 max 1.81)
+LAT core=0 kb=32 ns=11.39 (min 10.75 max 11.46)
+LAT core=0 kb=48 ns=17.28 (min 17.17 max 17.54)
+LAT core=0 kb=56 ns=18.83 (min 18.27 max 18.84)
+LAT core=0 kb=64 ns=16.17 (min 16.02 max 16.34)
+LAT core=0 kb=72 ns=19.06 (min 18.82 max 21.21)
+LAT core=0 kb=80 ns=18.18 (min 17.73 max 19.26)
+LAT core=0 kb=96 ns=25.27 (min 24.38 max 26.92)
+LAT core=0 kb=128 ns=31.14 (min 31.11 max 32.29)
+LAT core=0 kb=192 ns=35.52 (min 33.74 max 37.07)
+LAT core=0 kb=256 ns=36.79 (min 36.37 max 40.28)
+LAT core=0 kb=384 ns=43.50 (min 43.17 max 82.01)
+LAT core=0 kb=512 ns=75.74 (min 61.96 max 76.73)
+LAT core=0 kb=640 ns=102.56 (min 95.10 max 104.47)
+LAT core=0 kb=768 ns=120.86 (min 120.16 max 120.94)
+LAT core=0 kb=896 ns=128.57 (min 127.42 max 131.75)
+LAT core=0 kb=960 ns=132.21 (min 131.96 max 132.40)
+LAT core=0 kb=1024 ns=134.96 (min 134.52 max 136.59)
+LAT core=0 kb=1088 ns=137.21 (min 134.57 max 143.28)
+LAT core=0 kb=1152 ns=135.12 (min 134.99 max 137.08)
+LAT core=0 kb=1280 ns=136.99 (min 136.10 max 137.08)
+LAT core=0 kb=1536 ns=136.66 (min 135.58 max 140.56)
+LAT core=0 kb=2048 ns=136.95 (min 136.04 max 137.01)
+LAT core=0 kb=3072 ns=137.47 (min 137.36 max 137.52)
+LAT core=0 kb=4096 ns=138.81 (min 138.01 max 138.96)
+LAT core=0 kb=8192 ns=152.02 (min 151.71 max 156.63)
+LAT core=0 kb=16384 ns=163.72 (min 162.17 max 164.29)
+core 3 GHz~1.815
+LAT core=3 kb=16 ns=1.68 (min 1.67 max 1.75)
+LAT core=3 kb=32 ns=1.70 (min 1.69 max 1.73)
+LAT core=3 kb=64 ns=22.36 (min 21.39 max 23.00)
+LAT core=3 kb=128 ns=32.54 (min 31.23 max 40.80)
+LAT core=3 kb=256 ns=41.10 (min 38.24 max 67.78)
+LAT core=3 kb=512 ns=70.41 (min 68.78 max 71.76)
+LAT core=3 kb=768 ns=121.24 (min 107.78 max 122.54)
+LAT core=3 kb=1024 ns=135.60 (min 134.79 max 136.11)
+LAT core=3 kb=1536 ns=137.22 (min 136.57 max 137.75)
+LAT core=3 kb=2048 ns=136.82 (min 136.63 max 137.62)
+LAT core=3 kb=4096 ns=138.68 (min 137.49 max 140.91)
+== interference ==
+INTF victim=c0 vkb=32 thrash=c-1 tkb=0 wr=0 ns=1.70 (min 1.67 max 1.86)
+INTF victim=c0 vkb=32 thrash=c1 tkb=16 wr=0 ns=20.32 (min 19.82 max 24.44)
+INTF victim=c0 vkb=32 thrash=c1 tkb=256 wr=0 ns=1.77 (min 1.71 max 2.11)
+INTF victim=c0 vkb=32 thrash=c1 tkb=1024 wr=0 ns=4.06 (min 4.03 max 4.10)
+INTF victim=c0 vkb=32 thrash=c1 tkb=4096 wr=0 ns=3.15 (min 3.11 max 3.20)
+INTF victim=c0 vkb=32 thrash=c2 tkb=16 wr=0 ns=1.69 (min 1.68 max 1.77)
+INTF victim=c0 vkb=32 thrash=c2 tkb=256 wr=0 ns=1.78 (min 1.72 max 1.90)
+INTF victim=c0 vkb=32 thrash=c2 tkb=1024 wr=0 ns=56.60 (min 55.44 max 57.39)
+INTF victim=c0 vkb=32 thrash=c2 tkb=4096 wr=0 ns=3.18 (min 3.16 max 3.23)
+INTF victim=c0 vkb=32 thrash=c3 tkb=16 wr=0 ns=1.68 (min 1.67 max 1.70)
+INTF victim=c0 vkb=32 thrash=c3 tkb=256 wr=0 ns=1.71 (min 1.69 max 1.88)
+INTF victim=c0 vkb=32 thrash=c3 tkb=1024 wr=0 ns=23.47 (min 22.78 max 25.14)
+INTF victim=c0 vkb=32 thrash=c3 tkb=4096 wr=0 ns=55.65 (min 54.70 max 57.16)
+INTF victim=c0 vkb=32 thrash=c1 tkb=4096 wr=1 ns=2.91 (min 2.88 max 3.13)
+INTF victim=c0 vkb=256 thrash=c-1 tkb=0 wr=0 ns=35.76 (min 35.64 max 38.75)
+INTF victim=c0 vkb=256 thrash=c1 tkb=16 wr=0 ns=37.67 (min 36.14 max 50.44)
+INTF victim=c0 vkb=256 thrash=c1 tkb=256 wr=0 ns=92.48 (min 84.70 max 118.51)
+INTF victim=c0 vkb=256 thrash=c1 tkb=1024 wr=0 ns=199.88 (min 196.67 max 200.30)
+INTF victim=c0 vkb=256 thrash=c1 tkb=4096 wr=0 ns=216.86 (min 206.65 max 222.08)
+INTF victim=c0 vkb=256 thrash=c2 tkb=16 wr=0 ns=38.80 (min 36.61 max 43.63)
+INTF victim=c0 vkb=256 thrash=c2 tkb=256 wr=0 ns=89.06 (min 86.53 max 106.23)
+INTF victim=c0 vkb=256 thrash=c2 tkb=1024 wr=0 ns=205.47 (min 204.65 max 216.73)
+INTF victim=c0 vkb=256 thrash=c2 tkb=4096 wr=0 ns=208.47 (min 204.67 max 213.86)
+INTF victim=c0 vkb=256 thrash=c3 tkb=16 wr=0 ns=38.43 (min 36.70 max 48.91)
+INTF victim=c0 vkb=256 thrash=c3 tkb=256 wr=0 ns=98.87 (min 90.31 max 102.79)
+INTF victim=c0 vkb=256 thrash=c3 tkb=1024 wr=0 ns=195.44 (min 194.04 max 209.18)
+INTF victim=c0 vkb=256 thrash=c3 tkb=4096 wr=0 ns=216.00 (min 208.11 max 221.50)
+INTF victim=c0 vkb=256 thrash=c1 tkb=4096 wr=1 ns=221.50 (min 205.51 max 224.66)
+INTF victim=c0 vkb=512 thrash=c-1 tkb=0 wr=0 ns=65.68 (min 59.25 max 77.02)
+INTF victim=c0 vkb=512 thrash=c1 tkb=16 wr=0 ns=76.99 (min 68.03 max 126.74)
+INTF victim=c0 vkb=512 thrash=c1 tkb=256 wr=0 ns=154.18 (min 146.27 max 194.58)
+INTF victim=c0 vkb=512 thrash=c1 tkb=1024 wr=0 ns=206.87 (min 205.72 max 212.33)
+INTF victim=c0 vkb=512 thrash=c1 tkb=4096 wr=0 ns=208.84 (min 206.68 max 213.56)
+INTF victim=c0 vkb=512 thrash=c2 tkb=16 wr=0 ns=74.86 (min 67.40 max 81.05)
+INTF victim=c0 vkb=512 thrash=c2 tkb=256 wr=0 ns=155.35 (min 155.07 max 205.64)
+INTF victim=c0 vkb=512 thrash=c2 tkb=1024 wr=0 ns=206.08 (min 204.40 max 218.51)
+INTF victim=c0 vkb=512 thrash=c2 tkb=4096 wr=0 ns=219.24 (min 214.53 max 262.57)
+INTF victim=c0 vkb=512 thrash=c3 tkb=16 wr=0 ns=57.16 (min 55.24 max 61.53)
+INTF victim=c0 vkb=512 thrash=c3 tkb=256 wr=0 ns=153.23 (min 145.99 max 165.52)
+INTF victim=c0 vkb=512 thrash=c3 tkb=1024 wr=0 ns=202.88 (min 202.26 max 206.30)
+INTF victim=c0 vkb=512 thrash=c3 tkb=4096 wr=0 ns=209.13 (min 207.55 max 228.12)
+INTF victim=c0 vkb=512 thrash=c1 tkb=4096 wr=1 ns=220.71 (min 216.43 max 272.44)
+INTF victim=c0 vkb=32 thrash=c-1 tkb=0 wr=0 ns=21.70 (min 20.48 max 22.68)
+== parallel aggregate ==
+PAR total_kb=128 n=1 per_kb=128 ns: c0=31.09
+PAR total_kb=128 n=2 per_kb=64 ns: c0=21.77 c1=27.34
+PAR total_kb=128 n=4 per_kb=32 ns: c0=2.01 c1=22.88 c2=1.85 c3=60.44
+PAR total_kb=256 n=1 per_kb=256 ns: c0=38.49
+PAR total_kb=256 n=2 per_kb=128 ns: c0=30.98 c1=33.68
+PAR total_kb=256 n=4 per_kb=64 ns: c0=16.72 c1=18.02 c2=13.21 c3=22.62
+PAR total_kb=384 n=1 per_kb=384 ns: c0=47.49
+PAR total_kb=384 n=2 per_kb=192 ns: c0=37.17 c1=39.45
+PAR total_kb=384 n=4 per_kb=96 ns: c0=46.70 c1=39.60 c2=26.37 c3=26.09
+PAR total_kb=512 n=1 per_kb=512 ns: c0=63.67
+PAR total_kb=512 n=2 per_kb=256 ns: c0=40.84 c1=41.13
+PAR total_kb=512 n=4 per_kb=128 ns: c0=35.72 c1=41.65 c2=34.68 c3=31.59
+PAR total_kb=640 n=1 per_kb=640 ns: c0=86.93
+PAR total_kb=640 n=2 per_kb=320 ns: c0=45.22 c1=75.62
+PAR total_kb=640 n=4 per_kb=160 ns: c0=51.13 c1=40.20 c2=39.92 c3=39.85
+PAR total_kb=768 n=1 per_kb=768 ns: c0=115.43
+PAR total_kb=768 n=2 per_kb=384 ns: c0=87.44 c1=85.30
+PAR total_kb=768 n=4 per_kb=192 ns: c0=52.17 c1=42.07 c2=56.31 c3=56.27
+PAR total_kb=896 n=1 per_kb=896 ns: c0=128.13
+PAR total_kb=896 n=2 per_kb=448 ns: c0=109.90 c1=112.00
+PAR total_kb=896 n=4 per_kb=224 ns: c0=59.82 c1=54.99 c2=159.23 c3=59.60
+PAR total_kb=1024 n=1 per_kb=1024 ns: c0=136.44
+PAR total_kb=1024 n=2 per_kb=512 ns: c0=124.84 c1=126.97
+PAR total_kb=1024 n=4 per_kb=256 ns: c0=60.78 c1=78.28 c2=57.93 c3=60.78
+PAR total_kb=1280 n=1 per_kb=1280 ns: c0=135.62
+PAR total_kb=1280 n=2 per_kb=640 ns: c0=139.92 c1=137.72
+PAR total_kb=1280 n=4 per_kb=320 ns: c0=106.18 c1=161.50 c2=112.44 c3=123.58
+PAR total_kb=1536 n=1 per_kb=1536 ns: c0=137.05
+PAR total_kb=1536 n=2 per_kb=768 ns: c0=138.68 c1=139.07
+PAR total_kb=1536 n=4 per_kb=384 ns: c0=149.02 c1=208.05 c2=85.03 c3=199.75
+PAR total_kb=2048 n=1 per_kb=2048 ns: c0=136.93
+PAR total_kb=2048 n=2 per_kb=1024 ns: c0=139.42 c1=138.94
+PAR total_kb=2048 n=4 per_kb=512 ns: c0=160.44 c1=162.28 c2=73.97 c3=160.31
+PAR total_kb=3072 n=1 per_kb=3072 ns: c0=139.36
+PAR total_kb=3072 n=2 per_kb=1536 ns: c0=145.00 c1=144.21
+PAR total_kb=3072 n=4 per_kb=768 ns: c0=176.27 c1=187.78 c2=143.54 c3=173.38
+PAR total_kb=4096 n=1 per_kb=4096 ns: c0=144.94
+PAR total_kb=4096 n=2 per_kb=2048 ns: c0=140.28 c1=139.34
+PAR total_kb=4096 n=4 per_kb=1024 ns: c0=142.54 c1=153.74 c2=204.66 c3=156.32
+== xfer ==
+XFER kb=32 warm=c-1 read=c0 first_ns=144.54 (min 132.16 max 161.46) second_ns=3.26
+XFER kb=32 warm=c0 read=c0 first_ns=24.74 (min 24.74 max 28.00) second_ns=24.74
+XFER kb=32 warm=c1 read=c0 first_ns=26.04 (min 24.74 max 31.90) second_ns=2.60
+XFER kb=32 warm=c2 read=c0 first_ns=26.69 (min 24.74 max 35.16) second_ns=2.60
+XFER kb=32 warm=c3 read=c0 first_ns=27.34 (min 26.04 max 38.41) second_ns=12.37
+XFER kb=256 warm=c-1 read=c0 first_ns=138.68 (min 132.65 max 148.20) second_ns=29.54
+XFER kb=256 warm=c0 read=c0 first_ns=33.29 (min 29.22 max 83.66) second_ns=30.60
+XFER kb=256 warm=c1 read=c0 first_ns=41.99 (min 29.38 max 91.07) second_ns=33.20
+XFER kb=256 warm=c2 read=c0 first_ns=37.76 (min 29.54 max 56.97) second_ns=35.89
+XFER kb=256 warm=c3 read=c0 first_ns=37.92 (min 32.47 max 48.91) second_ns=33.45
+XFER kb=512 warm=c-1 read=c0 first_ns=142.38 (min 135.09 max 160.57) second_ns=62.26
+XFER kb=512 warm=c0 read=c0 first_ns=71.21 (min 29.26 max 143.60) second_ns=56.68
+XFER kb=512 warm=c1 read=c0 first_ns=78.33 (min 33.37 max 140.99) second_ns=59.12
+XFER kb=512 warm=c2 read=c0 first_ns=65.47 (min 29.58 max 143.11) second_ns=40.33
+XFER kb=512 warm=c3 read=c0 first_ns=96.40 (min 61.85 max 124.80) second_ns=50.58
+XFER kb=256 warm=c-1 read=c1 first_ns=135.99 (min 133.30 max 155.93) second_ns=31.98
+XFER kb=256 warm=c3 read=c1 first_ns=39.80 (min 36.95 max 44.27) second_ns=32.88
+XFER kb=256 warm=c2 read=c1 first_ns=40.77 (min 29.46 max 117.43) second_ns=32.55
+core 0 add-chain GHz 1.773
+core 1 add-chain GHz 1.824
+core 2 add-chain GHz 1.820
+core 3 add-chain GHz 1.752
+exit=0
