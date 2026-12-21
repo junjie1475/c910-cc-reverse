@@ -1,0 +1,329 @@
+===== RUN 1  label=idx  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+idx single (control)               cyc/it min=2.005 med=2.013 max=2.015 ins/it=4.00
+idx C off=512(0x200)               cyc/it min=9.010 med=9.013 max=9.015 ins/it=5.00
+idx C off=514(0x202)               cyc/it min=3.004 med=3.013 max=3.015 ins/it=5.00
+idx C off=516(0x204)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=520(0x208)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=528(0x210)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=544(0x220)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=576(0x240)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=640(0x280)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=768(0x300)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=6(0x6)                   cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=4(0x4)                   cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=8(0x8)                   cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=16(0x10)                 cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=32(0x20)                 cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=64(0x40)                 cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=128(0x80)                cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=256(0x100)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=512(0x200)               cyc/it min=9.010 med=9.012 max=9.015 ins/it=5.00
+idx J off=514(0x202)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=516(0x204)               cyc/it min=3.004 med=3.004 max=3.016 ins/it=5.00
+idx J off=520(0x208)               cyc/it min=3.004 med=3.004 max=3.014 ins/it=5.00
+idx J off=528(0x210)               cyc/it min=3.004 med=3.004 max=3.007 ins/it=5.00
+idx J off=544(0x220)               cyc/it min=3.004 med=3.005 max=3.016 ins/it=5.00
+idx J off=576(0x240)               cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx J off=640(0x280)               cyc/it min=3.004 med=3.004 max=3.009 ins/it=5.00
+idx J off=768(0x300)               cyc/it min=3.004 med=3.004 max=3.007 ins/it=5.00
+idx J off=4096(0x1000)             cyc/it min=9.010 med=9.013 max=9.016 ins/it=5.00
+idx J off=4098(0x1002)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4100(0x1004)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4104(0x1008)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4112(0x1010)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4128(0x1020)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4160(0x1040)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4224(0x1080)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4352(0x1100)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=1024(0x400)              cyc/it min=9.010 med=9.013 max=9.016 ins/it=5.00
+idx C off=1026(0x402)              cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=1538(0x602)              cyc/it min=3.004 med=3.013 max=3.017 ins/it=5.00
+idx C off=1540(0x604)              cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=1028(0x404)              cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=2176(0x880)              cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=65536(0x10000)           cyc/it min=9.010 med=9.013 max=9.016 ins/it=5.00
+idx J off=65538(0x10002)           cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=65544(0x10008)           cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx J off=65792(0x10100)           cyc/it min=3.004 med=3.013 max=3.015 ins/it=5.00
+idx C off=512(0x200)               cyc/it min=9.010 med=9.013 max=9.016 ins/it=5.00
+idx C off=514(0x202)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=516(0x204)               cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx C off=520(0x208)               cyc/it min=3.004 med=3.004 max=3.016 ins/it=5.00
+idx C off=528(0x210)               cyc/it min=3.004 med=3.004 max=3.007 ins/it=5.00
+idx C off=544(0x220)               cyc/it min=3.004 med=3.005 max=3.014 ins/it=5.00
+idx C off=576(0x240)               cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx C off=640(0x280)               cyc/it min=3.004 med=3.004 max=3.007 ins/it=5.00
+idx C off=768(0x300)               cyc/it min=3.004 med=3.004 max=3.007 ins/it=5.00
+idx C off=6(0x6)                   cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=4(0x4)                   cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=8(0x8)                   cyc/it min=3.004 med=3.013 max=3.013 ins/it=5.00
+idx C off=16(0x10)                 cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=32(0x20)                 cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx C off=64(0x40)                 cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=128(0x80)                cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=256(0x100)               cyc/it min=3.004 med=3.013 max=3.015 ins/it=5.00
+idx J off=512(0x200)               cyc/it min=9.010 med=9.012 max=9.015 ins/it=5.00
+idx J off=514(0x202)               cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=516(0x204)               cyc/it min=3.004 med=3.004 max=3.015 ins/it=5.00
+idx J off=520(0x208)               cyc/it min=3.004 med=3.004 max=3.005 ins/it=5.00
+idx J off=528(0x210)               cyc/it min=3.004 med=3.004 max=3.007 ins/it=5.00
+idx J off=544(0x220)               cyc/it min=3.004 med=3.005 max=3.014 ins/it=5.00
+idx J off=576(0x240)               cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx J off=640(0x280)               cyc/it min=3.004 med=3.005 max=3.013 ins/it=5.00
+idx J off=768(0x300)               cyc/it min=3.004 med=3.004 max=3.007 ins/it=5.00
+idx J off=4096(0x1000)             cyc/it min=9.010 med=9.013 max=9.016 ins/it=5.00
+idx J off=4098(0x1002)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4100(0x1004)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4104(0x1008)             cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx J off=4112(0x1010)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4128(0x1020)             cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx J off=4160(0x1040)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4224(0x1080)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=4352(0x1100)             cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx C off=1024(0x400)              cyc/it min=9.010 med=9.013 max=9.015 ins/it=5.00
+idx C off=1026(0x402)              cyc/it min=3.004 med=3.013 max=3.015 ins/it=5.00
+idx C off=1538(0x602)              cyc/it min=3.004 med=3.013 max=3.015 ins/it=5.00
+idx C off=1540(0x604)              cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=1028(0x404)              cyc/it min=3.004 med=3.013 max=3.016 ins/it=5.00
+idx J off=2176(0x880)              cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx J off=65536(0x10000)           cyc/it min=9.010 med=9.013 max=9.016 ins/it=5.00
+idx J off=65538(0x10002)           cyc/it min=3.004 med=3.013 max=3.015 ins/it=5.00
+idx J off=65544(0x10008)           cyc/it min=3.004 med=3.013 max=3.014 ins/it=5.00
+idx J off=65792(0x10100)           cyc/it min=3.004 med=3.013 max=3.015 ins/it=5.00
+
+===== RUN 2  label=tag  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+tag 2^9+0 sametgt                  cyc/it min=12.009 med=12.012 max=12.015 ins/it=11.00
+tag 2^9+0 difftgt                  cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^9+256 sametgt                cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^9+0 sametgt                  cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^10+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^10+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^10+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^11+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^11+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^11+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^12+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^12+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^12+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^13+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^13+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^13+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^14+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^14+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^14+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^15+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^15+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^15+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^16+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^16+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^16+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^17+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^17+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^17+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^18+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^18+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^18+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^19+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^19+0 difftgt                 cyc/it min=13.008 med=13.008 max=13.009 ins/it=11.00
+tag 2^19+256 sametgt               cyc/it min=7.003 med=7.003 max=7.007 ins/it=11.00
+tag 2^19+0 sametgt                 cyc/it min=12.009 med=12.009 max=12.010 ins/it=11.00
+tag 2^20+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.027 ins/it=11.00
+tag 2^20+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.021 ins/it=11.00
+tag 2^20+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^20+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^21+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.016 ins/it=11.00
+tag 2^21+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.018 ins/it=11.00
+tag 2^21+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^22+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^22+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.017 ins/it=11.00
+tag 2^22+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^23+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^23+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.017 ins/it=11.00
+tag 2^23+256 sametgt               cyc/it min=7.003 med=7.015 max=7.022 ins/it=11.00
+tag 2^24+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^24+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.017 ins/it=11.00
+tag 2^24+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^25+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^25+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.017 ins/it=11.00
+tag 2^25+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^26+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^26+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^26+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^27+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^27+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^27+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^28+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^28+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^28+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^29+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^29+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^29+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^30+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^30+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^30+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^30+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^31+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.016 ins/it=11.00
+tag 2^31+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^31+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^32+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^32+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^32+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^33+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^33+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^33+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^34+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^34+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^34+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^35+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^35+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^35+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^36+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^36+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^36+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^37+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^37+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^37+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+tag 2^38+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^38+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^38+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^39+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^39+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^39+256 sametgt               cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^40+0 sametgt                 cyc/it min=7.003 med=7.003 max=7.019 ins/it=11.00
+tag 2^40+0 difftgt                 cyc/it min=7.003 med=7.003 max=7.015 ins/it=11.00
+tag 2^40+256 sametgt               cyc/it min=7.003 med=7.003 max=7.022 ins/it=11.00
+
+===== RUN 3  label=ins  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+ins type=Z yoff=512                cyc/it min=5.007 med=5.013 max=5.015 ins/it=14.00
+ins type=Z yoff=704                cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=D yoff=512                cyc/it min=11.009 med=11.012 max=11.014 ins/it=7.00
+ins type=D yoff=704                cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=T yoff=512                cyc/it min=4.007 med=4.013 max=4.014 ins/it=13.00
+ins type=T yoff=704                cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=K yoff=512                cyc/it min=4.007 med=4.007 max=4.013 ins/it=13.00
+ins type=K yoff=704                cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=c yoff=512                cyc/it min=5.007 med=5.007 max=5.013 ins/it=14.00
+ins type=c yoff=704                cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=N yoff=512                cyc/it min=4.007 med=4.007 max=4.013 ins/it=13.00
+ins type=N yoff=704                cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=I yoff=512                cyc/it min=5.002 med=5.002 max=5.021 ins/it=7.00
+ins type=I yoff=704                cyc/it min=5.002 med=5.002 max=5.021 ins/it=7.00
+ins type=R yoff=512                cyc/it min=5.002 med=5.002 max=5.003 ins/it=7.00
+ins type=R yoff=704                cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=L yoff=512                cyc/it min=13.008 med=13.008 max=13.013 ins/it=9.00
+ins type=L yoff=704                cyc/it min=7.001 med=7.001 max=7.007 ins/it=9.00
+ins type=Z yoff=512                cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=Z yoff=704                cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=D yoff=512                cyc/it min=11.009 med=11.009 max=11.010 ins/it=7.00
+ins type=D yoff=704                cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=T yoff=512                cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=T yoff=704                cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=K yoff=512                cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=K yoff=704                cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=c yoff=512                cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=c yoff=704                cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=N yoff=512                cyc/it min=4.007 med=4.007 max=4.008 ins/it=13.00
+ins type=N yoff=704                cyc/it min=4.007 med=4.007 max=4.008 ins/it=13.00
+ins type=I yoff=512                cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=I yoff=704                cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=R yoff=512                cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=R yoff=704                cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=L yoff=512                cyc/it min=13.008 med=13.008 max=13.009 ins/it=9.00
+ins type=L yoff=704                cyc/it min=7.001 med=7.001 max=7.007 ins/it=9.00
+ins type=Z yoff=2560               cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=D yoff=2560               cyc/it min=11.009 med=11.009 max=11.010 ins/it=7.00
+ins type=T yoff=2560               cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=K yoff=2560               cyc/it min=4.007 med=4.007 max=4.009 ins/it=13.00
+ins type=c yoff=2560               cyc/it min=5.007 med=5.007 max=5.009 ins/it=14.00
+ins type=N yoff=2560               cyc/it min=4.007 med=4.007 max=4.008 ins/it=13.00
+ins type=I yoff=2560               cyc/it min=5.002 med=5.002 max=5.021 ins/it=7.00
+ins type=R yoff=2560               cyc/it min=5.002 med=5.002 max=5.007 ins/it=7.00
+ins type=L yoff=2560               cyc/it min=13.008 med=13.008 max=13.009 ins/it=9.00
+
+===== RUN 4  label=upd  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+upd b=J g=0 ALIAS BUILD-FAIL
+upd b=J g=0 ctrl BUILD-FAIL
+upd b=J g=1 ALIAS BUILD-FAIL
+upd b=J g=1 ctrl BUILD-FAIL
+upd b=J g=2 ALIAS BUILD-FAIL
+upd b=J g=2 ctrl BUILD-FAIL
+upd b=J g=3 ALIAS BUILD-FAIL
+upd b=J g=3 ctrl BUILD-FAIL
+upd b=J g=4 ALIAS BUILD-FAIL
+upd b=J g=4 ctrl BUILD-FAIL
+upd b=J g=6 ALIAS BUILD-FAIL
+upd b=J g=6 ctrl BUILD-FAIL
+upd b=J g=8 ALIAS BUILD-FAIL
+upd b=J g=8 ctrl BUILD-FAIL
+upd b=J g=12 ALIAS BUILD-FAIL
+upd b=J g=12 ctrl BUILD-FAIL
+upd b=J g=16 ALIAS BUILD-FAIL
+upd b=J g=16 ctrl BUILD-FAIL
+upd b=J g=24 ALIAS BUILD-FAIL
+upd b=J g=24 ctrl BUILD-FAIL
+upd b=J g=32 ALIAS BUILD-FAIL
+upd b=J g=32 ctrl BUILD-FAIL
+upd b=J g=48 ALIAS BUILD-FAIL
+upd b=J g=48 ctrl BUILD-FAIL
+upd b=J g=64 ALIAS BUILD-FAIL
+upd b=J g=64 ctrl BUILD-FAIL
+upd b=B g=0 ALIAS                  cyc/it min=28.010 med=28.013 max=28.015 ins/it=13.00
+upd b=B g=0 ctrl                   cyc/it min=17.009 med=17.009 max=17.010 ins/it=13.00
+upd b=B g=1 ALIAS                  cyc/it min=28.010 med=28.010 max=28.011 ins/it=15.00
+upd b=B g=1 ctrl                   cyc/it min=17.009 med=17.009 max=17.010 ins/it=15.00
+upd b=B g=2 ALIAS                  cyc/it min=28.010 med=28.010 max=28.011 ins/it=17.00
+upd b=B g=2 ctrl                   cyc/it min=17.010 med=17.010 max=17.010 ins/it=17.00
+upd b=B g=3 ALIAS                  cyc/it min=28.010 med=28.010 max=28.011 ins/it=19.00
+upd b=B g=3 ctrl                   cyc/it min=17.009 med=17.009 max=17.010 ins/it=19.00
+upd b=B g=4 ALIAS                  cyc/it min=35.010 med=35.010 max=35.011 ins/it=21.00
+upd b=B g=4 ctrl                   cyc/it min=17.010 med=17.010 max=17.011 ins/it=21.00
+upd b=B g=6 ALIAS                  cyc/it min=37.010 med=37.010 max=37.011 ins/it=25.00
+upd b=B g=6 ctrl                   cyc/it min=18.009 med=18.009 max=18.010 ins/it=25.00
+upd b=B g=8 ALIAS                  cyc/it min=30.010 med=30.010 max=30.011 ins/it=29.00
+upd b=B g=8 ctrl                   cyc/it min=19.009 med=19.009 max=19.010 ins/it=29.00
+upd b=B g=12 ALIAS                 cyc/it min=30.011 med=30.016 max=30.016 ins/it=37.00
+upd b=B g=12 ctrl                  cyc/it min=19.013 med=19.013 max=28.010 ins/it=37.00
+upd b=B g=16 ALIAS                 cyc/it min=48.010 med=48.010 max=48.011 ins/it=45.00
+upd b=B g=16 ctrl                  cyc/it min=29.010 med=29.010 max=29.011 ins/it=45.00
+upd b=B g=24 ALIAS                 cyc/it min=51.010 med=51.010 max=51.011 ins/it=61.00
+upd b=B g=24 ctrl                  cyc/it min=24.010 med=24.010 max=24.010 ins/it=61.00
+upd b=B g=32 ALIAS                 cyc/it min=43.010 med=43.010 max=43.011 ins/it=77.00
+upd b=B g=32 ctrl                  cyc/it min=25.010 med=25.010 max=25.011 ins/it=77.00
+upd b=B g=48 ALIAS                 cyc/it min=48.010 med=48.010 max=48.011 ins/it=109.00
+upd b=B g=48 ctrl                  cyc/it min=30.010 med=30.010 max=30.010 ins/it=109.00
+upd b=B g=64 ALIAS                 cyc/it min=52.010 med=52.010 max=52.011 ins/it=141.00
+upd b=B g=64 ctrl                  cyc/it min=34.010 med=34.010 max=34.011 ins/it=141.00
+upd b=J g=0 ALIAS BUILD-FAIL
+upd b=J g=0 ctrl BUILD-FAIL
+upd b=J g=1 ALIAS BUILD-FAIL
+upd b=J g=1 ctrl BUILD-FAIL
+upd b=J g=2 ALIAS BUILD-FAIL
+upd b=J g=2 ctrl BUILD-FAIL
+upd b=J g=3 ALIAS BUILD-FAIL
+upd b=J g=3 ctrl BUILD-FAIL
+
+runs=4

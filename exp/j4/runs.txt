@@ -1,0 +1,5 @@
+far alpha b2 far
+updJ alpha b2 updJ
+updD alpha b2 updD
+twice alpha b2 twice
+insind alpha b2 insind
