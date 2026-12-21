@@ -1,0 +1,144 @@
++ gcc-12 -O2 -march=rv64gc_zifencei -o ras main.c chain.S
++ taskset -c 2 ./ras
+hpmcounter3 readable, delta over 1000 iters D=6: 51144
+hpmcounter4 readable, delta over 1000 iters D=6: 4
+hpmcounter5 readable, delta over 1000 iters D=6: 0
+hpmcounter6 readable, delta over 1000 iters D=6: 0
+hpmcounter7 readable, delta over 1000 iters D=6: 37
+hpmcounter8 readable, delta over 1000 iters D=6: 479
+hpmcounter9 readable, delta over 1000 iters D=6: 1000
+hpmcounter10 readable, delta over 1000 iters D=6: 1523
+hpmcounter11 readable, delta over 1000 iters D=6: 1001
+hpmcounter12 readable, delta over 1000 iters D=6: 31
+hpmcounter13 readable, delta over 1000 iters D=6: 5003
+hpmcounter14 readable, delta over 1000 iters D=6: 9769
+hpmcounter15 readable, delta over 1000 iters D=6: 1
+hpmcounter16 readable, delta over 1000 iters D=6: 5003
+hpmcounter17 readable, delta over 1000 iters D=6: 0
+hpmcounter18 readable, delta over 1000 iters D=6: 5
+hpmcounter19 readable, delta over 1000 iters D=6: 0
+hpmcounter20 readable, delta over 1000 iters D=6: 1
+hpmcounter21 readable, delta over 1000 iters D=6: 0
+hpmcounter22 readable, delta over 1000 iters D=6: 0
+hpmcounter23 readable, delta over 1000 iters D=6: 0
+hpmcounter24 readable, delta over 1000 iters D=6: 0
+hpmcounter25 readable, delta over 1000 iters D=6: 0
+hpmcounter26 readable, delta over 1000 iters D=6: 0
+hpmcounter27 readable, delta over 1000 iters D=6: 0
+hpmcounter28 readable, delta over 1000 iters D=6: 0
+hpmcounter29 readable, delta over 1000 iters D=6: 0
+hpmcounter30 readable, delta over 1000 iters D=6: 0
+hpmcounter31 readable, delta over 1000 iters D=6: 0
+readable hpm counters: 29
+HPM per-iteration deltas, variant A (only counters that are nonzero shown)
+D= 8: h3=65.067 h4=0.000 h8=0.001 h9=1.003 h10=1.001 h11=1.001 h13=7.002 h14=7.006 h15=0.000 h16=7.002 h17=0.000 h18=0.001 h19=0.001 h20=0.000 h21=0.000
+D= 9: h3=73.624 h4=0.044 h5=0.001 h6=0.007 h7=0.000 h8=0.014 h9=1.074 h10=1.016 h11=1.016 h12=0.001 h13=8.112 h14=8.199 h15=0.012 h16=8.121 h17=0.001 h18=0.090 h19=0.021 h20=0.002 h21=0.000
+D=10: h3=79.070 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h12=0.000 h13=9.002 h14=9.005 h15=0.000 h16=9.002 h17=0.000 h18=0.002 h19=0.002
+D=11: h3=86.058 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h13=10.002 h14=10.005 h15=0.000 h16=10.002 h17=0.000 h18=0.001 h19=0.001 h20=0.000 h21=0.000
+D=12: h3=93.086 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h13=11.002 h14=11.006 h15=0.000 h16=11.002 h18=0.000 h19=0.000
+D=13: h3=115.122 h4=0.080 h5=0.002 h6=0.034 h7=0.002 h8=0.042 h9=1.251 h10=1.074 h11=1.074 h12=0.005 h13=12.412 h14=12.781 h15=0.034 h16=12.443 h17=0.006 h18=0.193 h19=0.059 h20=0.009 h21=0.000
+D=14: h3=125.396 h4=0.025 h5=0.000 h6=0.000 h8=0.001 h9=1.024 h10=1.002 h11=1.002 h12=0.001 h13=13.033 h14=14.047 h15=0.002 h16=13.034 h17=0.001 h18=0.047 h19=0.005 h20=0.000
+D=15: h3=143.010 h4=0.030 h5=0.001 h6=0.006 h8=0.007 h9=1.059 h10=1.015 h11=1.015 h12=0.001 h13=14.088 h14=16.166 h15=0.012 h16=14.094 h17=0.003 h18=0.067 h19=0.023 h20=0.001 h21=0.000
+D=16: h3=205.541 h4=0.208 h5=0.039 h6=0.564 h7=0.017 h8=0.175 h9=4.611 h10=1.920 h11=1.920 h12=0.058 h13=19.568 h14=26.978 h15=0.220 h16=19.876 h17=0.047 h18=0.842 h19=0.155 h20=0.182 h21=0.000
+D=17: h3=175.349 h4=0.062 h5=0.001 h6=0.006 h7=0.000 h8=0.012 h9=1.095 h10=1.017 h11=1.017 h12=0.002 h13=16.141 h14=20.237 h15=0.285 h16=16.150 h17=0.003 h18=0.921 h19=0.028 h20=0.003 h21=0.000
+D=18: h3=189.396 h4=0.010 h5=0.000 h6=0.000 h8=0.001 h9=1.014 h10=1.002 h11=1.002 h12=0.000 h13=17.017 h14=22.026 h15=0.224 h16=17.018 h17=0.001 h18=0.641 h19=0.007 h20=0.000 h21=0.000
+cycles/iter (min of 9)
+   D     A_base B_muldelay    P_pad64   F_fencei         dA       dB       dP       dF (first differences)
+   1      17.00     256.85      17.00    2195.02      17.00   256.85    17.00  2195.02
+   2      24.00     260.81      24.00    2055.06       7.00     3.96     7.00  -139.96
+   3      31.00     264.35      32.00    1694.03       7.00     3.54     8.00  -361.03
+   4      38.02     270.16      40.00    2093.93       7.02     5.81     8.00   399.90
+   5      45.00     273.41      48.00    2081.18       6.98     3.25     8.00   -12.75
+   6      52.02     280.26      56.06    2126.30       7.02     6.85     8.05    45.12
+   7      59.01     281.15      64.02    2303.52       6.98     0.90     7.96   177.22
+   8      66.03     286.78      72.04    2287.93       7.02     5.63     8.03   -15.58
+   9      73.03     290.26      80.60    2206.95       7.00     3.48     8.56   -80.98
+  10      80.05     295.65      88.07    2209.21       7.02     5.39     7.47     2.26
+  11      87.04     297.03      96.10    2402.82       6.99     1.38     8.04   193.60
+  12      94.07     301.96     104.09    2042.65       7.04     4.94     7.98  -360.17
+  13     110.06     316.89     121.06    2162.59      15.99    14.93    16.97   119.95
+  14     127.74     331.66     138.16    2211.75      17.67    14.77    17.10    49.15
+  15     142.12     349.85     158.66    2286.34      14.39    18.18    20.49    74.60
+  16     160.00     364.98     178.31    2321.46      17.88    15.14    19.65    35.11
+  17     176.14     383.60     194.40    2340.40      16.14    18.62    16.09    18.94
+  18     192.48     396.96     213.66    2526.24      16.34    13.36    19.26   185.85
+  19     208.31     414.39     231.44    2425.93      15.83    17.43    17.78  -100.32
+  20     226.27     430.78     248.28    2259.70      17.96    16.39    16.84  -166.23
+  21     240.10     447.56     268.36    1969.96      13.83    16.78    20.08  -289.73
+  22     255.59     460.11     285.53    2442.14      15.49    12.55    17.17   472.18
+  23     273.47     480.91     307.61    2501.29      17.88    20.80    22.08    59.15
+  24     291.73     498.35     322.20    2511.68      18.26    17.44    14.60    10.39
+  25     304.21     510.04     339.37    2529.27      12.49    11.69    17.17    17.59
+  26     322.37     526.02     361.05    2627.68      18.16    15.98    21.68    98.41
++ taskset -c 3 ./ras
+hpmcounter3 readable, delta over 1000 iters D=6: 51114
+hpmcounter4 readable, delta over 1000 iters D=6: 1
+hpmcounter5 readable, delta over 1000 iters D=6: 0
+hpmcounter6 readable, delta over 1000 iters D=6: 0
+hpmcounter7 readable, delta over 1000 iters D=6: 0
+hpmcounter8 readable, delta over 1000 iters D=6: 1
+hpmcounter9 readable, delta over 1000 iters D=6: 1000
+hpmcounter10 readable, delta over 1000 iters D=6: 1001
+hpmcounter11 readable, delta over 1000 iters D=6: 1001
+hpmcounter12 readable, delta over 1000 iters D=6: 0
+hpmcounter13 readable, delta over 1000 iters D=6: 5003
+hpmcounter14 readable, delta over 1000 iters D=6: 5007
+hpmcounter15 readable, delta over 1000 iters D=6: 0
+hpmcounter16 readable, delta over 1000 iters D=6: 5003
+hpmcounter17 readable, delta over 1000 iters D=6: 0
+hpmcounter18 readable, delta over 1000 iters D=6: 0
+hpmcounter19 readable, delta over 1000 iters D=6: 0
+hpmcounter20 readable, delta over 1000 iters D=6: 0
+hpmcounter21 readable, delta over 1000 iters D=6: 0
+hpmcounter22 readable, delta over 1000 iters D=6: 0
+hpmcounter23 readable, delta over 1000 iters D=6: 0
+hpmcounter24 readable, delta over 1000 iters D=6: 0
+hpmcounter25 readable, delta over 1000 iters D=6: 0
+hpmcounter26 readable, delta over 1000 iters D=6: 0
+hpmcounter27 readable, delta over 1000 iters D=6: 0
+hpmcounter28 readable, delta over 1000 iters D=6: 0
+hpmcounter29 readable, delta over 1000 iters D=6: 0
+hpmcounter30 readable, delta over 1000 iters D=6: 0
+hpmcounter31 readable, delta over 1000 iters D=6: 0
+readable hpm counters: 29
+HPM per-iteration deltas, variant A (only counters that are nonzero shown)
+D= 8: h3=65.060 h4=0.000 h8=0.001 h9=1.003 h10=1.001 h11=1.001 h13=7.002 h14=7.006 h16=7.002 h17=0.000 h18=0.000 h19=0.000 h20=0.000 h21=0.000
+D= 9: h3=72.060 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h13=8.002 h14=8.006 h16=8.002 h17=0.000 h18=0.000 h19=0.000
+D=10: h3=322.548 h4=2.582 h5=1.130 h6=1.649 h7=0.173 h8=4.080 h9=25.121 h10=2.490 h11=2.490 h12=0.230 h13=44.701 h14=79.234 h15=1.408 h16=49.231 h17=0.351 h18=7.111 h19=1.617 h20=1.987 h21=0.049
+D=11: h3=86.061 h8=0.001 h9=1.003 h10=1.001 h11=1.001 h13=10.002 h14=10.007 h15=0.000 h16=10.002 h18=0.000 h20=0.000
+D=12: h3=93.064 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h13=11.002 h14=11.007 h15=0.000 h16=11.002 h18=0.000 h19=0.000 h20=0.000
+D=13: h3=109.072 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h13=12.002 h14=12.006 h15=0.000 h16=12.002 h18=0.000 h19=0.000
+D=14: h3=125.057 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h13=13.002 h14=14.005 h15=0.000 h16=13.002 h18=0.000 h19=0.000
+D=15: h3=142.426 h4=0.010 h5=0.001 h6=0.006 h7=0.000 h8=0.011 h9=1.051 h10=1.016 h11=1.016 h12=0.001 h13=14.074 h14=16.151 h15=0.009 h16=14.081 h17=0.002 h18=0.032 h19=0.014 h20=0.003 h21=0.000
+D=16: h3=157.069 h8=0.000 h9=1.003 h10=1.001 h11=1.001 h13=15.002 h14=18.005 h15=0.000 h16=15.002 h18=0.000 h19=0.000
+D=17: h3=275.271 h4=1.439 h5=0.557 h6=0.577 h7=0.056 h8=2.451 h9=10.005 h10=1.635 h11=1.635 h12=0.074 h13=29.886 h14=47.958 h15=0.412 h16=31.723 h17=0.152 h18=3.363 h19=0.845 h20=0.570 h21=0.013
+D=18: h3=190.661 h4=0.026 h5=0.001 h6=0.005 h7=0.000 h8=0.015 h9=1.054 h10=1.013 h11=1.013 h12=0.001 h13=17.079 h14=22.158 h15=0.174 h16=17.087 h17=0.003 h18=0.540 h19=0.019 h20=0.004
+cycles/iter (min of 9)
+   D     A_base B_muldelay    P_pad64   F_fencei         dA       dB       dP       dF (first differences)
+   1      17.00     256.33      17.00    2040.82      17.00   256.33    17.00  2040.82
+   2      24.00     260.21      24.00    1640.53       7.00     3.89     7.00  -400.29
+   3      31.00     264.40      32.00    1637.22       7.00     4.19     8.00    -3.31
+   4      38.00     268.36      40.02    2320.92       7.00     3.96     8.02   683.70
+   5      45.00     272.74      48.00    1655.82       7.00     4.38     7.98  -665.10
+   6      52.02     279.63      56.02    2120.22       7.02     6.89     8.02   464.40
+   7      59.00     282.20      64.87    2177.83       6.98     2.57     8.85    57.61
+   8      66.18     285.85      72.03    2297.93       7.18     3.65     7.16   120.10
+   9      73.03     290.11      80.38    2150.69       6.85     4.26     8.35  -147.24
+  10      80.02     293.17      88.14    2329.49       6.99     3.06     7.76   178.80
+  11      87.05     302.40      96.16    2181.32       7.03     9.23     8.02  -148.17
+  12      94.03     300.90     104.08    2228.23       6.98    -1.50     7.93    46.90
+  13     110.95     315.43     122.83    2244.55      16.92    14.53    18.75    16.33
+  14     127.02     334.87     138.21    2276.61      16.06    19.43    15.38    32.05
+  15     142.08     346.90     157.87    2269.68      15.06    12.03    19.66    -6.93
+  16     159.98     365.72     177.57    2116.40      17.89    18.82    19.70  -153.28
+  17     174.02     379.70     193.43    2346.03      14.05    13.98    15.86   229.63
+  18     192.29     396.69     212.22    2402.63      18.26    16.99    18.79    56.60
+  19     208.42     415.00     231.17    2425.28      16.13    18.31    18.95    22.65
+  20     224.37     429.23     248.89    2447.54      15.95    14.22    17.72    22.25
+  21     241.48     445.67     266.16    2390.81      17.11    16.45    17.27   -56.73
+  22     257.06     464.47     284.62    2415.40      15.59    18.79    18.46    24.59
+  23     271.96     479.20     303.31    2595.58      14.89    14.74    18.69   180.18
+  24     288.24     497.91     320.46    2427.29      16.28    18.70    17.15  -168.29
+  25     304.15     512.53     344.01    2592.89      15.91    14.63    23.55   165.61
+  26     321.08     528.34     358.39    2588.45      16.92    15.80    14.38    -4.45
+exit=0
