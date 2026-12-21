@@ -1,0 +1,35 @@
+===== RUN 1  label=du  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dense: wrote 256 consecutive halfword sites, read back first 256 (descending): 1 wrong (0.004)
+dense: wrote 512 consecutive halfword sites, read back first 512 (descending): 5 wrong (0.010)
+dense: wrote 768 consecutive halfword sites, read back first 512 (descending): 135 wrong (0.264)
+dense: wrote 1024 consecutive halfword sites, read back first 512 (descending): 239 wrong (0.467)
+dense: wrote 2048 consecutive halfword sites, read back first 512 (descending): 254 wrong (0.496)
+dense: wrote 256 consecutive halfword sites, read back first 256 (descending): 2 wrong (0.008)
+dense: wrote 512 consecutive halfword sites, read back first 512 (descending): 4 wrong (0.008)
+dense: wrote 768 consecutive halfword sites, read back first 512 (descending): 135 wrong (0.264)
+dense: wrote 1024 consecutive halfword sites, read back first 512 (descending): 243 wrong (0.475)
+dense: wrote 2048 consecutive halfword sites, read back first 512 (descending): 253 wrong (0.494)
+dense: wrote 256 consecutive halfword sites, read back first 256 (descending): 2 wrong (0.008)
+dense: wrote 512 consecutive halfword sites, read back first 512 (descending): 7 wrong (0.014)
+dense: wrote 768 consecutive halfword sites, read back first 512 (descending): 133 wrong (0.260)
+dense: wrote 1024 consecutive halfword sites, read back first 512 (descending): 243 wrong (0.475)
+dense: wrote 2048 consecutive halfword sites, read back first 512 (descending): 248 wrong (0.484)
+dense: wrote 256 consecutive halfword sites, read back first 256 (descending): 3 wrong (0.012)
+dense: wrote 512 consecutive halfword sites, read back first 512 (descending): 6 wrong (0.012)
+dense: wrote 768 consecutive halfword sites, read back first 512 (descending): 132 wrong (0.258)
+dense: wrote 1024 consecutive halfword sites, read back first 512 (descending): 234 wrong (0.457)
+dense: wrote 2048 consecutive halfword sites, read back first 512 (descending): 249 wrong (0.486)
+uncond ret                non-aliased: victim (saturated NT) mispredicts NT after n=0..4 executions: 0 0 0 0 0 /32
+uncond ret                aliased    : victim (saturated NT) mispredicts NT after n=0..4 executions: 0 0 32 32 32 /32
+uncond jal x0,+8;..;ret   non-aliased: victim (saturated NT) mispredicts NT after n=0..4 executions: 0 0 0 0 0 /32
+uncond jal x0,+8;..;ret   aliased    : victim (saturated NT) mispredicts NT after n=0..4 executions: 0 0 0 0 0 /32
+uncond nop;..;ret         non-aliased: victim (saturated NT) mispredicts NT after n=0..4 executions: 0 0 0 0 0 /32
+uncond nop;..;ret         aliased    : victim (saturated NT) mispredicts NT after n=0..4 executions: 0 0 0 0 0 /32
+end
+
+runs=1
