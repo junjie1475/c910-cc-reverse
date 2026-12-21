@@ -1,0 +1,511 @@
+===== RUN 1  label=a0_0_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 2  label=a0_0_6_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 643 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=6 VJR=0 touched: -
+
+===== RUN 3  label=a0_3_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=3 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 4  label=a0_3_4_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 466 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=3 VTRAIN=4 VJR=0 touched: -
+
+===== RUN 5  label=a0_9_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=9 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 6  label=a0_20_6_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 181 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=20 VTRAIN=6 VJR=0 touched: -
+
+===== RUN 7  label=a1_0_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 553 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=0 VTRAIN=0 VJR=0 touched: A0
+
+===== RUN 8  label=a1_0_6_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=0 VTRAIN=6 VJR=0 touched: A0
+
+===== RUN 9  label=a1_1_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=1 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 10  label=a1_1_1_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=1 VTRAIN=1 VJR=0 touched: SL
+
+===== RUN 11  label=a1_4_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=4 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 12  label=a1_8_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=8 VTRAIN=0 VJR=0 touched: A0
+
+===== RUN 13  label=a1_7_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=7 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 14  label=a1_16_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=16 VTRAIN=0 VJR=0 touched: A0
+
+===== RUN 15  label=a0_0_6_1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 300 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=6 VJR=1 touched: SL
+
+===== RUN 16  label=a0_0_0_1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=1 touched: SL
+
+===== RUN 17  label=a0_0_0_2  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=2 touched: SL
+
+===== RUN 18  label=b0_0_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 19  label=b0_0_6_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 643 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=6 VJR=0 touched: -
+
+===== RUN 20  label=b0_3_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=3 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 21  label=b0_3_4_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 466 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=3 VTRAIN=4 VJR=0 touched: -
+
+===== RUN 22  label=b0_9_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=9 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 23  label=b0_20_6_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 181 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=20 VTRAIN=6 VJR=0 touched: -
+
+===== RUN 24  label=b1_0_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 553 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=0 VTRAIN=0 VJR=0 touched: A0
+
+===== RUN 25  label=b1_0_6_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=0 VTRAIN=6 VJR=0 touched: A0
+
+===== RUN 26  label=b1_1_0_0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=1 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 27  label=b1_1_1_0  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=1 VTRAIN=1 VJR=0 touched: SL
+
+===== RUN 28  label=b1_4_0_0  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=4 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 29  label=b1_8_0_0  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=8 VTRAIN=0 VJR=0 touched: A0
+
+===== RUN 30  label=b1_7_0_0  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=7 VTRAIN=0 VJR=0 touched: SL
+
+===== RUN 31  label=b1_16_0_0  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=16 VTRAIN=0 VJR=0 touched: A0
+
+===== RUN 32  label=b0_0_6_1  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 300 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=6 VJR=1 touched: SL
+
+===== RUN 33  label=b0_0_0_1  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=1 touched: SL
+
+===== RUN 34  label=b0_0_0_2  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=2 touched: SL
+
+runs=34
