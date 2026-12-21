@@ -1,0 +1,534 @@
++ uname -a
+Linux riscv-runner-12 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
++ nproc
+4
++ grep -m4 -E 'isa|uarch|model name|mmu' /proc/cpuinfo
+isa		: rv64imafdcsu
+mmu		: sv39
+isa		: rv64imafdcsu
+mmu		: sv39
++ cat /proc/sys/kernel/perf_event_paranoid
+2
++ sudo sh -c 'echo -1 > /proc/sys/kernel/perf_event_paranoid'
++ cat /proc/sys/kernel/perf_event_paranoid
+-1
++ ls /sys/bus/event_source/devices/
+kprobe
+light_ddr0
+software
+thead_xt_pmu
+tracepoint
+uprobe
++ for d in /sys/bus/event_source/devices/*
++ echo '== /sys/bus/event_source/devices/kprobe'
+== /sys/bus/event_source/devices/kprobe
++ ls /sys/bus/event_source/devices/kprobe
+format
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ ls /sys/bus/event_source/devices/kprobe/events
++ head -50
++ cat /sys/bus/event_source/devices/kprobe/type
+6
++ for d in /sys/bus/event_source/devices/*
++ echo '== /sys/bus/event_source/devices/light_ddr0'
+== /sys/bus/event_source/devices/light_ddr0
++ ls /sys/bus/event_source/devices/light_ddr0
+events
+format
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ ls /sys/bus/event_source/devices/light_ddr0/events
++ head -50
+axid_rd_bytes
+axid_rd_dly_cnt
+axid_rd_duration_cnt
+axid_rd_duration_cnt_over_threshold
+axid_rd_max_ostd
+axid_rd_trans_cnt
+axid_vrd0_trans_cnt
+axid_vrd1_trans_cnt
+axid_vwr0_trans_cnt
+axid_vwr1_trans_cnt
+axid_wr_bytes
+axid_wr_dly_cnt
+axid_wr_duration_cnt
+axid_wr_duration_cnt_over_threshold
+axid_wr_max_ostd
+axid_wr_trans_cnt
+capture_addr
+capture_error_resp_r
+capture_error_resp_w
+capture_rdata
+capture_wdata
+pmu_exec_time
+rd_byte_cnt
+rd_dly_cnt
+rd_duration_cnt
+rd_duration_cnt_over_threshold
+rd_max_ostd
+rd_trans_cnt
+total_bw
+vrd0_trans_cnt
+vrd1_trans_cnt
+vwr0_trans_cnt
+vwr1_trans_cnt
+wr_byte_cnt
+wr_dly_cnt
+wr_duration_cnt
+wr_duration_cnt_over_threshold
+wr_max_ostd
+wr_trans_cnt
++ cat /sys/bus/event_source/devices/light_ddr0/type
+8
++ for d in /sys/bus/event_source/devices/*
++ echo '== /sys/bus/event_source/devices/software'
+== /sys/bus/event_source/devices/software
++ ls /sys/bus/event_source/devices/software
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ head -50
++ ls /sys/bus/event_source/devices/software/events
++ cat /sys/bus/event_source/devices/software/type
+1
++ for d in /sys/bus/event_source/devices/*
++ echo '== /sys/bus/event_source/devices/thead_xt_pmu'
+== /sys/bus/event_source/devices/thead_xt_pmu
++ ls /sys/bus/event_source/devices/thead_xt_pmu
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ ls /sys/bus/event_source/devices/thead_xt_pmu/events
++ head -50
++ cat /sys/bus/event_source/devices/thead_xt_pmu/type
+4
++ for d in /sys/bus/event_source/devices/*
++ echo '== /sys/bus/event_source/devices/tracepoint'
+== /sys/bus/event_source/devices/tracepoint
++ ls /sys/bus/event_source/devices/tracepoint
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ ls /sys/bus/event_source/devices/tracepoint/events
++ head -50
++ cat /sys/bus/event_source/devices/tracepoint/type
+2
++ for d in /sys/bus/event_source/devices/*
++ echo '== /sys/bus/event_source/devices/uprobe'
+== /sys/bus/event_source/devices/uprobe
++ ls /sys/bus/event_source/devices/uprobe
+format
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ ls /sys/bus/event_source/devices/uprobe/events
++ head -50
++ cat /sys/bus/event_source/devices/uprobe/type
+7
++ ls /sys/devices/system/cpu/cpu1/cpuidle
+state0
++ for s in /sys/devices/system/cpu/cpu1/cpuidle/state*
+++ cat /sys/devices/system/cpu/cpu1/cpuidle/state0/name /sys/devices/system/cpu/cpu1/cpuidle/state0/desc /sys/devices/system/cpu/cpu1/cpuidle/state0/latency
++ echo /sys/devices/system/cpu/cpu1/cpuidle/state0 WFI RISC-V WFI 1
+/sys/devices/system/cpu/cpu1/cpuidle/state0 WFI RISC-V WFI 1
++ cat /sys/devices/system/cpu/cpuidle/current_driver
+light_idle
++ ls -l /sys/devices/system/cpu/cpu3/online
+-rw-r--r-- 1 root root 4096 Dec 21 13:28 /sys/devices/system/cpu/cpu3/online
++ sudo grep -iE ' [tT] .*(btb|bht|branch_pred|bpred|mhcr|mcor|flush_bp|spectre|icache)' /proc/kallsyms
++ head -40
+ffffffe00000df66 t crash_save_vmcoreinfo_init
+ffffffe00001b4f4 t vmcore_init
+ffffffe0002038d2 T sys_riscv_flush_icache
+ffffffe0002038d2 T __se_sys_riscv_flush_icache
+ffffffe000209fe6 T flush_icache_all
+ffffffe00020a004 T flush_icache_mm
+ffffffe00020a13e T flush_icache_pte
+ffffffe000242744 t vmcoreinfo_show
+ffffffe000281cd4 T log_buf_vmcoreinfo_setup
+ffffffe0002c06f2 t update_vmcoreinfo_note
+ffffffe0002c08c2 T crash_update_vmcoreinfo_safecopy
+ffffffe0002c090a T vmcoreinfo_append_str
+ffffffe0002c09c4 T crash_save_vmcoreinfo
+ffffffe0002c13c0 T kimage_crash_copy_vmcoreinfo
+ffffffe00041a506 T prune_icache_sb
+ffffffe00048fef6 t mmap_vmcore_fault
+ffffffe000490046 t mmap_vmcore
+ffffffe0004904e2 t read_vmcore
+ffffffe0004906c4 T vmcore_cleanup
+ffffffe000998212 t mtd_bbtblocks_show
++ ls /sys/devices/system/cpu/vulnerabilities
+ls: cannot access '/sys/devices/system/cpu/vulnerabilities': No such file or directory
++ cat /proc/cmdline
+root=/dev/mmcblk0p3 console=ttyS0,115200 rootwait rw earlycon clk_ignore_unused loglevel=7 scaleway dummy.numdummies=0 eth=a2:01:03:53:8d:47 
++ set +x
+##### PROBE
+== CSR read legality from U-mode (sig 0 = readable) ==
+csr 0xc00: sig=0 val=0x38231caf8a434
+csr 0xc01: sig=0 val=0x192555deac6
+csr 0xc02: sig=0 val=0x104e4e73c9def
+csr 0xc03: sig=0 val=0x194ab53dbc2da
+csr 0xc04: sig=0 val=0x248a84cfbca
+csr 0xc05: sig=0 val=0x103976d03c3
+csr 0xc06: sig=0 val=0x39a0997f5a8
+csr 0xc07: sig=0 val=0x354b63241d
+csr 0xc08: sig=0 val=0x2cf29631f78
+csr 0xc1f: sig=0 val=0x0
+csr 0x7c0: sig=4 val=0x0
+csr 0x7c1: sig=4 val=0x0
+csr 0x7c2: sig=4 val=0x0
+csr 0x7c3: sig=4 val=0x0
+csr 0x7c4: sig=4 val=0x0
+csr 0x7c5: sig=4 val=0x0
+csr 0x7c6: sig=4 val=0x0
+csr 0x7cc: sig=4 val=0x0
+csr 0x7ce: sig=4 val=0x0
+csr 0x5c0: sig=4 val=0x0
+csr 0x5c1: sig=4 val=0x0
+csr 0x5c2: sig=4 val=0x0
+csr 0x5c3: sig=4 val=0x0
+csr 0x5c4: sig=4 val=0x0
+csr 0x5c5: sig=4 val=0x0
+csr 0x5c6: sig=4 val=0x0
+csr 0x5c7: sig=4 val=0x0
+csr 0x5c8: sig=4 val=0x0
+csr 0x5cc: sig=4 val=0x0
+csr 0x9c0: sig=4 val=0x0
+csr 0x9c1: sig=4 val=0x0
+csr 0x9c2: sig=4 val=0x0
+csr 0x9c5: sig=4 val=0x0
+csr 0x800: sig=0 val=0x20
+csr 0x801: sig=0 val=0x0
+csr 0x802: sig=0 val=0x0
+csr 0x803: sig=0 val=0x0
+csr 0x804: sig=0 val=0x0
+csr 0x805: sig=0 val=0x0
+csr 0xcc0: sig=0 val=0x0
+csr 0xcc1: sig=0 val=0x0
+csr 0xcc2: sig=0 val=0x0
+csr 0xcc5: sig=0 val=0x0
+csr 0x100: sig=4 val=0x0
+csr 0x106: sig=4 val=0x0
+csr 0x180: sig=4 val=0x0
+csr 0x300: sig=4 val=0x0
+csr 0xf11: sig=4 val=0x0
+csr 0x015: sig=4 val=0x0
+== instruction legality from U-mode ==
+insn fence.i                            0x0000100f: sig=0
+insn th.icache.iall                     0x0100000b: sig=4
+insn th.icache.ialls                    0x0110000b: sig=4
+insn th.icache.iva(a0=code)             0x0305000b: sig=0
+insn th.icache.ipa(a0=code va)          0x0385000b: sig=4
+insn th.dcache.call                     0x0010000b: sig=4
+insn th.dcache.ciall                    0x0030000b: sig=4
+insn th.dcache.cva(a0=data)             0x0255000b: sig=0
+insn th.dcache.civa(a0=data)            0x0275000b: sig=0
+insn th.dcache.cval1(a0=data)           0x0245000b: sig=0
+insn th.l2cache.call                    0x0150000b: sig=4
+insn th.l2cache.ciall                   0x0170000b: sig=4
+insn th.sync                            0x0180000b: sig=0
+insn th.sync.s                          0x0190000b: sig=0
+insn th.sync.i                          0x01a0000b: sig=0
+insn th.sync.is                         0x01b0000b: sig=0
+insn sfence.vma                         0x12000073: sig=4
+insn wfi                                0x10500073: sig=4
+insn csrw shcr(0x5c1),x0 [write test]   0x5c101073: sig=4
+insn csrw mhcr(0x7c1),x0 [write test]   0x7c101073: sig=4
+== cycles per pass (median of 50) ==
+DIRfresh1024   med=7058 p10=6846 p90=7248
+DIRfixed1024   med=1769 p10=1769 p90=1832
+INDfresh128    med=1723 p10=1721 p90=1726
+INDfixed128    med=1724 p10=1724 p90=1725
+CHAIN4096x16   med=16768 p10=16742 p90=16918
+CHAIN16x16     med=93 p10=93 p90=101
+empty          med=45 p10=45 p90=54
+== perf events: per-pass user-mode counts (avg of 20) ==
+ev type=0 cfg=0x00: DIRfresh1024=11146.4 DIRfixed1024=5401.1 INDfresh128=5593.1 INDfixed128=5470.1 CHAIN4096x16=28908.0 CHAIN16x16=3480.5 empty=3434.2
+ev type=0 cfg=0x01: DIRfresh1024=4915.1 DIRfixed1024=4465.0 INDfresh128=2334.3 INDfixed128=2340.0 CHAIN4096x16=5978.0 CHAIN16x16=1901.0 empty=1886.0
+ev type=0 cfg=0x02: DIRfresh1024=9100.2 DIRfixed1024=3935.4 INDfresh128=3741.2 INDfixed128=3766.1 CHAIN4096x16=19106.0 CHAIN16x16=2376.0 empty=2310.6
+ev type=0 cfg=0x03: DIRfresh1024=12.4 DIRfixed1024=12.4 INDfresh128=10.9 INDfixed128=9.4 CHAIN4096x16=353.9 CHAIN16x16=5.9 empty=6.3
+ev type=0 cfg=0x04: DIRfresh1024=1207.0 DIRfixed1024=1207.0 INDfresh128=183.0 INDfixed128=183.0 CHAIN4096x16=181.0 CHAIN16x16=183.0 empty=183.0
+ev type=0 cfg=0x05: DIRfresh1024=523.7 DIRfixed1024=8.1 INDfresh128=0.0 INDfixed128=42.4 CHAIN4096x16=2.8 CHAIN16x16=0.6 empty=0.2
+ev type=0 cfg=0x06: DIRfresh1024=54.0 DIRfixed1024=54.0 INDfresh128=182.0 INDfixed128=182.0 CHAIN4096x16=54.0 CHAIN16x16=54.0 empty=54.0
+ev type=0 cfg=0x07: DIRfresh1024=54.0 DIRfixed1024=54.0 INDfresh128=182.0 INDfixed128=182.0 CHAIN4096x16=54.0 CHAIN16x16=54.0 empty=54.0
+ev type=0 cfg=0x08: DIRfresh1024=3.2 DIRfixed1024=3.0 INDfresh128=3.2 INDfixed128=3.0 CHAIN4096x16=2.5 CHAIN16x16=3.0 empty=3.0
+ev type=0 cfg=0x09: DIRfresh1024=319.0 DIRfixed1024=319.0 INDfresh128=319.0 INDfixed128=319.0 CHAIN4096x16=319.0 CHAIN16x16=319.0 empty=319.0
+ev type=4 cfg=0x00: DIRfresh1024=11965.5 DIRfixed1024=5231.6 INDfresh128=5966.4 INDfixed128=5642.4 CHAIN4096x16=28914.5 CHAIN16x16=3498.8 empty=3340.3
+ev type=4 cfg=0x01: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x02: DIRfresh1024=4447.7 DIRfixed1024=4449.0 INDfresh128=2333.6 INDfixed128=2338.0 CHAIN4096x16=5978.0 CHAIN16x16=1901.0 empty=1886.0
+ev type=4 cfg=0x03: DIRfresh1024=9075.0 DIRfixed1024=3888.5 INDfresh128=3729.2 INDfixed128=3774.5 CHAIN4096x16=18833.6 CHAIN16x16=2322.8 empty=2260.2
+ev type=4 cfg=0x04: DIRfresh1024=55.7 DIRfixed1024=12.9 INDfresh128=13.3 INDfixed128=10.7 CHAIN4096x16=353.4 CHAIN16x16=6.5 empty=6.3
+ev type=4 cfg=0x05: DIRfresh1024=0.1 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.1 CHAIN4096x16=14.2 CHAIN16x16=0.1 empty=0.0
+ev type=4 cfg=0x06: DIRfresh1024=23.5 DIRfixed1024=26.4 INDfresh128=24.2 INDfixed128=24.6 CHAIN4096x16=25.2 CHAIN16x16=24.9 empty=25.6
+ev type=4 cfg=0x07: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x08: DIRfresh1024=518.4 DIRfixed1024=6.4 INDfresh128=0.1 INDfixed128=0.0 CHAIN4096x16=3.5 CHAIN16x16=0.1 empty=1.1
+ev type=4 cfg=0x09: DIRfresh1024=1207.0 DIRfixed1024=1207.0 INDfresh128=183.0 INDfixed128=183.0 CHAIN4096x16=181.0 CHAIN16x16=183.0 empty=183.0
+ev type=4 cfg=0x0a: DIRfresh1024=78.1 DIRfixed1024=54.0 INDfresh128=182.0 INDfixed128=182.0 CHAIN4096x16=54.0 CHAIN16x16=54.0 empty=54.0
+ev type=4 cfg=0x0b: DIRfresh1024=54.0 DIRfixed1024=54.0 INDfresh128=182.0 INDfixed128=182.0 CHAIN4096x16=54.3 CHAIN16x16=54.0 empty=54.0
+ev type=4 cfg=0x0c: DIRfresh1024=3.3 DIRfixed1024=3.0 INDfresh128=3.1 INDfixed128=3.0 CHAIN4096x16=2.4 CHAIN16x16=3.1 empty=5.0
+ev type=4 cfg=0x0d: DIRfresh1024=319.0 DIRfixed1024=319.0 INDfresh128=319.0 INDfixed128=319.0 CHAIN4096x16=319.0 CHAIN16x16=319.0 empty=319.0
+ev type=4 cfg=0x0e: DIRfresh1024=2669.7 DIRfixed1024=1509.6 INDfresh128=712.4 INDfixed128=715.3 CHAIN4096x16=494.8 CHAIN16x16=477.8 empty=477.1
+ev type=4 cfg=0x0f: DIRfresh1024=0.7 DIRfixed1024=0.1 INDfresh128=4.2 INDfixed128=4.1 CHAIN4096x16=1.6 CHAIN16x16=0.1 empty=0.1
+ev type=4 cfg=0x10: DIRfresh1024=314.4 DIRfixed1024=316.6 INDfresh128=316.1 INDfixed128=315.9 CHAIN4096x16=312.3 CHAIN16x16=316.6 empty=316.3
+ev type=4 cfg=0x11: DIRfresh1024=1.1 DIRfixed1024=1.0 INDfresh128=1.1 INDfixed128=1.0 CHAIN4096x16=1.2 CHAIN16x16=1.0 empty=1.0
+ev type=4 cfg=0x12: DIRfresh1024=32.4 DIRfixed1024=22.1 INDfresh128=46.5 INDfixed128=36.8 CHAIN4096x16=528.8 CHAIN16x16=20.6 empty=16.9
+ev type=4 cfg=0x13: DIRfresh1024=3.2 DIRfixed1024=0.1 INDfresh128=1.8 INDfixed128=0.1 CHAIN4096x16=3.8 CHAIN16x16=0.1 empty=0.1
+ev type=4 cfg=0x14: DIRfresh1024=3.8 DIRfixed1024=3.0 INDfresh128=6.3 INDfixed128=6.4 CHAIN4096x16=2.0 CHAIN16x16=2.0 empty=2.0
+ev type=4 cfg=0x15: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.1 CHAIN4096x16=0.1 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x16: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x17: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x18: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x19: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x1a: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x1b: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x1c: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x1d: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x1e: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x1f: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x20: DIRfresh1024=0.0 DIRfixed1024=0.0 INDfresh128=0.0 INDfixed128=0.0 CHAIN4096x16=0.0 CHAIN16x16=0.0 empty=0.0
+ev type=4 cfg=0x21: open failed errno=2
+ev type=4 cfg=0x22: open failed errno=2
+ev type=4 cfg=0x23: open failed errno=2
+ev type=4 cfg=0x24: open failed errno=2
+ev type=4 cfg=0x25: open failed errno=2
+ev type=4 cfg=0x26: open failed errno=2
+ev type=4 cfg=0x27: open failed errno=2
+ev type=4 cfg=0x28: open failed errno=2
+ev type=4 cfg=0x29: open failed errno=2
+ev type=4 cfg=0x2a: open failed errno=2
+ev type=4 cfg=0x2b: open failed errno=2
+ev type=4 cfg=0x2c: open failed errno=2
+ev type=4 cfg=0x2d: open failed errno=2
+ev type=4 cfg=0x2e: open failed errno=2
+ev type=4 cfg=0x2f: open failed errno=2
+ev type=4 cfg=0x30: open failed errno=2
+ev type=4 cfg=0x31: open failed errno=2
+ev type=4 cfg=0x32: open failed errno=2
+ev type=4 cfg=0x33: open failed errno=2
+ev type=4 cfg=0x34: open failed errno=2
+ev type=4 cfg=0x35: open failed errno=2
+ev type=4 cfg=0x36: open failed errno=2
+ev type=4 cfg=0x37: open failed errno=2
+ev type=4 cfg=0x38: open failed errno=2
+ev type=4 cfg=0x39: open failed errno=2
+ev type=4 cfg=0x3a: open failed errno=2
+ev type=4 cfg=0x3b: open failed errno=2
+ev type=4 cfg=0x3c: open failed errno=2
+ev type=4 cfg=0x3d: open failed errno=2
+ev type=4 cfg=0x3e: open failed errno=2
+ev type=4 cfg=0x3f: open failed errno=2
+ev type=4 cfg=0x40: open failed errno=2
+== jump-chain cycles per jump vs K (warm, median of 30) ==
+S=4: K2=17.00 K4=9.50 K8=5.75 K12=4.50 K16=3.88 K24=3.25 K32=2.94 K48=2.62 K64=2.47 K96=2.31 K128=2.23 K192=2.16 K256=2.12 K384=2.08 K512=2.06 K768=2.04 K1024=2.03 K1536=2.40 K2048=2.05 K3072=3.22 K4096=3.34 K8192=4.00
+S=8: K2=17.00 K4=9.50 K8=5.75 K12=4.50 K16=3.88 K24=3.25 K32=2.94 K48=2.62 K64=2.47 K96=2.31 K128=2.23 K192=2.16 K256=2.16 K384=2.17 K512=2.06 K768=2.04 K1024=2.03 K1536=2.96 K2048=3.72 K3072=4.01 K4096=4.01 K8192=4.03
+S=16: K2=17.00 K4=9.50 K8=5.75 K12=4.50 K16=3.88 K24=3.25 K32=2.94 K48=2.62 K64=2.47 K96=2.31 K128=2.52 K192=2.17 K256=2.12 K384=2.08 K512=2.56 K768=3.04 K1024=3.76 K1536=4.02 K2048=4.01 K3072=4.04 K4096=4.06 K8192=9.28
+S=32: K2=17.00 K4=9.50 K8=5.75 K12=4.50 K16=3.88 K24=3.25 K32=2.94 K48=2.62 K64=2.47 K96=2.31 K128=2.33 K192=2.16 K256=2.53 K384=3.41 K512=4.02 K768=4.04 K1024=4.03 K1536=4.09 K2048=4.07 K3072=14.52 K4096=14.73 K8192=18.14
+S=64: K2=17.00 K4=9.50 K8=5.75 K12=4.50 K16=3.88 K24=3.25 K32=2.94 K48=2.62 K64=2.47 K96=2.31 K128=2.23 K192=2.88 K256=3.48 K384=4.08 K512=4.07 K768=4.18 K1024=4.14 K1536=24.69 K2048=28.97 K3072=40.27 K4096=37.87 K8192=52.01
+##### CLEAR
+legal: iall=0 ialls=0 iva=1 sync=1 sync.s=1 sync.i=1 sync.is=1 dcache.ciall=0
+action                   kind            med      p25      p75      2nd   (cycles of first pass after action; p25/p75; median 2nd pass)
+none                     DIR_A           551      533      573      545  n=100
+none                     DIR_F          1830     1760     1883     1463  n=100
+none                     IND_A           876      874      877      874  n=100
+none                     IND_B           875      874      877      875  n=100
+none                     CH8_P            49       49       49       49  n=100
+none                     CH8_QP           49       49       49       49  n=100
+none                     CH256_P         837      835      861      835  n=100
+none                     CH256_QP        836      832      848      837  n=100
+none                     CH8_FQP          62       62       63       50  n=100
+none                     CH256_FQP      1094     1059     1780      958  n=100
+thrash                   DIR_A          2727     2483     3888      898  n=100
+thrash                   DIR_F          3643     3390     4280     1407  n=100
+thrash                   IND_A          2030     1855     2521      874  n=100
+thrash                   IND_B          2171     1858     2689      924  n=100
+thrash                   CH8_P           249      219      468       61  n=100
+thrash                   CH8_QP           63       61       63       51  n=100
+thrash                   CH256_P        7796     6004    10353     1419  n=100
+thrash                   CH256_QP       1484     1216     1861      955  n=100
+getpid                   DIR_A           561      542      578      551  n=100
+getpid                   DIR_F          1817     1758     1882     1449  n=100
+getpid                   IND_A           877      876      879      874  n=100
+getpid                   IND_B           876      875      878      874  n=100
+getpid                   CH8_P            50       50       50       49  n=100
+getpid                   CH8_QP           49       49       49       49  n=100
+getpid                   CH256_P         853      853      878      851  n=100
+getpid                   CH256_QP        853      852      876      851  n=100
+getpid1000               DIR_A           584      544     1000      574  n=100
+getpid1000               DIR_F          1944     1812     2404     1486  n=100
+getpid1000               IND_A          1103      878     1553      874  n=100
+getpid1000               IND_B          1110      877     1787      874  n=100
+getpid1000               CH8_P            50       50       50       49  n=100
+getpid1000               CH8_QP           49       49       49       49  n=100
+getpid1000               CH256_P         855      847      890      851  n=100
+getpid1000               CH256_QP        852      845      871      849  n=100
+yield                    DIR_A           659      628      704      551  n=100
+yield                    DIR_F          1976     1903     2110     1480  n=100
+yield                    IND_A           881      880      882      874  n=100
+yield                    IND_B           882      880      885      874  n=100
+yield                    CH8_P            57       57       57       49  n=100
+yield                    CH8_QP           49       49       49       49  n=100
+yield                    CH256_P        1062     1041     1096      851  n=100
+yield                    CH256_QP        856      849      864      851  n=100
+sleep1ms                 DIR_A          3754     2774     5203      652  n=100
+sleep1ms                 DIR_F          5362     4131     6634     1496  n=100
+sleep1ms                 IND_A          3051     2126     4376      876  n=100
+sleep1ms                 IND_B          3733     2556     4697      928  n=100
+sleep1ms                 CH8_P           803      595      889       51  n=100
+sleep1ms                 CH8_QP          277       51      287       51  n=100
+sleep1ms                 CH256_P       11152     6313    18748      925  n=100
+sleep1ms                 CH256_QP       1087      879     1134      908  n=100
+sleep100ms               DIR_A          6265     4702     6898     1161  n=25
+sleep100ms               DIR_F          6680     5602     7347     1535  n=25
+sleep100ms               IND_A          5239     3693     5351      877  n=25
+sleep100ms               IND_B          4364     3908     5177      928  n=25
+sleep100ms               CH8_P          1355      921     1566       63  n=25
+sleep100ms               CH8_QP          273      194      290       54  n=25
+sleep100ms               CH256_P       18203    14800    20793     1095  n=25
+sleep100ms               CH256_QP       1223     1136     1283      891  n=25
+fence.i                  DIR_A          1697     1639     1875      594  n=100
+fence.i                  DIR_F          3411     3257     3667     1506  n=100
+fence.i                  IND_A          1967     1908     2112      874  n=100
+fence.i                  IND_B          1981     1917     2113      924  n=100
+fence.i                  CH8_P           249      242      258       49  n=100
+fence.i                  CH8_QP           49       49       49       49  n=100
+fence.i                  CH256_P        7218     6454     8042      910  n=100
+fence.i                  CH256_QP        859      841      861      907  n=100
+flush_icache_local       DIR_A          1738     1635     1929      598  n=100
+flush_icache_local       DIR_F          3430     3301     3683     1496  n=100
+flush_icache_local       IND_A          1971     1930     2140      874  n=100
+flush_icache_local       IND_B          1995     1928     2138      925  n=100
+flush_icache_local       CH8_P           249      244      261       49  n=100
+flush_icache_local       CH8_QP           49       49       49       49  n=100
+flush_icache_local       CH256_P        6977     6523     7848      926  n=100
+flush_icache_local       CH256_QP        875      873      877      923  n=100
+flush_icache_all         DIR_A          1653     1607     1810      604  n=100
+flush_icache_all         DIR_F          3403     3263     3586     1495  n=100
+flush_icache_all         IND_A          1891     1867     1928      876  n=100
+flush_icache_all         IND_B          1878     1862     1916      928  n=100
+flush_icache_all         CH8_P           230      227      237       49  n=100
+flush_icache_all         CH8_QP           49       49       49       49  n=100
+flush_icache_all         CH256_P        6512     6175     7703      905  n=100
+flush_icache_all         CH256_QP        853      851      859      903  n=100
+th.icache.iall           skipped (illegal)
+th.icache.ialls          skipped (illegal)
+th.icache.iva            DIR_A          1594     1570     1629      556  n=100
+th.icache.iva            DIR_F          3230     3133     3335     1507  n=100
+th.icache.iva            IND_A          1860     1853     1884      874  n=100
+th.icache.iva            IND_B          1858     1851     1890      874  n=100
+th.icache.iva            CH8_P           215      214      218       49  n=100
+th.icache.iva            CH8_QP           49       49       49       49  n=100
+th.icache.iva            CH256_P        6231     6003     6925      849  n=100
+th.icache.iva            CH256_QP        849      849      853      847  n=100
+th.sync                  DIR_A           546      528      564      541  n=100
+th.sync                  DIR_F          1819     1752     1875     1462  n=100
+th.sync                  IND_A           876      875      878      874  n=100
+th.sync                  IND_B           875      874      876      874  n=100
+th.sync                  CH8_P            49       49       49       49  n=100
+th.sync                  CH8_QP           49       49       49       49  n=100
+th.sync                  CH256_P         843      841      867      841  n=100
+th.sync                  CH256_QP        843      840      864      841  n=100
+th.sync.s                DIR_A           549      527      571      545  n=100
+th.sync.s                DIR_F          1802     1731     1860     1450  n=100
+th.sync.s                IND_A           877      875      878      875  n=100
+th.sync.s                IND_B           875      874      877      874  n=100
+th.sync.s                CH8_P            49       49       49       49  n=100
+th.sync.s                CH8_QP           49       49       49       49  n=100
+th.sync.s                CH256_P         828      828      846      826  n=100
+th.sync.s                CH256_QP        828      828      829      827  n=100
+th.sync.i                DIR_A           555      537      572      543  n=100
+th.sync.i                DIR_F          1810     1750     1854     1460  n=100
+th.sync.i                IND_A           876      875      877      874  n=100
+th.sync.i                IND_B           875      874      877      874  n=100
+th.sync.i                CH8_P            49       49       49       49  n=100
+th.sync.i                CH8_QP           49       49       49       49  n=100
+th.sync.i                CH256_P         828      828      853      826  n=100
+th.sync.i                CH256_QP        829      828      850      827  n=100
+th.sync.is               DIR_A           549      531      568      549  n=100
+th.sync.is               DIR_F          1799     1736     1871     1458  n=100
+th.sync.is               IND_A           876      875      878      874  n=100
+th.sync.is               IND_B           876      874      877      874  n=100
+th.sync.is               CH8_P            49       49       49       49  n=100
+th.sync.is               CH8_QP           49       49       49       49  n=100
+th.sync.is               CH256_P         831      828      833      831  n=100
+th.sync.is               CH256_QP        830      828      832      831  n=100
+th.dcache.ciall          skipped (illegal)
+signal                   DIR_A           844      804      993      599  n=100
+signal                   DIR_F          2279     2186     2388     1500  n=100
+signal                   IND_A          1001      997     1007      875  n=100
+signal                   IND_B           999      996     1012      918  n=100
+signal                   CH8_P            59       59       59       51  n=100
+signal                   CH8_QP           51       51       51       51  n=100
+signal                   CH256_P        1483     1416     1614      899  n=100
+signal                   CH256_QP        852      850      855      897  n=100
+mprotect                 DIR_A          1357     1237     1617      634  n=100
+mprotect                 DIR_F          2765     2636     3060     1511  n=100
+mprotect                 IND_A           953      952      955      876  n=100
+mprotect                 IND_B           989      987     1209      876  n=100
+mprotect                 CH8_P           105      105      105       52  n=100
+mprotect                 CH8_QP           52       49       52       49  n=100
+mprotect                 CH256_P        1762     1588     1978      920  n=100
+mprotect                 CH256_QP        885      882      888      903  n=100
+fork_wait                DIR_A          4841     3789     6396      850  n=100
+fork_wait                DIR_F          5978     5289     6958     1568  n=100
+fork_wait                IND_A          4105     3480     5205      876  n=100
+fork_wait                IND_B          4550     3706     5327      928  n=100
+fork_wait                CH8_P          1090      900     1595       53  n=100
+fork_wait                CH8_QP          113      100      286       51  n=100
+fork_wait                CH256_P       15239    10746    19611     1011  n=100
+fork_wait                CH256_QP       1177     1011     1198      897  n=100
+ctxsw_pingpong           DIR_A          1059      986     1144      577  n=100
+ctxsw_pingpong           DIR_F          2384     2267     2520     1526  n=100
+ctxsw_pingpong           IND_A           941      938      944      875  n=100
+ctxsw_pingpong           IND_B           943      941      945      875  n=100
+ctxsw_pingpong           CH8_P           173      145      186       51  n=100
+ctxsw_pingpong           CH8_QP           98       98       99       51  n=100
+ctxsw_pingpong           CH256_P        3177     3091     3508      923  n=100
+ctxsw_pingpong           CH256_QP        882      878      889      913  n=100
+ctxsw_pingpong_thrash    DIR_A          3062     2836     3653      897  n=100
+ctxsw_pingpong_thrash    DIR_F          3953     3538     4883     1422  n=100
+ctxsw_pingpong_thrash    IND_A          2275     2127     2615      877  n=100
+ctxsw_pingpong_thrash    IND_B          2384     2178     3117      928  n=100
+ctxsw_pingpong_thrash    CH8_P           499      325      687       63  n=100
+ctxsw_pingpong_thrash    CH8_QP          111      110      113       54  n=100
+ctxsw_pingpong_thrash    CH256_P        9130     8070    11591     1616  n=100
+ctxsw_pingpong_thrash    CH256_QP       1487     1309     1693      958  n=100
+migrate_and_back         DIR_A          1647     1463     2150      642  n=100
+migrate_and_back         DIR_F          3041     2859     3467     1470  n=100
+migrate_and_back         IND_A          1457     1450     1648      878  n=100
+migrate_and_back         IND_B          1565     1539     2019      878  n=100
+migrate_and_back         CH8_P           256      247      411       52  n=100
+migrate_and_back         CH8_QP           52       49       52       52  n=100
+migrate_and_back         CH256_P        4188     3780     5703      931  n=100
+migrate_and_back         CH256_QP        883      877      894      911  n=100
+measure_on_other_core    DIR_A          3125     2887     3435     1509  n=100
+measure_on_other_core    DIR_F          3222     2956     3665     1470  n=100
+measure_on_other_core    IND_A          1821     1743     2046      877  n=100
+measure_on_other_core    IND_B          1957     1789     2249      877  n=100
+measure_on_other_core    CH8_P           299      273      457       63  n=100
+measure_on_other_core    CH8_QP          108       98      108       51  n=100
+measure_on_other_core    CH256_P        4779     4027     6783      978  n=100
+measure_on_other_core    CH256_QP       1013      923     1058      925  n=100
+train_in_child_process   DIR_A          2440     2181     2758      716  n=100
+train_in_child_process   DIR_F          4679     4247     5083     1553  n=100
+train_in_child_process   IND_A          2800     2460     3339      875  n=100
+train_in_child_process   IND_B          3228     2925     4004      927  n=100
+train_in_child_process   CH8_P           768      554      984       51  n=100
+train_in_child_process   CH8_QP           53       53      100       51  n=100
+train_in_child_process   CH256_P        7485     6289     9735      952  n=100
+train_in_child_process   CH256_QP        962      952      978      917  n=100
+exit=124
