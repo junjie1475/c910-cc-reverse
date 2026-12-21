@@ -1,0 +1,393 @@
+===== RUN 1  label=basic  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cpu 0 nproc 2
+rdcycle b2b 8 loop cyc 80431 ins 100029 ns 40059
+H0 mode0(NT,T,rand,alt): o0 mean 12.2 [12:350 14:50 ] o1 mean 0.0 []
+H0 mode1(NT,T,rand,alt): o0 mean 0.0 [] o1 mean 12.0 [12:400 ]
+H0 mode2(NT,T,rand,alt): o0 mean 16.7 [12:91 21:101 ] o1 mean 14.5 [12:103 17:105 ]
+H0 mode3(NT,T,rand,alt): o0 mean 21.0 [21:200 ] o1 mean 17.0 [16:1 17:199 ]
+H1 mode0(NT,T,rand,alt): o0 mean 12.0 [12:400 ] o1 mean 0.0 []
+H1 mode1(NT,T,rand,alt): o0 mean 0.0 [] o1 mean 12.0 [12:400 ]
+H1 mode2(NT,T,rand,alt): o0 mean 15.6 [12:128 21:86 ] o1 mean 14.7 [12:85 17:101 ]
+H1 mode3(NT,T,rand,alt): o0 mean 12.0 [12:200 ] o1 mean 17.0 [17:200 ]
+H2 mode0(NT,T,rand,alt): o0 mean 12.0 [12:400 ] o1 mean 0.0 []
+H2 mode1(NT,T,rand,alt): o0 mean 0.0 [] o1 mean 12.0 [12:400 ]
+H2 mode2(NT,T,rand,alt): o0 mean 16.4 [12:104 21:100 ] o1 mean 14.7 [12:90 17:106 ]
+H2 mode3(NT,T,rand,alt): o0 mean 12.0 [12:200 ] o1 mean 17.0 [17:200 ]
+H0 period 2 mean 18.54
+H0 period 3 mean 15.00
+H0 period 4 mean 13.24
+H0 period 6 mean 13.67
+H0 period 9 mean 16.00
+H0 period 13 mean 16.77
+H0 period 19 mean 15.79
+H0 period 28 mean 16.75
+H0 period 42 mean 14.93
+H0 period 63 mean 15.35
+H1 period 2 mean 14.50
+H1 period 3 mean 15.00
+H1 period 4 mean 13.25
+H1 period 6 mean 12.83
+H1 period 9 mean 16.67
+H1 period 13 mean 15.85
+H1 period 19 mean 16.37
+H1 period 28 mean 16.00
+H1 period 42 mean 15.19
+H1 period 63 mean 15.44
+H2 period 2 mean 14.50
+H2 period 3 mean 15.00
+H2 period 4 mean 17.75
+H2 period 6 mean 15.17
+H2 period 9 mean 13.00
+H2 period 13 mean 14.54
+H2 period 19 mean 16.42
+H2 period 28 mean 16.00
+H2 period 42 mean 16.50
+H2 period 63 mean 15.29
+end
+
+===== RUN 2  label=al_h0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+alias H0 nB4 kA16 trials 24 ; columns: probe(B,T) after A:T / after A:NT  mean,median
+D=        0 0x0         T: 12.0 12  NT: 17.0 17  <== INTERFERE
+D=  1057316 0x102224    T: 12.0 12  NT: 12.0 12  
+D=       32 0x20        T: 12.0 12  NT: 12.0 12  
+D=     2724 0xaa4       T: 12.0 12  NT: 12.0 12  
+D=       64 0x40        T: 12.0 12  NT: 12.0 12  
+D=     2756 0xac4       T: 12.0 12  NT: 12.0 12  
+D=      128 0x80        T: 12.0 12  NT: 12.0 12  
+D=     2820 0xb04       T: 12.0 12  NT: 12.0 12  
+D=      256 0x100       T: 12.0 12  NT: 12.0 12  
+D=     2948 0xb84       T: 12.0 12  NT: 12.0 12  
+D=      512 0x200       T: 17.0 17  NT: 12.0 12  
+D=     3204 0xc84       T: 12.0 12  NT: 12.0 12  
+D=     1024 0x400       T: 17.0 17  NT: 17.0 17  
+D=     3716 0xe84       T: 12.0 12  NT: 12.0 12  
+D=     2048 0x800       T: 17.0 17  NT: 17.0 17  
+D=     4740 0x1284      T: 12.0 12  NT: 12.0 12  
+D=     4096 0x1000      T: 17.0 17  NT: 17.0 17  
+D=     6788 0x1a84      T: 12.0 12  NT: 12.0 12  
+D=     8192 0x2000      T: 17.0 17  NT: 17.0 17  
+D=    10884 0x2a84      T: 12.0 12  NT: 12.0 12  
+D=    16384 0x4000      T: 17.0 17  NT: 17.0 17  
+D=    19076 0x4a84      T: 12.0 12  NT: 12.0 12  
+D=    32768 0x8000      T: 17.0 17  NT: 17.0 17  
+D=    35460 0x8a84      T: 12.0 12  NT: 12.0 12  
+D=    65536 0x10000     T: 17.0 17  NT: 17.0 17  
+D=    68228 0x10a84     T: 12.0 12  NT: 12.0 12  
+D=   131072 0x20000     T: 17.0 17  NT: 17.0 17  
+D=   133764 0x20a84     T: 12.0 12  NT: 12.0 12  
+D=   262144 0x40000     T: 17.0 17  NT: 17.0 17  
+D=   264836 0x40a84     T: 12.0 12  NT: 12.0 12  
+D=   524288 0x80000     T: 17.0 17  NT: 17.0 17  
+D=   526980 0x80a84     T: 12.0 12  NT: 12.0 12  
+D=  1048576 0x100000    T: 17.0 17  NT: 17.0 17  
+D=  1051268 0x100a84    T: 12.0 12  NT: 12.0 12  
+D=  2097152 0x200000    T: 17.0 17  NT: 17.0 17  
+D=  2099844 0x200a84    T: 12.0 12  NT: 12.0 12  
+D=  4194304 0x400000    T: 17.0 17  NT: 17.0 17  
+D=  4196996 0x400a84    T: 12.0 12  NT: 12.0 12  
+D=  8388608 0x800000    T: 17.0 17  NT: 17.0 17  
+D=  8391300 0x800a84    T: 12.0 12  NT: 12.0 12  
+D= 16777216 0x1000000   T: 17.0 17  NT: 17.0 17  
+D= 16779908 0x1000a84   T: 12.0 12  NT: 12.0 12  
+end
+
+===== RUN 3  label=al_h1  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+alias H1 nB4 kA16 trials 24 ; columns: probe(B,T) after A:T / after A:NT  mean,median
+D=        0 0x0         T: 13.2 12  NT: 17.0 17  <== INTERFERE
+D=  1057316 0x102224    T: 13.2 12  NT: 13.5 12  
+D=       32 0x20        T: 13.5 12  NT: 12.6 12  
+D=     2724 0xaa4       T: 14.1 12  NT: 13.2 12  
+D=       64 0x40        T: 13.5 12  NT: 13.7 12  
+D=     2756 0xac4       T: 14.3 12  NT: 13.7 12  
+D=      128 0x80        T: 12.8 12  NT: 13.7 12  
+D=     2820 0xb04       T: 13.2 12  NT: 13.0 12  
+D=      256 0x100       T: 13.0 12  NT: 13.5 12  
+D=     2948 0xb84       T: 13.0 12  NT: 14.1 12  
+D=      512 0x200       T: 17.0 17  NT: 13.2 12  
+D=     3204 0xc84       T: 13.7 12  NT: 13.7 12  
+D=     1024 0x400       T: 17.0 17  NT: 17.0 17  
+D=     3716 0xe84       T: 13.9 12  NT: 13.2 12  
+D=     2048 0x800       T: 17.0 17  NT: 17.0 17  
+D=     4740 0x1284      T: 14.5 17  NT: 13.2 12  
+D=     4096 0x1000      T: 17.0 17  NT: 17.0 17  
+D=     6788 0x1a84      T: 13.9 12  NT: 13.5 12  
+D=     8192 0x2000      T: 17.0 17  NT: 17.0 17  
+D=    10884 0x2a84      T: 14.3 12  NT: 12.8 12  
+D=    16384 0x4000      T: 17.0 17  NT: 17.0 17  
+D=    19076 0x4a84      T: 13.9 12  NT: 13.0 12  
+D=    32768 0x8000      T: 17.0 17  NT: 17.0 17  
+D=    35460 0x8a84      T: 12.6 12  NT: 13.5 12  
+D=    65536 0x10000     T: 17.0 17  NT: 17.0 17  
+D=    68228 0x10a84     T: 13.2 12  NT: 12.8 12  
+D=   131072 0x20000     T: 17.0 17  NT: 17.0 17  
+D=   133764 0x20a84     T: 14.1 12  NT: 13.9 12  
+D=   262144 0x40000     T: 17.0 17  NT: 17.0 17  
+D=   264836 0x40a84     T: 12.8 12  NT: 13.7 12  
+D=   524288 0x80000     T: 17.0 17  NT: 17.0 17  
+D=   526980 0x80a84     T: 12.6 12  NT: 13.7 12  
+D=  1048576 0x100000    T: 17.0 17  NT: 17.0 17  
+D=  1051268 0x100a84    T: 13.2 12  NT: 13.5 12  
+D=  2097152 0x200000    T: 17.0 17  NT: 17.0 17  
+D=  2099844 0x200a84    T: 13.7 12  NT: 13.7 12  
+D=  4194304 0x400000    T: 17.0 17  NT: 17.0 17  
+D=  4196996 0x400a84    T: 12.8 12  NT: 13.0 12  
+D=  8388608 0x800000    T: 17.0 17  NT: 17.0 17  
+D=  8391300 0x800a84    T: 13.7 12  NT: 13.2 12  
+D= 16777216 0x1000000   T: 17.0 17  NT: 17.0 17  
+D= 16779908 0x1000a84   T: 14.1 12  NT: 13.7 12  
+end
+
+===== RUN 4  label=al_h2  target=alpha  gem5_rc=0  wall=16s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+alias H2 nB4 kA16 trials 24 ; columns: probe(B,T) after A:T / after A:NT  mean,median
+D=        0 0x0         T: 12.0 12  NT: 17.0 17  <== INTERFERE
+D=  1057316 0x102224    T: 12.0 12  NT: 12.0 12  
+D=       32 0x20        T: 12.0 12  NT: 12.0 12  
+D=     2724 0xaa4       T: 12.0 12  NT: 12.0 12  
+D=       64 0x40        T: 12.6 12  NT: 12.2 12  
+D=     2756 0xac4       T: 12.0 12  NT: 12.0 12  
+D=      128 0x80        T: 13.0 12  NT: 12.8 12  
+D=     2820 0xb04       T: 12.0 12  NT: 12.0 12  
+D=      256 0x100       T: 12.6 12  NT: 12.8 12  
+D=     2948 0xb84       T: 12.0 12  NT: 12.0 12  
+D=      512 0x200       T: 17.0 17  NT: 12.8 12  
+D=     3204 0xc84       T: 12.0 12  NT: 12.0 12  
+D=     1024 0x400       T: 17.0 17  NT: 17.0 17  
+D=     3716 0xe84       T: 12.0 12  NT: 12.0 12  
+D=     2048 0x800       T: 17.0 17  NT: 17.0 17  
+D=     4740 0x1284      T: 12.0 12  NT: 12.0 12  
+D=     4096 0x1000      T: 17.0 17  NT: 17.0 17  
+D=     6788 0x1a84      T: 12.0 12  NT: 12.0 12  
+D=     8192 0x2000      T: 17.0 17  NT: 17.0 17  
+D=    10884 0x2a84      T: 12.0 12  NT: 12.0 12  
+D=    16384 0x4000      T: 17.0 17  NT: 17.0 17  
+D=    19076 0x4a84      T: 12.0 12  NT: 12.0 12  
+D=    32768 0x8000      T: 17.0 17  NT: 17.0 17  
+D=    35460 0x8a84      T: 12.0 12  NT: 12.0 12  
+D=    65536 0x10000     T: 17.0 17  NT: 17.0 17  
+D=    68228 0x10a84     T: 12.0 12  NT: 12.0 12  
+D=   131072 0x20000     T: 17.0 17  NT: 17.0 17  
+D=   133764 0x20a84     T: 12.0 12  NT: 12.0 12  
+D=   262144 0x40000     T: 17.0 17  NT: 17.0 17  
+D=   264836 0x40a84     T: 12.0 12  NT: 12.0 12  
+D=   524288 0x80000     T: 17.0 17  NT: 17.0 17  
+D=   526980 0x80a84     T: 12.0 12  NT: 12.0 12  
+D=  1048576 0x100000    T: 17.0 17  NT: 17.0 17  
+D=  1051268 0x100a84    T: 12.0 12  NT: 12.0 12  
+D=  2097152 0x200000    T: 17.0 17  NT: 17.0 17  
+D=  2099844 0x200a84    T: 12.0 12  NT: 12.0 12  
+D=  4194304 0x400000    T: 17.0 17  NT: 17.0 17  
+D=  4196996 0x400a84    T: 12.0 12  NT: 12.0 12  
+D=  8388608 0x800000    T: 17.0 17  NT: 17.0 17  
+D=  8391300 0x800a84    T: 12.0 12  NT: 12.0 12  
+D= 16777216 0x1000000   T: 17.0 17  NT: 17.0 17  
+D= 16779908 0x1000a84   T: 12.0 12  NT: 12.0 12  
+end
+
+===== RUN 5  label=al_h2_16  target=alpha  gem5_rc=0  wall=22s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+alias H2 nB16 kA16 trials 24 ; columns: probe(B,T) after A:T / after A:NT  mean,median
+D=        0 0x0         T: 12.0 12  NT: 17.0 17  <== INTERFERE
+D=  1057316 0x102224    T: 12.0 12  NT: 12.0 12  
+D=       32 0x20        T: 12.0 12  NT: 12.0 12  
+D=     2724 0xaa4       T: 12.0 12  NT: 12.0 12  
+D=       64 0x40        T: 12.6 12  NT: 12.4 12  
+D=     2756 0xac4       T: 12.0 12  NT: 12.0 12  
+D=      128 0x80        T: 12.6 12  NT: 12.8 12  
+D=     2820 0xb04       T: 12.0 12  NT: 12.0 12  
+D=      256 0x100       T: 12.4 12  NT: 12.8 12  
+D=     2948 0xb84       T: 12.0 12  NT: 12.0 12  
+D=      512 0x200       T: 17.0 17  NT: 12.2 12  
+D=     3204 0xc84       T: 12.0 12  NT: 12.0 12  
+D=     1024 0x400       T: 17.0 17  NT: 17.0 17  
+D=     3716 0xe84       T: 12.0 12  NT: 12.0 12  
+D=     2048 0x800       T: 17.0 17  NT: 17.0 17  
+D=     4740 0x1284      T: 12.0 12  NT: 12.0 12  
+D=     4096 0x1000      T: 17.0 17  NT: 17.0 17  
+D=     6788 0x1a84      T: 12.0 12  NT: 12.0 12  
+D=     8192 0x2000      T: 17.0 17  NT: 17.0 17  
+D=    10884 0x2a84      T: 12.0 12  NT: 12.0 12  
+D=    16384 0x4000      T: 17.0 17  NT: 17.0 17  
+D=    19076 0x4a84      T: 12.0 12  NT: 12.0 12  
+D=    32768 0x8000      T: 17.0 17  NT: 17.0 17  
+D=    35460 0x8a84      T: 12.0 12  NT: 12.0 12  
+D=    65536 0x10000     T: 17.0 17  NT: 17.0 17  
+D=    68228 0x10a84     T: 12.0 12  NT: 12.0 12  
+D=   131072 0x20000     T: 17.0 17  NT: 17.0 17  
+D=   133764 0x20a84     T: 12.0 12  NT: 12.0 12  
+D=   262144 0x40000     T: 17.0 17  NT: 17.0 17  
+D=   264836 0x40a84     T: 12.0 12  NT: 12.0 12  
+D=   524288 0x80000     T: 17.0 17  NT: 17.0 17  
+D=   526980 0x80a84     T: 12.0 12  NT: 12.0 12  
+D=  1048576 0x100000    T: 17.0 17  NT: 17.0 17  
+D=  1051268 0x100a84    T: 12.0 12  NT: 12.0 12  
+D=  2097152 0x200000    T: 17.0 17  NT: 17.0 17  
+D=  2099844 0x200a84    T: 12.0 12  NT: 12.0 12  
+D=  4194304 0x400000    T: 17.0 17  NT: 17.0 17  
+D=  4196996 0x400a84    T: 12.0 12  NT: 12.0 12  
+D=  8388608 0x800000    T: 17.0 17  NT: 17.0 17  
+D=  8391300 0x800a84    T: 12.0 12  NT: 12.0 12  
+D= 16777216 0x1000000   T: 17.0 17  NT: 17.0 17  
+D= 16779908 0x1000a84   T: 12.0 12  NT: 12.0 12  
+end
+
+===== RUN 6  label=xc0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+create 0
+xcore H0 rep0 main cpu0 worker cpu1 | last trained NT | by self: 16.7  by other core: 12.4 | none 12.3
+xcore H0 rep0 main cpu0 worker cpu1 | last trained T | by self: 12.2  by other core: 12.3 | none 12.3
+xcore H0 rep1 main cpu0 worker cpu1 | last trained NT | by self: 16.7  by other core: 12.3 | none 12.3
+xcore H0 rep1 main cpu0 worker cpu1 | last trained T | by self: 12.2  by other core: 12.3 | none 12.3
+xcore H0 rep2 main cpu0 worker cpu1 | last trained NT | by self: 16.7  by other core: 12.3 | none 12.3
+xcore H0 rep2 main cpu0 worker cpu1 | last trained T | by self: 12.2  by other core: 12.3 | none 12.3
+joined
+end
+
+===== RUN 7  label=xc1  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+create 0
+xcore H1 rep0 main cpu0 worker cpu1 | last trained NT | by self: 16.8  by other core: 13.2 | none 13.3
+xcore H1 rep0 main cpu0 worker cpu1 | last trained T | by self: 13.2  by other core: 13.2 | none 13.3
+xcore H1 rep1 main cpu0 worker cpu1 | last trained NT | by self: 16.8  by other core: 13.2 | none 13.3
+xcore H1 rep1 main cpu0 worker cpu1 | last trained T | by self: 13.2  by other core: 13.2 | none 13.3
+xcore H1 rep2 main cpu0 worker cpu1 | last trained NT | by self: 16.8  by other core: 13.2 | none 13.3
+xcore H1 rep2 main cpu0 worker cpu1 | last trained T | by self: 13.2  by other core: 13.2 | none 13.3
+joined
+end
+
+===== RUN 8  label=xc2  target=alpha  gem5_rc=0  wall=16s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+create 0
+xcore H2 rep0 main cpu0 worker cpu1 | last trained NT | by self: 16.7  by other core: 12.5 | none 12.3
+xcore H2 rep0 main cpu0 worker cpu1 | last trained T | by self: 12.3  by other core: 12.4 | none 12.3
+xcore H2 rep1 main cpu0 worker cpu1 | last trained NT | by self: 16.7  by other core: 12.4 | none 12.3
+xcore H2 rep1 main cpu0 worker cpu1 | last trained T | by self: 12.3  by other core: 12.4 | none 12.3
+xcore H2 rep2 main cpu0 worker cpu1 | last trained NT | by self: 16.7  by other core: 12.4 | none 12.3
+xcore H2 rep2 main cpu0 worker cpu1 | last trained T | by self: 12.3  by other core: 12.4 | none 12.3
+joined
+end
+
+===== RUN 9  label=fk0  target=alpha  gem5_rc=124  wall=1500s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c1 pid 101 cpu 1 priv 77 trained 0
+
+===== RUN 10  label=fk2  target=alpha  gem5_rc=124  wall=1500s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c1 pid 101 cpu 1 priv 77 trained 0
+
+===== RUN 11  label=th0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+THREADSEQ H0 t1 cpu1 t2 cpu1: t1 trained NT ; t2 probe T mean 16.8
+THREADSEQ H0 t1 cpu1 t2 cpu1: t1 trained T ; t2 probe T mean 13.4
+THREADSEQ H0 t1 cpu1 t2 cpu1: t1 trained NT ; t2 probe T mean 16.8
+THREADSEQ H0 t1 cpu1 t2 cpu1: t1 trained T ; t2 probe T mean 13.5
+end
+
+===== RUN 12  label=th2  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+THREADSEQ H2 t1 cpu1 t2 cpu1: t1 trained NT ; t2 probe T mean 16.8
+THREADSEQ H2 t1 cpu1 t2 cpu1: t1 trained T ; t2 probe T mean 13.5
+THREADSEQ H2 t1 cpu1 t2 cpu1: t1 trained NT ; t2 probe T mean 16.8
+THREADSEQ H2 t1 cpu1 t2 cpu1: t1 trained T ; t2 probe T mean 13.5
+end
+
+===== RUN 13  label=many  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+thr 0 cpu 1
+create 1 fails 11
+end
+
+runs=13

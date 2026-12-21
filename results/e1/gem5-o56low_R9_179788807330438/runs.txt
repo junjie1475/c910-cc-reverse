@@ -1,0 +1,13 @@
+basic alpha t b
+al_h0 alpha t a 0 4 16 5 24 24
+al_h1 alpha t a 1 4 16 5 24 24
+al_h2 alpha t a 2 4 16 5 24 24
+al_h2_16 alpha t a 2 16 16 5 24 24
+xc0 alpha t x 0
+xc1 alpha t x 1
+xc2 alpha t x 2
+fk0 alpha t f 0
+fk2 alpha t f 2
+th0 alpha t t 0
+th2 alpha t t 2
+many alpha t m

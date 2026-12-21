@@ -1,0 +1,7 @@
+model alpha u m
+scan alpha u s
+bits alpha u b
+conc alpha u c
+xfer alpha u x
+asthr alpha u t
+asproc alpha u f
