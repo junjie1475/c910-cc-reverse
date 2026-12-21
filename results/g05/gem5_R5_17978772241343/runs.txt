@@ -1,0 +1,3 @@
+wait_w0 alpha bp_long 0
+wait_w2 alpha bp_long 1
+intf alpha bp_short 2

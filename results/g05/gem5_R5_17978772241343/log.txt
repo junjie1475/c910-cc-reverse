@@ -1,0 +1,75 @@
+===== RUN 1  label=wait_w0  target=alpha  gem5_rc=0  wall=140s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=262144 mode=0
+WAIT s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=1150 A=1150 B=1150 | segs15=301,247,277,273 segsA=301,247,277,273 segsB=301,247,277,273 | nt=117,117 slot_pre=786620
+WAIT s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=1150 A=2796 B=2608 | segs15=301,247,277,273 segsA=632,712,729,671 segsB=578,691,652,647 | nt=139,139 slot_pre=786620
+WAIT s1=0 s2=1 w=0 r=0 M=1 ds=0 | t15=1150 A=1150 B=2796 | segs15=301,247,277,273 segsA=301,247,277,273 segsB=632,712,729,671 | nt=117,139 slot_pre=786620
+WAIT s1=1 s2=0 w=0 r=0 M=1 ds=0 | t15=1150 A=2796 B=1216 | segs15=301,247,277,273 segsA=632,712,729,671 segsB=356,259,277,284 | nt=139,117 slot_pre=786620
+WAIT s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=1150 A=1150 B=1150 | segs15=301,247,277,273 segsA=301,247,277,273 segsB=301,247,277,273 | nt=117,117 slot_pre=786620
+WAIT s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=1150 A=2796 B=2608 | segs15=301,247,277,273 segsA=632,712,729,671 segsB=578,691,652,647 | nt=139,139 slot_pre=786620
+WAIT s1=0 s2=1 w=0 r=0 M=1 ds=0 | t15=1150 A=1150 B=2796 | segs15=301,247,277,273 segsA=301,247,277,273 segsB=632,712,729,671 | nt=117,139 slot_pre=786620
+WAIT s1=1 s2=0 w=0 r=0 M=1 ds=0 | t15=1150 A=2796 B=1216 | segs15=301,247,277,273 segsA=632,712,729,671 segsB=356,259,277,284 | nt=139,117 slot_pre=786620
+WAIT s1=2 s2=2 w=0 r=0 M=1 ds=0 | t15=1150 A=1868 B=1834 | segs15=301,247,277,273 segsA=457,413,384,562 segsB=424,424,372,562 | nt=119,119 slot_pre=786620
+
+===== RUN 2  label=wait_w2  target=alpha  gem5_rc=0  wall=245s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=262144 mode=1
+WAIT s1=0 s2=0 w=2 r=0 M=1 ds=0 | t15=1150 A=1150 B=1150 | segs15=301,247,277,273 segsA=301,247,277,273 segsB=301,247,277,273 | nt=117,117 slot_pre=43569922
+WAIT s1=1 s2=1 w=2 r=0 M=1 ds=0 | t15=1150 A=2796 B=2609 | segs15=301,247,277,273 segsA=632,712,729,671 segsB=579,691,652,647 | nt=139,139 slot_pre=43566568
+WAIT s1=0 s2=1 w=2 r=0 M=1 ds=0 | t15=1150 A=1153 B=2796 | segs15=301,247,277,273 segsA=304,247,277,273 segsB=632,712,729,671 | nt=117,139 slot_pre=43572317
+WAIT s1=1 s2=0 w=2 r=0 M=1 ds=0 | t15=1150 A=2796 B=1216 | segs15=301,247,277,273 segsA=632,712,729,671 segsB=356,259,277,284 | nt=139,117 slot_pre=43569888
+WAIT s1=0 s2=0 w=2 r=0 M=1 ds=0 | t15=1150 A=1153 B=1153 | segs15=301,247,277,273 segsA=304,247,277,273 segsB=304,247,277,273 | nt=117,117 slot_pre=43567212
+WAIT s1=1 s2=1 w=2 r=0 M=1 ds=0 | t15=1150 A=2796 B=2609 | segs15=301,247,277,273 segsA=632,712,729,671 segsB=579,691,652,647 | nt=139,139 slot_pre=43566970
+WAIT s1=0 s2=1 w=2 r=0 M=1 ds=0 | t15=1150 A=1151 B=2796 | segs15=301,247,277,273 segsA=304,247,277,273 segsB=632,712,729,671 | nt=117,139 slot_pre=43567828
+WAIT s1=1 s2=0 w=2 r=0 M=1 ds=0 | t15=1150 A=2793 B=1216 | segs15=301,247,277,273 segsA=632,712,729,670 segsB=356,259,277,284 | nt=139,117 slot_pre=43566434
+WAIT s1=2 s2=2 w=2 r=0 M=1 ds=0 | t15=1150 A=1866 B=1834 | segs15=301,247,277,273 segsA=457,413,384,562 segsB=424,424,372,562 | nt=119,119 slot_pre=43566997
+
+===== RUN 3  label=intf  target=alpha  gem5_rc=0  wall=56s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=2
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=779 A=779 B=779 | segs15=233,157,167,188 segsA=233,157,167,188 segsB=233,157,167,188 | nt=117,117 slot_pre=12385
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=744 A=2790 B=2568 | segs15=232,145,156,177 segsA=630,711,736,679 segsB=563,656,670,645 | nt=139,139 slot_pre=12385
+INTF s1=0 s2=0 w=0 r=1 M=16 ds=0 | t15=755 A=766 B=755 | segs15=232,145,167,177 segsA=243,145,167,177 segsB=232,145,167,177 | nt=117,117 slot_pre=13006
+INTF s1=1 s2=1 w=0 r=1 M=16 ds=0 | t15=755 A=2779 B=2502 | segs15=232,145,167,177 segsA=619,711,736,679 segsB=552,656,615,645 | nt=139,139 slot_pre=12448
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=755 A=822 B=766 | segs15=232,145,167,177 segsA=277,145,189,177 segsB=243,145,167,177 | nt=117,117 slot_pre=14040
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=755 A=2691 B=2447 | segs15=232,145,167,177 segsA=586,711,681,679 segsB=519,656,593,645 | nt=139,139 slot_pre=12694
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=755 A=856 B=779 | segs15=232,145,167,177 segsA=277,145,223,177 segsB=244,145,179,177 | nt=117,117 slot_pre=19882
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=755 A=2658 B=2447 | segs15=232,145,167,177 segsA=586,711,648,679 segsB=519,656,593,645 | nt=139,139 slot_pre=13942
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=755 A=1139 B=790 | segs15=232,145,167,177 segsA=316,247,278,251 segsB=244,145,190,177 | nt=117,117 slot_pre=41225
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=755 A=2681 B=2414 | segs15=232,145,167,177 segsA=589,712,653,680 segsB=497,656,582,645 | nt=139,139 slot_pre=19076
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=755 A=1139 B=790 | segs15=232,145,167,177 segsA=316,247,278,251 segsB=244,145,190,177 | nt=117,117 slot_pre=582387
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=755 A=2681 B=2414 | segs15=232,145,167,177 segsA=589,712,653,680 segsB=497,656,582,645 | nt=139,139 slot_pre=118641
+INTF s1=0 s2=0 w=0 r=8 M=16384 ds=0 | t15=755 A=1139 B=790 | segs15=232,145,167,177 segsA=316,247,278,251 segsB=244,145,190,177 | nt=117,117 slot_pre=862561
+INTF s1=1 s2=1 w=0 r=8 M=16384 ds=0 | t15=755 A=2681 B=2404 | segs15=232,145,167,177 segsA=589,712,653,680 segsB=497,656,582,635 | nt=139,139 slot_pre=862537
+INTF s1=0 s2=0 w=0 r=30000 M=1 ds=0 | t15=755 A=766 B=766 | segs15=232,145,167,177 segsA=232,145,178,177 segsB=232,145,178,177 | nt=117,117 slot_pre=162456
+INTF s1=1 s2=1 w=0 r=30000 M=1 ds=0 | t15=755 A=2779 B=2547 | segs15=232,145,167,177 segsA=630,711,725,679 segsB=563,656,659,635 | nt=139,139 slot_pre=162411
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=755 A=755 B=755 | segs15=232,145,167,177 segsA=232,145,167,177 segsB=232,145,167,177 | nt=117,117 slot_pre=12385
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=755 A=2790 B=2568 | segs15=232,145,167,177 segsA=630,711,736,679 segsB=563,656,670,645 | nt=139,139 slot_pre=12385
+INTF s1=0 s2=0 w=0 r=1 M=16 ds=0 | t15=755 A=766 B=755 | segs15=232,145,167,177 segsA=243,145,167,177 segsB=232,145,167,177 | nt=117,117 slot_pre=12456
+INTF s1=1 s2=1 w=0 r=1 M=16 ds=0 | t15=755 A=2779 B=2502 | segs15=232,145,167,177 segsA=619,711,736,679 segsB=552,656,615,645 | nt=139,139 slot_pre=12426
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=755 A=822 B=766 | segs15=232,145,167,177 segsA=277,145,189,177 segsB=243,145,167,177 | nt=117,117 slot_pre=12735
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=755 A=2691 B=2447 | segs15=232,145,167,177 segsA=586,711,681,679 segsB=519,656,593,645 | nt=139,139 slot_pre=12694
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=755 A=856 B=779 | segs15=232,145,167,177 segsA=277,145,223,177 segsB=244,145,179,177 | nt=117,117 slot_pre=13963
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=755 A=2658 B=2447 | segs15=232,145,167,177 segsA=586,711,648,679 segsB=519,656,593,645 | nt=139,139 slot_pre=13942
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=755 A=1139 B=790 | segs15=232,145,167,177 segsA=316,247,278,251 segsB=244,145,190,177 | nt=117,117 slot_pre=19096
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=755 A=2681 B=2414 | segs15=232,145,167,177 segsA=589,712,653,680 segsB=497,656,582,645 | nt=139,139 slot_pre=19076
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=755 A=1139 B=790 | segs15=232,145,167,177 segsA=316,247,278,251 segsB=244,145,190,177 | nt=117,117 slot_pre=118662
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=755 A=2681 B=2414 | segs15=232,145,167,177 segsA=589,712,653,680 segsB=497,656,582,645 | nt=139,139 slot_pre=118641
+INTF s1=0 s2=0 w=0 r=8 M=16384 ds=0 | t15=755 A=1139 B=790 | segs15=232,145,167,177 segsA=316,247,278,251 segsB=244,145,190,177 | nt=117,117 slot_pre=862537
+INTF s1=1 s2=1 w=0 r=8 M=16384 ds=0 | t15=755 A=2681 B=2404 | segs15=232,145,167,177 segsA=589,712,653,680 segsB=497,656,582,635 | nt=139,139 slot_pre=862537
+INTF s1=0 s2=0 w=0 r=30000 M=1 ds=0 | t15=755 A=766 B=766 | segs15=232,145,167,177 segsA=232,145,178,177 segsB=232,145,178,177 | nt=117,117 slot_pre=162432
+INTF s1=1 s2=1 w=0 r=30000 M=1 ds=0 | t15=755 A=2779 B=2547 | segs15=232,145,167,177 segsA=630,711,725,679 segsB=563,656,659,635 | nt=139,139 slot_pre=162411
+
+runs=3
