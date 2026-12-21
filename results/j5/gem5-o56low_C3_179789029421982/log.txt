@@ -1,0 +1,61 @@
+===== RUN 1  label=seqI_1  target=alpha  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+repl L1I ABCD          miss%: A=0.0{27:244,32:12,} B=0.0{27:256,} C=0.0{27:256,} D=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDE         miss%: A=0.0{32:256,} B=0.0{27:244,32:12,} C=0.0{27:256,} D=0.0{27:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDAE        miss%: A=0.0{27:256,} B=0.0{32:256,} C=0.0{27:244,32:12,} D=0.0{27:255,28:1,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDBE        miss%: A=0.0{32:256,} B=0.0{27:256,} C=0.0{27:244,32:12,} D=0.0{27:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDABCE      miss%: A=0.0{27:244,32:12,} B=0.0{27:256,} C=0.0{27:256,} D=0.0{32:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDDCBAE     miss%: A=0.0{27:256,} B=0.0{27:256,} C=0.0{27:244,32:12,} D=0.0{32:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEF        miss%: A=0.0{32:256,} B=0.0{32:256,} C=0.0{27:244,32:12,} D=0.0{27:255,28:1,} E=0.0{27:256,} F=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEFGH      miss%: A=1.6{32:252,40:4,} B=0.0{32:256,} C=2.0{32:251,40:5,} D=0.0{32:256,} E=0.0{27:244,32:12,} F=0.0{27:255,28:1,} G=0.0{27:256,} H=0.0{27:256,}  sum=4 lat[27,40]
+repl L1I ABCDEABCDEABCDEABCDEABCDE miss%: A=0.0{32:256,} B=0.0{27:244,32:12,} C=0.0{27:256,} D=0.0{27:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEABCDEABCDEABCDEABCDEAB miss%: A=0.0{27:255,28:1,} B=0.0{27:256,} C=0.0{32:256,} D=0.0{27:247,28:1,32:8,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEFABCDEFABCDEFABCDEFABCDEF miss%: A=0.0{32:256,} B=0.0{32:256,} C=0.0{27:244,32:12,} D=0.0{27:255,28:1,} E=0.0{27:256,} F=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEFGHABCDEFGHABCDEFGHABCDEFGH miss%: A=3.1{32:248,40:8,} B=0.0{32:256,} C=0.0{32:256,} D=0.0{32:256,} E=0.0{27:244,32:12,} F=0.0{27:255,28:1,} G=0.0{27:256,} H=0.0{27:256,}  sum=3 lat[27,40]
+END
+
+===== RUN 2  label=seqI_2  target=alpha  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+repl L1I ABCD          miss%: A=0.0{27:244,32:12,} B=0.0{27:256,} C=0.0{27:256,} D=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDE         miss%: A=0.0{32:256,} B=0.0{27:244,32:12,} C=0.0{27:256,} D=0.0{27:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDAE        miss%: A=0.0{27:256,} B=0.0{32:256,} C=0.0{27:244,32:12,} D=0.0{27:255,28:1,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDBE        miss%: A=0.0{32:256,} B=0.0{27:256,} C=0.0{27:244,32:12,} D=0.0{27:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDABCE      miss%: A=0.0{27:244,32:12,} B=0.0{27:256,} C=0.0{27:256,} D=0.0{32:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDDCBAE     miss%: A=0.0{27:256,} B=0.0{27:256,} C=0.0{27:244,32:12,} D=0.0{32:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEF        miss%: A=0.0{32:256,} B=0.0{32:256,} C=0.0{27:244,32:12,} D=0.0{27:255,28:1,} E=0.0{27:256,} F=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEFGH      miss%: A=1.2{32:253,40:3,} B=0.0{32:256,} C=1.6{32:252,40:4,} D=0.0{32:255,34:1,} E=0.0{27:244,32:12,} F=0.0{27:255,28:1,} G=0.0{27:256,} H=0.0{27:256,}  sum=3 lat[27,40]
+repl L1I ABCDEABCDEABCDEABCDEABCDE miss%: A=0.0{32:256,} B=0.0{27:244,32:12,} C=0.0{27:256,} D=0.0{27:256,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEABCDEABCDEABCDEABCDEAB miss%: A=0.0{27:255,28:1,} B=0.0{27:256,} C=0.0{32:256,} D=0.0{27:247,28:1,32:8,} E=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEFABCDEFABCDEFABCDEFABCDEF miss%: A=0.0{32:256,} B=0.0{32:256,} C=0.0{27:244,32:12,} D=0.0{27:255,28:1,} E=0.0{27:256,} F=0.0{27:256,}  sum=0 lat[27,32]
+repl L1I ABCDEFGHABCDEFGHABCDEFGHABCDEFGH miss%: A=3.1{32:248,40:8,} B=0.0{32:256,} C=0.0{32:256,} D=0.0{32:256,} E=0.0{27:244,32:12,} F=0.0{27:255,28:1,} G=0.0{27:256,} H=0.0{27:256,}  sum=3 lat[27,40]
+END
+
+===== RUN 3  label=seqD  target=alpha  gem5_rc=0  wall=20s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+repl L1D ABCD          miss%: A=1.2{27:253,41:3,} B=0.0{27:256,} C=0.0{27:256,} D=0.0{27:256,}  sum=1 lat[27,41]
+repl L1D ABCDE         miss%: A=100.0{41:256,} B=1.2{27:253,41:3,} C=0.0{27:256,} D=0.0{27:256,} E=0.0{27:256,}  sum=101 lat[27,41]
+repl L1D ABCDAE        miss%: A=0.0{27:256,} B=100.0{41:256,} C=1.2{27:253,41:3,} D=0.0{27:256,} E=0.0{27:256,}  sum=101 lat[27,41]
+repl L1D ABCDBE        miss%: A=100.0{41:256,} B=0.0{27:256,} C=1.2{27:253,41:3,} D=0.0{27:256,} E=0.0{27:256,}  sum=101 lat[27,41]
+repl L1D ABCDABCE      miss%: A=1.2{27:253,41:3,} B=0.0{27:256,} C=0.0{27:256,} D=100.0{41:256,} E=0.0{27:256,}  sum=101 lat[27,41]
+repl L1D ABCDDCBAE     miss%: A=0.0{27:256,} B=0.0{27:256,} C=1.2{27:253,41:3,} D=100.0{41:256,} E=0.0{27:256,}  sum=101 lat[27,41]
+repl L1D ABCDEF        miss%: A=100.0{41:256,} B=100.0{41:256,} C=1.2{27:253,41:3,} D=0.0{27:256,} E=0.0{27:256,} F=0.0{27:256,}  sum=201 lat[27,41]
+repl L1D ABCDEFGH      miss%: A=100.0{41:256,} B=100.0{41:256,} C=100.0{41:256,} D=100.0{41:256,} E=1.2{27:253,41:3,} F=0.0{27:256,} G=0.0{27:256,} H=0.0{27:256,}  sum=401 lat[27,41]
+repl L1D ABCDEABCDEABCDEABCDEABCDE miss%: A=100.0{41:256,} B=1.6{27:252,41:4,} C=0.0{27:256,} D=0.0{27:256,} E=0.0{27:256,}  sum=102 lat[27,41]
+repl L1D ABCDEABCDEABCDEABCDEABCDEAB miss%: A=0.0{27:256,} B=0.0{27:256,} C=100.0{41:256,} D=1.2{27:253,41:3,} E=0.0{27:256,}  sum=101 lat[27,41]
+repl L1D ABCDEFABCDEFABCDEFABCDEFABCDEF miss%: A=100.0{41:256,} B=100.0{41:256,} C=1.2{27:253,41:3,} D=0.0{27:256,} E=0.0{27:256,} F=0.0{27:256,}  sum=201 lat[27,41]
+repl L1D ABCDEFGHABCDEFGHABCDEFGHABCDEFGH miss%: A=100.0{41:256,} B=100.0{41:256,} C=100.0{41:256,} D=100.0{41:256,} E=1.2{27:253,41:3,} F=0.0{27:256,} G=0.0{27:256,} H=0.0{27:256,}  sum=401 lat[27,41]
+END
+
+runs=3
