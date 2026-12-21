@@ -1,0 +1,765 @@
+===== RUN 1  label=c2  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c S=2 jit=0 N=1 foot=2 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+c S=2 jit=0 N=8 foot=16 cold=67 min=24 max=42 mean=35.8 cyc/slot=4.469 inst=18
+c S=2 jit=0 N=64 foot=128 cold=254 min=83 max=109 mean=98.5 cyc/slot=1.539 inst=74
+c S=2 jit=0 N=128 foot=256 cold=464 min=149 max=175 mean=163.5 cyc/slot=1.277 inst=138
+c S=2 jit=0 N=256 foot=512 cold=884 min=277 max=303 mean=291.5 cyc/slot=1.139 inst=266
+c S=2 jit=0 N=384 foot=768 cold=1303 min=997 max=1005 mean=1001.5 cyc/slot=2.608 inst=394
+c S=2 jit=0 N=512 foot=1024 cold=1723 min=1705 max=1713 mean=1709.5 cyc/slot=3.339 inst=522
+c S=2 jit=0 N=768 foot=1536 cold=2562 min=2544 max=2552 mean=2548.5 cyc/slot=3.318 inst=778
+c S=2 jit=0 N=1024 foot=2048 cold=3401 min=3383 max=3391 mean=3387.5 cyc/slot=3.308 inst=1034
+c S=2 jit=0 N=1536 foot=3072 cold=5079 min=5061 max=5069 mean=5065.5 cyc/slot=3.298 inst=1546
+c S=2 jit=0 N=2048 foot=4096 cold=6757 min=6739 max=6747 mean=6743.5 cyc/slot=3.293 inst=2058
+c S=2 jit=0 N=3072 foot=6144 cold=10113 min=10095 max=10103 mean=10099.5 cyc/slot=3.288 inst=3082
+c S=2 jit=0 N=4096 foot=8192 cold=13469 min=13451 max=13459 mean=13455.5 cyc/slot=3.285 inst=4106
+c S=2 jit=0 N=6144 foot=12288 cold=20181 min=20163 max=20171 mean=20167.5 cyc/slot=3.282 inst=6154
+c S=2 jit=0 N=8192 foot=16384 cold=26893 min=26875 max=26883 mean=26879.5 cyc/slot=3.281 inst=8202
+c S=2 jit=0 N=12288 foot=24576 cold=40325 min=40299 max=40307 mean=40303.5 cyc/slot=3.280 inst=12298
+c S=2 jit=0 N=16384 foot=32768 cold=53773 min=53730 max=53745 mean=53737.8 cyc/slot=3.280 inst=16394
+c S=2 jit=0 N=24576 foot=49152 cold=80621 min=80577 max=80599 mean=80592.0 cyc/slot=3.279 inst=24586
+c S=2 jit=0 N=32768 foot=65536 cold=107469 min=107425 max=107447 mean=107440.0 cyc/slot=3.279 inst=32778
+
+===== RUN 2  label=c4  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c S=4 jit=0 N=1 foot=4 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+c S=4 jit=0 N=8 foot=32 cold=67 min=24 max=42 mean=35.8 cyc/slot=4.469 inst=18
+c S=4 jit=0 N=64 foot=256 cold=263 min=81 max=104 mean=94.5 cyc/slot=1.477 inst=74
+c S=4 jit=0 N=128 foot=512 cold=483 min=145 max=168 mean=158.5 cyc/slot=1.238 inst=138
+c S=4 jit=0 N=256 foot=1024 cold=923 min=906 max=913 mean=910.5 cyc/slot=3.557 inst=266
+c S=4 jit=0 N=384 foot=1536 cold=1363 min=1346 max=1353 mean=1350.5 cyc/slot=3.517 inst=394
+c S=4 jit=0 N=512 foot=2048 cold=1803 min=1786 max=1793 mean=1790.5 cyc/slot=3.497 inst=522
+c S=4 jit=0 N=768 foot=3072 cold=2683 min=2666 max=2673 mean=2670.5 cyc/slot=3.477 inst=778
+c S=4 jit=0 N=1024 foot=4096 cold=3563 min=3546 max=3553 mean=3550.5 cyc/slot=3.467 inst=1034
+c S=4 jit=0 N=1536 foot=6144 cold=5323 min=5306 max=5313 mean=5310.5 cyc/slot=3.457 inst=1546
+c S=4 jit=0 N=2048 foot=8192 cold=7083 min=7066 max=7073 mean=7070.5 cyc/slot=3.452 inst=2058
+c S=4 jit=0 N=3072 foot=12288 cold=10603 min=10586 max=10593 mean=10590.5 cyc/slot=3.447 inst=3082
+c S=4 jit=0 N=4096 foot=16384 cold=14123 min=14106 max=14113 mean=14110.5 cyc/slot=3.445 inst=4106
+c S=4 jit=0 N=6144 foot=24576 cold=21163 min=21146 max=21153 mean=21150.5 cyc/slot=3.442 inst=6154
+c S=4 jit=0 N=8192 foot=32768 cold=28223 min=28213 max=28223 mean=28219.8 cyc/slot=3.445 inst=8202
+c S=4 jit=0 N=12288 foot=49152 cold=42315 min=42297 max=42315 mean=42309.8 cyc/slot=3.443 inst=12298
+c S=4 jit=0 N=16384 foot=65536 cold=56393 min=56375 max=56393 mean=56387.8 cyc/slot=3.442 inst=16394
+c S=4 jit=0 N=24576 foot=98304 cold=84553 min=84535 max=84553 mean=84547.8 cyc/slot=3.440 inst=24586
+c S=4 jit=0 N=32768 foot=131072 cold=112713 min=112695 max=112713 mean=112707.8 cyc/slot=3.440 inst=32778
+
+===== RUN 3  label=c8  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c S=8 jit=0 N=1 foot=8 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+c S=8 jit=0 N=8 foot=64 cold=70 min=24 max=42 mean=35.8 cyc/slot=4.469 inst=18
+c S=8 jit=0 N=64 foot=512 cold=259 min=85 max=102 mean=94.5 cyc/slot=1.477 inst=74
+c S=8 jit=0 N=128 foot=1024 cold=475 min=458 max=465 mean=462.5 cyc/slot=3.613 inst=138
+c S=8 jit=0 N=256 foot=2048 cold=907 min=890 max=897 mean=894.5 cyc/slot=3.494 inst=266
+c S=8 jit=0 N=384 foot=3072 cold=1339 min=1322 max=1329 mean=1326.5 cyc/slot=3.454 inst=394
+c S=8 jit=0 N=512 foot=4096 cold=1771 min=1754 max=1761 mean=1758.5 cyc/slot=3.435 inst=522
+c S=8 jit=0 N=768 foot=6144 cold=2635 min=2618 max=2625 mean=2622.5 cyc/slot=3.415 inst=778
+c S=8 jit=0 N=1024 foot=8192 cold=3499 min=3482 max=3489 mean=3486.5 cyc/slot=3.405 inst=1034
+c S=8 jit=0 N=1536 foot=12288 cold=5227 min=5210 max=5217 mean=5214.5 cyc/slot=3.395 inst=1546
+c S=8 jit=0 N=2048 foot=16384 cold=6955 min=6938 max=6945 mean=6942.5 cyc/slot=3.390 inst=2058
+c S=8 jit=0 N=3072 foot=24576 cold=10411 min=10394 max=10406 mean=10401.0 cyc/slot=3.386 inst=3082
+c S=8 jit=0 N=4096 foot=32768 cold=13887 min=13875 max=13887 mean=13883.2 cyc/slot=3.389 inst=4106
+c S=8 jit=0 N=6144 foot=49152 cold=21193 min=21170 max=21193 mean=21186.5 cyc/slot=3.448 inst=6154
+c S=8 jit=0 N=8192 foot=65536 cold=28688 min=28668 max=28691 mean=28683.8 cyc/slot=3.501 inst=8202
+c S=8 jit=0 N=12288 foot=98304 cold=44231 min=44208 max=44231 mean=44224.5 cyc/slot=3.599 inst=12298
+c S=8 jit=0 N=16384 foot=131072 cold=59588 min=59565 max=59588 mean=59581.5 cyc/slot=3.637 inst=16394
+c S=8 jit=0 N=24576 foot=196608 cold=90125 min=90105 max=90128 mean=90120.8 cyc/slot=3.667 inst=24586
+c S=8 jit=0 N=32768 foot=262144 cold=120845 min=120825 max=120848 mean=120840.8 cyc/slot=3.688 inst=32778
+
+===== RUN 4  label=c16  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c S=16 jit=0 N=1 foot=16 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+c S=16 jit=0 N=8 foot=128 cold=72 min=33 max=42 mean=38.5 cyc/slot=4.812 inst=18
+c S=16 jit=0 N=64 foot=1024 cold=296 min=234 max=241 mean=238.5 cyc/slot=3.727 inst=74
+c S=16 jit=0 N=128 foot=2048 cold=552 min=442 max=449 mean=446.5 cyc/slot=3.488 inst=138
+c S=16 jit=0 N=256 foot=4096 cold=1064 min=858 max=865 mean=862.5 cyc/slot=3.369 inst=266
+c S=16 jit=0 N=384 foot=6144 cold=1576 min=1274 max=1281 mean=1278.5 cyc/slot=3.329 inst=394
+c S=16 jit=0 N=512 foot=8192 cold=2088 min=1690 max=1697 mean=1694.5 cyc/slot=3.310 inst=522
+c S=16 jit=0 N=768 foot=12288 cold=3112 min=2522 max=2529 mean=2526.5 cyc/slot=3.290 inst=778
+c S=16 jit=0 N=1024 foot=16384 cold=4136 min=3354 max=3361 mean=3358.5 cyc/slot=3.280 inst=1034
+c S=16 jit=0 N=1536 foot=24576 cold=6184 min=5018 max=5025 mean=5022.5 cyc/slot=3.270 inst=1546
+c S=16 jit=0 N=2048 foot=32768 cold=8264 min=6764 max=6812 mean=6793.2 cyc/slot=3.317 inst=2058
+c S=16 jit=0 N=3072 foot=49152 cold=12726 min=12705 max=12726 mean=12720.0 cyc/slot=4.141 inst=3082
+c S=16 jit=0 N=4096 foot=65536 cold=17620 min=17611 max=17626 mean=17620.0 cyc/slot=4.302 inst=4106
+c S=16 jit=0 N=6144 foot=98304 cold=28628 min=28605 max=28634 mean=28624.5 cyc/slot=4.659 inst=6154
+c S=16 jit=0 N=8192 foot=131072 cold=40396 min=40373 max=40402 mean=40392.5 cyc/slot=4.931 inst=8202
+c S=16 jit=0 N=12288 foot=196608 cold=62678 min=62655 max=62684 mean=62674.5 cyc/slot=5.100 inst=12298
+c S=16 jit=0 N=16384 foot=262144 cold=85206 min=85183 max=85212 mean=85202.5 cyc/slot=5.200 inst=16394
+c S=16 jit=0 N=24576 foot=393216 cold=130262 min=130239 max=130268 mean=130258.5 cyc/slot=5.300 inst=24586
+c S=16 jit=0 N=32768 foot=524288 cold=175318 min=175295 max=175324 mean=175314.5 cyc/slot=5.350 inst=32778
+
+===== RUN 5  label=c32  target=alpha  gem5_rc=0  wall=9s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c S=32 jit=0 N=1 foot=32 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+c S=32 jit=0 N=8 foot=256 cold=82 min=35 max=42 mean=39.0 cyc/slot=4.875 inst=18
+c S=32 jit=0 N=64 foot=2048 cold=390 min=218 max=225 mean=222.5 cyc/slot=3.477 inst=74
+c S=32 jit=0 N=128 foot=4096 cold=742 min=410 max=417 mean=414.5 cyc/slot=3.238 inst=138
+c S=32 jit=0 N=256 foot=8192 cold=1446 min=794 max=801 mean=798.5 cyc/slot=3.119 inst=266
+c S=32 jit=0 N=384 foot=12288 cold=2150 min=1178 max=1185 mean=1182.5 cyc/slot=3.079 inst=394
+c S=32 jit=0 N=512 foot=16384 cold=2854 min=1562 max=1569 mean=1566.5 cyc/slot=3.060 inst=522
+c S=32 jit=0 N=768 foot=24576 cold=4262 min=2330 max=2337 mean=2334.5 cyc/slot=3.040 inst=778
+c S=32 jit=0 N=1024 foot=32768 cold=5690 min=3218 max=3290 mean=3261.2 cyc/slot=3.185 inst=1034
+c S=32 jit=0 N=1536 foot=49152 cold=8522 min=8513 max=8530 mean=8523.0 cyc/slot=5.549 inst=1546
+c S=32 jit=0 N=2048 foot=65536 cold=12139 min=12105 max=12138 mean=12129.0 cyc/slot=5.922 inst=2058
+c S=32 jit=0 N=3072 foot=98304 cold=21955 min=21929 max=21962 mean=21951.0 cyc/slot=7.146 inst=3082
+c S=32 jit=0 N=4096 foot=131072 cold=31595 min=31561 max=31594 mean=31585.0 cyc/slot=7.711 inst=4106
+c S=32 jit=0 N=6144 foot=196608 cold=51275 min=51249 max=51282 mean=51271.0 cyc/slot=8.345 inst=6154
+c S=32 jit=0 N=8192 foot=262144 cold=70731 min=70705 max=70738 mean=70727.0 cyc/slot=8.634 inst=8202
+c S=32 jit=0 N=12288 foot=393216 cold=109579 min=109553 max=109586 mean=109575.0 cyc/slot=8.917 inst=12298
+c S=32 jit=0 N=16384 foot=524288 cold=148491 min=148465 max=148498 mean=148487.0 cyc/slot=9.063 inst=16394
+c S=32 jit=0 N=24576 foot=786432 cold=226307 min=226281 max=226314 mean=226303.0 cyc/slot=9.208 inst=24586
+c S=32 jit=0 N=32768 foot=1048576 cold=304123 min=304097 max=304130 mean=304119.0 cyc/slot=9.281 inst=32778
+
+===== RUN 6  label=c64  target=alpha  gem5_rc=0  wall=12s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+c S=64 jit=0 N=1 foot=64 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+c S=64 jit=0 N=8 foot=512 cold=109 min=34 max=44 mean=39.5 cyc/slot=4.938 inst=18
+c S=64 jit=0 N=64 foot=4096 cold=613 min=279 max=288 mean=285.0 cyc/slot=4.453 inst=74
+c S=64 jit=0 N=128 foot=8192 cold=1189 min=535 max=544 mean=541.0 cyc/slot=4.227 inst=138
+c S=64 jit=0 N=256 foot=16384 cold=2341 min=1047 max=1056 mean=1053.0 cyc/slot=4.113 inst=266
+c S=64 jit=0 N=384 foot=24576 cold=3493 min=1559 max=1568 mean=1565.0 cyc/slot=4.076 inst=394
+c S=64 jit=0 N=512 foot=32768 cold=4665 min=2167 max=2266 mean=2225.2 cyc/slot=4.346 inst=522
+c S=64 jit=0 N=768 foot=49152 cold=6986 min=6974 max=6993 mean=6985.5 cyc/slot=9.096 inst=778
+c S=64 jit=0 N=1024 foot=65536 cold=9778 min=9766 max=9785 mean=9777.5 cyc/slot=9.548 inst=1034
+c S=64 jit=0 N=1536 foot=98304 cold=18483 min=18446 max=18481 mean=18471.5 cyc/slot=12.026 inst=1546
+c S=64 jit=0 N=2048 foot=131072 cold=27211 min=27182 max=27217 mean=27205.5 cyc/slot=13.284 inst=2058
+c S=64 jit=0 N=3072 foot=196608 cold=44595 min=44566 max=44601 mean=44589.5 cyc/slot=14.515 inst=3082
+c S=64 jit=0 N=4096 foot=262144 cold=62003 min=61974 max=62009 mean=61997.5 cyc/slot=15.136 inst=4106
+c S=64 jit=0 N=6144 foot=393216 cold=96787 min=96758 max=96793 mean=96781.5 cyc/slot=15.752 inst=6154
+c S=64 jit=0 N=8192 foot=524288 cold=131603 min=131574 max=131609 mean=131597.5 cyc/slot=16.064 inst=8202
+c S=64 jit=0 N=12288 foot=786432 cold=201235 min=201206 max=201241 mean=201229.5 cyc/slot=16.376 inst=12298
+c S=64 jit=0 N=16384 foot=1048576 cold=270867 min=270838 max=270873 mean=270861.5 cyc/slot=16.532 inst=16394
+c S=64 jit=0 N=24576 foot=1572864 cold=410131 min=410102 max=410137 mean=410125.5 cyc/slot=16.688 inst=24586
+c S=64 jit=0 N=32768 foot=2097152 cold=2343036 min=549366 max=550757 mean=549993.5 cyc/slot=16.784 inst=32778
+
+===== RUN 7  label=j4  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=4 jit=0 N=1 foot=4 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+j S=4 jit=0 N=8 foot=32 cold=67 min=24 max=42 mean=36.0 cyc/slot=4.500 inst=18
+j S=4 jit=0 N=64 foot=256 cold=272 min=89 max=104 mean=96.5 cyc/slot=1.508 inst=74
+j S=4 jit=0 N=128 foot=512 cold=500 min=153 max=168 mean=160.5 cyc/slot=1.254 inst=138
+j S=4 jit=0 N=256 foot=1024 cold=997 min=930 max=938 mean=935.2 cyc/slot=3.653 inst=266
+j S=4 jit=0 N=384 foot=1536 cold=1451 min=1433 max=1441 mean=1438.2 cyc/slot=3.745 inst=394
+j S=4 jit=0 N=512 foot=2048 cold=1948 min=1929 max=1937 mean=1934.2 cyc/slot=3.778 inst=522
+j S=4 jit=0 N=768 foot=3072 cold=2899 min=2880 max=2888 mean=2885.2 cyc/slot=3.757 inst=778
+j S=4 jit=0 N=1024 foot=4096 cold=3850 min=3831 max=3839 mean=3836.2 cyc/slot=3.746 inst=1034
+j S=4 jit=0 N=1536 foot=6144 cold=5752 min=5733 max=5741 mean=5738.2 cyc/slot=3.736 inst=1546
+j S=4 jit=0 N=2048 foot=8192 cold=7653 min=7635 max=7643 mean=7640.2 cyc/slot=3.731 inst=2058
+j S=4 jit=0 N=3072 foot=12288 cold=11457 min=11439 max=11447 mean=11444.2 cyc/slot=3.725 inst=3082
+j S=4 jit=0 N=4096 foot=16384 cold=15261 min=15243 max=15251 mean=15248.2 cyc/slot=3.723 inst=4106
+j S=4 jit=0 N=6144 foot=24576 cold=22869 min=22851 max=22859 mean=22856.2 cyc/slot=3.720 inst=6154
+j S=4 jit=0 N=8192 foot=32768 cold=30497 min=30486 max=30497 mean=30493.5 cyc/slot=3.722 inst=8202
+j S=4 jit=0 N=12288 foot=49152 cold=45725 min=45707 max=45725 mean=45719.8 cyc/slot=3.721 inst=12298
+j S=4 jit=0 N=16384 foot=65536 cold=60939 min=60921 max=60939 mean=60933.8 cyc/slot=3.719 inst=16394
+j S=4 jit=0 N=24576 foot=98304 cold=91371 min=91353 max=91371 mean=91365.8 cyc/slot=3.718 inst=24586
+j S=4 jit=0 N=32768 foot=131072 cold=121803 min=121785 max=121803 mean=121797.8 cyc/slot=3.717 inst=32778
+
+===== RUN 8  label=j8  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=8 jit=0 N=1 foot=8 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+j S=8 jit=0 N=8 foot=64 cold=71 min=24 max=42 mean=35.8 cyc/slot=4.469 inst=18
+j S=8 jit=0 N=64 foot=512 cold=267 min=85 max=102 mean=94.5 cyc/slot=1.477 inst=74
+j S=8 jit=0 N=128 foot=1024 cold=491 min=474 max=481 mean=478.5 cyc/slot=3.738 inst=138
+j S=8 jit=0 N=256 foot=2048 cold=939 min=922 max=929 mean=926.5 cyc/slot=3.619 inst=266
+j S=8 jit=0 N=384 foot=3072 cold=1387 min=1370 max=1377 mean=1374.5 cyc/slot=3.579 inst=394
+j S=8 jit=0 N=512 foot=4096 cold=1835 min=1818 max=1825 mean=1822.5 cyc/slot=3.560 inst=522
+j S=8 jit=0 N=768 foot=6144 cold=2731 min=2714 max=2721 mean=2718.5 cyc/slot=3.540 inst=778
+j S=8 jit=0 N=1024 foot=8192 cold=3627 min=3610 max=3617 mean=3614.5 cyc/slot=3.530 inst=1034
+j S=8 jit=0 N=1536 foot=12288 cold=5419 min=5402 max=5409 mean=5406.5 cyc/slot=3.520 inst=1546
+j S=8 jit=0 N=2048 foot=16384 cold=7211 min=7194 max=7201 mean=7198.5 cyc/slot=3.515 inst=2058
+j S=8 jit=0 N=3072 foot=24576 cold=10795 min=10778 max=10790 mean=10785.0 cyc/slot=3.511 inst=3082
+j S=8 jit=0 N=4096 foot=32768 cold=14399 min=14387 max=14399 mean=14395.2 cyc/slot=3.514 inst=4106
+j S=8 jit=0 N=6144 foot=49152 cold=21577 min=21557 max=21577 mean=21571.2 cyc/slot=3.511 inst=6154
+j S=8 jit=0 N=8192 foot=65536 cold=28743 min=28723 max=28743 mean=28737.2 cyc/slot=3.508 inst=8202
+j S=8 jit=0 N=12288 foot=98304 cold=43079 min=43059 max=43079 mean=43073.2 cyc/slot=3.505 inst=12298
+j S=8 jit=0 N=16384 foot=131072 cold=57415 min=57395 max=57415 mean=57409.2 cyc/slot=3.504 inst=16394
+j S=8 jit=0 N=24576 foot=196608 cold=86087 min=86067 max=86087 mean=86081.2 cyc/slot=3.503 inst=24586
+j S=8 jit=0 N=32768 foot=262144 cold=114759 min=114739 max=114759 mean=114753.2 cyc/slot=3.502 inst=32778
+
+===== RUN 9  label=j16  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=16 jit=0 N=1 foot=16 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+j S=16 jit=0 N=8 foot=128 cold=72 min=33 max=42 mean=38.5 cyc/slot=4.812 inst=18
+j S=16 jit=0 N=64 foot=1024 cold=296 min=234 max=241 mean=238.5 cyc/slot=3.727 inst=74
+j S=16 jit=0 N=128 foot=2048 cold=552 min=442 max=449 mean=446.5 cyc/slot=3.488 inst=138
+j S=16 jit=0 N=256 foot=4096 cold=1064 min=858 max=865 mean=862.5 cyc/slot=3.369 inst=266
+j S=16 jit=0 N=384 foot=6144 cold=1576 min=1274 max=1281 mean=1278.5 cyc/slot=3.329 inst=394
+j S=16 jit=0 N=512 foot=8192 cold=2088 min=1690 max=1697 mean=1694.5 cyc/slot=3.310 inst=522
+j S=16 jit=0 N=768 foot=12288 cold=3112 min=2522 max=2529 mean=2526.5 cyc/slot=3.290 inst=778
+j S=16 jit=0 N=1024 foot=16384 cold=4136 min=3354 max=3361 mean=3358.5 cyc/slot=3.280 inst=1034
+j S=16 jit=0 N=1536 foot=24576 cold=6184 min=5018 max=5025 mean=5022.5 cyc/slot=3.270 inst=1546
+j S=16 jit=0 N=2048 foot=32768 cold=8258 min=6764 max=6812 mean=6793.2 cyc/slot=3.317 inst=2058
+j S=16 jit=0 N=3072 foot=49152 cold=12726 min=12705 max=12726 mean=12720.0 cyc/slot=4.141 inst=3082
+j S=16 jit=0 N=4096 foot=65536 cold=17614 min=17611 max=17626 mean=17620.0 cyc/slot=4.302 inst=4106
+j S=16 jit=0 N=6144 foot=98304 cold=28616 min=28599 max=28628 mean=28618.5 cyc/slot=4.658 inst=6154
+j S=16 jit=0 N=8192 foot=131072 cold=40390 min=40373 max=40402 mean=40392.5 cyc/slot=4.931 inst=8202
+j S=16 jit=0 N=12288 foot=196608 cold=62672 min=62655 max=62684 mean=62674.5 cyc/slot=5.100 inst=12298
+j S=16 jit=0 N=16384 foot=262144 cold=85200 min=85183 max=85212 mean=85202.5 cyc/slot=5.200 inst=16394
+j S=16 jit=0 N=24576 foot=393216 cold=130256 min=130239 max=130268 mean=130258.5 cyc/slot=5.300 inst=24586
+j S=16 jit=0 N=32768 foot=524288 cold=175312 min=175295 max=175324 mean=175314.5 cyc/slot=5.350 inst=32778
+
+===== RUN 10  label=j32  target=alpha  gem5_rc=0  wall=9s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=32 jit=0 N=1 foot=32 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+j S=32 jit=0 N=8 foot=256 cold=82 min=35 max=43 mean=39.8 cyc/slot=4.969 inst=18
+j S=32 jit=0 N=64 foot=2048 cold=390 min=218 max=225 mean=222.5 cyc/slot=3.477 inst=74
+j S=32 jit=0 N=128 foot=4096 cold=742 min=410 max=417 mean=414.5 cyc/slot=3.238 inst=138
+j S=32 jit=0 N=256 foot=8192 cold=1446 min=794 max=801 mean=798.5 cyc/slot=3.119 inst=266
+j S=32 jit=0 N=384 foot=12288 cold=2150 min=1178 max=1185 mean=1182.5 cyc/slot=3.079 inst=394
+j S=32 jit=0 N=512 foot=16384 cold=2854 min=1562 max=1569 mean=1566.5 cyc/slot=3.060 inst=522
+j S=32 jit=0 N=768 foot=24576 cold=4262 min=2330 max=2337 mean=2334.5 cyc/slot=3.040 inst=778
+j S=32 jit=0 N=1024 foot=32768 cold=5690 min=3218 max=3290 mean=3261.2 cyc/slot=3.185 inst=1034
+j S=32 jit=0 N=1536 foot=49152 cold=8514 min=8513 max=8530 mean=8523.0 cyc/slot=5.549 inst=1546
+j S=32 jit=0 N=2048 foot=65536 cold=12139 min=12105 max=12138 mean=12129.0 cyc/slot=5.922 inst=2058
+j S=32 jit=0 N=3072 foot=98304 cold=21947 min=21929 max=21962 mean=21951.0 cyc/slot=7.146 inst=3082
+j S=32 jit=0 N=4096 foot=131072 cold=31595 min=31561 max=31594 mean=31585.0 cyc/slot=7.711 inst=4106
+j S=32 jit=0 N=6144 foot=196608 cold=51267 min=51249 max=51282 mean=51271.0 cyc/slot=8.345 inst=6154
+j S=32 jit=0 N=8192 foot=262144 cold=70723 min=70705 max=70738 mean=70727.0 cyc/slot=8.634 inst=8202
+j S=32 jit=0 N=12288 foot=393216 cold=109571 min=109553 max=109586 mean=109575.0 cyc/slot=8.917 inst=12298
+j S=32 jit=0 N=16384 foot=524288 cold=148483 min=148465 max=148498 mean=148487.0 cyc/slot=9.063 inst=16394
+j S=32 jit=0 N=24576 foot=786432 cold=226307 min=226289 max=226322 mean=226311.0 cyc/slot=9.209 inst=24586
+j S=32 jit=0 N=32768 foot=1048576 cold=304123 min=304097 max=304130 mean=304119.0 cyc/slot=9.281 inst=32778
+
+===== RUN 11  label=j64  target=alpha  gem5_rc=0  wall=13s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=64 jit=0 N=1 foot=64 cold=46 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+j S=64 jit=0 N=8 foot=512 cold=109 min=34 max=43 mean=39.5 cyc/slot=4.938 inst=18
+j S=64 jit=0 N=64 foot=4096 cold=613 min=279 max=288 mean=285.0 cyc/slot=4.453 inst=74
+j S=64 jit=0 N=128 foot=8192 cold=1189 min=535 max=544 mean=541.0 cyc/slot=4.227 inst=138
+j S=64 jit=0 N=256 foot=16384 cold=2341 min=1047 max=1056 mean=1053.0 cyc/slot=4.113 inst=266
+j S=64 jit=0 N=384 foot=24576 cold=3493 min=1559 max=1568 mean=1565.0 cyc/slot=4.076 inst=394
+j S=64 jit=0 N=512 foot=32768 cold=4665 min=2167 max=2266 mean=2225.2 cyc/slot=4.346 inst=522
+j S=64 jit=0 N=768 foot=49152 cold=6978 min=6974 max=6993 mean=6985.5 cyc/slot=9.096 inst=778
+j S=64 jit=0 N=1024 foot=65536 cold=9770 min=9766 max=9785 mean=9777.5 cyc/slot=9.548 inst=1034
+j S=64 jit=0 N=1536 foot=98304 cold=18483 min=18446 max=18481 mean=18471.5 cyc/slot=12.026 inst=1546
+j S=64 jit=0 N=2048 foot=131072 cold=27203 min=27182 max=27217 mean=27205.5 cyc/slot=13.284 inst=2058
+j S=64 jit=0 N=3072 foot=196608 cold=44587 min=44566 max=44601 mean=44589.5 cyc/slot=14.515 inst=3082
+j S=64 jit=0 N=4096 foot=262144 cold=61995 min=61974 max=62009 mean=61997.5 cyc/slot=15.136 inst=4106
+j S=64 jit=0 N=6144 foot=393216 cold=96779 min=96758 max=96793 mean=96781.5 cyc/slot=15.752 inst=6154
+j S=64 jit=0 N=8192 foot=524288 cold=131595 min=131574 max=131609 mean=131597.5 cyc/slot=16.064 inst=8202
+j S=64 jit=0 N=12288 foot=786432 cold=201227 min=201206 max=201241 mean=201229.5 cyc/slot=16.376 inst=12298
+j S=64 jit=0 N=16384 foot=1048576 cold=270859 min=270838 max=270873 mean=270861.5 cyc/slot=16.532 inst=16394
+j S=64 jit=0 N=24576 foot=1572864 cold=410123 min=410102 max=410137 mean=410125.5 cyc/slot=16.688 inst=24586
+j S=64 jit=0 N=32768 foot=2097152 cold=2344872 min=549366 max=550757 mean=550013.0 cyc/slot=16.785 inst=32778
+
+===== RUN 12  label=b8  target=alpha  gem5_rc=0  wall=21s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+b S=8 jit=0 N=1 foot=8 cold=51 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+b S=8 jit=0 N=8 foot=64 cold=114 min=24 max=40 mean=35.2 cyc/slot=4.406 inst=18
+b S=8 jit=0 N=64 foot=512 cold=618 min=91 max=112 mean=98.0 cyc/slot=1.531 inst=74
+b S=8 jit=0 N=128 foot=1024 cold=1194 min=1176 max=1184 mean=1181.2 cyc/slot=9.229 inst=138
+b S=8 jit=0 N=256 foot=2048 cold=2346 min=2328 max=2336 mean=2333.2 cyc/slot=9.114 inst=266
+b S=8 jit=0 N=384 foot=3072 cold=3858 min=3480 max=3488 mean=3485.2 cyc/slot=9.076 inst=394
+b S=8 jit=0 N=512 foot=4096 cold=4650 min=4632 max=4640 mean=4637.2 cyc/slot=9.057 inst=522
+b S=8 jit=0 N=768 foot=6144 cold=6954 min=6936 max=6944 mean=6941.2 cyc/slot=9.038 inst=778
+b S=8 jit=0 N=1024 foot=8192 cold=9259 min=9240 max=9248 mean=9245.2 cyc/slot=9.029 inst=1034
+b S=8 jit=0 N=1536 foot=12288 cold=13867 min=13848 max=13856 mean=13853.2 cyc/slot=9.019 inst=1546
+b S=8 jit=0 N=2048 foot=16384 cold=19047 min=18456 max=18464 mean=18461.2 cyc/slot=9.014 inst=2058
+b S=8 jit=0 N=3072 foot=24576 cold=27691 min=27672 max=27690 mean=27682.2 cyc/slot=9.011 inst=3082
+b S=8 jit=0 N=4096 foot=32768 cold=36927 min=36913 max=36926 mean=36922.0 cyc/slot=9.014 inst=4106
+b S=8 jit=0 N=6144 foot=49152 cold=55369 min=55348 max=55368 mean=55362.2 cyc/slot=9.011 inst=6154
+b S=8 jit=0 N=8192 foot=65536 cold=73799 min=73778 max=73798 mean=73792.2 cyc/slot=9.008 inst=8202
+b S=8 jit=0 N=12288 foot=98304 cold=110663 min=110642 max=110662 mean=110656.2 cyc/slot=9.005 inst=12298
+b S=8 jit=0 N=16384 foot=131072 cold=147527 min=147506 max=147526 mean=147520.2 cyc/slot=9.004 inst=16394
+b S=8 jit=0 N=24576 foot=196608 cold=221255 min=221234 max=221254 mean=221248.2 cyc/slot=9.003 inst=24586
+b S=8 jit=0 N=32768 foot=262144 cold=294983 min=294962 max=294982 mean=294976.2 cyc/slot=9.002 inst=32778
+
+===== RUN 13  label=b16  target=alpha  gem5_rc=0  wall=20s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+b S=16 jit=0 N=1 foot=16 cold=51 min=24 max=38 mean=32.0 cyc/slot=32.000 inst=11
+b S=16 jit=0 N=8 foot=128 cold=115 min=37 max=48 mean=40.5 cyc/slot=5.062 inst=18
+b S=16 jit=0 N=64 foot=1024 cold=619 min=600 max=608 mean=605.2 cyc/slot=9.457 inst=74
+b S=16 jit=0 N=128 foot=2048 cold=1195 min=1176 max=1184 mean=1181.2 cyc/slot=9.229 inst=138
+b S=16 jit=0 N=256 foot=4096 cold=2347 min=2328 max=2336 mean=2333.2 cyc/slot=9.114 inst=266
+b S=16 jit=0 N=384 foot=6144 cold=3499 min=3480 max=3488 mean=3485.2 cyc/slot=9.076 inst=394
+b S=16 jit=0 N=512 foot=8192 cold=4651 min=4632 max=4640 mean=4637.2 cyc/slot=9.057 inst=522
+b S=16 jit=0 N=768 foot=12288 cold=6955 min=6936 max=6944 mean=6941.2 cyc/slot=9.038 inst=778
+b S=16 jit=0 N=1024 foot=16384 cold=9259 min=9240 max=9248 mean=9245.2 cyc/slot=9.029 inst=1034
+b S=16 jit=0 N=1536 foot=24576 cold=13867 min=13848 max=13856 mean=13853.2 cyc/slot=9.019 inst=1546
+b S=16 jit=0 N=2048 foot=32768 cold=18495 min=18481 max=18495 mean=18490.8 cyc/slot=9.029 inst=2058
+b S=16 jit=0 N=3072 foot=49152 cold=27710 min=27698 max=27710 mean=27706.2 cyc/slot=9.019 inst=3082
+b S=16 jit=0 N=4096 foot=65536 cold=36927 min=36914 max=36927 mean=36923.0 cyc/slot=9.014 inst=4106
+b S=16 jit=0 N=6144 foot=98304 cold=55367 min=55346 max=55366 mean=55360.2 cyc/slot=9.010 inst=6154
+b S=16 jit=0 N=8192 foot=131072 cold=73799 min=73778 max=73798 mean=73792.2 cyc/slot=9.008 inst=8202
+b S=16 jit=0 N=12288 foot=196608 cold=110663 min=110642 max=110662 mean=110656.2 cyc/slot=9.005 inst=12298
+b S=16 jit=0 N=16384 foot=262144 cold=147527 min=147506 max=147526 mean=147520.2 cyc/slot=9.004 inst=16394
+b S=16 jit=0 N=24576 foot=393216 cold=221255 min=221234 max=221254 mean=221248.2 cyc/slot=9.003 inst=24586
+b S=16 jit=0 N=32768 foot=524288 cold=294983 min=294962 max=294982 mean=294976.2 cyc/slot=9.002 inst=32778
+
+===== RUN 14  label=n4  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+n S=4 jit=0 N=1 foot=4 cold=37 min=22 max=37 mean=30.8 cyc/slot=30.750 inst=11
+n S=4 jit=0 N=8 foot=32 cold=38 min=25 max=38 mean=32.2 cyc/slot=4.031 inst=18
+n S=4 jit=0 N=64 foot=256 cold=65 min=32 max=45 mean=39.2 cyc/slot=0.613 inst=74
+n S=4 jit=0 N=128 foot=512 cold=93 min=42 max=54 mean=48.5 cyc/slot=0.379 inst=138
+n S=4 jit=0 N=256 foot=1024 cold=149 min=63 max=74 mean=69.8 cyc/slot=0.272 inst=266
+n S=4 jit=0 N=384 foot=1536 cold=205 min=84 max=95 mean=90.8 cyc/slot=0.236 inst=394
+n S=4 jit=0 N=512 foot=2048 cold=261 min=106 max=116 mean=112.0 cyc/slot=0.219 inst=522
+n S=4 jit=0 N=768 foot=3072 cold=373 min=148 max=159 mean=154.8 cyc/slot=0.201 inst=778
+n S=4 jit=0 N=1024 foot=4096 cold=485 min=191 max=202 mean=197.8 cyc/slot=0.193 inst=1034
+n S=4 jit=0 N=1536 foot=6144 cold=709 min=276 max=287 mean=282.8 cyc/slot=0.184 inst=1546
+n S=4 jit=0 N=2048 foot=8192 cold=933 min=362 max=372 mean=368.0 cyc/slot=0.180 inst=2058
+n S=4 jit=0 N=3072 foot=12288 cold=1381 min=532 max=543 mean=538.8 cyc/slot=0.175 inst=3082
+n S=4 jit=0 N=4096 foot=16384 cold=1829 min=703 max=714 mean=709.8 cyc/slot=0.173 inst=4106
+n S=4 jit=0 N=6144 foot=24576 cold=2727 min=1044 max=1055 mean=1050.8 cyc/slot=0.171 inst=6154
+n S=4 jit=0 N=8192 foot=32768 cold=3641 min=1407 max=1423 mean=1417.0 cyc/slot=0.173 inst=8202
+n S=4 jit=0 N=12288 foot=49152 cold=5438 min=5409 max=5439 mean=5429.5 cyc/slot=0.442 inst=12298
+n S=4 jit=0 N=16384 foot=65536 cold=7247 min=7223 max=7263 mean=7251.2 cyc/slot=0.443 inst=16394
+n S=4 jit=0 N=24576 foot=98304 cold=15442 min=15417 max=15455 mean=15444.2 cyc/slot=0.628 inst=24586
+n S=4 jit=0 N=32768 foot=131072 cold=23633 min=23609 max=23647 mean=23636.2 cyc/slot=0.721 inst=32778
+
+===== RUN 15  label=x512.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=512 jit=0 N=1 foot=512 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=512 jit=0 N=2 foot=1024 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=512 jit=0 N=3 foot=1536 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=512 jit=0 N=4 foot=2048 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=512 jit=0 N=5 foot=2560 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=512 jit=0 N=6 foot=3072 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=512 jit=0 N=8 foot=4096 cold=109 min=54 max=64 mean=60.5 cyc/slot=7.562 inst=18
+j S=512 jit=0 N=9 foot=4608 cold=118 min=58 max=68 mean=64.5 cyc/slot=7.167 inst=19
+j S=512 jit=0 N=10 foot=5120 cold=127 min=62 max=72 mean=68.5 cyc/slot=6.850 inst=20
+j S=512 jit=0 N=12 foot=6144 cold=145 min=68 max=81 mean=76.3 cyc/slot=6.361 inst=22
+j S=512 jit=0 N=16 foot=8192 cold=181 min=86 max=96 mean=92.5 cyc/slot=5.781 inst=26
+j S=512 jit=0 N=17 foot=8704 cold=190 min=90 max=100 mean=96.5 cyc/slot=5.676 inst=27
+j S=512 jit=0 N=20 foot=10240 cold=217 min=102 max=112 mean=108.5 cyc/slot=5.425 inst=30
+j S=512 jit=0 N=24 foot=12288 cold=253 min=118 max=128 mean=124.5 cyc/slot=5.188 inst=34
+j S=512 jit=0 N=32 foot=16384 cold=325 min=151 max=160 mean=156.8 cyc/slot=4.901 inst=42
+j S=512 jit=0 N=33 foot=16896 cold=334 min=155 max=164 mean=160.8 cyc/slot=4.874 inst=43
+j S=512 jit=0 N=40 foot=20480 cold=397 min=183 max=192 mean=188.8 cyc/slot=4.721 inst=50
+j S=512 jit=0 N=64 foot=32768 cold=613 min=305 max=376 mean=340.2 cyc/slot=5.315 inst=74
+
+===== RUN 16  label=x512.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=512 jit=1 N=1 foot=512 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=512 jit=1 N=2 foot=1024 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=512 jit=1 N=3 foot=1536 cold=64 min=22 max=38 mean=31.8 cyc/slot=10.611 inst=13
+j S=512 jit=1 N=4 foot=2048 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=512 jit=1 N=5 foot=2560 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=512 jit=1 N=6 foot=3072 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=512 jit=1 N=8 foot=4096 cold=109 min=23 max=43 mean=35.5 cyc/slot=4.438 inst=18
+j S=512 jit=1 N=9 foot=4608 cold=118 min=23 max=44 mean=36.3 cyc/slot=4.037 inst=19
+j S=512 jit=1 N=10 foot=5120 cold=127 min=23 max=45 mean=37.0 cyc/slot=3.700 inst=20
+j S=512 jit=1 N=12 foot=6144 cold=145 min=23 max=47 mean=38.3 cyc/slot=3.194 inst=22
+j S=512 jit=1 N=16 foot=8192 cold=225 min=24 max=51 mean=41.2 cyc/slot=2.573 inst=26
+j S=512 jit=1 N=17 foot=8704 cold=263 min=31 max=55 mean=49.2 cyc/slot=2.892 inst=27
+j S=512 jit=1 N=20 foot=10240 cold=261 min=66 max=76 mean=72.5 cyc/slot=3.625 inst=30
+j S=512 jit=1 N=24 foot=12288 cold=330 min=94 max=104 mean=100.5 cyc/slot=4.188 inst=34
+j S=512 jit=1 N=32 foot=16384 cold=475 min=151 max=160 mean=156.7 cyc/slot=4.896 inst=42
+j S=512 jit=1 N=33 foot=16896 cold=455 min=155 max=164 mean=160.7 cyc/slot=4.869 inst=43
+j S=512 jit=1 N=40 foot=20480 cold=551 min=183 max=192 mean=188.7 cyc/slot=4.717 inst=50
+j S=512 jit=1 N=64 foot=32768 cold=917 min=305 max=376 mean=340.2 cyc/slot=5.315 inst=74
+
+===== RUN 17  label=x1024.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=1024 jit=0 N=1 foot=1024 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=1024 jit=0 N=2 foot=2048 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=1024 jit=0 N=3 foot=3072 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=1024 jit=0 N=4 foot=4096 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=1024 jit=0 N=5 foot=5120 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=1024 jit=0 N=6 foot=6144 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=1024 jit=0 N=8 foot=8192 cold=109 min=54 max=64 mean=60.5 cyc/slot=7.562 inst=18
+j S=1024 jit=0 N=9 foot=9216 cold=118 min=58 max=68 mean=64.5 cyc/slot=7.167 inst=19
+j S=1024 jit=0 N=10 foot=10240 cold=127 min=62 max=72 mean=68.5 cyc/slot=6.850 inst=20
+j S=1024 jit=0 N=12 foot=12288 cold=145 min=68 max=81 mean=76.3 cyc/slot=6.361 inst=22
+j S=1024 jit=0 N=16 foot=16384 cold=181 min=86 max=96 mean=92.5 cyc/slot=5.781 inst=26
+j S=1024 jit=0 N=17 foot=17408 cold=190 min=90 max=100 mean=96.5 cyc/slot=5.676 inst=27
+j S=1024 jit=0 N=20 foot=20480 cold=217 min=102 max=112 mean=108.5 cyc/slot=5.425 inst=30
+j S=1024 jit=0 N=24 foot=24576 cold=253 min=118 max=128 mean=124.5 cyc/slot=5.188 inst=34
+j S=1024 jit=0 N=32 foot=32768 cold=325 min=177 max=227 mean=203.5 cyc/slot=6.359 inst=42
+j S=1024 jit=0 N=33 foot=33792 cold=334 min=202 max=257 mean=230.8 cyc/slot=6.995 inst=43
+j S=1024 jit=0 N=40 foot=40960 cold=397 min=379 max=400 mean=391.8 cyc/slot=9.796 inst=50
+j S=1024 jit=0 N=64 foot=65536 cold=621 min=618 max=631 mean=622.7 cyc/slot=9.729 inst=74
+
+===== RUN 18  label=x1024.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=1024 jit=1 N=1 foot=1024 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=1024 jit=1 N=2 foot=2048 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=1024 jit=1 N=3 foot=3072 cold=64 min=22 max=38 mean=31.8 cyc/slot=10.611 inst=13
+j S=1024 jit=1 N=4 foot=4096 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=1024 jit=1 N=5 foot=5120 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=1024 jit=1 N=6 foot=6144 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=1024 jit=1 N=8 foot=8192 cold=109 min=23 max=43 mean=35.5 cyc/slot=4.438 inst=18
+j S=1024 jit=1 N=9 foot=9216 cold=118 min=23 max=44 mean=36.3 cyc/slot=4.037 inst=19
+j S=1024 jit=1 N=10 foot=10240 cold=127 min=23 max=45 mean=37.0 cyc/slot=3.700 inst=20
+j S=1024 jit=1 N=12 foot=12288 cold=145 min=23 max=47 mean=38.3 cyc/slot=3.194 inst=22
+j S=1024 jit=1 N=16 foot=16384 cold=225 min=24 max=51 mean=41.2 cyc/slot=2.573 inst=26
+j S=1024 jit=1 N=17 foot=17408 cold=234 min=31 max=55 mean=49.2 cyc/slot=2.892 inst=27
+j S=1024 jit=1 N=20 foot=20480 cold=261 min=66 max=76 mean=72.5 cyc/slot=3.625 inst=30
+j S=1024 jit=1 N=24 foot=24576 cold=298 min=94 max=104 mean=100.5 cyc/slot=4.188 inst=34
+j S=1024 jit=1 N=32 foot=32768 cold=417 min=177 max=227 mean=203.5 cyc/slot=6.359 inst=42
+j S=1024 jit=1 N=33 foot=33792 cold=423 min=202 max=257 mean=230.8 cyc/slot=6.995 inst=43
+j S=1024 jit=1 N=40 foot=40960 cold=493 min=379 max=400 mean=391.8 cyc/slot=9.796 inst=50
+j S=1024 jit=1 N=64 foot=65536 cold=800 min=619 max=633 mean=625.8 cyc/slot=9.779 inst=74
+
+===== RUN 19  label=x2048.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=2048 jit=0 N=1 foot=2048 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=2048 jit=0 N=2 foot=4096 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=2048 jit=0 N=3 foot=6144 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=2048 jit=0 N=4 foot=8192 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=2048 jit=0 N=5 foot=10240 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=2048 jit=0 N=6 foot=12288 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=2048 jit=0 N=8 foot=16384 cold=109 min=54 max=64 mean=60.5 cyc/slot=7.562 inst=18
+j S=2048 jit=0 N=9 foot=18432 cold=118 min=58 max=68 mean=64.5 cyc/slot=7.167 inst=19
+j S=2048 jit=0 N=10 foot=20480 cold=127 min=62 max=72 mean=68.5 cyc/slot=6.850 inst=20
+j S=2048 jit=0 N=12 foot=24576 cold=145 min=70 max=102 mean=87.0 cyc/slot=7.250 inst=22
+j S=2048 jit=0 N=16 foot=32768 cold=181 min=113 max=143 mean=129.5 cyc/slot=8.094 inst=26
+j S=2048 jit=0 N=17 foot=34816 cold=190 min=132 max=193 mean=164.8 cyc/slot=9.696 inst=27
+j S=2048 jit=0 N=20 foot=40960 cold=217 min=199 max=220 mean=211.8 cyc/slot=10.592 inst=30
+j S=2048 jit=0 N=24 foot=49152 cold=253 min=235 max=255 mean=247.5 cyc/slot=10.312 inst=34
+j S=2048 jit=0 N=32 foot=65536 cold=333 min=315 max=335 mean=327.5 cyc/slot=10.234 inst=42
+j S=2048 jit=0 N=33 foot=67584 cold=350 min=324 max=353 mean=341.5 cyc/slot=10.348 inst=43
+j S=2048 jit=0 N=40 foot=81920 cold=461 min=429 max=464 mean=451.5 cyc/slot=11.287 inst=50
+j S=2048 jit=0 N=64 foot=131072 cold=869 min=835 max=872 mean=859.2 cyc/slot=13.424 inst=74
+
+===== RUN 20  label=x2048.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=2048 jit=1 N=1 foot=2048 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=2048 jit=1 N=2 foot=4096 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=2048 jit=1 N=3 foot=6144 cold=64 min=22 max=38 mean=31.8 cyc/slot=10.611 inst=13
+j S=2048 jit=1 N=4 foot=8192 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=2048 jit=1 N=5 foot=10240 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=2048 jit=1 N=6 foot=12288 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=2048 jit=1 N=8 foot=16384 cold=109 min=23 max=43 mean=35.5 cyc/slot=4.438 inst=18
+j S=2048 jit=1 N=9 foot=18432 cold=118 min=23 max=44 mean=36.3 cyc/slot=4.037 inst=19
+j S=2048 jit=1 N=10 foot=20480 cold=127 min=23 max=45 mean=37.0 cyc/slot=3.700 inst=20
+j S=2048 jit=1 N=12 foot=24576 cold=145 min=23 max=69 mean=47.7 cyc/slot=3.972 inst=22
+j S=2048 jit=1 N=16 foot=32768 cold=225 min=37 max=100 mean=72.7 cyc/slot=4.542 inst=26
+j S=2048 jit=1 N=17 foot=34816 cold=234 min=76 max=148 mean=118.0 cyc/slot=6.941 inst=27
+j S=2048 jit=1 N=20 foot=40960 cold=261 min=163 max=186 mean=176.8 cyc/slot=8.842 inst=30
+j S=2048 jit=1 N=24 foot=49152 cold=298 min=211 max=235 mean=225.8 cyc/slot=9.410 inst=34
+j S=2048 jit=1 N=32 foot=65536 cold=421 min=322 max=337 mean=330.7 cyc/slot=10.333 inst=42
+j S=2048 jit=1 N=33 foot=67584 cold=467 min=333 max=354 mean=344.2 cyc/slot=10.429 inst=43
+j S=2048 jit=1 N=40 foot=81920 cold=609 min=444 max=465 mean=454.8 cyc/slot=11.371 inst=50
+j S=2048 jit=1 N=64 foot=131072 cold=996 min=876 max=900 mean=888.3 cyc/slot=13.880 inst=74
+
+===== RUN 21  label=x4096.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=4096 jit=0 N=1 foot=4096 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=4096 jit=0 N=2 foot=8192 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=4096 jit=0 N=3 foot=12288 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=4096 jit=0 N=4 foot=16384 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=4096 jit=0 N=5 foot=20480 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=4096 jit=0 N=6 foot=24576 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=4096 jit=0 N=8 foot=32768 cold=109 min=56 max=104 mean=79.2 cyc/slot=9.896 inst=18
+j S=4096 jit=0 N=9 foot=36864 cold=118 min=78 max=113 mean=96.3 cyc/slot=10.704 inst=19
+j S=4096 jit=0 N=10 foot=40960 cold=127 min=102 max=123 mean=114.8 cyc/slot=11.483 inst=20
+j S=4096 jit=0 N=12 foot=49152 cold=145 min=120 max=140 mean=132.5 cyc/slot=11.042 inst=22
+j S=4096 jit=0 N=16 foot=65536 cold=189 min=156 max=184 mean=173.8 cyc/slot=10.865 inst=26
+j S=4096 jit=0 N=17 foot=69632 cold=206 min=173 max=202 mean=189.8 cyc/slot=11.167 inst=27
+j S=4096 jit=0 N=20 foot=81920 cold=257 min=216 max=253 mean=238.3 cyc/slot=11.917 inst=30
+j S=4096 jit=0 N=24 foot=98304 cold=325 min=284 max=321 mean=306.0 cyc/slot=12.750 inst=34
+j S=4096 jit=0 N=32 foot=131072 cold=453 min=414 max=449 mean=434.3 cyc/slot=13.573 inst=42
+j S=4096 jit=0 N=33 foot=135168 cold=470 min=429 max=466 mean=451.0 cyc/slot=13.667 inst=43
+j S=4096 jit=0 N=40 foot=163840 cold=589 min=548 max=585 mean=570.0 cyc/slot=14.250 inst=50
+j S=4096 jit=0 N=64 foot=262144 cold=997 min=958 max=993 mean=978.3 cyc/slot=15.286 inst=74
+
+===== RUN 22  label=x4096.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=4096 jit=1 N=1 foot=4096 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=4096 jit=1 N=2 foot=8192 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=4096 jit=1 N=3 foot=12288 cold=64 min=22 max=38 mean=32.2 cyc/slot=10.722 inst=13
+j S=4096 jit=1 N=4 foot=16384 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=4096 jit=1 N=5 foot=20480 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=4096 jit=1 N=6 foot=24576 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=4096 jit=1 N=8 foot=32768 cold=109 min=24 max=83 mean=50.7 cyc/slot=6.333 inst=18
+j S=4096 jit=1 N=9 foot=36864 cold=118 min=25 max=91 mean=58.5 cyc/slot=6.500 inst=19
+j S=4096 jit=1 N=10 foot=40960 cold=127 min=43 max=98 mean=75.5 cyc/slot=7.550 inst=20
+j S=4096 jit=1 N=12 foot=49152 cold=145 min=55 max=111 mean=88.5 cyc/slot=7.375 inst=22
+j S=4096 jit=1 N=16 foot=65536 cold=233 min=90 max=145 mean=121.8 cyc/slot=7.615 inst=26
+j S=4096 jit=1 N=17 foot=69632 cold=280 min=121 max=165 mean=149.0 cyc/slot=8.765 inst=27
+j S=4096 jit=1 N=20 foot=81920 cold=302 min=190 max=231 mean=214.0 cyc/slot=10.700 inst=30
+j S=4096 jit=1 N=24 foot=98304 cold=362 min=278 max=313 mean=298.5 cyc/slot=12.438 inst=34
+j S=4096 jit=1 N=32 foot=131072 cold=499 min=428 max=465 mean=450.2 cyc/slot=14.068 inst=42
+j S=4096 jit=1 N=33 foot=135168 cold=517 min=447 max=484 mean=469.2 cyc/slot=14.217 inst=43
+j S=4096 jit=1 N=40 foot=163840 cold=634 min=568 max=605 mean=590.0 cyc/slot=14.750 inst=50
+j S=4096 jit=1 N=64 foot=262144 cold=1098 min=1004 max=1041 mean=1026.0 cyc/slot=16.031 inst=74
+
+===== RUN 23  label=x8192.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=8192 jit=0 N=1 foot=8192 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=8192 jit=0 N=2 foot=16384 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=8192 jit=0 N=3 foot=24576 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=8192 jit=0 N=4 foot=32768 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=8192 jit=0 N=5 foot=40960 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=8192 jit=0 N=6 foot=49152 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=8192 jit=0 N=8 foot=65536 cold=109 min=56 max=104 mean=79.2 cyc/slot=9.896 inst=18
+j S=8192 jit=0 N=9 foot=73728 cold=118 min=78 max=113 mean=96.3 cyc/slot=10.704 inst=19
+j S=8192 jit=0 N=10 foot=81920 cold=127 min=102 max=123 mean=114.8 cyc/slot=11.483 inst=20
+j S=8192 jit=0 N=12 foot=98304 cold=145 min=120 max=140 mean=132.5 cyc/slot=11.042 inst=22
+j S=8192 jit=0 N=16 foot=131072 cold=189 min=156 max=184 mean=173.8 cyc/slot=10.865 inst=26
+j S=8192 jit=0 N=17 foot=139264 cold=206 min=173 max=202 mean=189.8 cyc/slot=11.167 inst=27
+j S=8192 jit=0 N=20 foot=163840 cold=257 min=216 max=253 mean=238.3 cyc/slot=11.917 inst=30
+j S=8192 jit=0 N=24 foot=196608 cold=325 min=284 max=321 mean=306.0 cyc/slot=12.750 inst=34
+j S=8192 jit=0 N=32 foot=262144 cold=453 min=414 max=449 mean=434.3 cyc/slot=13.573 inst=42
+j S=8192 jit=0 N=33 foot=270336 cold=470 min=429 max=466 mean=451.0 cyc/slot=13.667 inst=43
+j S=8192 jit=0 N=40 foot=327680 cold=589 min=548 max=585 mean=570.0 cyc/slot=14.250 inst=50
+j S=8192 jit=0 N=64 foot=524288 cold=997 min=958 max=993 mean=978.3 cyc/slot=15.286 inst=74
+
+===== RUN 24  label=x8192.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=8192 jit=1 N=1 foot=8192 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=8192 jit=1 N=2 foot=16384 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=8192 jit=1 N=3 foot=24576 cold=64 min=22 max=38 mean=32.2 cyc/slot=10.722 inst=13
+j S=8192 jit=1 N=4 foot=32768 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=8192 jit=1 N=5 foot=40960 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=8192 jit=1 N=6 foot=49152 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=8192 jit=1 N=8 foot=65536 cold=109 min=24 max=83 mean=50.7 cyc/slot=6.333 inst=18
+j S=8192 jit=1 N=9 foot=73728 cold=118 min=25 max=91 mean=58.5 cyc/slot=6.500 inst=19
+j S=8192 jit=1 N=10 foot=81920 cold=127 min=43 max=98 mean=75.5 cyc/slot=7.550 inst=20
+j S=8192 jit=1 N=12 foot=98304 cold=145 min=55 max=111 mean=88.5 cyc/slot=7.375 inst=22
+j S=8192 jit=1 N=16 foot=131072 cold=233 min=90 max=145 mean=121.8 cyc/slot=7.615 inst=26
+j S=8192 jit=1 N=17 foot=139264 cold=280 min=121 max=165 mean=149.0 cyc/slot=8.765 inst=27
+j S=8192 jit=1 N=20 foot=163840 cold=302 min=190 max=231 mean=214.0 cyc/slot=10.700 inst=30
+j S=8192 jit=1 N=24 foot=196608 cold=362 min=278 max=313 mean=298.5 cyc/slot=12.438 inst=34
+j S=8192 jit=1 N=32 foot=262144 cold=499 min=428 max=465 mean=450.2 cyc/slot=14.068 inst=42
+j S=8192 jit=1 N=33 foot=270336 cold=517 min=447 max=484 mean=469.2 cyc/slot=14.217 inst=43
+j S=8192 jit=1 N=40 foot=327680 cold=634 min=568 max=605 mean=590.0 cyc/slot=14.750 inst=50
+j S=8192 jit=1 N=64 foot=524288 cold=1095 min=1004 max=1041 mean=1026.0 cyc/slot=16.031 inst=74
+
+===== RUN 25  label=x16384.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=16384 jit=0 N=1 foot=16384 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=16384 jit=0 N=2 foot=32768 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=16384 jit=0 N=3 foot=49152 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=16384 jit=0 N=4 foot=65536 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=16384 jit=0 N=5 foot=81920 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=16384 jit=0 N=6 foot=98304 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=16384 jit=0 N=8 foot=131072 cold=109 min=56 max=104 mean=79.2 cyc/slot=9.896 inst=18
+j S=16384 jit=0 N=9 foot=147456 cold=118 min=78 max=113 mean=96.3 cyc/slot=10.704 inst=19
+j S=16384 jit=0 N=10 foot=163840 cold=127 min=102 max=123 mean=114.8 cyc/slot=11.483 inst=20
+j S=16384 jit=0 N=12 foot=196608 cold=145 min=120 max=140 mean=132.5 cyc/slot=11.042 inst=22
+j S=16384 jit=0 N=16 foot=262144 cold=189 min=156 max=184 mean=173.8 cyc/slot=10.865 inst=26
+j S=16384 jit=0 N=17 foot=278528 cold=206 min=173 max=202 mean=189.8 cyc/slot=11.167 inst=27
+j S=16384 jit=0 N=20 foot=327680 cold=257 min=216 max=253 mean=238.3 cyc/slot=11.917 inst=30
+j S=16384 jit=0 N=24 foot=393216 cold=325 min=284 max=321 mean=306.0 cyc/slot=12.750 inst=34
+j S=16384 jit=0 N=32 foot=524288 cold=453 min=414 max=449 mean=434.3 cyc/slot=13.573 inst=42
+j S=16384 jit=0 N=33 foot=540672 cold=470 min=429 max=466 mean=451.0 cyc/slot=13.667 inst=43
+j S=16384 jit=0 N=40 foot=655360 cold=589 min=548 max=585 mean=570.0 cyc/slot=14.250 inst=50
+j S=16384 jit=0 N=64 foot=1048576 cold=997 min=958 max=993 mean=978.3 cyc/slot=15.286 inst=74
+
+===== RUN 26  label=x16384.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=16384 jit=1 N=1 foot=16384 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=16384 jit=1 N=2 foot=32768 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=16384 jit=1 N=3 foot=49152 cold=64 min=22 max=38 mean=32.2 cyc/slot=10.722 inst=13
+j S=16384 jit=1 N=4 foot=65536 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=16384 jit=1 N=5 foot=81920 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=16384 jit=1 N=6 foot=98304 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=16384 jit=1 N=8 foot=131072 cold=109 min=24 max=83 mean=50.7 cyc/slot=6.333 inst=18
+j S=16384 jit=1 N=9 foot=147456 cold=118 min=25 max=91 mean=58.5 cyc/slot=6.500 inst=19
+j S=16384 jit=1 N=10 foot=163840 cold=127 min=43 max=98 mean=75.5 cyc/slot=7.550 inst=20
+j S=16384 jit=1 N=12 foot=196608 cold=145 min=55 max=111 mean=88.5 cyc/slot=7.375 inst=22
+j S=16384 jit=1 N=16 foot=262144 cold=233 min=90 max=145 mean=121.8 cyc/slot=7.615 inst=26
+j S=16384 jit=1 N=17 foot=278528 cold=280 min=121 max=165 mean=149.0 cyc/slot=8.765 inst=27
+j S=16384 jit=1 N=20 foot=327680 cold=302 min=190 max=231 mean=214.0 cyc/slot=10.700 inst=30
+j S=16384 jit=1 N=24 foot=393216 cold=362 min=278 max=313 mean=298.5 cyc/slot=12.438 inst=34
+j S=16384 jit=1 N=32 foot=524288 cold=499 min=428 max=465 mean=450.2 cyc/slot=14.068 inst=42
+j S=16384 jit=1 N=33 foot=540672 cold=517 min=447 max=484 mean=469.2 cyc/slot=14.217 inst=43
+j S=16384 jit=1 N=40 foot=655360 cold=634 min=568 max=605 mean=590.0 cyc/slot=14.750 inst=50
+j S=16384 jit=1 N=64 foot=1048576 cold=1095 min=1004 max=1041 mean=1026.0 cyc/slot=16.031 inst=74
+
+===== RUN 27  label=x32768.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=32768 jit=0 N=1 foot=32768 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=32768 jit=0 N=2 foot=65536 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=32768 jit=0 N=3 foot=98304 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=32768 jit=0 N=4 foot=131072 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=32768 jit=0 N=5 foot=163840 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=32768 jit=0 N=6 foot=196608 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=32768 jit=0 N=8 foot=262144 cold=109 min=56 max=104 mean=79.2 cyc/slot=9.896 inst=18
+j S=32768 jit=0 N=9 foot=294912 cold=118 min=78 max=113 mean=96.3 cyc/slot=10.704 inst=19
+j S=32768 jit=0 N=10 foot=327680 cold=127 min=102 max=123 mean=114.8 cyc/slot=11.483 inst=20
+j S=32768 jit=0 N=12 foot=393216 cold=145 min=120 max=140 mean=132.5 cyc/slot=11.042 inst=22
+j S=32768 jit=0 N=16 foot=524288 cold=189 min=156 max=184 mean=173.8 cyc/slot=10.865 inst=26
+j S=32768 jit=0 N=17 foot=557056 cold=206 min=173 max=202 mean=189.8 cyc/slot=11.167 inst=27
+j S=32768 jit=0 N=20 foot=655360 cold=257 min=216 max=253 mean=238.0 cyc/slot=11.900 inst=30
+j S=32768 jit=0 N=24 foot=786432 cold=325 min=284 max=321 mean=306.0 cyc/slot=12.750 inst=34
+j S=32768 jit=0 N=32 foot=1048576 cold=453 min=414 max=449 mean=434.3 cyc/slot=13.573 inst=42
+j S=32768 jit=0 N=33 foot=1081344 cold=470 min=429 max=466 mean=451.0 cyc/slot=13.667 inst=43
+j S=32768 jit=0 N=40 foot=1310720 cold=589 min=548 max=585 mean=570.0 cyc/slot=14.250 inst=50
+j S=32768 jit=0 N=64 foot=2097152 cold=997 min=958 max=993 mean=978.3 cyc/slot=15.286 inst=74
+
+===== RUN 28  label=x32768.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=32768 jit=1 N=1 foot=32768 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=32768 jit=1 N=2 foot=65536 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=32768 jit=1 N=3 foot=98304 cold=64 min=22 max=38 mean=32.2 cyc/slot=10.722 inst=13
+j S=32768 jit=1 N=4 foot=131072 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=32768 jit=1 N=5 foot=163840 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=32768 jit=1 N=6 foot=196608 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=32768 jit=1 N=8 foot=262144 cold=109 min=24 max=83 mean=50.7 cyc/slot=6.333 inst=18
+j S=32768 jit=1 N=9 foot=294912 cold=118 min=25 max=91 mean=58.5 cyc/slot=6.500 inst=19
+j S=32768 jit=1 N=10 foot=327680 cold=127 min=43 max=98 mean=75.5 cyc/slot=7.550 inst=20
+j S=32768 jit=1 N=12 foot=393216 cold=145 min=55 max=111 mean=88.5 cyc/slot=7.375 inst=22
+j S=32768 jit=1 N=16 foot=524288 cold=233 min=90 max=145 mean=121.8 cyc/slot=7.615 inst=26
+j S=32768 jit=1 N=17 foot=557056 cold=280 min=121 max=165 mean=149.0 cyc/slot=8.765 inst=27
+j S=32768 jit=1 N=20 foot=655360 cold=302 min=190 max=231 mean=214.0 cyc/slot=10.700 inst=30
+j S=32768 jit=1 N=24 foot=786432 cold=362 min=278 max=313 mean=298.5 cyc/slot=12.438 inst=34
+j S=32768 jit=1 N=32 foot=1048576 cold=499 min=428 max=465 mean=450.2 cyc/slot=14.068 inst=42
+j S=32768 jit=1 N=33 foot=1081344 cold=517 min=447 max=484 mean=469.2 cyc/slot=14.217 inst=43
+j S=32768 jit=1 N=40 foot=1310720 cold=634 min=568 max=605 mean=590.0 cyc/slot=14.750 inst=50
+j S=32768 jit=1 N=64 foot=2097152 cold=1095 min=1004 max=1041 mean=1026.0 cyc/slot=16.031 inst=74
+
+===== RUN 29  label=x65536.0  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=65536 jit=0 N=1 foot=65536 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=65536 jit=0 N=2 foot=131072 cold=55 min=30 max=40 mean=36.5 cyc/slot=18.250 inst=12
+j S=65536 jit=0 N=3 foot=196608 cold=64 min=34 max=44 mean=40.5 cyc/slot=13.500 inst=13
+j S=65536 jit=0 N=4 foot=262144 cold=73 min=38 max=48 mean=44.5 cyc/slot=11.125 inst=14
+j S=65536 jit=0 N=5 foot=327680 cold=82 min=42 max=52 mean=48.5 cyc/slot=9.700 inst=15
+j S=65536 jit=0 N=6 foot=393216 cold=91 min=46 max=56 mean=52.5 cyc/slot=8.750 inst=16
+j S=65536 jit=0 N=8 foot=524288 cold=109 min=56 max=104 mean=79.2 cyc/slot=9.896 inst=18
+j S=65536 jit=0 N=9 foot=589824 cold=118 min=78 max=113 mean=96.3 cyc/slot=10.704 inst=19
+j S=65536 jit=0 N=10 foot=655360 cold=127 min=102 max=122 mean=114.5 cyc/slot=11.450 inst=20
+j S=65536 jit=0 N=12 foot=786432 cold=145 min=120 max=140 mean=132.5 cyc/slot=11.042 inst=22
+j S=65536 jit=0 N=16 foot=1048576 cold=189 min=156 max=184 mean=173.8 cyc/slot=10.865 inst=26
+j S=65536 jit=0 N=17 foot=1114112 cold=206 min=173 max=202 mean=189.8 cyc/slot=11.167 inst=27
+j S=65536 jit=0 N=20 foot=1310720 cold=257 min=216 max=253 mean=238.0 cyc/slot=11.900 inst=30
+j S=65536 jit=0 N=24 foot=1572864 cold=325 min=284 max=321 mean=306.0 cyc/slot=12.750 inst=34
+j S=65536 jit=0 N=32 foot=2097152 cold=453 min=414 max=449 mean=434.3 cyc/slot=13.573 inst=42
+j S=65536 jit=0 N=33 foot=2162688 cold=470 min=429 max=466 mean=451.0 cyc/slot=13.667 inst=43
+j S=65536 jit=0 N=40 foot=2621440 cold=589 min=548 max=585 mean=570.0 cyc/slot=14.250 inst=50
+j S=65536 jit=0 N=64 foot=4194304 cold=997 min=958 max=993 mean=978.3 cyc/slot=15.286 inst=74
+
+===== RUN 30  label=x65536.1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j S=65536 jit=1 N=1 foot=65536 cold=46 min=24 max=38 mean=29.3 cyc/slot=29.333 inst=11
+j S=65536 jit=1 N=2 foot=131072 cold=55 min=22 max=37 mean=30.7 cyc/slot=15.333 inst=12
+j S=65536 jit=1 N=3 foot=196608 cold=64 min=22 max=38 mean=32.2 cyc/slot=10.722 inst=13
+j S=65536 jit=1 N=4 foot=262144 cold=73 min=22 max=39 mean=32.7 cyc/slot=8.167 inst=14
+j S=65536 jit=1 N=5 foot=327680 cold=82 min=22 max=40 mean=33.3 cyc/slot=6.667 inst=15
+j S=65536 jit=1 N=6 foot=393216 cold=91 min=22 max=41 mean=34.0 cyc/slot=5.667 inst=16
+j S=65536 jit=1 N=8 foot=524288 cold=109 min=24 max=83 mean=50.7 cyc/slot=6.333 inst=18
+j S=65536 jit=1 N=9 foot=589824 cold=118 min=25 max=91 mean=58.5 cyc/slot=6.500 inst=19
+j S=65536 jit=1 N=10 foot=655360 cold=127 min=43 max=99 mean=76.5 cyc/slot=7.650 inst=20
+j S=65536 jit=1 N=12 foot=786432 cold=145 min=55 max=111 mean=88.5 cyc/slot=7.375 inst=22
+j S=65536 jit=1 N=16 foot=1048576 cold=233 min=90 max=145 mean=121.8 cyc/slot=7.615 inst=26
+j S=65536 jit=1 N=17 foot=1114112 cold=280 min=121 max=165 mean=149.0 cyc/slot=8.765 inst=27
+j S=65536 jit=1 N=20 foot=1310720 cold=302 min=190 max=231 mean=214.0 cyc/slot=10.700 inst=30
+j S=65536 jit=1 N=24 foot=1572864 cold=362 min=278 max=313 mean=298.5 cyc/slot=12.438 inst=34
+j S=65536 jit=1 N=32 foot=2097152 cold=499 min=428 max=465 mean=450.2 cyc/slot=14.068 inst=42
+j S=65536 jit=1 N=33 foot=2162688 cold=517 min=447 max=484 mean=469.2 cyc/slot=14.217 inst=43
+j S=65536 jit=1 N=40 foot=2621440 cold=634 min=568 max=605 mean=590.0 cyc/slot=14.750 inst=50
+j S=65536 jit=1 N=64 foot=4194304 cold=1079 min=1004 max=1041 mean=1026.0 cyc/slot=16.031 inst=74
+
+runs=30
