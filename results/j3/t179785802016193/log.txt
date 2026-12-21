@@ -1,0 +1,249 @@
++ uname -a
+Linux riscv-runner-13 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
++ nproc
+4
++ gcc --version
++ head -1
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
++ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
+performance
+1848000
++ gcc -O2 -o pred pred.c -lpthread
+pred.c: In function 'e2_run':
+pred.c:135:16: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  135 |         else { write(p2t[1], &c, 1); read(t2p[0], &c, 1); }
+      |                ^~~~~~~~~~~~~~~~~~~~
+pred.c:135:38: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
+  135 |         else { write(p2t[1], &c, 1); read(t2p[0], &c, 1); }
+      |                                      ^~~~~~~~~~~~~~~~~~~
+pred.c:139:38: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  139 |       if (kind >= 1) { char c = 'q'; write(p2t[1], &c, 1); }
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+pred.c: In function 'trainer_thread':
+pred.c:105:73: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  105 |   while (read(p2t[0], &c, 1) == 1) { if (c == 'q') break; trainer_do(); write(t2p[1], &c, 1); }
+      |                                                                         ^~~~~~~~~~~~~~~~~~~~
++ set +x
+# timer: rdcycle
+# rdcycle MHz 1848.1, rdtime MHz 3.00
+
+## E0 probe calibration: f = [bne a0,x0,+K ; nops ; ret]; per-call cycles const1/const0/random(urandom array)/random(xorshift)
+E0 K=  8 form=single  const1=   23.0 const0=   24.0 rand_arr=   32.5 rand_xs=   31.1 est_penalty_per_mispredict=  18.0
+E0 K=  8 form=block32 const1=   82.0 const0=   64.0 rand_arr=   78.2 rand_xs=   83.4 est_penalty_per_mispredict=   0.3
+E0 K= 12 form=single  const1=   23.0 const0=   24.0 rand_arr=   31.2 rand_xs=   30.0 est_penalty_per_mispredict=  15.5
+E0 K= 12 form=block32 const1=   82.0 const0=   64.1 rand_arr=   83.6 rand_xs=   78.5 est_penalty_per_mispredict=   0.7
+E0 K= 16 form=single  const1=   23.0 const0=   24.0 rand_arr=   31.7 rand_xs=   30.0 est_penalty_per_mispredict=  16.4
+E0 K= 16 form=block32 const1=   82.0 const0=   75.1 rand_arr=   92.3 rand_xs=   87.9 est_penalty_per_mispredict=   0.9
+E0 K= 20 form=single  const1=   23.0 const0=   24.0 rand_arr=   31.2 rand_xs=   30.0 est_penalty_per_mispredict=  15.5
+E0 K= 20 form=block32 const1=   82.0 const0=   90.0 rand_arr=   88.8 rand_xs=   95.3 est_penalty_per_mispredict=   0.2
+E0 K= 24 form=single  const1=   23.0 const0=   24.0 rand_arr=   30.8 rand_xs=   30.0 est_penalty_per_mispredict=  14.7
+E0 K= 24 form=block32 const1=   82.0 const0=  105.0 rand_arr=   98.6 rand_xs=  105.3 est_penalty_per_mispredict=   0.3
+E0 K= 32 form=single  const1=   23.0 const0=   24.0 rand_arr=   31.1 rand_xs=   30.0 est_penalty_per_mispredict=  15.2
+E0 K= 32 form=block32 const1=   82.0 const0=  138.0 rand_arr=  112.9 rand_xs=  121.7 est_penalty_per_mispredict=   0.2
+E0 K= 48 form=single  const1=   23.0 const0=   24.0 rand_arr=   31.3 rand_xs=   30.2 est_penalty_per_mispredict=  15.5
+E0 K= 48 form=block32 const1=   82.0 const0=  203.1 rand_arr=  146.5 rand_xs=  151.6 est_penalty_per_mispredict=   0.2
+E0 K= 64 form=single  const1=   23.0 const0=   25.0 rand_arr=   31.1 rand_xs=   30.7 est_penalty_per_mispredict=  14.3
+E0 K= 64 form=block32 const1=   82.0 const0=  266.0 rand_arr=  177.5 rand_xs=  175.4 est_penalty_per_mispredict=   0.2
+E0 K=128 form=single  const1=   23.0 const0=   34.0 rand_arr=   34.7 rand_xs=   34.0 est_penalty_per_mispredict=  12.5
+E0 K=128 form=block32 const1=   82.0 const0=  527.0 rand_arr=  307.0 rand_xs=  305.4 est_penalty_per_mispredict=   0.2
+E0 K=256 form=single  const1=   23.0 const0=   48.0 rand_arr=   42.2 rand_xs=   41.2 est_penalty_per_mispredict=  13.4
+E0 K=256 form=block32 const1=   82.0 const0= 1059.0 rand_arr=  570.6 rand_xs=  560.1 est_penalty_per_mispredict=   0.0
+# chosen K (taken-skip bytes of test branch) = 8
+
+## E1 history-length sweep: block of N units (H fillers + test branch), all tests in a call share dir d
+# cols: ft H N const1 const0 rand  delta/N=(rand-avg(const))/N  [cycles per call]
+E1 T   0 32      82.0      52.0      80.9    0.43
+E1 T   1 32     146.0     151.0     150.1    0.05
+E1 T   2 32     210.0     206.0     211.3    0.10
+E1 T   3 32     288.8     251.0     272.5    0.08
+E1 T   4 32     338.0     325.1     333.9    0.07
+E1 T   5 32     402.0     370.0     394.9    0.28
+E1 T   6 32     466.0     451.1     458.6    0.00
+E1 T   8 32     594.1     577.0     585.3   -0.01
+E1 T  10 32     722.1     705.0     713.2   -0.01
+E1 T  12 32     850.0     833.0     841.3   -0.01
+E1 T  14 32     978.0    1064.0    1107.6    2.71
+E1 T  16 32    1106.0    1096.0    1100.9   -0.00
+E1 T  20 32    1362.0    1425.0    1397.1    0.11
+E1 T  24 32    1618.5    1834.0    1750.5    0.76
+E1 T  28 32    1874.1    2082.0    2017.3    1.22
+E1 T  32 32    2196.0    2400.0    2381.0    2.59
+E1 T  40 32    3304.6    3550.4    3349.7   -2.43
+E1 T  48 32    4303.9    4583.1    4415.7   -0.87
+E1 T  64 32    6542.1    6854.2    7014.9    9.90
+E1 T  80 16    3301.8    3535.2    3275.7   -8.93
+E1 T  96 16    4591.6    4552.6    4410.3  -10.12
+E1 T 128 16    6307.1    6382.3    6350.9    0.39
+E1 T 160 16    9399.8    9516.1    9624.7   10.42
+E1 T 192 16   12862.9   12653.7   13064.6   19.15
+E1 T 256 16   16904.2   17004.7   17204.9   15.65
+E1 T 384 16   25874.6   26520.5   25548.0  -40.60
+E1 T 512 16   35468.2   35829.9   33956.2 -105.80
+E1 R   0 32      82.0      52.0      80.8    0.43
+E1 R   1 32     146.0     143.0     148.7    0.13
+E1 R   2 32     210.0     207.0     213.3    0.15
+E1 R   3 32     274.0     255.0     273.2    0.27
+E1 R   4 32     338.0     326.0     334.8    0.09
+E1 R   5 32     402.0     381.0     395.6    0.13
+E1 R   6 32     466.0     452.0     459.4    0.01
+E1 R   8 32     594.0     578.0     585.8   -0.01
+E1 R  10 32     722.0     697.0     713.3    0.12
+E1 R  12 32     850.0     825.0     841.4    0.12
+E1 R  14 32     978.0    1058.0    1105.9    2.75
+E1 R  16 32    1106.0    1096.0    1101.3    0.01
+E1 R  20 32    1403.4    1409.2    1385.6   -0.65
+E1 R  24 32    1618.0    1835.2    1748.5    0.68
+E1 R  28 32    1874.3    2126.4    2058.2    1.81
+E1 R  32 32    2196.6    2482.1    2372.5    1.04
+E1 R  40 32    3230.8    3488.5    3405.9    1.44
+E1 R  48 32    4379.7    4612.9    4422.0   -2.32
+E1 R  64 32    6584.6    6740.4    6594.0   -2.14
+E1 R  80 16    3233.3    3293.3    3222.5   -2.55
+E1 R  96 16    4353.0    4341.2    4283.4   -3.98
+E1 R 128 16    6299.8    6417.9    6357.6   -0.08
+E1 R 160 16    9407.2    9536.8    9546.1    4.63
+E1 R 192 16   12880.2   12737.3   13020.8   13.25
+E1 R 256 16   16999.0   16837.8   16845.6   -4.55
+E1 R 384 16   25147.0   24904.2   24939.7   -5.37
+E1 R 512 16   34496.8   35021.8   34904.3    9.06
+E1 Q   0 32      82.0      52.0      78.2    0.35
+E1 Q   1 32     151.0      84.0     114.8   -0.08
+E1 Q   2 32     162.0     116.0     143.5    0.14
+E1 Q   3 32     194.0     148.0     169.7   -0.04
+E1 Q   4 32     210.0     202.2     215.0    0.28
+E1 Q   5 32     242.0     241.0     247.1    0.18
+E1 Q   6 32     281.0     258.0     283.6    0.44
+E1 Q   8 32     340.0     337.0     343.5    0.16
+E1 Q  10 32     411.0     401.0     405.8   -0.01
+E1 Q  12 32     475.0     465.0     469.8   -0.01
+E1 Q  14 32     631.8     529.0     651.7    2.23
+E1 Q  16 32     596.1     593.1     602.1    0.23
+E1 Q  20 32     759.3     706.1     741.1    0.26
+E1 Q  24 32    1061.6     834.2     973.1    0.79
+E1 Q  28 32    1198.5     962.2    1093.0    0.40
+E1 Q  32 32    1347.4    1105.2    1228.1    0.06
+E1 Q  40 32    1579.5    1389.8    1486.9    0.07
+E1 Q  48 32    1876.3    1618.1    1737.8   -0.29
+E1 Q  64 32    2417.1    2176.2    2262.6   -1.06
+E1 Q  80 16    1458.1    1345.1    1401.4   -0.01
+E1 Q  96 16    1713.3    1602.1    1653.3   -0.27
+E1 Q 128 16    2279.5    2114.8    2173.3   -1.49
+E1 Q 160 16    2737.9    2665.5    2683.1   -1.16
+E1 Q 192 16    3324.5    3223.4    3195.6   -4.89
+E1 Q 256 16    4317.7    4211.3    4287.0    1.41
+E1 Q 384 16    6496.5    6455.4    6391.3   -5.29
+E1 Q 512 16    8953.5    8980.3    9181.7   13.43
+# WARNING: no H reached washout threshold; using H=512
+# E1 'R' washout: Hmin=-1 (penalty est 18.0) -> using H=512 N=8 with 'R' fillers for E2-E4
+
+## E2 same-core cross-context: victim runs block(V) once after trainer ran block R=4 times; victim cycles per call
+E2 H=512 N=8 inproc    V=1 trainer=idle       median= 16465 tmean= 16464.1 p10= 16460 p90= 16472
+E2 H=512 N=8 inproc    V=1 trainer=same       median= 16465 tmean= 16464.2 p10= 16462 p90= 16466
+E2 H=512 N=8 inproc    V=1 trainer=opp        median= 16464 tmean= 16463.3 p10= 16461 p90= 16467
+E2 H=512 N=8 inproc    V=1 trainer=oppOtherVA median= 16726 tmean= 16716.6 p10= 16693 p90= 16737
+E2 H=512 N=8 inproc    V=0 trainer=idle       median= 16499 tmean= 16499.0 p10= 16498 p90= 16502
+E2 H=512 N=8 inproc    V=0 trainer=same       median= 16502 tmean= 16501.8 p10= 16499 p90= 16506
+E2 H=512 N=8 inproc    V=0 trainer=opp        median= 16504 tmean= 16503.1 p10= 16501 p90= 16506
+E2 H=512 N=8 inproc    V=0 trainer=oppOtherVA median= 16763 tmean= 16763.6 p10= 16730 p90= 16960
+E2 H=512 N=8 thread    V=1 trainer=idle       median= 20651 tmean= 20739.6 p10= 20025 p90= 23082
+E2 H=512 N=8 thread    V=1 trainer=same       median= 20072 tmean= 20091.1 p10= 19490 p90= 21709
+E2 H=512 N=8 thread    V=1 trainer=opp        median= 19992 tmean= 20001.9 p10= 19369 p90= 21530
+E2 H=512 N=8 thread    V=1 trainer=oppOtherVA median= 25726 tmean= 26491.6 p10= 25399 p90= 31858
+E2 H=512 N=8 thread    V=0 trainer=idle       median= 20250 tmean= 20489.8 p10= 19996 p90= 22918
+E2 H=512 N=8 thread    V=0 trainer=same       median= 19883 tmean= 20294.5 p10= 19414 p90= 22986
+E2 H=512 N=8 thread    V=0 trainer=opp        median= 19766 tmean= 20037.0 p10= 19391 p90= 22428
+E2 H=512 N=8 thread    V=0 trainer=oppOtherVA median= 28300 tmean= 28253.6 p10= 25973 p90= 34750
+E2 H=512 N=8 fork      V=1 trainer=idle       median= 20090 tmean= 20428.2 p10= 19741 p90= 23093
+E2 H=512 N=8 fork      V=1 trainer=same       median= 19718 tmean= 20139.4 p10= 19119 p90= 23144
+E2 H=512 N=8 fork      V=1 trainer=opp        median= 19492 tmean= 19871.7 p10= 19072 p90= 22440
+E2 H=512 N=8 fork      V=1 trainer=oppOtherVA median= 26093 tmean= 26184.5 p10= 23846 p90= 32569
+E2 H=512 N=8 fork      V=0 trainer=idle       median= 20347 tmean= 20695.1 p10= 19762 p90= 23801
+E2 H=512 N=8 fork      V=0 trainer=same       median= 19606 tmean= 20040.6 p10= 19166 p90= 22972
+E2 H=512 N=8 fork      V=0 trainer=opp        median= 19960 tmean= 20283.5 p10= 19234 p90= 23315
+E2 H=512 N=8 fork      V=0 trainer=oppOtherVA median= 26829 tmean= 26969.3 p10= 23891 p90= 33877
+E2 H=512 N=8 forkNewPA V=1 trainer=idle       median= 20124 tmean= 20488.6 p10= 19739 p90= 23299
+E2 H=512 N=8 forkNewPA V=1 trainer=same       median= 25665 tmean= 25587.8 p10= 23536 p90= 31749
+E2 H=512 N=8 forkNewPA V=1 trainer=opp        median= 25840 tmean= 25740.9 p10= 23586 p90= 31795
+E2 H=512 N=8 forkNewPA V=1 trainer=oppOtherVA median= 26316 tmean= 26289.9 p10= 23791 p90= 32703
+E2 H=512 N=8 forkNewPA V=0 trainer=idle       median= 20384 tmean= 20707.4 p10= 19793 p90= 23146
+E2 H=512 N=8 forkNewPA V=0 trainer=same       median= 25462 tmean= 25338.6 p10= 23477 p90= 30033
+E2 H=512 N=8 forkNewPA V=0 trainer=opp        median= 27001 tmean= 27103.3 p10= 23877 p90= 34151
+E2 H=512 N=8 forkNewPA V=0 trainer=oppOtherVA median= 27957 tmean= 27777.7 p10= 24551 p90= 34217
+
+## E3 cross-core: victim pinned core0, aggressor on other core(s); victim cycles per call (median of 40 batches of 1000)
+# sensitivity controls (no aggressor): F const1 16730.8 const0 16729.6 random 16614.9 alternate 16600.2 | G const1 146.0 random 142.5
+E3 victim=F_const1 via=thr_c1   aggressor=none        : 16580.0
+E3 victim=F_const1 via=thr_c1   aggressor=F const1 : 16578.3
+E3 victim=F_const1 via=thr_c1   aggressor=F const0 : 16567.3
+E3 victim=F_const1 via=thr_c1   aggressor=F random : 16578.1
+E3 victim=F_const1 via=thr_c1   aggressor=G const1 : 16554.7
+E3 victim=F_const1 via=thr_c1   aggressor=G const0 : 16551.4
+E3 victim=F_const1 via=thr_c1   aggressor=G random : 16558.8
+E3 victim=F_const1 via=thr_c123 aggressor=none        : 16593.1
+E3 victim=F_const1 via=thr_c123 aggressor=F const1 : 17427.2
+E3 victim=F_const1 via=thr_c123 aggressor=F const0 : 17294.8
+E3 victim=F_const1 via=thr_c123 aggressor=F random : 17873.0
+E3 victim=F_const1 via=thr_c123 aggressor=G const1 : 16748.7
+E3 victim=F_const1 via=thr_c123 aggressor=G const0 : 18087.1
+E3 victim=F_const1 via=thr_c123 aggressor=G random : 17383.8
+E3 victim=F_const1 via=proc_c1  aggressor=none        : 16792.8
+E3 victim=F_const1 via=proc_c1  aggressor=F const1 : 16728.8
+E3 victim=F_const1 via=proc_c1  aggressor=F const0 : 16729.5
+E3 victim=F_const1 via=proc_c1  aggressor=F random : 16740.4
+E3 victim=F_const1 via=proc_c1  aggressor=G const1 : 16738.4
+E3 victim=F_const1 via=proc_c1  aggressor=G const0 : 16740.2
+E3 victim=F_const1 via=proc_c1  aggressor=G random : 16657.8
+E3 victim=G_random via=thr_c1   aggressor=none        : 137.6
+E3 victim=G_random via=thr_c1   aggressor=F const1 : 137.3
+E3 victim=G_random via=thr_c1   aggressor=F const0 : 137.4
+E3 victim=G_random via=thr_c1   aggressor=F random : 137.4
+E3 victim=G_random via=thr_c1   aggressor=G const1 : 137.3
+E3 victim=G_random via=thr_c1   aggressor=G const0 : 137.5
+E3 victim=G_random via=thr_c1   aggressor=G random : 137.3
+E3 victim=G_random via=thr_c123 aggressor=none        : 137.4
+E3 victim=G_random via=thr_c123 aggressor=F const1 : 137.3
+E3 victim=G_random via=thr_c123 aggressor=F const0 : 137.3
+E3 victim=G_random via=thr_c123 aggressor=F random : 143.2
+E3 victim=G_random via=thr_c123 aggressor=G const1 : 137.3
+E3 victim=G_random via=thr_c123 aggressor=G const0 : 137.4
+E3 victim=G_random via=thr_c123 aggressor=G random : 137.4
+E3 victim=G_random via=proc_c1  aggressor=none        : 137.4
+E3 victim=G_random via=proc_c1  aggressor=F const1 : 137.2
+E3 victim=G_random via=proc_c1  aggressor=F const0 : 143.2
+E3 victim=G_random via=proc_c1  aggressor=F random : 137.2
+E3 victim=G_random via=proc_c1  aggressor=G const1 : 137.3
+E3 victim=G_random via=proc_c1  aggressor=G const0 : 137.5
+E3 victim=G_random via=proc_c1  aggressor=G random : 137.1
+
+## E4 alias stride: test branch A at X, B at X+S, identical filler history; loop{A(1);B(db)}; cycles/iter
+# cols: mode H S same(db=1) opp(db=0) delta
+E4 inline H=512 S=        0 same=  2091.0 opp=  2103.9 delta=   25.1 (self-alternation control)
+E4 inline H=512 S=     8192 same=  4157.2 opp=  4171.8 delta=   14.6
+E4 inline H=512 S=    16384 same=  4160.9 opp=  4168.0 delta=    7.1
+E4 inline H=512 S=    32768 same=  4180.7 opp=  4173.6 delta=   -7.0
+E4 inline H=512 S=    65536 same=  4165.4 opp=  4168.8 delta=    3.5
+E4 inline H=512 S=   131072 same=  4181.4 opp=  4181.6 delta=    0.2
+E4 inline H=512 S=   262144 same=  4179.3 opp=  4189.5 delta=   10.2
+E4 inline H=512 S=   524288 same=  4181.7 opp=  4184.2 delta=    2.4
+E4 inline H=512 S=  1048576 same=  4180.0 opp=  4194.6 delta=   14.6
+E4 inline H=512 S=  2097152 same=  2109.2 opp=  2116.2 delta=    7.0
+E4 inline H=512 S=  4194304 same=  2109.4 opp=  2114.3 delta=    4.9
+E4 inline H=512 S=  8388608 same=  2105.3 opp=  2116.7 delta=   11.4
+E4 inline H=512 S= 16777216 same=  2105.3 opp=  2117.0 delta=   11.7
+E4 inline H=512 S= 33554432 same=  2105.9 opp=  2121.3 delta=   15.4
+E4 shared H=512 S=        0 same=  2133.3 opp=  2130.9 delta=    4.4 (self-alternation control)
+E4 shared H=512 S=       32 same=  2123.2 opp=  2128.7 delta=    5.6
+E4 shared H=512 S=       64 same=  2124.2 opp=  2129.6 delta=    5.4
+E4 shared H=512 S=      128 same=  2132.3 opp=  2136.9 delta=    4.6
+E4 shared H=512 S=      256 same=  2122.7 opp=  2129.7 delta=    7.0
+E4 shared H=512 S=      512 same=  2120.6 opp=  2125.4 delta=    4.7
+E4 shared H=512 S=     1024 same=  2117.4 opp=  2126.5 delta=    9.0
+E4 shared H=512 S=     2048 same=  2118.1 opp=  2127.2 delta=    9.1
+E4 shared H=512 S=     4096 same=  2115.1 opp=  2127.0 delta=   11.9
+E4 shared H=512 S=     8192 same=  2135.1 opp=  2129.8 delta=   -5.3
+E4 shared H=512 S=    16384 same=  2117.4 opp=  2122.7 delta=    5.2
+E4 shared H=512 S=    32768 same=  2221.4 opp=  2230.5 delta=    9.1
+E4 shared H=512 S=    65536 same=  2218.7 opp=  2223.9 delta=    5.1
+E4 shared H=512 S=   131072 same=  2220.8 opp=  2232.1 delta=   11.3
+E4 shared H=512 S=   262144 same=  2218.7 opp=  2223.5 delta=    4.8
+exit=0
