@@ -1,0 +1,17 @@
+q.c: In function 'lat':
+q.c:33:14: warning: ignoring return value of 'posix_memalign' declared with attribute 'warn_unused_result' [-Wunused-result]
+   33 |   char *buf; posix_memalign((void**)&buf,4096,1<<16); memset(buf,1,1<<16);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+q.c: In function 'sem':
+q.c:59:14: warning: ignoring return value of 'posix_memalign' declared with attribute 'warn_unused_result' [-Wunused-result]
+   59 |   char *buf; posix_memalign((void**)&buf,4096,1<<16); memset(buf,0x11,1<<16);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+q.c: In function 'ff':
+q.c:80:14: warning: ignoring return value of 'posix_memalign' declared with attribute 'warn_unused_result' [-Wunused-result]
+   80 |   char *buf; posix_memalign((void**)&buf,4096,1<<16); memset(buf,1,1<<16);
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+q.c: In function 'xt':
+q.c:144:14: warning: ignoring return value of 'posix_memalign' declared with attribute 'warn_unused_result' [-Wunused-result]
+  144 |   char *buf; posix_memalign((void**)&buf,4096,1<<16); memset(buf,1,1<<16); shared=buf+8192;
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+build_rc=0

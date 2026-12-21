@@ -1,0 +1,15 @@
+delay alpha r delay
+pp4_16k alpha r pp 4 16384 0x800
+pp3_16k alpha r pp 3 16384 0x800
+pp5_16k alpha r pp 5 16384 0x800
+pp16_4k alpha r pp 16 4096 0x800
+pp4_16k_b alpha r pp 4 16384 0x2400
+xt0 alpha r xt 0
+xt1 alpha r xt 1
+ro_flush alpha r ro rodata 0
+ro_clean alpha r ro rodata 1
+ro_inval alpha r ro rodata 2
+ro_zero alpha r ro rodata 3
+ro_store alpha r ro rodata 4
+tx_flush alpha r ro text 0
+tx_inval alpha r ro text 2

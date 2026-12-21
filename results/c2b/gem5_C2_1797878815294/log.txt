@@ -1,0 +1,153 @@
+===== RUN 1  label=lat  target=alpha  gem5_rc=0  wall=149s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+evict 0KB (tlb-warm)               n=15 min=24 p10=24 med=24 p90=24 max=24
+evict 8KB (tlb-warm)               n=15 min=24 p10=24 med=24 p90=24 max=24
+evict 16KB (tlb-warm)              n=15 min=24 p10=24 med=24 p90=24 max=24
+evict 24KB (tlb-warm)              n=15 min=24 p10=24 med=24 p90=24 max=24
+evict 32KB (tlb-warm)              n=15 min=24 p10=24 med=24 p90=24 max=24
+evict 48KB (tlb-warm)              n=15 min=24 p10=38 med=38 p90=38 max=38
+evict 64KB (tlb-warm)              n=15 min=38 p10=38 med=38 p90=38 max=38
+evict 96KB (tlb-warm)              n=15 min=38 p10=38 med=38 p90=38 max=38
+evict 128KB (tlb-warm)             n=15 min=38 p10=38 med=38 p90=38 max=38
+evict 256KB (tlb-warm)             n=15 min=38 p10=38 med=38 p90=38 max=38
+evict 512KB (tlb-warm)             n=15 min=38 p10=38 med=38 p90=38 max=38
+evict 1024KB (tlb-warm)            n=15 min=38 p10=38 med=38 p90=38 max=38
+evict 2048KB (tlb-warm)            n=15 min=133 p10=133 med=133 p90=133 max=133
+evict 4096KB (tlb-warm)            n=5 min=133 p10=133 med=133 p90=133 max=133
+evict 8192KB (tlb-warm)            n=5 min=133 p10=133 med=133 p90=133 max=133
+evict 16384KB (tlb-warm)           n=5 min=133 p10=133 med=133 p90=133 max=133
+evict 32768KB (tlb-warm)           n=5 min=133 p10=133 med=133 p90=133 max=133
+cbo.flush (tlb-warm)               n=50 min=133 p10=133 med=133 p90=133 max=745
+cbo.flush+spin2000 (tlb-warm)      n=50 min=133 p10=133 med=162 p90=162 max=804
+dirty+cbo.flush (tlb-warm)         n=50 min=78 p10=78 med=78 p90=78 max=79
+clean line cbo.inval (tlb-warm)    n=50 min=78 p10=78 med=78 p90=78 max=78
+dirty+cbo.clean (tlb-warm)         n=50 min=24 p10=24 med=24 p90=24 max=24
+flush,prefetch.r,spin2000          n=50 min=24 p10=24 med=24 p90=24 max=24
+flush,prefetch.w,spin2000          n=50 min=24 p10=24 med=24 p90=24 max=24
+flush,(no prefetch),spin2000       n=50 min=78 p10=78 med=78 p90=78 max=78
+
+===== RUN 2  label=sem  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dirty, inval                   p[0]=11 p[63]=11 p[64](next blk)=22  (0x22=kept, 0x11=old memory)
+dirty, clean, inval            p[0]=22 p[63]=22 p[64](next blk)=22  (0x22=kept, 0x11=old memory)
+dirty, flush, inval            p[0]=22 p[63]=22 p[64](next blk)=22  (0x22=kept, 0x11=old memory)
+dirty, nothing                 p[0]=22 p[63]=22 p[64](next blk)=22  (0x22=kept, 0x11=old memory)
+dirty, zero(other blk), inval  p[0]=11 p[63]=11 p[64](next blk)=22  (0x22=kept, 0x11=old memory)
+dirty, fence.i, inval          p[0]=11 p[63]=11 p[64](next blk)=22  (0x22=kept, 0x11=old memory)
+flush,cbo.zero,reload              n=30 min=24 p10=24 med=24 p90=24 max=24
+
+===== RUN 3  label=ff  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cbo.flush on cached-clean          n=100 min=56 p10=56 med=56 p90=56 max=175
+cbo.flush on cached-dirty          n=100 min=61 p10=61 med=61 p90=61 max=61
+cbo.flush on uncached              n=100 min=56 p10=56 med=56 p90=56 max=56
+cbo.clean on cached-clean          n=100 min=56 p10=56 med=56 p90=56 max=56
+cbo.clean on cached-dirty          n=100 min=61 p10=61 med=61 p90=61 max=61
+cbo.clean on uncached              n=100 min=56 p10=56 med=56 p90=56 max=56
+cbo.inval on cached-clean          n=100 min=56 p10=56 med=56 p90=56 max=63
+cbo.inval on cached-dirty          n=100 min=56 p10=56 med=56 p90=56 max=63
+cbo.inval on uncached              n=100 min=56 p10=56 med=56 p90=56 max=56
+cbo.zero on cached-clean           n=100 min=24 p10=24 med=24 p90=24 max=32
+cbo.zero on cached-dirty           n=100 min=24 p10=24 med=24 p90=24 max=24
+cbo.zero on uncached               n=100 min=56 p10=56 med=56 p90=56 max=56
+empty (timer overhead)             n=100 min=20 p10=20 med=20 p90=20 max=20
+
+===== RUN 4  label=geomA  target=alpha  gem5_rc=0  wall=17s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+stride 1024: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=300 N6=300 N7=300 N8=300 N9=300 N10=300 N11=300 N12=300 N13=300 N14=300 N15=300 N16=300 N17=300 N18=300 N20=300 N24=300 N28=300 N32=300 N40=300 N48=300 N64=300
+stride 2048: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=300 N6=300 N7=300 N8=300 N9=300 N10=300 N11=300 N12=300 N13=300 N14=300 N15=300 N16=300 N17=300 N18=300 N20=300 N24=300 N28=300 N32=300 N40=1700 N48=1700 N64=1700
+stride 4096: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=300 N6=300 N7=300 N8=300 N9=300 N10=300 N11=300 N12=300 N13=300 N14=300 N15=300 N16=300 N17=811 N18=1078 N20=1700 N24=1700 N28=1700 N32=1700 N40=1700 N48=1700 N64=1700
+
+===== RUN 5  label=geomB  target=alpha  gem5_rc=0  wall=17s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+stride 8192: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=300 N6=300 N7=300 N8=300 N9=1889 N10=1700 N11=1700 N12=1700 N13=1700 N14=1700 N15=1700 N16=1700 N17=1700 N18=1700 N20=1700 N24=1700 N28=1700 N32=1700 N40=1700 N48=1700 N64=1700
+stride 16384: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=3400 N6=1700 N7=1700 N8=1700 N9=1700 N10=1700 N11=1700 N12=1700 N13=1700 N14=1700 N15=1700 N16=1700 N17=1700 N18=1700 N20=1700 N24=1700 N28=1700 N32=1700 N40=1700 N48=1700 N64=1700
+stride 32768: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=3400 N6=1700 N7=1700 N8=1700 N9=1700 N10=1700 N11=1700 N12=1700 N13=1700 N14=1700 N15=1700 N16=1700 N17=1700 N18=1700 N20=1700 N24=1700 N28=1700 N32=1700 N40=1700 N48=1700 N64=1700
+
+===== RUN 6  label=geomC  target=alpha  gem5_rc=0  wall=19s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+stride 65536: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=3400 N6=1700 N7=1700 N8=1700 N9=1700 N10=1700 N11=1700 N12=1700 N13=1700 N14=1700 N15=1700 N16=1700 N17=1700 N18=1700 N20=1700 N24=1700 N28=1700 N32=1700 N40=5700 N48=6569 N64=8830
+stride 131072: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=3400 N6=1700 N7=1700 N8=1700 N9=1700 N10=1700 N11=1700 N12=1700 N13=1700 N14=1700 N15=1700 N16=1700 N17=7062 N18=5700 N20=5700 N24=5700 N28=5700 N32=5700 N40=5700 N48=7730 N64=7781
+stride 262144: cycles/load*100: N1=300 N2=300 N3=300 N4=300 N5=3400 N6=1700 N7=1700 N8=1700 N9=1700 N10=1700 N11=1700 N12=1700 N13=1700 N14=1700 N15=1700 N16=1700 N17=5700 N18=5700 N20=5700 N24=5700 N28=5700 N32=5700 N40=8649 N48=7726 N64=8850
+
+===== RUN 7  label=xt  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+nprocs_onln=2 nprocs_conf=8
+pthread_create rc=0
+first 16 rounds latency: 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80 80
+xthread reload, victim touched     n=232 min=40 p10=40 med=40 p90=40 max=40
+xthread reload, victim idle        n=280 min=40 p10=80 med=80 p90=80 max=80
+threshold=60 recovered=0xa5c3f00f12000000 secret=0xa5c3f00f12345678 bit errors=11/512
+
+===== RUN 8  label=pp4  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+Prime+Probe W=4 stride=4096
+probe after victim same-set        n=200 min=39 p10=39 med=39 p90=39 max=56
+probe after victim diff-set        n=200 min=39 p10=39 med=39 p90=39 max=39
+probe after no victim              n=200 min=39 p10=39 med=39 p90=39 max=39
+E+R: reload after W congruent      n=200 min=24 p10=24 med=24 p90=24 max=24
+E+R: reload after W non-congruent  n=200 min=24 p10=24 med=24 p90=24 max=59
+
+===== RUN 9  label=pp8  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+Prime+Probe W=8 stride=4096
+probe after victim same-set        n=200 min=50 p10=50 med=50 p90=50 max=61
+probe after victim diff-set        n=200 min=50 p10=50 med=50 p90=50 max=50
+probe after no victim              n=200 min=50 p10=50 med=50 p90=50 max=50
+E+R: reload after W congruent      n=200 min=24 p10=24 med=24 p90=24 max=24
+E+R: reload after W non-congruent  n=200 min=24 p10=24 med=24 p90=24 max=693
+
+===== RUN 10  label=pp16  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+Prime+Probe W=16 stride=4096
+probe after victim same-set        n=200 min=130 p10=130 med=130 p90=130 max=144
+probe after victim diff-set        n=200 min=74 p10=74 med=74 p90=74 max=74
+probe after no victim              n=200 min=74 p10=74 med=74 p90=74 max=102
+E+R: reload after W congruent      n=200 min=38 p10=38 med=38 p90=38 max=38
+E+R: reload after W non-congruent  n=200 min=24 p10=24 med=24 p90=24 max=24
+
+runs=10

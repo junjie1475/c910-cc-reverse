@@ -1,0 +1,10 @@
+lat alpha q lat
+sem alpha q sem
+ff alpha q ff
+geomA alpha q geom 1024 2048 4096
+geomB alpha q geom 8192 16384 32768
+geomC alpha q geom 65536 131072 262144
+xt alpha q xt
+pp4 alpha q pp 4 4096
+pp8 alpha q pp 8 4096
+pp16 alpha q pp 16 4096
