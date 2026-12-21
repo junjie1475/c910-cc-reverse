@@ -1,0 +1,743 @@
++ python3 gen.py kern.S.check ktab.h.check
++ cmp kern.S kern.S.check
++ cmp ktab.h ktab.h.check
++ echo gen-consistent
+gen-consistent
++ gcc -O2 -o probe probe.c kern.S
++ ./probe
+# perf cycles ok fd=3
+# perf instr ok fd=4
+# perf brmiss ok fd=5
+# perf branch ok fd=6
+# rdcycle ok (16)
+K ST_desc_ret_2 0 0 cyc=56.68 ins=26.58 miss=0.006 br=5.30 rdc=47.06 ns=25.50
+K ST_desc_j_2 0 0 cyc=34.89 ins=26.58 miss=0.004 br=5.30 rdc=24.03 ns=13.00
+K ST_desc_ret_3 0 0 cyc=80.81 ins=37.58 miss=0.005 br=7.30 rdc=71.05 ns=38.50
+K ST_desc_j_3 0 0 cyc=44.72 ins=37.58 miss=0.005 br=7.30 rdc=35.08 ns=19.00
+K ST_desc_ret_4 0 0 cyc=103.54 ins=48.58 miss=0.005 br=9.30 rdc=94.09 ns=51.00
+K ST_desc_j_4 0 0 cyc=55.51 ins=48.58 miss=0.004 br=9.30 rdc=46.03 ns=24.92
+K ST_desc_ret_5 0 0 cyc=122.46 ins=59.58 miss=0.005 br=11.30 rdc=113.03 ns=61.25
+K ST_desc_j_5 0 0 cyc=66.37 ins=59.58 miss=0.004 br=11.30 rdc=57.03 ns=30.92
+K ST_desc_ret_6 0 0 cyc=144.73 ins=70.58 miss=0.006 br=13.30 rdc=135.13 ns=73.17
+K ST_desc_j_6 0 0 cyc=77.15 ins=70.58 miss=0.004 br=13.30 rdc=68.04 ns=36.83
+K ST_desc_ret_7 0 0 cyc=168.52 ins=81.58 miss=0.004 br=15.30 rdc=159.04 ns=86.17
+K ST_desc_j_7 0 0 cyc=89.31 ins=81.58 miss=0.004 br=15.30 rdc=79.14 ns=42.92
+K ST_desc_ret_8 0 0 cyc=194.61 ins=92.58 miss=0.004 br=17.30 rdc=184.17 ns=99.75
+K ST_desc_j_8 0 0 cyc=100.22 ins=92.58 miss=0.004 br=17.30 rdc=90.15 ns=48.83
+K ST_desc_ret_9 0 0 cyc=210.86 ins=103.58 miss=0.005 br=19.30 rdc=201.16 ns=108.92
+K ST_desc_j_9 0 0 cyc=110.27 ins=103.58 miss=0.005 br=19.30 rdc=101.08 ns=54.75
+K ST_desc_ret_10 0 0 cyc=239.44 ins=114.58 miss=0.004 br=21.30 rdc=230.10 ns=124.59
+K ST_desc_j_10 0 0 cyc=121.19 ins=114.58 miss=0.004 br=21.30 rdc=112.11 ns=60.75
+K ST_desc_ret_11 0 0 cyc=258.68 ins=125.58 miss=0.005 br=23.30 rdc=249.17 ns=134.92
+K ST_desc_j_11 0 0 cyc=132.91 ins=125.58 miss=0.004 br=23.30 rdc=123.18 ns=66.75
+K ST_desc_ret_12 0 0 cyc=277.65 ins=136.58 miss=0.004 br=25.30 rdc=268.03 ns=145.17
+K ST_desc_j_12 0 0 cyc=144.02 ins=136.58 miss=0.005 br=25.30 rdc=134.09 ns=72.67
+K ST_desc_ret_13 0 0 cyc=308.41 ins=147.58 miss=0.005 br=27.30 rdc=298.34 ns=161.59
+K ST_desc_j_13 0 0 cyc=165.23 ins=147.58 miss=0.006 br=27.30 rdc=154.19 ns=83.59
+K ST_desc_ret_14 0 0 cyc=352.77 ins=158.58 miss=0.006 br=29.30 rdc=342.33 ns=185.42
+K ST_desc_j_14 0 0 cyc=184.31 ins=158.58 miss=0.004 br=29.30 rdc=174.28 ns=94.42
+K ST_desc_ret_15 0 0 cyc=370.84 ins=169.58 miss=0.004 br=31.30 rdc=360.31 ns=195.42
+K ST_desc_j_15 0 0 cyc=204.55 ins=169.58 miss=0.005 br=31.30 rdc=194.34 ns=105.25
+K ST_desc_ret_16 0 0 cyc=411.52 ins=180.58 miss=0.007 br=33.30 rdc=400.74 ns=217.01
+K ST_desc_j_16 0 0 cyc=224.10 ins=180.58 miss=0.004 br=33.30 rdc=214.38 ns=116.09
+K ST_desc_ret_17 0 0 cyc=432.39 ins=191.58 miss=0.004 br=35.30 rdc=422.28 ns=228.76
+K ST_desc_j_17 0 0 cyc=244.65 ins=191.58 miss=0.004 br=35.30 rdc=234.34 ns=126.84
+K ST_desc_ret_18 0 0 cyc=466.54 ins=202.58 miss=0.006 br=37.30 rdc=453.35 ns=245.59
+K ST_desc_j_18 0 0 cyc=264.44 ins=202.58 miss=0.005 br=37.30 rdc=254.24 ns=137.59
+K ST_desc_ret_19 0 0 cyc=501.50 ins=213.58 miss=0.005 br=39.30 rdc=491.42 ns=266.09
+K ST_desc_j_19 0 0 cyc=284.35 ins=213.58 miss=0.004 br=39.30 rdc=274.40 ns=148.59
+K ST_desc_ret_20 0 0 cyc=526.26 ins=224.58 miss=0.005 br=41.30 rdc=515.64 ns=279.17
+K ST_desc_j_20 0 0 cyc=304.35 ins=224.58 miss=0.006 br=41.30 rdc=294.49 ns=159.42
+K ST_asc_ret_8 0 0 cyc=189.45 ins=92.58 miss=0.005 br=17.30 rdc=179.18 ns=97.09
+K ST_asc_j_8 0 0 cyc=99.54 ins=92.58 miss=0.005 br=17.30 rdc=90.08 ns=48.83
+K ST_asc_ret_11 0 0 cyc=254.70 ins=125.58 miss=0.005 br=23.30 rdc=245.14 ns=132.75
+K ST_asc_j_11 0 0 cyc=133.33 ins=125.58 miss=0.004 br=23.30 rdc=123.08 ns=66.67
+K ST_asc_ret_12 0 0 cyc=283.65 ins=136.58 miss=0.006 br=25.30 rdc=273.26 ns=148.00
+K ST_asc_j_12 0 0 cyc=143.39 ins=136.58 miss=0.005 br=25.30 rdc=134.15 ns=72.67
+K ST_asc_ret_13 0 0 cyc=308.28 ins=147.58 miss=0.006 br=27.30 rdc=298.22 ns=161.42
+K ST_asc_j_13 0 0 cyc=163.86 ins=147.58 miss=0.004 br=27.30 rdc=154.16 ns=83.50
+K ST_asc_ret_16 0 0 cyc=411.67 ins=180.58 miss=0.007 br=33.30 rdc=400.45 ns=216.84
+K ST_asc_j_16 0 0 cyc=233.42 ins=180.58 miss=1.005 br=33.30 rdc=221.74 ns=120.09
+K UQ1_ret 0 0 cyc=26.54 ins=10.58 miss=0.004 br=1.30 rdc=17.03 ns=9.25
+K UQ1_j 0 0 cyc=15.19 ins=10.58 miss=0.004 br=1.30 rdc=5.05 ns=2.75
+K UQ1_jr 0 0 cyc=27.63 ins=10.58 miss=0.005 br=1.30 rdc=18.03 ns=9.83
+K UQ2_ret 0 0 cyc=45.59 ins=23.58 miss=0.005 br=1.30 rdc=36.08 ns=19.58
+K UQ2_j 0 0 cyc=19.38 ins=23.58 miss=0.004 br=1.30 rdc=10.02 ns=5.50
+K UQ2_jr 0 0 cyc=48.06 ins=23.58 miss=0.005 br=1.30 rdc=38.08 ns=20.67
+K UQ4_ret 0 0 cyc=84.57 ins=49.58 miss=0.006 br=1.30 rdc=74.20 ns=40.25
+K UQ4_j 0 0 cyc=29.99 ins=49.58 miss=0.004 br=1.30 rdc=20.02 ns=10.92
+K UQ4_jr 0 0 cyc=93.01 ins=49.58 miss=0.004 br=1.30 rdc=82.15 ns=44.58
+K UQ16_ret 0 0 cyc=341.18 ins=205.99 miss=0.005 br=1.35 rdc=327.70 ns=177.42
+K UQ16_j 0 0 cyc=103.04 ins=205.58 miss=0.005 br=1.30 rdc=92.15 ns=50.00
+K UQ16_jr 0 0 cyc=331.26 ins=205.58 miss=0.004 br=1.30 rdc=318.37 ns=172.34
+K UH16_ret 0 0 cyc=363.61 ins=181.58 miss=0.005 br=65.30 rdc=351.37 ns=190.34
+K UH16_j 0 0 cyc=155.44 ins=181.58 miss=0.005 br=65.30 rdc=146.04 ns=79.09
+K UH16_jr 0 0 cyc=364.87 ins=181.58 miss=0.005 br=65.30 rdc=354.81 ns=192.09
+K UQ1ft_ret 0 0 cyc=26.22 ins=10.58 miss=0.004 br=1.30 rdc=17.03 ns=9.25
+K UQ1ft_j 0 0 cyc=14.20 ins=10.58 miss=0.005 br=1.30 rdc=5.03 ns=2.75
+K UQ1ft_jr 0 0 cyc=27.30 ins=10.58 miss=0.005 br=1.30 rdc=18.04 ns=9.83
+K ST_desc_ret_2 1 0 cyc=56.79 ins=26.58 miss=0.005 br=5.30 rdc=47.08 ns=25.58
+K ST_desc_j_2 1 0 cyc=32.98 ins=26.58 miss=0.004 br=5.30 rdc=24.03 ns=13.08
+K ST_desc_ret_3 1 0 cyc=81.19 ins=37.58 miss=0.005 br=7.30 rdc=71.02 ns=38.50
+K ST_desc_j_3 1 0 cyc=44.26 ins=37.58 miss=0.004 br=7.30 rdc=35.04 ns=19.00
+K ST_desc_ret_4 1 0 cyc=103.54 ins=48.58 miss=0.004 br=9.30 rdc=94.04 ns=50.92
+K ST_desc_j_4 1 0 cyc=55.22 ins=48.58 miss=0.004 br=9.30 rdc=46.05 ns=25.00
+K ST_desc_ret_5 1 0 cyc=122.62 ins=59.58 miss=0.004 br=11.30 rdc=113.03 ns=61.25
+K ST_desc_j_5 1 0 cyc=66.74 ins=59.58 miss=0.004 br=11.30 rdc=57.08 ns=30.92
+K ST_desc_ret_6 1 0 cyc=144.77 ins=70.58 miss=0.005 br=13.30 rdc=135.51 ns=73.50
+K ST_desc_j_6 1 0 cyc=77.66 ins=70.58 miss=0.004 br=13.30 rdc=68.05 ns=36.92
+K ST_desc_ret_7 1 0 cyc=169.85 ins=81.58 miss=0.006 br=15.30 rdc=159.18 ns=86.25
+K ST_desc_j_7 1 0 cyc=88.11 ins=81.58 miss=0.004 br=15.30 rdc=79.11 ns=42.83
+K ST_desc_ret_8 1 0 cyc=193.44 ins=92.58 miss=0.004 br=17.30 rdc=184.09 ns=99.75
+K ST_desc_j_8 1 0 cyc=99.17 ins=92.58 miss=0.006 br=17.30 rdc=90.03 ns=48.75
+K ST_desc_ret_9 1 0 cyc=212.31 ins=103.58 miss=0.006 br=19.30 rdc=201.24 ns=109.17
+K ST_desc_j_9 1 0 cyc=111.84 ins=103.58 miss=0.005 br=19.30 rdc=101.30 ns=54.92
+K ST_desc_ret_10 1 0 cyc=240.60 ins=114.58 miss=0.006 br=21.30 rdc=230.21 ns=124.67
+K ST_desc_j_10 1 0 cyc=121.07 ins=114.58 miss=0.005 br=21.30 rdc=112.15 ns=60.67
+K ST_desc_ret_11 1 0 cyc=259.42 ins=125.58 miss=0.005 br=23.30 rdc=249.10 ns=134.92
+K ST_desc_j_11 1 0 cyc=132.52 ins=125.58 miss=0.005 br=23.30 rdc=123.11 ns=66.67
+K ST_desc_ret_12 1 0 cyc=277.99 ins=136.58 miss=0.006 br=25.30 rdc=268.04 ns=145.17
+K ST_desc_j_12 1 0 cyc=143.61 ins=136.58 miss=0.005 br=25.30 rdc=134.04 ns=72.67
+K ST_desc_ret_13 1 0 cyc=308.30 ins=147.58 miss=0.006 br=27.30 rdc=298.08 ns=161.42
+K ST_desc_j_13 1 0 cyc=163.06 ins=147.58 miss=0.005 br=27.30 rdc=154.03 ns=83.42
+K ST_desc_ret_14 1 0 cyc=362.79 ins=158.79 miss=0.011 br=29.30 rdc=342.51 ns=186.00
+K ST_desc_j_14 1 0 cyc=185.48 ins=158.58 miss=0.004 br=29.30 rdc=174.29 ns=94.34
+K ST_desc_ret_15 1 0 cyc=372.05 ins=169.58 miss=0.006 br=31.30 rdc=360.67 ns=195.34
+K ST_desc_j_15 1 0 cyc=204.81 ins=169.58 miss=0.004 br=31.30 rdc=194.51 ns=105.34
+K ST_desc_ret_16 1 0 cyc=413.10 ins=180.58 miss=0.007 br=33.30 rdc=401.30 ns=217.26
+K ST_desc_j_16 1 0 cyc=226.69 ins=180.58 miss=0.007 br=33.30 rdc=214.95 ns=116.42
+K ST_desc_ret_17 1 0 cyc=448.65 ins=191.99 miss=0.017 br=35.35 rdc=432.42 ns=234.92
+K ST_desc_j_17 1 0 cyc=245.74 ins=191.58 miss=0.005 br=35.30 rdc=234.56 ns=127.09
+K ST_desc_ret_18 1 0 cyc=485.98 ins=203.20 miss=0.018 br=37.38 rdc=464.63 ns=254.17
+K ST_desc_j_18 1 0 cyc=268.92 ins=202.58 miss=0.008 br=37.30 rdc=255.12 ns=138.34
+K ST_desc_ret_19 1 0 cyc=526.25 ins=216.34 miss=0.039 br=39.53 rdc=492.07 ns=279.01
+K ST_desc_j_19 1 0 cyc=284.90 ins=213.58 miss=0.006 br=39.30 rdc=274.27 ns=148.59
+K ST_desc_ret_20 1 0 cyc=548.47 ins=225.20 miss=0.015 br=41.38 rdc=527.66 ns=286.26
+K ST_desc_j_20 1 0 cyc=326.01 ins=224.99 miss=0.017 br=41.35 rdc=300.66 ns=165.84
+K ST_asc_ret_8 1 0 cyc=191.57 ins=92.58 miss=0.008 br=17.30 rdc=179.24 ns=97.17
+K ST_asc_j_8 1 0 cyc=99.99 ins=92.58 miss=0.005 br=17.30 rdc=90.11 ns=48.83
+K ST_asc_ret_11 1 0 cyc=263.64 ins=125.79 miss=0.008 br=23.32 rdc=245.54 ns=136.00
+K ST_asc_j_11 1 0 cyc=133.91 ins=125.58 miss=0.005 br=23.30 rdc=123.27 ns=66.75
+K ST_asc_ret_12 1 0 cyc=296.81 ins=136.99 miss=0.016 br=25.35 rdc=278.35 ns=153.34
+K ST_asc_j_12 1 0 cyc=144.54 ins=136.58 miss=0.005 br=25.30 rdc=134.18 ns=72.75
+K ST_asc_ret_13 1 0 cyc=309.86 ins=147.58 miss=0.004 br=27.30 rdc=298.38 ns=161.67
+K ST_asc_j_13 1 0 cyc=164.92 ins=147.58 miss=0.005 br=27.30 rdc=154.13 ns=83.59
+K ST_asc_ret_16 1 0 cyc=426.79 ins=180.99 miss=0.017 br=33.38 rdc=411.93 ns=223.17
+K ST_asc_j_16 1 0 cyc=231.52 ins=180.58 miss=1.004 br=33.30 rdc=221.20 ns=119.75
+K UQ1_ret 1 0 cyc=26.40 ins=10.58 miss=0.004 br=1.30 rdc=17.03 ns=9.25
+K UQ1_j 1 0 cyc=14.11 ins=10.58 miss=0.004 br=1.30 rdc=5.03 ns=2.75
+K UQ1_jr 1 0 cyc=27.54 ins=10.58 miss=0.004 br=1.30 rdc=18.03 ns=9.83
+K UQ2_ret 1 0 cyc=45.52 ins=23.58 miss=0.004 br=1.30 rdc=36.08 ns=19.58
+K UQ2_j 1 0 cyc=19.34 ins=23.58 miss=0.004 br=1.30 rdc=10.03 ns=5.50
+K UQ2_jr 1 0 cyc=47.37 ins=23.58 miss=0.004 br=1.30 rdc=38.03 ns=20.67
+K UQ4_ret 1 0 cyc=83.65 ins=49.58 miss=0.005 br=1.30 rdc=74.09 ns=40.08
+K UQ4_j 1 0 cyc=29.68 ins=49.58 miss=0.004 br=1.30 rdc=20.02 ns=10.92
+K UQ4_jr 1 0 cyc=92.36 ins=49.58 miss=0.004 br=1.30 rdc=82.09 ns=44.50
+K UQ16_ret 1 0 cyc=351.58 ins=206.41 miss=0.011 br=1.40 rdc=324.66 ns=183.34
+K UQ16_j 1 0 cyc=101.92 ins=205.58 miss=0.005 br=1.30 rdc=92.17 ns=50.00
+K UQ16_jr 1 0 cyc=330.04 ins=205.58 miss=0.007 br=1.30 rdc=318.26 ns=172.50
+K UH16_ret 1 0 cyc=380.61 ins=181.99 miss=0.025 br=65.35 rdc=360.50 ns=196.50
+K UH16_j 1 0 cyc=167.27 ins=181.99 miss=0.013 br=65.35 rdc=155.14 ns=84.09
+K UH16_jr 1 0 cyc=378.10 ins=181.99 miss=0.015 br=65.35 rdc=364.04 ns=197.17
+K UQ1ft_ret 1 0 cyc=26.61 ins=10.58 miss=0.004 br=1.30 rdc=17.04 ns=9.25
+K UQ1ft_j 1 0 cyc=14.24 ins=10.58 miss=0.004 br=1.30 rdc=5.04 ns=2.75
+K UQ1ft_jr 1 0 cyc=27.21 ins=10.58 miss=0.004 br=1.30 rdc=18.03 ns=9.83
+RING 1 8 cyc=61.43 ins=67.58 miss=0.004 br=9.30 rdc=52.10 ns=28.25
+RING 1 9 cyc=67.91 ins=75.58 miss=0.004 br=10.30 rdc=58.09 ns=31.50
+RING 1 10 cyc=75.03 ins=83.58 miss=0.005 br=11.30 rdc=64.13 ns=34.75
+RING 1 11 cyc=81.62 ins=91.58 miss=0.005 br=12.30 rdc=70.23 ns=38.08
+RING 1 12 cyc=85.87 ins=99.58 miss=0.004 br=13.30 rdc=76.18 ns=41.25
+RING 1 13 cyc=101.78 ins=107.58 miss=0.004 br=14.30 rdc=91.21 ns=49.42
+RING 1 14 cyc=107.18 ins=115.58 miss=0.005 br=15.30 rdc=97.19 ns=52.67
+RING 1 15 cyc=112.86 ins=123.58 miss=0.006 br=16.30 rdc=103.21 ns=55.92
+RING 1 16 cyc=118.87 ins=131.58 miss=0.005 br=17.30 rdc=109.18 ns=59.17
+RING 1 17 cyc=135.19 ins=139.58 miss=1.005 br=18.30 rdc=125.18 ns=67.84
+RING 1 18 cyc=141.72 ins=147.58 miss=1.005 br=19.30 rdc=131.31 ns=71.17
+RING 1 19 cyc=157.85 ins=155.58 miss=2.004 br=20.30 rdc=148.26 ns=80.34
+RING 1 20 cyc=155.53 ins=163.58 miss=1.005 br=21.30 rdc=143.34 ns=77.92
+RING 1 21 cyc=160.16 ins=171.58 miss=1.005 br=22.30 rdc=149.39 ns=80.92
+RING 1 22 cyc=166.93 ins=179.99 miss=0.009 br=23.32 rdc=149.58 ns=81.00
+RING 1 23 cyc=173.37 ins=187.58 miss=1.006 br=24.30 rdc=161.69 ns=87.59
+RING 1 24 cyc=178.12 ins=195.58 miss=1.006 br=25.30 rdc=167.46 ns=90.67
+RING 1 25 cyc=187.87 ins=203.58 miss=1.005 br=26.30 rdc=173.55 ns=94.00
+RING 1 26 cyc=198.57 ins=211.79 miss=1.006 br=27.30 rdc=179.81 ns=97.42
+RING 1 27 cyc=196.04 ins=219.58 miss=1.005 br=28.30 rdc=185.42 ns=100.42
+RING 1 28 cyc=202.80 ins=227.58 miss=1.005 br=29.30 rdc=191.60 ns=103.75
+RING 1 29 cyc=209.12 ins=235.58 miss=1.005 br=30.30 rdc=197.71 ns=107.17
+RING 1 30 cyc=215.61 ins=243.58 miss=1.005 br=31.30 rdc=203.93 ns=110.50
+RING 2 8 cyc=62.27 ins=67.58 miss=0.004 br=9.30 rdc=52.16 ns=28.33
+RING 2 9 cyc=68.04 ins=75.58 miss=0.005 br=10.30 rdc=58.18 ns=31.50
+RING 2 10 cyc=75.08 ins=83.58 miss=0.004 br=11.30 rdc=64.22 ns=34.83
+RING 2 11 cyc=80.49 ins=91.58 miss=0.004 br=12.30 rdc=70.21 ns=38.00
+RING 2 12 cyc=87.99 ins=99.58 miss=0.004 br=13.30 rdc=76.26 ns=41.33
+RING 2 13 cyc=102.63 ins=107.58 miss=0.004 br=14.30 rdc=91.26 ns=49.58
+RING 2 14 cyc=107.71 ins=115.58 miss=0.006 br=15.30 rdc=97.27 ns=52.67
+RING 2 15 cyc=115.90 ins=123.58 miss=0.006 br=16.30 rdc=103.52 ns=56.17
+RING 2 16 cyc=118.65 ins=131.58 miss=0.005 br=17.30 rdc=109.17 ns=59.17
+RING 2 17 cyc=135.74 ins=139.58 miss=1.004 br=18.30 rdc=125.28 ns=67.92
+RING 2 18 cyc=142.89 ins=147.58 miss=1.005 br=19.30 rdc=131.35 ns=71.25
+RING 2 19 cyc=147.06 ins=155.58 miss=1.005 br=20.30 rdc=137.19 ns=74.42
+RING 2 20 cyc=154.87 ins=163.58 miss=1.006 br=21.30 rdc=143.38 ns=77.84
+RING 2 21 cyc=160.82 ins=171.58 miss=1.004 br=22.30 rdc=149.45 ns=80.92
+RING 2 22 cyc=155.95 ins=179.58 miss=0.005 br=23.30 rdc=145.55 ns=78.84
+RING 2 23 cyc=172.87 ins=187.58 miss=1.004 br=24.30 rdc=161.68 ns=87.59
+RING 2 24 cyc=169.57 ins=195.58 miss=0.005 br=25.30 rdc=157.69 ns=85.50
+RING 2 25 cyc=186.33 ins=203.58 miss=1.004 br=26.30 rdc=173.79 ns=94.09
+RING 2 26 cyc=411.58 ins=211.99 miss=1.010 br=27.35 rdc=395.44 ns=214.34
+RING 2 27 cyc=196.82 ins=219.58 miss=1.005 br=28.30 rdc=185.67 ns=100.59
+RING 2 28 cyc=355.83 ins=228.62 miss=3.012 br=29.43 rdc=337.81 ns=183.75
+RING 2 29 cyc=208.86 ins=235.58 miss=1.005 br=30.30 rdc=197.70 ns=107.17
+RING 2 30 cyc=217.18 ins=243.58 miss=1.005 br=31.30 rdc=203.98 ns=110.50
+RING 3 8 cyc=62.24 ins=67.58 miss=0.006 br=9.30 rdc=52.10 ns=28.25
+RING 3 9 cyc=71.37 ins=75.79 miss=0.009 br=10.32 rdc=59.96 ns=32.58
+RING 3 10 cyc=75.90 ins=83.58 miss=0.008 br=11.30 rdc=64.08 ns=34.83
+RING 3 11 cyc=81.45 ins=91.58 miss=0.004 br=12.30 rdc=70.32 ns=38.42
+RING 3 12 cyc=86.53 ins=99.58 miss=0.004 br=13.30 rdc=76.21 ns=41.33
+RING 3 13 cyc=102.03 ins=107.58 miss=0.005 br=14.30 rdc=91.24 ns=49.42
+RING 3 14 cyc=109.16 ins=115.58 miss=0.004 br=15.30 rdc=97.42 ns=52.83
+RING 3 15 cyc=114.54 ins=123.58 miss=0.005 br=16.30 rdc=103.29 ns=56.00
+RING 3 16 cyc=122.51 ins=131.79 miss=0.008 br=17.32 rdc=110.77 ns=60.33
+RING 3 17 cyc=148.24 ins=140.00 miss=1.010 br=18.35 rdc=133.51 ns=72.25
+RING 3 18 cyc=149.10 ins=147.58 miss=1.005 br=19.30 rdc=137.51 ns=74.50
+RING 3 19 cyc=154.64 ins=155.58 miss=1.004 br=20.30 rdc=143.62 ns=77.84
+RING 3 20 cyc=177.16 ins=163.99 miss=2.006 br=21.35 rdc=163.34 ns=89.17
+RING 3 21 cyc=168.33 ins=172.21 miss=1.013 br=22.38 rdc=154.94 ns=85.50
+RING 3 22 cyc=162.45 ins=179.79 miss=0.011 br=23.32 rdc=145.72 ns=79.34
+RING 3 23 cyc=166.63 ins=188.00 miss=0.008 br=24.35 rdc=154.65 ns=83.92
+RING 3 24 cyc=382.62 ins=195.58 miss=1.007 br=25.30 rdc=210.34 ns=201.17
+RING 3 25 cyc=420.65 ins=204.41 miss=1.062 br=26.38 rdc=399.04 ns=217.17
+RING 3 26 cyc=207.79 ins=211.58 miss=2.004 br=27.30 rdc=196.86 ns=106.67
+RING 3 27 cyc=207.12 ins=219.58 miss=1.005 br=28.30 rdc=191.88 ns=103.92
+RING 3 28 cyc=226.53 ins=229.04 miss=1.016 br=29.49 rdc=212.00 ns=114.84
+RING 3 29 cyc=216.91 ins=235.79 miss=1.005 br=30.32 rdc=205.39 ns=111.42
+RING 3 30 cyc=224.45 ins=243.79 miss=1.008 br=31.32 rdc=211.43 ns=114.50
+RING 4 8 cyc=61.73 ins=67.58 miss=0.004 br=9.30 rdc=52.08 ns=28.25
+RING 4 9 cyc=68.26 ins=75.58 miss=0.005 br=10.30 rdc=58.18 ns=31.50
+RING 4 10 cyc=74.18 ins=83.58 miss=0.005 br=11.30 rdc=64.12 ns=34.75
+RING 4 11 cyc=79.98 ins=91.58 miss=0.004 br=12.30 rdc=70.09 ns=38.00
+RING 4 12 cyc=86.09 ins=99.58 miss=0.004 br=13.30 rdc=76.17 ns=41.25
+RING 4 13 cyc=101.12 ins=107.58 miss=0.005 br=14.30 rdc=91.09 ns=49.33
+RING 4 14 cyc=109.27 ins=115.58 miss=0.005 br=15.30 rdc=97.40 ns=52.75
+RING 4 15 cyc=113.84 ins=123.58 miss=0.005 br=16.30 rdc=103.37 ns=56.00
+RING 4 16 cyc=121.47 ins=131.58 miss=0.006 br=17.30 rdc=109.69 ns=59.59
+RING 4 17 cyc=144.86 ins=139.58 miss=1.005 br=18.30 rdc=131.38 ns=71.17
+RING 4 18 cyc=147.84 ins=147.58 miss=1.004 br=19.30 rdc=137.24 ns=74.34
+RING 4 19 cyc=164.22 ins=155.99 miss=1.008 br=20.32 rdc=150.88 ns=81.92
+RING 4 20 cyc=164.15 ins=163.79 miss=1.007 br=21.32 rdc=151.64 ns=82.17
+RING 4 21 cyc=166.05 ins=171.58 miss=1.004 br=22.30 rdc=155.44 ns=84.17
+RING 4 22 cyc=157.12 ins=179.58 miss=0.004 br=23.30 rdc=145.44 ns=78.84
+RING 4 23 cyc=177.78 ins=187.58 miss=1.004 br=24.30 rdc=167.30 ns=90.67
+RING 4 24 cyc=167.42 ins=195.58 miss=0.004 br=25.30 rdc=157.42 ns=85.25
+RING 4 25 cyc=409.04 ins=203.58 miss=2.005 br=26.30 rdc=397.82 ns=215.42
+RING 4 26 cyc=179.97 ins=211.58 miss=0.005 br=27.30 rdc=169.44 ns=91.75
+RING 4 27 cyc=204.65 ins=219.58 miss=1.005 br=28.30 rdc=191.71 ns=104.00
+RING 4 28 cyc=350.65 ins=227.99 miss=2.010 br=29.35 rdc=336.97 ns=182.42
+RING 4 29 cyc=213.37 ins=235.58 miss=1.005 br=30.30 rdc=203.36 ns=110.17
+RING 4 30 cyc=231.68 ins=243.58 miss=2.006 br=31.30 rdc=220.84 ns=119.59
+RING 5 8 cyc=65.30 ins=67.58 miss=0.008 br=9.30 rdc=52.64 ns=28.58
+RING 5 9 cyc=69.50 ins=75.58 miss=0.004 br=10.30 rdc=58.16 ns=31.50
+RING 5 10 cyc=73.61 ins=83.58 miss=0.004 br=11.30 rdc=64.10 ns=34.75
+RING 5 11 cyc=92.55 ins=92.63 miss=0.015 br=12.41 rdc=75.03 ns=40.75
+RING 5 12 cyc=86.12 ins=99.58 miss=0.004 br=13.30 rdc=76.16 ns=41.25
+RING 5 13 cyc=101.61 ins=107.58 miss=0.008 br=14.30 rdc=91.19 ns=49.42
+RING 5 14 cyc=116.80 ins=115.58 miss=0.005 br=15.30 rdc=106.25 ns=57.59
+RING 5 15 cyc=131.37 ins=123.58 miss=0.004 br=16.30 rdc=121.28 ns=65.75
+RING 5 16 cyc=148.77 ins=131.79 miss=0.014 br=17.32 rdc=136.51 ns=73.92
+RING 5 17 cyc=162.45 ins=139.58 miss=0.005 br=18.30 rdc=151.40 ns=82.00
+RING 5 18 cyc=177.92 ins=147.58 miss=0.004 br=19.30 rdc=166.39 ns=90.17
+RING 5 19 cyc=195.51 ins=155.58 miss=0.004 br=20.30 rdc=181.47 ns=98.34
+RING 5 20 cyc=207.97 ins=163.58 miss=0.005 br=21.30 rdc=196.49 ns=106.42
+RING 5 21 cyc=222.03 ins=171.58 miss=0.004 br=22.30 rdc=211.49 ns=114.50
+RING 5 22 cyc=236.92 ins=179.58 miss=0.004 br=23.30 rdc=226.29 ns=122.59
+RING 5 23 cyc=252.84 ins=187.58 miss=0.005 br=24.30 rdc=241.36 ns=131.00
+RING 5 24 cyc=267.05 ins=195.58 miss=0.004 br=25.30 rdc=256.44 ns=139.00
+RING 5 25 cyc=401.02 ins=203.58 miss=1.005 br=26.30 rdc=386.88 ns=209.51
+RING 5 26 cyc=333.11 ins=211.58 miss=1.005 br=27.30 rdc=320.73 ns=173.67
+RING 5 27 cyc=314.48 ins=219.58 miss=0.004 br=28.30 rdc=302.25 ns=163.67
+RING 5 28 cyc=363.47 ins=227.58 miss=1.004 br=29.30 rdc=350.92 ns=190.00
+RING 5 29 cyc=377.88 ins=235.58 miss=1.004 br=30.30 rdc=366.07 ns=198.26
+RING 5 30 cyc=444.49 ins=246.98 miss=1.034 br=31.61 rdc=381.22 ns=237.92
+RING 6 8 cyc=61.78 ins=67.58 miss=0.004 br=9.30 rdc=52.14 ns=28.25
+RING 6 9 cyc=67.89 ins=75.58 miss=0.004 br=10.30 rdc=58.10 ns=31.50
+RING 6 10 cyc=74.45 ins=83.58 miss=0.005 br=11.30 rdc=64.22 ns=34.83
+RING 6 11 cyc=81.62 ins=91.58 miss=0.004 br=12.30 rdc=70.22 ns=38.08
+RING 6 12 cyc=86.08 ins=99.58 miss=0.004 br=13.30 rdc=76.09 ns=41.25
+RING 6 13 cyc=101.55 ins=107.58 miss=0.004 br=14.30 rdc=91.18 ns=49.42
+RING 6 14 cyc=107.33 ins=115.58 miss=0.004 br=15.30 rdc=97.21 ns=52.67
+RING 6 15 cyc=113.33 ins=123.58 miss=0.004 br=16.30 rdc=103.28 ns=56.00
+RING 6 16 cyc=119.26 ins=131.58 miss=0.005 br=17.30 rdc=109.27 ns=59.17
+RING 6 17 cyc=140.43 ins=139.58 miss=1.004 br=18.30 rdc=131.12 ns=71.00
+RING 6 18 cyc=147.23 ins=147.58 miss=1.005 br=19.30 rdc=137.25 ns=74.34
+RING 6 19 cyc=161.77 ins=155.58 miss=2.004 br=20.30 rdc=151.31 ns=82.00
+RING 6 20 cyc=160.95 ins=163.58 miss=1.004 br=21.30 rdc=149.29 ns=80.84
+RING 6 21 cyc=166.57 ins=171.58 miss=1.004 br=22.30 rdc=155.44 ns=84.17
+RING 6 22 cyc=155.36 ins=179.58 miss=0.004 br=23.30 rdc=145.34 ns=78.75
+RING 6 23 cyc=173.08 ins=187.58 miss=1.004 br=24.30 rdc=162.46 ns=88.09
+RING 6 24 cyc=167.81 ins=195.58 miss=0.004 br=25.30 rdc=157.41 ns=85.25
+RING 6 25 cyc=184.03 ins=203.58 miss=1.004 br=26.30 rdc=173.59 ns=94.00
+RING 6 26 cyc=180.03 ins=211.58 miss=0.004 br=27.30 rdc=169.55 ns=91.84
+RING 6 27 cyc=215.32 ins=220.84 miss=1.119 br=28.46 rdc=191.89 ns=108.75
+RING 6 28 cyc=207.24 ins=229.26 miss=0.017 br=29.49 rdc=194.06 ns=105.09
+RING 6 29 cyc=217.63 ins=235.58 miss=1.004 br=30.30 rdc=204.25 ns=110.75
+RING 6 30 cyc=220.19 ins=243.58 miss=1.005 br=31.30 rdc=209.67 ns=113.59
+RING 7 8 cyc=61.92 ins=67.58 miss=0.005 br=9.30 rdc=52.15 ns=28.33
+RING 7 9 cyc=67.87 ins=75.58 miss=0.004 br=10.30 rdc=58.12 ns=31.50
+RING 7 10 cyc=73.95 ins=83.58 miss=0.004 br=11.30 rdc=64.08 ns=34.75
+RING 7 11 cyc=79.49 ins=91.58 miss=0.004 br=12.30 rdc=70.13 ns=38.00
+RING 7 12 cyc=85.69 ins=99.58 miss=0.005 br=13.30 rdc=76.10 ns=41.25
+RING 7 13 cyc=100.66 ins=107.58 miss=0.004 br=14.30 rdc=91.23 ns=49.50
+RING 7 14 cyc=123.34 ins=115.79 miss=0.007 br=15.32 rdc=110.51 ns=59.92
+RING 7 15 cyc=130.59 ins=123.58 miss=0.005 br=16.30 rdc=121.20 ns=65.58
+RING 7 16 cyc=147.91 ins=131.58 miss=0.004 br=17.30 rdc=136.20 ns=73.75
+RING 7 17 cyc=160.81 ins=139.58 miss=0.005 br=18.30 rdc=151.03 ns=81.75
+RING 7 18 cyc=175.13 ins=147.58 miss=0.005 br=19.30 rdc=166.04 ns=89.92
+RING 7 19 cyc=190.81 ins=155.58 miss=0.004 br=20.30 rdc=181.28 ns=98.17
+RING 7 20 cyc=205.54 ins=163.58 miss=0.004 br=21.30 rdc=196.28 ns=106.25
+RING 7 21 cyc=221.10 ins=171.58 miss=0.005 br=22.30 rdc=211.26 ns=114.50
+RING 7 22 cyc=236.22 ins=179.58 miss=0.005 br=23.30 rdc=226.14 ns=122.42
+RING 7 23 cyc=250.68 ins=187.58 miss=0.004 br=24.30 rdc=241.18 ns=130.50
+RING 7 24 cyc=274.40 ins=195.58 miss=1.005 br=25.30 rdc=264.26 ns=143.00
+RING 7 25 cyc=289.08 ins=203.58 miss=1.004 br=26.30 rdc=279.17 ns=151.09
+RING 7 26 cyc=314.84 ins=211.58 miss=2.003 br=27.30 rdc=305.14 ns=165.17
+RING 7 27 cyc=319.35 ins=219.58 miss=1.005 br=28.30 rdc=309.25 ns=167.42
+RING 7 28 cyc=334.48 ins=227.58 miss=1.005 br=29.30 rdc=324.14 ns=175.50
+RING 7 29 cyc=383.64 ins=235.58 miss=2.004 br=30.30 rdc=373.46 ns=202.26
+RING 7 30 cyc=431.79 ins=243.58 miss=1.115 br=31.30 rdc=420.72 ns=228.09
+RING 8 8 cyc=62.69 ins=67.58 miss=0.006 br=9.30 rdc=52.07 ns=28.25
+RING 8 9 cyc=68.44 ins=75.58 miss=0.004 br=10.30 rdc=58.08 ns=31.50
+RING 8 10 cyc=73.98 ins=83.58 miss=0.004 br=11.30 rdc=64.08 ns=34.75
+RING 8 11 cyc=79.46 ins=91.58 miss=0.004 br=12.30 rdc=70.09 ns=38.00
+RING 8 12 cyc=84.94 ins=99.58 miss=0.004 br=13.30 rdc=76.04 ns=41.25
+RING 8 13 cyc=100.49 ins=107.58 miss=0.005 br=14.30 rdc=91.10 ns=49.33
+RING 8 14 cyc=115.56 ins=115.58 miss=0.004 br=15.30 rdc=106.09 ns=57.42
+RING 8 15 cyc=130.54 ins=123.58 miss=0.005 br=16.30 rdc=121.06 ns=65.58
+RING 8 16 cyc=145.77 ins=131.58 miss=0.005 br=17.30 rdc=136.10 ns=73.67
+RING 8 17 cyc=160.52 ins=139.58 miss=0.005 br=18.30 rdc=151.12 ns=81.92
+RING 8 18 cyc=175.89 ins=147.58 miss=0.005 br=19.30 rdc=166.11 ns=90.09
+RING 8 19 cyc=191.18 ins=155.58 miss=0.004 br=20.30 rdc=181.09 ns=98.09
+RING 8 20 cyc=207.13 ins=163.58 miss=0.005 br=21.30 rdc=196.22 ns=106.25
+RING 8 21 cyc=222.25 ins=171.58 miss=0.005 br=22.30 rdc=211.37 ns=114.67
+RING 8 22 cyc=235.84 ins=179.58 miss=0.005 br=23.30 rdc=226.23 ns=122.50
+RING 8 23 cyc=312.16 ins=187.58 miss=1.005 br=24.30 rdc=302.32 ns=163.67
+RING 8 24 cyc=267.17 ins=195.58 miss=0.005 br=25.30 rdc=256.36 ns=138.92
+RING 8 25 cyc=293.37 ins=203.58 miss=1.005 br=26.30 rdc=282.36 ns=153.09
+RING 8 26 cyc=298.42 ins=211.58 miss=0.005 br=27.30 rdc=286.60 ns=155.50
+RING 8 27 cyc=312.19 ins=219.58 miss=0.005 br=28.30 rdc=301.20 ns=163.17
+RING 8 28 cyc=326.28 ins=227.58 miss=0.006 br=29.30 rdc=316.46 ns=171.42
+RING 8 29 cyc=376.20 ins=235.58 miss=1.005 br=30.30 rdc=365.15 ns=197.92
+RING 8 30 cyc=357.00 ins=243.58 miss=0.006 br=31.30 rdc=346.20 ns=188.17
+RING 9 8 cyc=61.38 ins=67.58 miss=0.004 br=9.30 rdc=52.02 ns=28.17
+RING 9 9 cyc=67.85 ins=75.58 miss=0.004 br=10.30 rdc=58.02 ns=31.50
+RING 9 10 cyc=73.47 ins=83.58 miss=0.005 br=11.30 rdc=64.09 ns=34.67
+RING 9 11 cyc=79.30 ins=91.58 miss=0.004 br=12.30 rdc=70.02 ns=37.92
+RING 9 12 cyc=85.90 ins=99.58 miss=0.005 br=13.30 rdc=76.05 ns=41.17
+RING 9 13 cyc=101.96 ins=107.58 miss=0.005 br=14.30 rdc=91.08 ns=49.33
+RING 9 14 cyc=125.94 ins=115.79 miss=0.013 br=15.32 rdc=106.29 ns=57.92
+RING 9 15 cyc=131.78 ins=123.58 miss=0.005 br=16.30 rdc=121.34 ns=65.67
+RING 9 16 cyc=151.29 ins=131.58 miss=0.009 br=17.30 rdc=136.47 ns=74.25
+RING 9 17 cyc=162.27 ins=139.58 miss=0.005 br=18.30 rdc=151.38 ns=82.00
+RING 9 18 cyc=178.07 ins=147.58 miss=0.005 br=19.30 rdc=166.55 ns=90.25
+RING 9 19 cyc=191.35 ins=155.58 miss=0.004 br=20.30 rdc=181.13 ns=98.17
+RING 9 20 cyc=208.01 ins=163.58 miss=0.006 br=21.30 rdc=196.43 ns=106.42
+RING 9 21 cyc=222.40 ins=171.58 miss=0.005 br=22.30 rdc=211.28 ns=114.50
+RING 9 22 cyc=237.55 ins=179.58 miss=0.006 br=23.30 rdc=226.26 ns=122.59
+RING 9 23 cyc=313.18 ins=187.58 miss=1.008 br=24.30 rdc=302.36 ns=163.75
+RING 9 24 cyc=278.29 ins=195.58 miss=1.005 br=25.30 rdc=267.57 ns=144.92
+RING 9 25 cyc=282.83 ins=203.58 miss=0.005 br=26.30 rdc=271.52 ns=147.00
+RING 9 26 cyc=304.50 ins=211.58 miss=0.006 br=27.30 rdc=286.58 ns=155.34
+RING 9 27 cyc=357.17 ins=219.99 miss=1.032 br=28.35 rdc=339.47 ns=184.59
+RING 9 28 cyc=357.39 ins=227.99 miss=1.019 br=29.35 rdc=335.89 ns=186.59
+RING 9 29 cyc=354.29 ins=235.99 miss=0.011 br=30.35 rdc=340.26 ns=184.34
+RING 9 30 cyc=359.18 ins=243.58 miss=0.005 br=31.30 rdc=346.68 ns=187.75
+RING 11 8 cyc=61.93 ins=67.58 miss=0.004 br=9.30 rdc=52.13 ns=28.25
+RING 11 9 cyc=68.73 ins=75.58 miss=0.005 br=10.30 rdc=58.13 ns=31.58
+RING 11 10 cyc=74.00 ins=83.58 miss=0.005 br=11.30 rdc=64.04 ns=34.75
+RING 11 11 cyc=79.96 ins=91.58 miss=0.005 br=12.30 rdc=70.11 ns=38.00
+RING 11 12 cyc=86.33 ins=99.58 miss=0.004 br=13.30 rdc=76.19 ns=41.25
+RING 11 13 cyc=101.12 ins=107.58 miss=0.006 br=14.30 rdc=91.09 ns=49.33
+RING 11 14 cyc=116.16 ins=115.58 miss=0.006 br=15.30 rdc=106.18 ns=57.50
+RING 11 15 cyc=133.15 ins=123.58 miss=0.006 br=16.30 rdc=121.28 ns=65.67
+RING 11 16 cyc=147.08 ins=131.58 miss=0.006 br=17.30 rdc=136.34 ns=73.92
+RING 11 17 cyc=170.04 ins=139.58 miss=1.004 br=18.30 rdc=159.41 ns=86.34
+RING 11 18 cyc=176.85 ins=147.58 miss=0.005 br=19.30 rdc=166.18 ns=90.00
+RING 11 19 cyc=198.02 ins=155.79 miss=0.013 br=20.35 rdc=181.30 ns=100.42
+RING 11 20 cyc=207.71 ins=163.58 miss=0.004 br=21.30 rdc=196.35 ns=106.42
+RING 11 21 cyc=221.47 ins=171.58 miss=0.005 br=22.30 rdc=211.14 ns=114.50
+RING 11 22 cyc=237.90 ins=179.58 miss=0.005 br=23.30 rdc=226.30 ns=122.67
+RING 11 23 cyc=274.81 ins=187.99 miss=1.007 br=24.35 rdc=259.11 ns=140.42
+RING 11 24 cyc=268.81 ins=195.58 miss=0.006 br=25.30 rdc=256.76 ns=139.17
+RING 11 25 cyc=283.36 ins=203.58 miss=0.005 br=26.30 rdc=271.64 ns=147.17
+RING 11 26 cyc=309.35 ins=211.58 miss=1.004 br=27.30 rdc=297.33 ns=161.09
+RING 11 27 cyc=324.88 ins=219.58 miss=1.004 br=28.30 rdc=312.63 ns=169.42
+RING 11 28 cyc=347.27 ins=228.41 miss=0.024 br=29.45 rdc=316.81 ns=178.84
+RING 11 29 cyc=362.19 ins=235.99 miss=1.007 br=30.35 rdc=340.22 ns=188.84
+RING 11 30 cyc=377.76 ins=243.99 miss=1.008 br=31.35 rdc=354.65 ns=196.92
+RING 12 8 cyc=62.30 ins=67.58 miss=0.005 br=9.30 rdc=52.16 ns=28.33
+RING 12 9 cyc=67.90 ins=75.58 miss=0.005 br=10.30 rdc=58.08 ns=31.50
+RING 12 10 cyc=73.67 ins=83.58 miss=0.004 br=11.30 rdc=64.09 ns=34.75
+RING 12 11 cyc=79.86 ins=91.58 miss=0.004 br=12.30 rdc=70.21 ns=38.08
+RING 12 12 cyc=86.68 ins=99.58 miss=0.004 br=13.30 rdc=76.22 ns=41.42
+RING 12 13 cyc=101.82 ins=107.58 miss=0.004 br=14.30 rdc=91.20 ns=49.42
+RING 12 14 cyc=107.17 ins=115.58 miss=0.004 br=15.30 rdc=97.11 ns=52.58
+RING 12 15 cyc=113.62 ins=123.58 miss=0.007 br=16.30 rdc=103.19 ns=55.92
+RING 12 16 cyc=121.92 ins=131.58 miss=0.006 br=17.30 rdc=109.87 ns=59.50
+RING 12 17 cyc=137.33 ins=139.58 miss=1.005 br=18.30 rdc=126.40 ns=68.50
+RING 12 18 cyc=148.40 ins=147.58 miss=1.005 br=19.30 rdc=137.37 ns=74.50
+RING 12 19 cyc=154.74 ins=155.58 miss=1.005 br=20.30 rdc=143.42 ns=77.67
+RING 12 20 cyc=161.15 ins=163.58 miss=1.006 br=21.30 rdc=149.43 ns=81.00
+RING 12 21 cyc=161.01 ins=171.58 miss=1.006 br=22.30 rdc=150.25 ns=81.42
+RING 12 22 cyc=157.78 ins=179.58 miss=0.006 br=23.30 rdc=145.60 ns=78.92
+RING 12 23 cyc=162.98 ins=187.58 miss=0.006 br=24.30 rdc=151.49 ns=82.09
+RING 12 24 cyc=168.30 ins=195.58 miss=0.005 br=25.30 rdc=157.43 ns=85.25
+RING 12 25 cyc=399.41 ins=203.58 miss=1.007 br=26.30 rdc=386.49 ns=209.51
+RING 12 26 cyc=181.10 ins=211.58 miss=0.006 br=27.30 rdc=169.73 ns=91.92
+RING 12 27 cyc=201.85 ins=219.58 miss=1.005 br=28.30 rdc=191.59 ns=103.84
+RING 12 28 cyc=414.34 ins=227.79 miss=1.007 br=29.30 rdc=400.17 ns=216.67
+RING 12 29 cyc=209.32 ins=235.58 miss=1.005 br=30.30 rdc=198.57 ns=107.59
+RING 12 30 cyc=205.34 ins=243.58 miss=0.005 br=31.30 rdc=193.61 ns=104.84
+RING 13 8 cyc=61.71 ins=67.58 miss=0.004 br=9.30 rdc=52.12 ns=28.25
+RING 13 9 cyc=68.19 ins=75.58 miss=0.004 br=10.30 rdc=58.07 ns=31.50
+RING 13 10 cyc=74.66 ins=83.58 miss=0.005 br=11.30 rdc=64.18 ns=34.75
+RING 13 11 cyc=81.28 ins=91.58 miss=0.005 br=12.30 rdc=70.36 ns=38.17
+RING 13 12 cyc=88.71 ins=99.58 miss=0.006 br=13.30 rdc=76.20 ns=41.42
+RING 13 13 cyc=103.84 ins=107.58 miss=0.006 br=14.30 rdc=91.35 ns=49.50
+RING 13 14 cyc=119.48 ins=115.58 miss=0.007 br=15.30 rdc=106.94 ns=58.17
+RING 13 15 cyc=133.68 ins=123.58 miss=0.004 br=16.30 rdc=121.24 ns=65.67
+RING 13 16 cyc=147.27 ins=131.58 miss=0.005 br=17.30 rdc=136.26 ns=73.84
+RING 13 17 cyc=171.03 ins=139.99 miss=0.009 br=18.35 rdc=159.17 ns=86.25
+RING 13 18 cyc=176.92 ins=147.58 miss=0.004 br=19.30 rdc=166.29 ns=90.17
+RING 13 19 cyc=192.98 ins=155.58 miss=0.005 br=20.30 rdc=181.40 ns=98.25
+RING 13 20 cyc=209.02 ins=163.58 miss=0.007 br=21.30 rdc=196.58 ns=106.42
+RING 13 21 cyc=222.21 ins=171.58 miss=0.004 br=22.30 rdc=211.27 ns=114.42
+RING 13 22 cyc=239.51 ins=179.58 miss=0.005 br=23.30 rdc=226.46 ns=122.67
+RING 13 23 cyc=255.12 ins=187.58 miss=0.009 br=24.30 rdc=241.80 ns=130.92
+RING 13 24 cyc=278.43 ins=195.99 miss=0.010 br=25.35 rdc=261.61 ns=141.75
+RING 13 25 cyc=282.41 ins=203.58 miss=0.005 br=26.30 rdc=271.36 ns=147.00
+RING 13 26 cyc=299.83 ins=211.58 miss=0.005 br=27.30 rdc=286.67 ns=155.09
+RING 13 27 cyc=314.88 ins=219.58 miss=0.009 br=28.30 rdc=301.73 ns=163.34
+RING 13 28 cyc=339.28 ins=227.58 miss=1.005 br=29.30 rdc=327.62 ns=177.50
+RING 13 29 cyc=376.93 ins=235.58 miss=1.005 br=30.30 rdc=365.59 ns=198.01
+RING 13 30 cyc=358.05 ins=243.58 miss=0.005 br=31.30 rdc=346.64 ns=187.67
+RING 24 8 cyc=61.28 ins=67.58 miss=0.004 br=9.30 rdc=52.04 ns=28.17
+RING 24 9 cyc=68.12 ins=75.58 miss=0.004 br=10.30 rdc=58.09 ns=31.50
+RING 24 10 cyc=73.36 ins=83.58 miss=0.004 br=11.30 rdc=64.12 ns=34.75
+RING 24 11 cyc=80.07 ins=91.58 miss=0.004 br=12.30 rdc=70.11 ns=38.00
+RING 24 12 cyc=86.73 ins=99.58 miss=0.005 br=13.30 rdc=76.12 ns=41.25
+RING 24 13 cyc=102.55 ins=107.58 miss=0.007 br=14.30 rdc=91.15 ns=49.42
+RING 24 14 cyc=117.40 ins=115.58 miss=0.005 br=15.30 rdc=106.30 ns=57.58
+RING 24 15 cyc=132.36 ins=123.58 miss=0.005 br=16.30 rdc=121.32 ns=65.67
+RING 24 16 cyc=146.70 ins=131.58 miss=0.005 br=17.30 rdc=136.23 ns=73.75
+RING 24 17 cyc=162.88 ins=139.58 miss=0.005 br=18.30 rdc=151.44 ns=82.09
+RING 24 18 cyc=176.88 ins=147.58 miss=0.006 br=19.30 rdc=166.40 ns=90.09
+RING 24 19 cyc=191.68 ins=155.58 miss=0.004 br=20.30 rdc=181.15 ns=98.09
+RING 24 20 cyc=206.47 ins=163.58 miss=0.005 br=21.30 rdc=196.29 ns=106.34
+RING 24 21 cyc=221.25 ins=171.58 miss=0.005 br=22.30 rdc=211.23 ns=114.34
+RING 24 22 cyc=239.37 ins=179.58 miss=0.010 br=23.30 rdc=226.42 ns=122.59
+RING 24 23 cyc=252.47 ins=187.58 miss=0.005 br=24.30 rdc=241.54 ns=130.75
+RING 24 24 cyc=267.17 ins=195.58 miss=0.005 br=25.30 rdc=256.38 ns=138.75
+RING 24 25 cyc=307.85 ins=203.99 miss=1.012 br=26.35 rdc=294.34 ns=159.50
+RING 24 26 cyc=297.91 ins=211.58 miss=0.007 br=27.30 rdc=286.78 ns=155.25
+RING 24 27 cyc=314.71 ins=219.58 miss=0.010 br=28.30 rdc=302.06 ns=163.59
+RING 24 28 cyc=326.97 ins=227.58 miss=0.005 br=29.30 rdc=316.37 ns=171.25
+RING 24 29 cyc=351.69 ins=235.58 miss=1.005 br=30.30 rdc=339.75 ns=184.00
+RING 24 30 cyc=369.54 ins=243.99 miss=0.011 br=31.30 rdc=346.87 ns=187.75
+RING 1 8 cyc=61.71 ins=67.58 miss=0.004 br=9.30 rdc=52.10 ns=28.25
+RING 1 9 cyc=67.67 ins=75.58 miss=0.005 br=10.30 rdc=58.10 ns=31.50
+RING 1 10 cyc=74.43 ins=83.58 miss=0.004 br=11.30 rdc=64.06 ns=34.75
+RING 1 11 cyc=79.57 ins=91.58 miss=0.005 br=12.30 rdc=70.12 ns=38.00
+RING 1 12 cyc=85.63 ins=99.58 miss=0.005 br=13.30 rdc=76.13 ns=41.25
+RING 1 13 cyc=102.30 ins=107.58 miss=0.009 br=14.30 rdc=91.31 ns=49.42
+RING 1 14 cyc=108.25 ins=115.58 miss=0.006 br=15.30 rdc=97.16 ns=52.58
+RING 1 15 cyc=114.23 ins=123.58 miss=0.006 br=16.30 rdc=103.19 ns=55.92
+RING 1 16 cyc=120.15 ins=131.58 miss=0.006 br=17.30 rdc=109.25 ns=59.17
+RING 1 17 cyc=136.35 ins=139.58 miss=1.006 br=18.30 rdc=125.19 ns=67.83
+RING 1 18 cyc=141.33 ins=147.58 miss=1.005 br=19.30 rdc=131.23 ns=71.09
+RING 1 19 cyc=147.32 ins=155.58 miss=1.005 br=20.30 rdc=137.18 ns=74.34
+RING 1 20 cyc=154.27 ins=163.58 miss=1.005 br=21.30 rdc=143.39 ns=77.67
+RING 1 21 cyc=160.38 ins=171.58 miss=1.005 br=22.30 rdc=149.32 ns=80.92
+RING 1 22 cyc=155.78 ins=179.58 miss=0.006 br=23.30 rdc=145.48 ns=78.84
+RING 1 23 cyc=172.66 ins=187.58 miss=1.006 br=24.30 rdc=161.28 ns=87.42
+RING 1 24 cyc=184.60 ins=195.58 miss=1.054 br=25.30 rdc=172.49 ns=93.42
+RING 1 25 cyc=184.36 ins=203.58 miss=1.006 br=26.30 rdc=173.45 ns=93.92
+RING 1 26 cyc=200.72 ins=211.99 miss=1.045 br=27.35 rdc=187.52 ns=101.59
+RING 1 27 cyc=205.93 ins=219.79 miss=1.010 br=28.32 rdc=187.25 ns=101.75
+RING 1 28 cyc=201.87 ins=227.58 miss=1.005 br=29.30 rdc=191.50 ns=103.67
+RING 1 29 cyc=209.41 ins=235.58 miss=1.005 br=30.30 rdc=197.55 ns=107.00
+RING 1 30 cyc=213.65 ins=243.58 miss=1.004 br=31.30 rdc=203.56 ns=110.25
+RING 2 8 cyc=61.84 ins=67.58 miss=0.004 br=9.30 rdc=52.10 ns=28.25
+RING 2 9 cyc=67.72 ins=75.58 miss=0.004 br=10.30 rdc=58.11 ns=31.50
+RING 2 10 cyc=73.82 ins=83.58 miss=0.005 br=11.30 rdc=64.11 ns=34.75
+RING 2 11 cyc=80.64 ins=91.58 miss=0.004 br=12.30 rdc=70.20 ns=38.08
+RING 2 12 cyc=88.13 ins=99.58 miss=0.004 br=13.30 rdc=76.12 ns=41.25
+RING 2 13 cyc=102.51 ins=107.58 miss=0.004 br=14.30 rdc=91.39 ns=49.50
+RING 2 14 cyc=113.36 ins=115.79 miss=0.009 br=15.32 rdc=101.36 ns=55.00
+RING 2 15 cyc=116.86 ins=123.58 miss=0.009 br=16.30 rdc=103.49 ns=56.08
+RING 2 16 cyc=120.69 ins=131.58 miss=0.005 br=17.30 rdc=109.38 ns=59.33
+RING 2 17 cyc=136.47 ins=139.58 miss=1.004 br=18.30 rdc=125.58 ns=68.00
+RING 2 18 cyc=141.15 ins=147.58 miss=1.004 br=19.30 rdc=131.31 ns=71.09
+RING 2 19 cyc=149.98 ins=155.58 miss=1.008 br=20.30 rdc=137.34 ns=74.42
+RING 2 20 cyc=153.70 ins=163.58 miss=1.004 br=21.30 rdc=143.25 ns=77.67
+RING 2 21 cyc=160.98 ins=171.58 miss=1.005 br=22.30 rdc=149.45 ns=81.00
+RING 2 22 cyc=156.83 ins=179.58 miss=0.005 br=23.30 rdc=145.45 ns=78.75
+RING 2 23 cyc=174.39 ins=187.58 miss=1.006 br=24.30 rdc=161.58 ns=87.59
+RING 2 24 cyc=168.67 ins=195.58 miss=0.005 br=25.30 rdc=157.91 ns=85.50
+RING 2 25 cyc=185.66 ins=203.58 miss=1.005 br=26.30 rdc=173.61 ns=94.09
+RING 2 26 cyc=401.89 ins=211.58 miss=1.008 br=27.30 rdc=387.88 ns=210.09
+RING 2 27 cyc=198.79 ins=219.58 miss=1.008 br=28.30 rdc=185.99 ns=100.75
+RING 2 28 cyc=347.35 ins=227.58 miss=3.006 br=29.30 rdc=331.31 ns=179.50
+RING 2 29 cyc=208.29 ins=235.58 miss=1.005 br=30.30 rdc=197.47 ns=107.00
+RING 2 30 cyc=214.16 ins=243.58 miss=1.004 br=31.30 rdc=203.50 ns=110.25
+RING 3 8 cyc=61.60 ins=67.58 miss=0.004 br=9.30 rdc=52.10 ns=28.25
+RING 3 9 cyc=67.88 ins=75.58 miss=0.004 br=10.30 rdc=58.09 ns=31.50
+RING 3 10 cyc=74.82 ins=83.58 miss=0.004 br=11.30 rdc=64.13 ns=34.83
+RING 3 11 cyc=80.53 ins=91.58 miss=0.004 br=12.30 rdc=70.10 ns=38.00
+RING 3 12 cyc=86.38 ins=99.58 miss=0.005 br=13.30 rdc=76.21 ns=41.33
+RING 3 13 cyc=102.10 ins=107.58 miss=0.005 br=14.30 rdc=91.31 ns=49.50
+RING 3 14 cyc=108.61 ins=115.58 miss=0.004 br=15.30 rdc=97.33 ns=52.75
+RING 3 15 cyc=114.22 ins=123.58 miss=0.004 br=16.30 rdc=103.31 ns=56.00
+RING 3 16 cyc=120.21 ins=131.58 miss=0.006 br=17.30 rdc=109.36 ns=59.34
+RING 3 17 cyc=141.95 ins=139.58 miss=1.005 br=18.30 rdc=131.25 ns=71.17
+RING 3 18 cyc=148.09 ins=147.58 miss=1.004 br=19.30 rdc=137.46 ns=74.42
+RING 3 19 cyc=153.68 ins=155.58 miss=1.005 br=20.30 rdc=143.30 ns=77.59
+RING 3 20 cyc=161.68 ins=163.58 miss=1.005 br=21.30 rdc=149.49 ns=81.09
+RING 3 21 cyc=160.92 ins=171.58 miss=1.004 br=22.30 rdc=150.42 ns=81.50
+RING 3 22 cyc=156.21 ins=179.58 miss=0.005 br=23.30 rdc=145.31 ns=79.00
+RING 3 23 cyc=161.68 ins=187.58 miss=0.005 br=24.30 rdc=151.32 ns=82.00
+RING 3 24 cyc=391.30 ins=195.58 miss=2.004 br=25.30 rdc=382.07 ns=206.76
+RING 3 25 cyc=406.99 ins=203.58 miss=2.005 br=26.30 rdc=397.30 ns=215.01
+RING 3 26 cyc=206.58 ins=211.58 miss=2.005 br=27.30 rdc=196.31 ns=106.34
+RING 3 27 cyc=201.16 ins=219.58 miss=1.005 br=28.30 rdc=191.52 ns=103.84
+RING 3 28 cyc=207.70 ins=227.58 miss=1.005 br=29.30 rdc=197.30 ns=106.84
+RING 3 29 cyc=213.07 ins=235.58 miss=1.004 br=30.30 rdc=203.19 ns=110.00
+RING 3 30 cyc=219.53 ins=243.58 miss=1.005 br=31.30 rdc=209.35 ns=113.42
+RING 4 8 cyc=61.23 ins=67.58 miss=0.006 br=9.30 rdc=52.09 ns=28.25
+RING 4 9 cyc=67.00 ins=75.58 miss=0.005 br=10.30 rdc=58.05 ns=31.50
+RING 4 10 cyc=73.34 ins=83.58 miss=0.005 br=11.30 rdc=64.05 ns=34.67
+RING 4 11 cyc=79.29 ins=91.58 miss=0.004 br=12.30 rdc=70.05 ns=38.00
+RING 4 12 cyc=85.33 ins=99.58 miss=0.005 br=13.30 rdc=76.13 ns=41.25
+RING 4 13 cyc=100.69 ins=107.58 miss=0.005 br=14.30 rdc=91.11 ns=49.33
+RING 4 14 cyc=106.41 ins=115.58 miss=0.005 br=15.30 rdc=97.09 ns=52.58
+RING 4 15 cyc=112.70 ins=123.58 miss=0.006 br=16.30 rdc=103.12 ns=55.83
+RING 4 16 cyc=119.84 ins=131.58 miss=0.005 br=17.30 rdc=109.19 ns=59.17
+RING 4 17 cyc=141.42 ins=139.58 miss=1.005 br=18.30 rdc=131.19 ns=71.00
+RING 4 18 cyc=146.85 ins=147.58 miss=1.005 br=19.30 rdc=137.13 ns=74.25
+RING 4 19 cyc=152.67 ins=155.58 miss=1.005 br=20.30 rdc=143.22 ns=77.50
+RING 4 20 cyc=158.85 ins=163.58 miss=1.006 br=21.30 rdc=149.21 ns=80.84
+RING 4 21 cyc=164.65 ins=171.58 miss=1.005 br=22.30 rdc=155.18 ns=84.00
+RING 4 22 cyc=154.70 ins=179.58 miss=0.006 br=23.30 rdc=145.22 ns=78.84
+RING 4 23 cyc=185.76 ins=187.79 miss=1.012 br=24.32 rdc=172.55 ns=93.42
+RING 4 24 cyc=167.29 ins=195.58 miss=0.005 br=25.30 rdc=157.15 ns=85.09
+RING 4 25 cyc=396.45 ins=203.58 miss=1.006 br=26.30 rdc=386.37 ns=209.26
+RING 4 26 cyc=178.79 ins=211.58 miss=0.005 br=27.30 rdc=169.19 ns=91.59
+RING 4 27 cyc=201.02 ins=219.58 miss=1.005 br=28.30 rdc=191.18 ns=103.75
+RING 4 28 cyc=335.66 ins=227.58 miss=2.006 br=29.30 rdc=325.33 ns=176.34
+RING 4 29 cyc=212.97 ins=235.58 miss=1.006 br=30.30 rdc=203.22 ns=110.00
+RING 4 30 cyc=229.98 ins=243.58 miss=2.005 br=31.30 rdc=220.18 ns=119.25
+RING 5 8 cyc=61.60 ins=67.58 miss=0.004 br=9.30 rdc=52.10 ns=28.25
+RING 5 9 cyc=67.56 ins=75.58 miss=0.004 br=10.30 rdc=58.05 ns=31.42
+RING 5 10 cyc=74.12 ins=83.58 miss=0.004 br=11.30 rdc=64.19 ns=34.92
+RING 5 11 cyc=80.12 ins=91.58 miss=0.004 br=12.30 rdc=70.13 ns=38.00
+RING 5 12 cyc=86.22 ins=99.58 miss=0.004 br=13.30 rdc=76.11 ns=41.25
+RING 5 13 cyc=100.90 ins=107.58 miss=0.004 br=14.30 rdc=91.23 ns=49.42
+RING 5 14 cyc=115.22 ins=115.58 miss=0.004 br=15.30 rdc=106.10 ns=57.50
+RING 5 15 cyc=131.31 ins=123.58 miss=0.004 br=16.30 rdc=121.16 ns=65.75
+RING 5 16 cyc=146.36 ins=131.58 miss=0.004 br=17.30 rdc=136.25 ns=74.00
+RING 5 17 cyc=161.06 ins=139.58 miss=0.005 br=18.30 rdc=151.17 ns=81.84
+RING 5 18 cyc=175.80 ins=147.58 miss=0.004 br=19.30 rdc=166.13 ns=89.92
+RING 5 19 cyc=191.30 ins=155.58 miss=0.004 br=20.30 rdc=181.32 ns=98.17
+RING 5 20 cyc=207.36 ins=163.58 miss=0.004 br=21.30 rdc=196.36 ns=106.34
+RING 5 21 cyc=221.37 ins=171.58 miss=0.005 br=22.30 rdc=211.28 ns=114.42
+RING 5 22 cyc=236.32 ins=179.58 miss=0.004 br=23.30 rdc=226.44 ns=122.75
+RING 5 23 cyc=250.79 ins=187.58 miss=0.004 br=24.30 rdc=241.17 ns=130.59
+RING 5 24 cyc=265.91 ins=195.58 miss=0.004 br=25.30 rdc=256.13 ns=138.67
+RING 5 25 cyc=397.24 ins=203.58 miss=1.005 br=26.30 rdc=386.43 ns=209.34
+RING 5 26 cyc=330.36 ins=211.58 miss=1.004 br=27.30 rdc=320.35 ns=173.42
+RING 5 27 cyc=312.61 ins=219.58 miss=0.004 br=28.30 rdc=301.46 ns=163.25
+RING 5 28 cyc=361.36 ins=227.58 miss=1.004 br=29.30 rdc=350.58 ns=189.92
+RING 5 29 cyc=375.84 ins=235.58 miss=1.004 br=30.30 rdc=365.48 ns=197.92
+RING 5 30 cyc=407.24 ins=243.58 miss=1.005 br=31.30 rdc=380.26 ns=206.09
+RING 6 8 cyc=61.35 ins=67.58 miss=0.004 br=9.30 rdc=52.11 ns=28.25
+RING 6 9 cyc=67.85 ins=75.58 miss=0.004 br=10.30 rdc=58.10 ns=31.50
+RING 6 10 cyc=74.52 ins=83.58 miss=0.005 br=11.30 rdc=64.22 ns=34.75
+RING 6 11 cyc=79.97 ins=91.58 miss=0.004 br=12.30 rdc=70.22 ns=38.00
+RING 6 12 cyc=86.97 ins=99.58 miss=0.005 br=13.30 rdc=76.32 ns=41.42
+RING 6 13 cyc=103.91 ins=107.58 miss=0.004 br=14.30 rdc=91.41 ns=49.58
+RING 6 14 cyc=106.98 ins=115.58 miss=0.004 br=15.30 rdc=97.21 ns=52.67
+RING 6 15 cyc=112.58 ins=123.58 miss=0.004 br=16.30 rdc=103.23 ns=55.92
+RING 6 16 cyc=118.82 ins=131.58 miss=0.004 br=17.30 rdc=109.16 ns=59.17
+RING 6 17 cyc=141.40 ins=139.58 miss=1.004 br=18.30 rdc=131.19 ns=71.09
+RING 6 18 cyc=148.08 ins=147.58 miss=1.004 br=19.30 rdc=137.31 ns=74.42
+RING 6 19 cyc=171.92 ins=155.58 miss=3.003 br=20.30 rdc=162.14 ns=87.84
+RING 6 20 cyc=159.07 ins=163.58 miss=1.004 br=21.30 rdc=149.24 ns=80.84
+RING 6 21 cyc=164.77 ins=171.58 miss=1.004 br=22.30 rdc=155.11 ns=84.00
+RING 6 22 cyc=154.64 ins=179.58 miss=0.003 br=23.30 rdc=145.21 ns=78.59
+RING 6 23 cyc=160.65 ins=187.58 miss=0.004 br=24.30 rdc=151.15 ns=81.84
+RING 6 24 cyc=167.00 ins=195.58 miss=0.004 br=25.30 rdc=157.29 ns=85.17
+RING 6 25 cyc=397.08 ins=203.58 miss=1.004 br=26.30 rdc=386.37 ns=209.51
+RING 6 26 cyc=179.78 ins=211.58 miss=0.004 br=27.30 rdc=169.32 ns=91.67
+RING 6 27 cyc=212.25 ins=219.58 miss=2.004 br=28.30 rdc=202.25 ns=109.67
+RING 6 28 cyc=190.78 ins=227.58 miss=0.004 br=29.30 rdc=181.19 ns=98.09
+RING 6 29 cyc=221.10 ins=235.58 miss=2.003 br=30.30 rdc=211.27 ns=114.42
+RING 6 30 cyc=219.42 ins=243.58 miss=1.004 br=31.30 rdc=209.19 ns=113.25
+RING 7 8 cyc=61.24 ins=67.58 miss=0.005 br=9.30 rdc=52.04 ns=28.17
+RING 7 9 cyc=67.53 ins=75.58 miss=0.004 br=10.30 rdc=58.08 ns=31.50
+RING 7 10 cyc=73.95 ins=83.58 miss=0.004 br=11.30 rdc=64.02 ns=34.67
+RING 7 11 cyc=81.26 ins=91.58 miss=0.004 br=12.30 rdc=70.08 ns=38.00
+RING 7 12 cyc=85.35 ins=99.58 miss=0.004 br=13.30 rdc=76.03 ns=41.17
+RING 7 13 cyc=100.41 ins=107.58 miss=0.004 br=14.30 rdc=91.12 ns=49.33
+RING 7 14 cyc=115.75 ins=115.58 miss=0.004 br=15.30 rdc=106.10 ns=57.50
+RING 7 15 cyc=130.70 ins=123.58 miss=0.004 br=16.30 rdc=121.08 ns=65.50
+RING 7 16 cyc=145.70 ins=131.58 miss=0.004 br=17.30 rdc=136.03 ns=73.67
+RING 7 17 cyc=161.37 ins=139.58 miss=0.005 br=18.30 rdc=151.21 ns=82.00
+RING 7 18 cyc=176.97 ins=147.58 miss=0.004 br=19.30 rdc=166.29 ns=90.09
+RING 7 19 cyc=194.17 ins=155.58 miss=0.005 br=20.30 rdc=181.33 ns=98.25
+RING 7 20 cyc=208.37 ins=163.58 miss=0.005 br=21.30 rdc=196.44 ns=106.42
+RING 7 21 cyc=222.95 ins=171.58 miss=0.005 br=22.30 rdc=211.59 ns=114.59
+RING 7 22 cyc=238.21 ins=179.58 miss=0.005 br=23.30 rdc=226.65 ns=122.75
+RING 7 23 cyc=252.98 ins=187.58 miss=0.005 br=24.30 rdc=241.60 ns=130.84
+RING 7 24 cyc=275.77 ins=195.58 miss=1.004 br=25.30 rdc=264.49 ns=143.34
+RING 7 25 cyc=282.99 ins=203.58 miss=0.005 br=26.30 rdc=271.61 ns=147.09
+RING 7 26 cyc=333.53 ins=211.59 miss=1.010 br=27.30 rdc=320.24 ns=173.42
+RING 7 27 cyc=319.83 ins=219.58 miss=1.004 br=28.30 rdc=309.49 ns=167.50
+RING 7 28 cyc=335.51 ins=227.58 miss=1.006 br=29.30 rdc=324.37 ns=175.67
+RING 7 29 cyc=389.15 ins=235.58 miss=2.008 br=30.30 rdc=373.72 ns=202.34
+RING 7 30 cyc=375.85 ins=243.79 miss=1.009 br=31.32 rdc=361.79 ns=196.01
+RING 8 8 cyc=61.10 ins=67.58 miss=0.005 br=9.30 rdc=52.08 ns=28.25
+RING 8 9 cyc=66.95 ins=75.58 miss=0.004 br=10.30 rdc=58.04 ns=31.42
+RING 8 10 cyc=73.20 ins=83.58 miss=0.004 br=11.30 rdc=64.09 ns=34.67
+RING 8 11 cyc=79.85 ins=91.58 miss=0.004 br=12.30 rdc=70.10 ns=38.00
+RING 8 12 cyc=85.56 ins=99.58 miss=0.005 br=13.30 rdc=76.12 ns=41.25
+RING 8 13 cyc=102.60 ins=107.58 miss=0.005 br=14.30 rdc=91.33 ns=49.50
+RING 8 14 cyc=118.90 ins=115.58 miss=0.007 br=15.30 rdc=106.34 ns=57.59
+RING 8 15 cyc=131.43 ins=123.58 miss=0.005 br=16.30 rdc=121.24 ns=65.67
+RING 8 16 cyc=146.74 ins=131.58 miss=0.005 br=17.30 rdc=136.36 ns=73.92
+RING 8 17 cyc=160.99 ins=139.58 miss=0.004 br=18.30 rdc=151.30 ns=81.92
+RING 8 18 cyc=176.13 ins=147.58 miss=0.005 br=19.30 rdc=166.23 ns=90.09
+RING 8 19 cyc=191.26 ins=155.58 miss=0.004 br=20.30 rdc=181.23 ns=98.09
+RING 8 20 cyc=206.87 ins=163.58 miss=0.005 br=21.30 rdc=196.21 ns=106.34
+RING 8 21 cyc=221.62 ins=171.58 miss=0.005 br=22.30 rdc=211.46 ns=114.50
+RING 8 22 cyc=238.82 ins=179.58 miss=0.006 br=23.30 rdc=226.63 ns=122.75
+RING 8 23 cyc=278.14 ins=187.79 miss=1.009 br=24.32 rdc=265.18 ns=143.67
+RING 8 24 cyc=267.88 ins=195.58 miss=0.006 br=25.30 rdc=256.52 ns=139.17
+RING 8 25 cyc=292.45 ins=203.58 miss=1.004 br=26.30 rdc=282.47 ns=152.92
+RING 8 26 cyc=297.33 ins=211.58 miss=0.005 br=27.30 rdc=286.67 ns=155.17
+RING 8 27 cyc=313.10 ins=219.58 miss=0.005 br=28.30 rdc=301.62 ns=163.34
+RING 8 28 cyc=335.58 ins=227.79 miss=0.011 br=29.32 rdc=321.71 ns=174.34
+RING 8 29 cyc=376.19 ins=235.58 miss=1.005 br=30.30 rdc=365.55 ns=197.92
+RING 8 30 cyc=359.18 ins=243.58 miss=0.006 br=31.30 rdc=346.88 ns=187.75
+RING 9 8 cyc=61.74 ins=67.58 miss=0.004 br=9.30 rdc=52.10 ns=28.25
+RING 9 9 cyc=67.52 ins=75.58 miss=0.004 br=10.30 rdc=58.03 ns=31.50
+RING 9 10 cyc=73.62 ins=83.58 miss=0.004 br=11.30 rdc=64.12 ns=34.75
+RING 9 11 cyc=79.60 ins=91.58 miss=0.004 br=12.30 rdc=70.03 ns=38.00
+RING 9 12 cyc=85.85 ins=99.58 miss=0.005 br=13.30 rdc=76.16 ns=41.25
+RING 9 13 cyc=101.89 ins=107.58 miss=0.004 br=14.30 rdc=91.18 ns=49.42
+RING 9 14 cyc=115.94 ins=115.58 miss=0.005 br=15.30 rdc=106.16 ns=57.50
+RING 9 15 cyc=131.35 ins=123.58 miss=0.005 br=16.30 rdc=121.17 ns=65.58
+RING 9 16 cyc=146.47 ins=131.58 miss=0.005 br=17.30 rdc=136.19 ns=73.75
+RING 9 17 cyc=161.01 ins=139.58 miss=0.005 br=18.30 rdc=151.13 ns=81.84
+RING 9 18 cyc=176.45 ins=147.58 miss=0.005 br=19.30 rdc=166.31 ns=90.09
+RING 9 19 cyc=194.50 ins=155.58 miss=0.007 br=20.30 rdc=181.52 ns=98.42
+RING 9 20 cyc=206.56 ins=163.58 miss=0.005 br=21.30 rdc=196.24 ns=106.25
+RING 9 21 cyc=223.51 ins=171.58 miss=0.005 br=22.30 rdc=211.55 ns=114.59
+RING 9 22 cyc=236.84 ins=179.58 miss=0.005 br=23.30 rdc=226.35 ns=122.67
+RING 9 23 cyc=266.17 ins=187.79 miss=1.006 br=24.30 rdc=252.71 ns=136.84
+RING 9 24 cyc=280.37 ins=195.58 miss=1.006 br=25.30 rdc=267.71 ns=144.92
+RING 9 25 cyc=285.04 ins=203.58 miss=0.006 br=26.30 rdc=271.42 ns=146.92
+RING 9 26 cyc=298.37 ins=211.58 miss=0.006 br=27.30 rdc=286.37 ns=155.09
+RING 9 27 cyc=346.56 ins=219.58 miss=1.006 br=28.30 rdc=336.00 ns=181.92
+RING 9 28 cyc=348.51 ins=227.58 miss=2.005 br=29.30 rdc=338.29 ns=183.09
+RING 9 29 cyc=352.61 ins=235.99 miss=0.011 br=30.35 rdc=339.83 ns=184.00
+RING 9 30 cyc=367.99 ins=243.99 miss=0.010 br=31.30 rdc=346.94 ns=187.92
+RING 11 8 cyc=61.69 ins=67.58 miss=0.005 br=9.30 rdc=52.11 ns=28.25
+RING 11 9 cyc=67.49 ins=75.58 miss=0.004 br=10.30 rdc=58.08 ns=31.50
+RING 11 10 cyc=73.79 ins=83.58 miss=0.004 br=11.30 rdc=64.10 ns=34.75
+RING 11 11 cyc=80.28 ins=91.58 miss=0.004 br=12.30 rdc=70.15 ns=38.00
+RING 11 12 cyc=87.86 ins=99.58 miss=0.005 br=13.30 rdc=76.17 ns=41.25
+RING 11 13 cyc=101.53 ins=107.58 miss=0.004 br=14.30 rdc=91.12 ns=49.42
+RING 11 14 cyc=118.18 ins=115.58 miss=0.005 br=15.30 rdc=106.28 ns=57.59
+RING 11 15 cyc=131.31 ins=123.58 miss=0.005 br=16.30 rdc=121.18 ns=65.67
+RING 11 16 cyc=149.46 ins=131.58 miss=0.009 br=17.30 rdc=136.29 ns=73.84
+RING 11 17 cyc=171.60 ins=139.58 miss=1.007 br=18.30 rdc=159.28 ns=86.34
+RING 11 18 cyc=177.05 ins=147.58 miss=0.007 br=19.30 rdc=166.32 ns=90.17
+RING 11 19 cyc=199.22 ins=155.79 miss=0.011 br=20.32 rdc=181.40 ns=101.25
+RING 11 20 cyc=219.98 ins=163.79 miss=0.014 br=21.32 rdc=196.43 ns=106.59
+RING 11 21 cyc=222.75 ins=171.58 miss=0.006 br=22.30 rdc=211.29 ns=114.50
+RING 11 22 cyc=248.55 ins=179.99 miss=0.011 br=23.35 rdc=231.51 ns=127.75
+RING 11 23 cyc=272.82 ins=187.79 miss=1.008 br=24.32 rdc=252.52 ns=139.42
+RING 11 24 cyc=267.66 ins=195.58 miss=0.006 br=25.30 rdc=256.38 ns=138.84
+RING 11 25 cyc=295.63 ins=203.99 miss=0.013 br=26.35 rdc=271.39 ns=147.00
+RING 11 26 cyc=327.15 ins=212.41 miss=1.011 br=27.40 rdc=311.05 ns=170.42
+RING 11 27 cyc=323.73 ins=219.58 miss=0.039 br=28.30 rdc=301.22 ns=168.25
+RING 11 28 cyc=338.02 ins=227.79 miss=0.007 br=29.32 rdc=316.73 ns=172.34
+RING 11 29 cyc=372.24 ins=236.61 miss=1.014 br=30.43 rdc=356.47 ns=194.84
+RING 11 30 cyc=376.25 ins=243.99 miss=1.010 br=31.35 rdc=361.89 ns=196.76
+RING 12 8 cyc=67.27 ins=67.79 miss=0.007 br=9.32 rdc=52.18 ns=30.33
+RING 12 9 cyc=69.35 ins=75.58 miss=0.005 br=10.30 rdc=58.12 ns=31.58
+RING 12 10 cyc=79.39 ins=83.58 miss=0.005 br=11.30 rdc=64.29 ns=35.00
+RING 12 11 cyc=81.61 ins=91.58 miss=0.005 br=12.30 rdc=70.19 ns=38.00
+RING 12 12 cyc=86.17 ins=99.58 miss=0.005 br=13.30 rdc=76.17 ns=41.33
+RING 12 13 cyc=101.86 ins=107.58 miss=0.005 br=14.30 rdc=91.12 ns=49.42
+RING 12 14 cyc=117.40 ins=115.99 miss=0.012 br=15.35 rdc=97.48 ns=57.33
+RING 12 15 cyc=114.22 ins=123.58 miss=0.011 br=16.30 rdc=103.17 ns=56.00
+RING 12 16 cyc=132.85 ins=131.99 miss=0.012 br=17.35 rdc=118.12 ns=65.08
+RING 12 17 cyc=154.16 ins=140.20 miss=1.014 br=18.35 rdc=131.73 ns=76.00
+RING 12 18 cyc=149.29 ins=147.58 miss=1.005 br=19.30 rdc=137.40 ns=74.59
+RING 12 19 cyc=155.44 ins=155.58 miss=1.005 br=20.30 rdc=143.46 ns=77.92
+RING 12 20 cyc=161.49 ins=163.58 miss=1.006 br=21.30 rdc=149.49 ns=81.00
+RING 12 21 cyc=177.36 ins=171.58 miss=1.017 br=22.30 rdc=150.78 ns=85.50
+RING 12 22 cyc=158.02 ins=179.58 miss=0.007 br=23.30 rdc=145.53 ns=78.92
+RING 12 23 cyc=186.77 ins=187.99 miss=1.012 br=24.32 rdc=168.42 ns=91.42
+RING 12 24 cyc=169.17 ins=195.58 miss=0.005 br=25.30 rdc=157.54 ns=85.34
+RING 12 25 cyc=420.68 ins=204.41 miss=1.039 br=26.40 rdc=405.46 ns=220.51
+RING 12 26 cyc=191.88 ins=211.99 miss=0.011 br=27.35 rdc=174.31 ns=96.25
+RING 12 27 cyc=219.47 ins=220.20 miss=1.134 br=28.38 rdc=201.33 ns=111.67
+RING 12 28 cyc=367.65 ins=228.20 miss=2.004 br=29.38 rdc=338.77 ns=191.00
+RING 12 29 cyc=212.66 ins=235.58 miss=1.004 br=30.30 rdc=198.83 ns=107.75
+RING 12 30 cyc=205.88 ins=243.58 miss=0.005 br=31.30 rdc=193.84 ns=105.00
+RING 13 8 cyc=62.33 ins=67.58 miss=0.004 br=9.30 rdc=52.17 ns=28.33
+RING 13 9 cyc=68.72 ins=75.58 miss=0.004 br=10.30 rdc=58.20 ns=31.58
+RING 13 10 cyc=74.03 ins=83.58 miss=0.004 br=11.30 rdc=64.15 ns=34.75
+RING 13 11 cyc=84.98 ins=91.58 miss=0.005 br=12.30 rdc=70.26 ns=38.67
+RING 13 12 cyc=93.99 ins=99.58 miss=0.008 br=13.30 rdc=76.40 ns=41.58
+RING 13 13 cyc=102.04 ins=107.58 miss=0.005 br=14.30 rdc=91.18 ns=49.42
+RING 13 14 cyc=117.05 ins=115.58 miss=0.004 br=15.30 rdc=106.19 ns=57.67
+RING 13 15 cyc=132.43 ins=123.58 miss=0.005 br=16.30 rdc=121.30 ns=65.75
+RING 13 16 cyc=158.00 ins=131.99 miss=0.014 br=17.35 rdc=136.27 ns=79.09
+RING 13 17 cyc=164.06 ins=139.58 miss=0.004 br=18.30 rdc=151.35 ns=82.00
+RING 13 18 cyc=184.53 ins=147.79 miss=0.009 br=19.32 rdc=166.55 ns=92.42
+RING 13 19 cyc=202.30 ins=155.99 miss=0.009 br=20.30 rdc=181.49 ns=98.25
+RING 13 20 cyc=214.07 ins=163.79 miss=0.007 br=21.32 rdc=196.97 ns=109.00
+RING 13 21 cyc=223.41 ins=171.58 miss=0.005 br=22.30 rdc=211.63 ns=114.67
+RING 13 22 cyc=244.97 ins=179.79 miss=0.008 br=23.32 rdc=226.74 ns=123.25
+RING 13 23 cyc=253.61 ins=187.58 miss=0.005 br=24.30 rdc=241.37 ns=130.75
+RING 13 24 cyc=278.79 ins=195.99 miss=0.009 br=25.35 rdc=264.71 ns=143.42
+RING 13 25 cyc=286.10 ins=203.58 miss=0.006 br=26.30 rdc=272.32 ns=147.50
+RING 13 26 cyc=297.44 ins=211.58 miss=0.005 br=27.30 rdc=286.46 ns=155.17
+RING 13 27 cyc=348.53 ins=219.58 miss=1.004 br=28.30 rdc=335.58 ns=181.67
+RING 13 28 cyc=338.98 ins=227.58 miss=1.004 br=29.30 rdc=327.72 ns=177.50
+RING 13 29 cyc=396.79 ins=235.99 miss=1.028 br=30.35 rdc=384.99 ns=209.67
+RING 13 30 cyc=368.47 ins=243.79 miss=0.009 br=31.32 rdc=347.24 ns=191.34
+RING 24 8 cyc=71.16 ins=67.79 miss=0.008 br=9.32 rdc=52.20 ns=30.75
+RING 24 9 cyc=67.62 ins=75.58 miss=0.005 br=10.30 rdc=58.08 ns=31.42
+RING 24 10 cyc=74.28 ins=83.58 miss=0.005 br=11.30 rdc=64.06 ns=34.83
+RING 24 11 cyc=80.21 ins=91.58 miss=0.005 br=12.30 rdc=70.09 ns=38.00
+RING 24 12 cyc=86.76 ins=99.58 miss=0.005 br=13.30 rdc=76.13 ns=41.33
+RING 24 13 cyc=102.36 ins=107.58 miss=0.005 br=14.30 rdc=91.19 ns=49.50
+RING 24 14 cyc=118.38 ins=115.58 miss=0.005 br=15.30 rdc=106.26 ns=57.75
+RING 24 15 cyc=141.96 ins=123.58 miss=0.012 br=16.30 rdc=121.42 ns=67.00
+RING 24 16 cyc=148.73 ins=131.58 miss=0.005 br=17.30 rdc=136.35 ns=73.84
+RING 24 17 cyc=161.67 ins=139.58 miss=0.004 br=18.30 rdc=151.26 ns=81.92
+RING 24 18 cyc=176.62 ins=147.58 miss=0.005 br=19.30 rdc=166.18 ns=90.00
+RING 24 19 cyc=192.29 ins=155.58 miss=0.004 br=20.30 rdc=181.22 ns=98.25
+RING 24 20 cyc=207.69 ins=163.58 miss=0.005 br=21.30 rdc=196.52 ns=106.50
+RING 24 21 cyc=229.54 ins=171.79 miss=0.011 br=22.32 rdc=211.29 ns=118.00
+RING 24 22 cyc=236.39 ins=179.58 miss=0.005 br=23.30 rdc=226.27 ns=122.67
+RING 24 23 cyc=267.90 ins=187.99 miss=0.013 br=24.35 rdc=241.56 ns=137.17
+RING 24 24 cyc=268.69 ins=195.58 miss=0.007 br=25.30 rdc=256.84 ns=139.25
+RING 24 25 cyc=312.11 ins=204.41 miss=0.041 br=26.38 rdc=294.98 ns=160.09
+RING 24 26 cyc=305.55 ins=211.79 miss=0.010 br=27.32 rdc=286.55 ns=155.25
+RING 24 27 cyc=312.08 ins=219.58 miss=0.006 br=28.30 rdc=301.47 ns=163.25
+RING 24 28 cyc=327.29 ins=227.58 miss=0.006 br=29.30 rdc=316.57 ns=171.50
+RING 24 29 cyc=376.33 ins=235.58 miss=1.006 br=30.30 rdc=365.50 ns=198.01
+RING 24 30 cyc=369.60 ins=243.79 miss=0.011 br=31.32 rdc=347.94 ns=192.59
+exit=0
