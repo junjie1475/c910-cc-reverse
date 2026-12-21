@@ -1,0 +1,321 @@
+===== RUN 1  label=base  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+gapcyc=15 nogap=15 trainedT=319 trainedNT=321
+train0 mean=54.49 slowT=0 slowNT=0
+train1 mean=54.49 slowT=0 slowNT=0
+train2 mean=54.49 slowT=0 slowNT=0
+train3 mean=54.49 slowT=0 slowNT=0
+train4 mean=54.49 slowT=0 slowNT=0
+train5 mean=54.49 slowT=0 slowNT=0
+train20 mean=54.49 slowT=0 slowNT=0
+train37 mean=54.49 slowT=0 slowNT=0
+train38 mean=54.49 slowT=0 slowNT=0
+train39 mean=54.49 slowT=0 slowNT=0
+PROBE0 mean=54.49 slowT=0 slowNT=0
+same1 mean=54.49 slowT=0 slowNT=0
+same2 mean=54.49 slowT=0 slowNT=0
+same3 mean=54.49 slowT=0 slowNT=0
+opp4 mean=54.50 slowT=0 slowNT=0
+opp5 mean=54.50 slowT=0 slowNT=0
+opp6 mean=54.50 slowT=0 slowNT=0
+opp7 mean=54.50 slowT=0 slowNT=0
+opp8 mean=54.50 slowT=0 slowNT=0
+opp9 mean=54.50 slowT=0 slowNT=0
+opp10 mean=54.50 slowT=0 slowNT=0
+opp11 mean=54.50 slowT=0 slowNT=0
+opp12 mean=54.50 slowT=0 slowNT=0
+opp13 mean=54.50 slowT=0 slowNT=0
+histctl: 52:2566 57:2554
+histPROBE: 52:321 57:319
+
+===== RUN 2  label=basepat  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:56 0:52 0:52 1:56 1:56 1:52 1:52 0:60 0:60 0:52 1:56 1:56 1:52 1:52 1:52 1:52 1:52 0:60 0:60 0:52 0:52 0:52 1:56 0:52 0:52 0:52 0:52 1:56 1:56 0:60 0:52 0:52 0:52 0:52 0:52 1:56 1:56 1:52 0:60 1:52 1:52 0:60 1:52 0:60 1:52 1:52 1:52 1:52 1:52 0:60 0:60 0:52 1:56 1:56 0:60 1:56 1:52 0:60 1:52 1:52 1:52
+rep0 probe raw: 0:60 0:60 0:52 1:56 0:52 0:52 1:56 1:56 1:52 1:52 0:60 0:60 0:52 1:56 1:56 1:52 1:52 1:52 1:52 1:52 0:60 0:60 0:52 0:52 0:52 1:56 0:52 0:52 0:52 0:52 1:56 1:56 0:60 0:52 0:52 0:52 0:52 0:52 1:56 1:56 1:52 0:60 1:52 1:52 0:60 1:52 0:60 1:52 1:52 1:52 1:52 1:52 0:60 0:60 0:52 1:56 1:56 0:60 1:56 1:52 0:60 1:52 1:52 1:52
+gapcyc=15 nogap=15 trainedT=190 trainedNT=194
+train0 mean=54.81 slowT=0 slowNT=0
+train1 mean=54.84 slowT=0 slowNT=0
+train2 mean=54.84 slowT=0 slowNT=0
+train3 mean=54.84 slowT=0 slowNT=0
+train4 mean=54.84 slowT=0 slowNT=0
+train5 mean=54.84 slowT=0 slowNT=0
+train75 mean=54.84 slowT=0 slowNT=0
+train147 mean=54.84 slowT=0 slowNT=0
+train148 mean=54.84 slowT=0 slowNT=0
+train149 mean=54.84 slowT=0 slowNT=0
+PROBE0 mean=54.84 slowT=0 slowNT=0
+same1 mean=54.84 slowT=0 slowNT=0
+same2 mean=54.84 slowT=0 slowNT=0
+same3 mean=54.84 slowT=0 slowNT=0
+opp4 mean=54.91 slowT=0 slowNT=0
+opp5 mean=54.96 slowT=0 slowNT=0
+opp6 mean=54.96 slowT=0 slowNT=0
+opp7 mean=54.96 slowT=0 slowNT=0
+opp8 mean=54.96 slowT=0 slowNT=0
+opp9 mean=54.96 slowT=0 slowNT=0
+opp10 mean=54.96 slowT=0 slowNT=0
+opp11 mean=54.96 slowT=0 slowNT=0
+opp12 mean=54.96 slowT=0 slowNT=0
+opp13 mean=54.96 slowT=0 slowNT=0
+histctl: 52:1587 56:779 60:706
+histPROBE: 52:198 56:99 60:87
+
+===== RUN 3  label=baseopp  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:52 1:57 1:57 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 0:52 1:57 1:57 1:57 1:57 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 0:52 0:52 1:57 0:52 1:57 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 0:52 1:57 0:52 0:52 1:57 0:52 0:52 0:52
+gapcyc=15 nogap=15 trainedT=319 trainedNT=321
+train0 mean=54.49 slowT=0 slowNT=0
+train1 mean=54.49 slowT=0 slowNT=0
+train2 mean=54.49 slowT=0 slowNT=0
+train3 mean=54.49 slowT=0 slowNT=0
+train4 mean=54.49 slowT=0 slowNT=0
+train5 mean=54.49 slowT=0 slowNT=0
+train20 mean=54.49 slowT=0 slowNT=0
+train37 mean=54.49 slowT=0 slowNT=0
+train38 mean=54.49 slowT=0 slowNT=0
+train39 mean=54.49 slowT=0 slowNT=0
+PROBE0 mean=54.50 slowT=0 slowNT=0
+opp1 mean=54.50 slowT=0 slowNT=0
+opp2 mean=54.50 slowT=0 slowNT=0
+opp3 mean=54.50 slowT=0 slowNT=0
+opp4 mean=54.50 slowT=0 slowNT=0
+opp5 mean=54.50 slowT=0 slowNT=0
+opp6 mean=54.50 slowT=0 slowNT=0
+opp7 mean=54.50 slowT=0 slowNT=0
+opp8 mean=54.50 slowT=0 slowNT=0
+opp9 mean=54.50 slowT=0 slowNT=0
+histctl: 52:1284 57:1276
+histPROBE: 52:319 57:321
+
+===== RUN 4  label=t1k  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+gapcyc=1313 nogap=15 trainedT=319 trainedNT=321
+train0 mean=54.49 slowT=0 slowNT=0
+train1 mean=54.49 slowT=0 slowNT=0
+train2 mean=54.49 slowT=0 slowNT=0
+train3 mean=54.49 slowT=0 slowNT=0
+train4 mean=54.49 slowT=0 slowNT=0
+train5 mean=54.49 slowT=0 slowNT=0
+train20 mean=54.49 slowT=0 slowNT=0
+train37 mean=54.49 slowT=0 slowNT=0
+train38 mean=54.49 slowT=0 slowNT=0
+train39 mean=54.49 slowT=0 slowNT=0
+PROBE0 mean=54.49 slowT=0 slowNT=0
+same1 mean=54.49 slowT=0 slowNT=0
+same2 mean=54.49 slowT=0 slowNT=0
+same3 mean=54.49 slowT=0 slowNT=0
+opp4 mean=54.50 slowT=0 slowNT=0
+opp5 mean=54.50 slowT=0 slowNT=0
+opp6 mean=54.50 slowT=0 slowNT=0
+opp7 mean=54.50 slowT=0 slowNT=0
+opp8 mean=54.50 slowT=0 slowNT=0
+opp9 mean=54.50 slowT=0 slowNT=0
+opp10 mean=54.50 slowT=0 slowNT=0
+opp11 mean=54.50 slowT=0 slowNT=0
+opp12 mean=54.50 slowT=0 slowNT=0
+opp13 mean=54.50 slowT=0 slowNT=0
+histctl: 52:2566 57:2554
+histPROBE: 52:321 57:319
+
+===== RUN 5  label=t1M  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+gapcyc=1280045 nogap=15 trainedT=150 trainedNT=170
+train0 mean=54.34 slowT=0 slowNT=0
+train1 mean=54.34 slowT=0 slowNT=0
+train2 mean=54.34 slowT=0 slowNT=0
+train3 mean=54.34 slowT=0 slowNT=0
+train4 mean=54.34 slowT=0 slowNT=0
+train5 mean=54.34 slowT=0 slowNT=0
+train20 mean=54.34 slowT=0 slowNT=0
+train37 mean=54.34 slowT=0 slowNT=0
+train38 mean=54.34 slowT=0 slowNT=0
+train39 mean=54.34 slowT=0 slowNT=0
+PROBE0 mean=54.34 slowT=0 slowNT=0
+same1 mean=54.34 slowT=0 slowNT=0
+same2 mean=54.34 slowT=0 slowNT=0
+same3 mean=54.34 slowT=0 slowNT=0
+opp4 mean=54.65 slowT=0 slowNT=0
+opp5 mean=54.65 slowT=0 slowNT=0
+opp6 mean=54.65 slowT=0 slowNT=0
+opp7 mean=54.65 slowT=0 slowNT=0
+opp8 mean=54.65 slowT=0 slowNT=0
+opp9 mean=54.65 slowT=0 slowNT=0
+opp10 mean=54.65 slowT=0 slowNT=0
+opp11 mean=54.65 slowT=0 slowNT=0
+opp12 mean=54.65 slowT=0 slowNT=0
+opp13 mean=54.65 slowT=0 slowNT=0
+histctl: 52:1340 57:1220
+histPROBE: 52:170 57:150
+
+===== RUN 6  label=divline  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+gapcyc=5211373 nogap=15 trainedT=91 trainedNT=101
+train0 mean=54.36 slowT=0 slowNT=0
+train1 mean=54.36 slowT=0 slowNT=0
+train2 mean=54.36 slowT=0 slowNT=0
+train3 mean=54.36 slowT=0 slowNT=0
+train4 mean=54.36 slowT=0 slowNT=0
+train5 mean=54.36 slowT=0 slowNT=0
+train20 mean=54.36 slowT=0 slowNT=0
+train37 mean=54.36 slowT=0 slowNT=0
+train38 mean=54.36 slowT=0 slowNT=0
+train39 mean=54.36 slowT=0 slowNT=0
+PROBE0 mean=54.36 slowT=0 slowNT=0
+same1 mean=54.36 slowT=0 slowNT=0
+same2 mean=54.36 slowT=0 slowNT=0
+same3 mean=54.36 slowT=0 slowNT=0
+opp4 mean=54.63 slowT=0 slowNT=0
+opp5 mean=54.63 slowT=0 slowNT=0
+opp6 mean=54.63 slowT=0 slowNT=0
+opp7 mean=54.63 slowT=0 slowNT=0
+opp8 mean=54.63 slowT=0 slowNT=0
+opp9 mean=54.63 slowT=0 slowNT=0
+opp10 mean=54.63 slowT=0 slowNT=0
+opp11 mean=54.63 slowT=0 slowNT=0
+opp12 mean=54.63 slowT=0 slowNT=0
+opp13 mean=54.63 slowT=0 slowNT=0
+histctl: 52:798 57:738
+histPROBE: 52:101 57:91
+
+===== RUN 7  label=nopline  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+gapcyc=803288 nogap=15 trainedT=91 trainedNT=101
+train0 mean=54.36 slowT=0 slowNT=0
+train1 mean=54.36 slowT=0 slowNT=0
+train2 mean=54.36 slowT=0 slowNT=0
+train3 mean=54.36 slowT=0 slowNT=0
+train4 mean=54.36 slowT=0 slowNT=0
+train5 mean=54.36 slowT=0 slowNT=0
+train20 mean=54.36 slowT=0 slowNT=0
+train37 mean=54.36 slowT=0 slowNT=0
+train38 mean=54.36 slowT=0 slowNT=0
+train39 mean=54.36 slowT=0 slowNT=0
+PROBE0 mean=54.36 slowT=0 slowNT=0
+same1 mean=54.36 slowT=0 slowNT=0
+same2 mean=54.36 slowT=0 slowNT=0
+same3 mean=54.36 slowT=0 slowNT=0
+opp4 mean=54.63 slowT=0 slowNT=0
+opp5 mean=54.63 slowT=0 slowNT=0
+opp6 mean=54.63 slowT=0 slowNT=0
+opp7 mean=54.63 slowT=0 slowNT=0
+opp8 mean=54.63 slowT=0 slowNT=0
+opp9 mean=54.63 slowT=0 slowNT=0
+opp10 mean=54.63 slowT=0 slowNT=0
+opp11 mean=54.63 slowT=0 slowNT=0
+opp12 mean=54.63 slowT=0 slowNT=0
+opp13 mean=54.63 slowT=0 slowNT=0
+histctl: 52:798 57:738
+histPROBE: 52:101 57:91
+
+===== RUN 8  label=br32kT  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+gapcyc=332641 nogap=15 trainedT=150 trainedNT=170
+train0 mean=54.34 slowT=0 slowNT=0
+train1 mean=54.34 slowT=0 slowNT=0
+train2 mean=54.34 slowT=0 slowNT=0
+train3 mean=54.34 slowT=0 slowNT=0
+train4 mean=54.34 slowT=0 slowNT=0
+train5 mean=54.34 slowT=0 slowNT=0
+train20 mean=54.34 slowT=0 slowNT=0
+train37 mean=54.34 slowT=0 slowNT=0
+train38 mean=54.34 slowT=0 slowNT=0
+train39 mean=54.34 slowT=0 slowNT=0
+PROBE0 mean=54.34 slowT=0 slowNT=0
+same1 mean=54.34 slowT=0 slowNT=0
+same2 mean=54.34 slowT=0 slowNT=0
+same3 mean=54.34 slowT=0 slowNT=0
+opp4 mean=54.65 slowT=0 slowNT=0
+opp5 mean=54.65 slowT=0 slowNT=0
+opp6 mean=54.65 slowT=0 slowNT=0
+opp7 mean=54.65 slowT=0 slowNT=0
+opp8 mean=54.65 slowT=0 slowNT=0
+opp9 mean=54.65 slowT=0 slowNT=0
+opp10 mean=54.65 slowT=0 slowNT=0
+opp11 mean=54.65 slowT=0 slowNT=0
+opp12 mean=54.65 slowT=0 slowNT=0
+opp13 mean=54.65 slowT=0 slowNT=0
+histctl: 52:1340 57:1220
+histPROBE: 52:170 57:150
+
+===== RUN 9  label=br32kNT  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+gapcyc=145168 nogap=15 trainedT=150 trainedNT=170
+train0 mean=54.34 slowT=0 slowNT=0
+train1 mean=54.34 slowT=0 slowNT=0
+train2 mean=54.34 slowT=0 slowNT=0
+train3 mean=54.34 slowT=0 slowNT=0
+train4 mean=54.34 slowT=0 slowNT=0
+train5 mean=54.34 slowT=0 slowNT=0
+train20 mean=54.34 slowT=0 slowNT=0
+train37 mean=54.34 slowT=0 slowNT=0
+train38 mean=54.34 slowT=0 slowNT=0
+train39 mean=54.34 slowT=0 slowNT=0
+PROBE0 mean=54.34 slowT=0 slowNT=0
+same1 mean=54.34 slowT=0 slowNT=0
+same2 mean=54.34 slowT=0 slowNT=0
+same3 mean=54.34 slowT=0 slowNT=0
+opp4 mean=54.65 slowT=0 slowNT=0
+opp5 mean=54.65 slowT=0 slowNT=0
+opp6 mean=54.65 slowT=0 slowNT=0
+opp7 mean=54.65 slowT=0 slowNT=0
+opp8 mean=54.65 slowT=0 slowNT=0
+opp9 mean=54.65 slowT=0 slowNT=0
+opp10 mean=54.65 slowT=0 slowNT=0
+opp11 mean=54.65 slowT=0 slowNT=0
+opp12 mean=54.65 slowT=0 slowNT=0
+opp13 mean=54.65 slowT=0 slowNT=0
+histctl: 52:1340 57:1220
+histPROBE: 52:170 57:150
+
+runs=9

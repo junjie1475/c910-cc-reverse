@@ -1,0 +1,9 @@
+base alpha d many same g_ret 1 700 40 10 60 1
+basepat alpha d pat same g_ret 1 700 150 6 60 1
+baseopp alpha d many opp g_ret 1 700 40 10 60 1
+t1k alpha d many same g_divloop 1 700 40 10 60 1
+t1M alpha d many same g_divloop 1000 700 40 5 60 1
+divline alpha d many same g_div_line 1 700 40 3 60 1
+nopline alpha d many same g_nop_line 1 700 40 3 60 1
+br32kT alpha d many same g_br_32k 5 700 40 5 60 1
+br32kNT alpha d many same g_br_32k 4 700 40 5 60 1
