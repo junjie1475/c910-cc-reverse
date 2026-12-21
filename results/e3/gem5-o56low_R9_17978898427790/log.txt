@@ -1,0 +1,35 @@
+===== RUN 1  label=ov  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+h_const 0x10cf0 (idx 120) h_rand 0x10e72 (idx 313)
+H1 helper has 64 cond branches, 64 distinct idx | sites sharing idx: 64, deviate from 2-bit model: 64 | sites not sharing: 448, deviate: 73
+H2 helper has 32 cond branches, 32 distinct idx | sites sharing idx: 32, deviate from 2-bit model: 32 | sites not sharing: 480, deviate: 46
+end
+
+===== RUN 2  label=dense  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dense N=128 consecutive PC[..:1] indices, random directions: 61 wrong on readback (0.477)
+dense N=256 consecutive PC[..:1] indices, random directions: 116 wrong on readback (0.453)
+dense N=512 consecutive PC[..:1] indices, random directions: 271 wrong on readback (0.529)
+dense N=1024 consecutive PC[..:1] indices, random directions: 500 wrong on readback (0.488)
+dense N=2048 consecutive PC[..:1] indices, random directions: 1042 wrong on readback (0.509)
+dense N=128 consecutive PC[..:1] indices, random directions: 49 wrong on readback (0.383)
+dense N=256 consecutive PC[..:1] indices, random directions: 123 wrong on readback (0.480)
+dense N=512 consecutive PC[..:1] indices, random directions: 251 wrong on readback (0.490)
+dense N=1024 consecutive PC[..:1] indices, random directions: 504 wrong on readback (0.492)
+dense N=2048 consecutive PC[..:1] indices, random directions: 1054 wrong on readback (0.515)
+dense N=128 consecutive PC[..:1] indices, random directions: 59 wrong on readback (0.461)
+dense N=256 consecutive PC[..:1] indices, random directions: 130 wrong on readback (0.508)
+dense N=512 consecutive PC[..:1] indices, random directions: 260 wrong on readback (0.508)
+dense N=1024 consecutive PC[..:1] indices, random directions: 505 wrong on readback (0.493)
+dense N=2048 consecutive PC[..:1] indices, random directions: 1050 wrong on readback (0.513)
+end
+
+runs=2
