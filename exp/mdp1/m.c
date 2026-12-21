@@ -32,7 +32,7 @@ int main(int c,char**v){
   if(m=='c'){ /* calibration + phases for each D/K */
     struct{const char*n;kf k,d;}q[]={{"D4K24",k_4_24,kdep_4_24},{"D8K24",k_8_24,kdep_8_24},{"D12K24",k_12_24,kdep_12_24},{"D8K0",k_8_0,kdep_8_0},{"D8K12",k_8_12,kdep_8_12},{"D0K24",k_0_24,0}};
     for(int i=0;i<6;i++){
-#define P(s,f,al,n) {sprintf(nm,"%s %s",q[i].n,s);run(f,al,n);show(nm,n);}
+#define P(LB,F_,AL_,N_) {sprintf(nm,"%s %s",q[i].n,LB);run(F_,AL_,N_);show(nm,N_);}
       P("N0 noalias",q[i].k,0,warm) P("A alias",q[i].k,1,200) P("N1 noalias-after",q[i].k,0,200)
       if(q[i].d){P("dep noalias",q[i].d,0,100) P("dep alias",q[i].d,1,100)}
     }

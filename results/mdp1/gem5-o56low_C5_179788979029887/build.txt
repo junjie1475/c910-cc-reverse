@@ -1,0 +1,32 @@
+m.c: In function 'main':
+m.c:35:45: error: 'struct <anonymous>' has no member named 'warm'
+   35 | #define P(s,f,al,n) {sprintf(nm,"%s %s",q[i].n,s);run(f,al,n);show(nm,n);}
+      |                                             ^
+m.c:36:7: note: in expansion of macro 'P'
+   36 |       P("N0 noalias",q[i].k,0,warm) P("A alias",q[i].k,1,200) P("N1 noalias-after",q[i].k,0,200)
+      |       ^
+m.c:36:58: error: expected identifier before numeric constant
+   36 |       P("N0 noalias",q[i].k,0,warm) P("A alias",q[i].k,1,200) P("N1 noalias-after",q[i].k,0,200)
+      |                                                          ^~~
+m.c:35:46: note: in definition of macro 'P'
+   35 | #define P(s,f,al,n) {sprintf(nm,"%s %s",q[i].n,s);run(f,al,n);show(nm,n);}
+      |                                              ^
+m.c:36:93: error: expected identifier before numeric constant
+   36 |       P("N0 noalias",q[i].k,0,warm) P("A alias",q[i].k,1,200) P("N1 noalias-after",q[i].k,0,200)
+      |                                                                                             ^~~
+m.c:35:46: note: in definition of macro 'P'
+   35 | #define P(s,f,al,n) {sprintf(nm,"%s %s",q[i].n,s);run(f,al,n);show(nm,n);}
+      |                                              ^
+m.c:37:43: error: expected identifier before numeric constant
+   37 |       if(q[i].d){P("dep noalias",q[i].d,0,100) P("dep alias",q[i].d,1,100)}
+      |                                           ^~~
+m.c:35:46: note: in definition of macro 'P'
+   35 | #define P(s,f,al,n) {sprintf(nm,"%s %s",q[i].n,s);run(f,al,n);show(nm,n);}
+      |                                              ^
+m.c:37:71: error: expected identifier before numeric constant
+   37 |       if(q[i].d){P("dep noalias",q[i].d,0,100) P("dep alias",q[i].d,1,100)}
+      |                                                                       ^~~
+m.c:35:46: note: in definition of macro 'P'
+   35 | #define P(s,f,al,n) {sprintf(nm,"%s %s",q[i].n,s);run(f,al,n);show(nm,n);}
+      |                                              ^
+build_rc=1

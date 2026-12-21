@@ -1,0 +1,37 @@
+===== RUN 1  label=cal1  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 2  label=cal2  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 3  label=pc1  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 4  label=pc2  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 5  label=pclong  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 6  label=foot1  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 7  label=foot2  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 8  label=ss1  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 9  label=ss2  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 10  label=loop1  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 11  label=loop2  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 12  label=rnd  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+runs=12
