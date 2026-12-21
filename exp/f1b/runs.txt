@@ -1,0 +1,4 @@
+cond alpha bp cond
+site8 alpha bp site8
+ras alpha bp ras
+btb alpha bp btb
