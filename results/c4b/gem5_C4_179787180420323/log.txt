@@ -1,0 +1,288 @@
+===== RUN 1  label=sweep  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+sweep 4KB rep0 cyc/load=0.00
+sweep 4KB rep1 cyc/load=0.00
+sweep 8KB rep0 cyc/load=0.00
+sweep 8KB rep1 cyc/load=0.00
+sweep 16KB rep0 cyc/load=0.00
+sweep 16KB rep1 cyc/load=0.00
+sweep 24KB rep0 cyc/load=0.00
+sweep 24KB rep1 cyc/load=0.00
+sweep 32KB rep0 cyc/load=0.00
+sweep 32KB rep1 cyc/load=0.00
+sweep 48KB rep0 cyc/load=0.00
+sweep 48KB rep1 cyc/load=0.00
+sweep 64KB rep0 cyc/load=0.00
+sweep 64KB rep1 cyc/load=0.00
+sweep 96KB rep0 cyc/load=0.00
+sweep 96KB rep1 cyc/load=0.00
+sweep 128KB rep0 cyc/load=0.00
+sweep 128KB rep1 cyc/load=0.00
+sweep 256KB rep0 cyc/load=0.00
+sweep 256KB rep1 cyc/load=0.00
+sweep 512KB rep0 cyc/load=0.00
+sweep 512KB rep1 cyc/load=0.00
+sweep 1024KB rep0 cyc/load=0.00
+sweep 1024KB rep1 cyc/load=0.00
+sweep 2048KB rep0 cyc/load=0.00
+sweep 2048KB rep1 cyc/load=0.00
+
+===== RUN 2  label=m2ilp  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=30298 cy=60743
+R solo t1 cpu1 ns=30110 cy=60308
+R pair t0,t1 cpu0,1 ns=30049,30041 cy=60162,60139 overlap_ns=30036 | abs: c0=292098,292096 s_ns=1000000000000146063,1000000000000146058 (c0-2*s_ns)=-2000000000000000028,-2000000000000000020
+R solo t0 cpu0 ns=30051 cy=60168
+R solo t1 cpu1 ns=30041 cy=60139
+done
+
+===== RUN 3  label=m2lat  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=160287 cy=320721
+R solo t1 cpu1 ns=160087 cy=320262
+R pair t0,t1 cpu0,1 ns=160055,160044 cy=320175,320146 overlap_ns=160039 | abs: c0=812051,812049 s_ns=1000000000000406040,1000000000000406035 (c0-2*s_ns)=-2000000000000000029,-2000000000000000021
+R solo t0 cpu0 ns=160058 cy=320181
+R solo t1 cpu1 ns=160040 cy=320138
+done
+
+===== RUN 4  label=m2div  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=100286 cy=200719
+R solo t1 cpu1 ns=100097 cy=200282
+R pair t0,t1 cpu0,1 ns=100057,100059 cy=200179,200175 overlap_ns=100054 | abs: c0=572082,572080 s_ns=1000000000000286055,1000000000000286050 (c0-2*s_ns)=-2000000000000000028,-2000000000000000020
+R solo t0 cpu0 ns=100056 cy=200177
+R solo t1 cpu1 ns=100055 cy=200167
+done
+
+===== RUN 5  label=m2fdiv  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=60335 cy=120817
+R solo t1 cpu1 ns=60134 cy=120357
+R pair t0,t1 cpu0,1 ns=60075,60063 cy=120214,120182 overlap_ns=60058 | abs: c0=411776,411774 s_ns=1000000000000205902,1000000000000205897 (c0-2*s_ns)=-2000000000000000028,-2000000000000000020
+R solo t0 cpu0 ns=60064 cy=120192
+R solo t1 cpu1 ns=60048 cy=120154
+done
+
+===== RUN 6  label=c_div  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x div 1x cy=200456
+solo2x div 1x cy=200096
+solo2x div 2x cy=400082
+solo2x div 2x cy=400088
+
+===== RUN 7  label=c_fdiv  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x fdiv 1x cy=120391
+solo2x fdiv 1x cy=120107
+solo2x fdiv 2x cy=240093
+solo2x fdiv 2x cy=240099
+
+===== RUN 8  label=c_ilp  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x ilp 1x cy=60425
+solo2x ilp 1x cy=60068
+solo2x ilp 2x cy=120081
+solo2x ilp 2x cy=120070
+
+===== RUN 9  label=pp  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+pp N=2000 round-trip: 28.9 ns = 57.8 cyc(by ns*2) rdcycle/rt=57.7
+pp-selfcontrol N=2000 per-iter: 1.0 ns
+
+===== RUN 10  label=m2mem16  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=151 cy=492
+R solo t1 cpu1 ns=72 cy=233
+R pair t0,t1 cpu0,1 ns=42,40 cy=148,137 overlap_ns=36 | abs: c0=204526,204525 s_ns=1000000000000102277,1000000000000102273 (c0-2*s_ns)=-2000000000000000028,-2000000000000000021
+R solo t0 cpu0 ns=44 cy=154
+R solo t1 cpu1 ns=34 cy=125
+done
+
+===== RUN 11  label=m2mem24  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=151 cy=493
+R solo t1 cpu1 ns=73 cy=233
+R pair t0,t1 cpu0,1 ns=42,40 cy=148,137 overlap_ns=36 | abs: c0=220208,220207 s_ns=1000000000000110118,1000000000000110114 (c0-2*s_ns)=-2000000000000000028,-2000000000000000021
+R solo t0 cpu0 ns=45 cy=154
+R solo t1 cpu1 ns=34 cy=125
+done
+
+===== RUN 12  label=m2mem32  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=151 cy=493
+R solo t1 cpu1 ns=73 cy=233
+R pair t0,t1 cpu0,1 ns=41,40 cy=148,137 overlap_ns=35 | abs: c0=235667,235666 s_ns=1000000000000117848,1000000000000117843 (c0-2*s_ns)=-2000000000000000029,-2000000000000000020
+R solo t0 cpu0 ns=44 cy=154
+R solo t1 cpu1 ns=34 cy=125
+done
+
+===== RUN 13  label=m2mem48  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=151 cy=465
+R solo t1 cpu1 ns=72 cy=233
+R pair t0,t1 cpu0,1 ns=42,40 cy=149,137 overlap_ns=36 | abs: c0=265514,265513 s_ns=1000000000000132771,1000000000000132767 (c0-2*s_ns)=-2000000000000000028,-2000000000000000021
+R solo t0 cpu0 ns=45 cy=154
+R solo t1 cpu1 ns=34 cy=125
+done
+
+===== RUN 14  label=c_mem16  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x mem 1x cy=208
+solo2x mem 1x cy=59
+solo2x mem two-chains-in-one-thread (footprint 32KB) cy=110 (each chain 100000 loads)
+solo2x mem two-chains-in-one-thread (footprint 32KB) cy=8 (each chain 100000 loads)
+
+===== RUN 15  label=c_mem24  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x mem 1x cy=211
+solo2x mem 1x cy=59
+solo2x mem two-chains-in-one-thread (footprint 48KB) cy=138 (each chain 100000 loads)
+solo2x mem two-chains-in-one-thread (footprint 48KB) cy=8 (each chain 100000 loads)
+
+===== RUN 16  label=c_mem32  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x mem 1x cy=211
+solo2x mem 1x cy=59
+solo2x mem two-chains-in-one-thread (footprint 64KB) cy=110 (each chain 100000 loads)
+solo2x mem two-chains-in-one-thread (footprint 64KB) cy=8 (each chain 100000 loads)
+
+===== RUN 17  label=m2mem64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=151 cy=465
+R solo t1 cpu1 ns=72 cy=233
+R pair t0,t1 cpu0,1 ns=41,40 cy=148,137 overlap_ns=35 | abs: c0=294883,294882 s_ns=1000000000000147456,1000000000000147451 (c0-2*s_ns)=-2000000000000000029,-2000000000000000020
+R solo t0 cpu0 ns=45 cy=154
+R solo t1 cpu1 ns=34 cy=125
+done
+
+===== RUN 18  label=c_mem48  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x mem 1x cy=207
+solo2x mem 1x cy=59
+solo2x mem two-chains-in-one-thread (footprint 96KB) cy=138 (each chain 100000 loads)
+solo2x mem two-chains-in-one-thread (footprint 96KB) cy=8 (each chain 100000 loads)
+
+===== RUN 19  label=c_mem64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+solo2x mem 1x cy=207
+solo2x mem 1x cy=59
+solo2x mem two-chains-in-one-thread (footprint 128KB) cy=629 (each chain 100000 loads)
+solo2x mem two-chains-in-one-thread (footprint 128KB) cy=8 (each chain 100000 loads)
+
+runs=19
