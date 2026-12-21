@@ -1,0 +1,6 @@
+det60 alpha main repl 1 1 512 60 1
+det32 alpha main repl 1 1 512 32 1
+r32 alpha main repl 2 1 256 32 0
+r32b alpha main repl 3 1 256 32 0
+r44 alpha main repl 4 1 256 44 0
+loop alpha main loop 1
