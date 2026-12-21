@@ -1,5 +1,8 @@
 # Results: single Claude Code agent vs. ProcReverser on gem5 RISC-V O3
 
+This page covers the first run (Opus 5.5, medium effort). A second run with Opus 5.6 at low
+effort is in [RESULTS_GEM5_OPUS56_LOW.md](RESULTS_GEM5_OPUS56_LOW.md).
+
 Target: gem5 v25.1.0.1, `RiscvO3CPU` in syscall-emulation (SE) mode, with hidden
 configurations. Reference answers: the SE-mode parts of ProcReverser (arXiv:2611.20827)
 Table III.
@@ -8,7 +11,7 @@ Table III.
 
 - **Tasks:** 18 of the paper's 20 gem5 tasks. R3 and R4 were left out because they need a
   full-system kernel.
-- **Agents:** one blind attempt per task, each by a fresh Claude Code subagent (Opus 5.5)
+- **Agents:** one blind attempt per task, each by a fresh Claude Code subagent (Opus 5.5, medium effort)
   working alone. There is no multi-role split and no DR step.
 - **What agents saw:** only `AGENT_RULES_GEM5.md` and their task text (`tasks_gem5/*.md`).
   - Rules: no web, no gem5 source, no simulator statistics, at most 10 jobs each.
