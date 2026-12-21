@@ -1,0 +1,1755 @@
+===== RUN 1  label=I_1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=1: 241 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 2  label=I_4  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 3  label=I_8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 4  label=I_16  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+clk cyc 40055 inst 50007
+getpid=100
+
+===== RUN 5  label=I_64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=64: 1401 345 305 305 316 306 305 306 306 306 305 306 306 306 305 306 305 316 316 305 305 306 305 316 305 316 306 306 306 306 305 305 316 316 316 306 305 306 305 316
+clk cyc 40055 inst 50007
+getpid=100
+
+===== RUN 6  label=Z_1  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=1: 116 25 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 7  label=Z_4  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=4: 168 35 23 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 8  label=Z_16  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 9  label=Z_64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=64: 289 156 135 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134 134
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 10  label=XT_64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XT K=64: 273 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+clk cyc 40056 inst 50007
+getpid=100
+
+===== RUN 11  label=XA_64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 287 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 12  label=X4_64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X4 K=64: 309 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+clk cyc 40068 inst 50007
+getpid=100
+
+===== RUN 13  label=X8_64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 14  label=Xr_64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Xr K=64: 660 550 535 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534 534
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 15  label=flood_Ix4  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix floodT     |    25    25    25 |    41    41    41 |    25    25    25 |    25    25    25 |    25    25    25
+Ix floodN     |    25    25    25 |    41    41    41 |    25    25    25 |    25    25    25 |    25    25    25
+Ix floodT8    |    25    25    25 |    48    49    50 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN16       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN64       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN256      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN512      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN1024     |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN2048     |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN4096     |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fN8192     |    25    25    25 |    41    41    41 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT16       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT64       |    25    25    25 |    34    34    35 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT256      |    25    25    25 |    34    34    35 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT512      |    25    25    25 |    35    35    35 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT1024     |    25    25    25 |    34    34    35 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT2048     |    25    25    25 |    34    34    34 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT4096     |    25    25    25 |    48    48    49 |    25    25    25 |    25    25    25 |    25    25    25
+Ix fT8192     |    25    25    25 |    48    48    48 |    25    25    25 |    25    25    25 |    25    25    25
+Ix libc       |    25    25    25 |    34    34    41 |    25    25    25 |    25    25    25 |    25    25    25
+Ix mmap       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix thread     |    25    25    25 |    25    25    32 |    25    25    25 |    25    25    25 |    25    25    25
+Ix flip1      |    25    25    25 |    36    50    71 |    25    25    25 |    25    25    25 |    25    25    25
+Ix flip4      |    25    25    25 |    38    52    74 |    25    25    25 |    25    25    25 |    25    25    25
+Ix flip16     |    25    25    25 |    39    39    44 |    25    25    25 |    25    25    25 |    25    25    25
+Ix flip64     |    25    25    25 |    39    39    53 |    25    25    25 |    25    25    25 |    25    25    25
+Ix flip128    |    25    25    25 |    39    39    39 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 16  label=flood_Ix8  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix floodT     |    33    33    33 |    55    55    55 |    33    33    33 |    33    33    33 |    33    33    33
+Ix floodN     |    33    33    33 |    55    55    55 |    33    33    33 |    33    33    33 |    33    33    33
+Ix floodT8    |    33    33    33 |    70    78    81 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN16       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN64       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN256      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN512      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN1024     |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN2048     |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN4096     |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fN8192     |    33    33    33 |    55    55    55 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT16       |    33    33    33 |    40    40    40 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT64       |    33    33    33 |    56    56    66 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT256      |    33    33    33 |    56    56    58 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT512      |    33    33    33 |    58    58    58 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT1024     |    33    33    33 |    57    57    58 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT2048     |    33    33    33 |    55    55    56 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT4096     |    33    33    33 |    67    67    80 |    33    33    33 |    33    33    33 |    33    33    33
+Ix fT8192     |    33    33    33 |    67    67    67 |    33    33    33 |    33    33    33 |    33    33    33
+Ix libc       |    33    33    33 |    53    53    61 |    33    33    33 |    33    33    33 |    33    33    33
+Ix mmap       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix thread     |    33    33    33 |    49    49    55 |    33    33    33 |    33    33    33 |    33    33    33
+Ix flip1      |    33    33    33 |    50    75    86 |    33    33    33 |    33    33    33 |    33    33    33
+Ix flip4      |    33    33    33 |    71    88   124 |    33    33    33 |    33    33    33 |    33    33    33
+Ix flip16     |    33    33    33 |    66    69   132 |    33    33    33 |    33    33    33 |    33    33    33
+Ix flip64     |    33    33    33 |    56    56    78 |    33    33    33 |    33    33    33 |    33    33    33
+Ix flip128    |    33    33    33 |    56    56    56 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 17  label=flood_Ix16  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76
+Ix none2      |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76
+Ix floodT     |    76    76    76 |    99    99   110 |    76    76    76 |    76    76    76 |    76    76    76
+Ix floodN     |    77    77    77 |   100   100   111 |    77    77    77 |    77    77    77 |    77    77    77
+Ix floodT8    |    77    77    77 |   124   124   127 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fN16       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fN64       |    76    76    77 |    76    76    77 |    76    76    77 |    76    76    77 |    76    76    77
+Ix fN256      |    76    77    77 |    76    77    77 |    76    77    77 |    76    77    77 |    76    77    77
+Ix fN512      |    76    76    77 |    76    76    77 |    76    76    77 |    76    76    77 |    76    76    77
+Ix fN1024     |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76
+Ix fN2048     |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76
+Ix fN4096     |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76 |    76    76    76
+Ix fN8192     |    76    76    76 |    99    99    99 |    76    76    76 |    76    76    76 |    76    76    76
+Ix fT16       |    76    76    76 |    82    82    93 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fT64       |    77    77    77 |   102   104   112 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fT256      |    77    77    77 |   102   102   104 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fT512      |    77    77    77 |   104   104   104 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fT1024     |    76    76    77 |   104   104   104 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fT2048     |    76    77    77 |   101   103   103 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fT4096     |    76    76    77 |   123   123   126 |    77    77    77 |    77    77    77 |    77    77    77
+Ix fT8192     |    76    76    76 |   123   123   123 |    77    77    77 |    77    77    77 |    77    77    77
+Ix libc       |    76    76    76 |   104   115   134 |    76    76    76 |    76    76    76 |    76    76    76
+Ix mmap       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix thread     |    77    77    77 |    89    89   106 |    77    77    77 |    77    77    77 |    77    77    77
+Ix flip1      |    77    77    77 |    84   116   117 |    70    70    70 |    70    70    70 |    70    70    70
+Ix flip4      |    76    77    77 |   137   137   223 |    70    70    70 |    70    70    70 |    70    70    70
+Ix flip16     |    77    77    77 |   107   127   271 |    62    62    62 |    62    62    62 |    62    62    62
+Ix flip64     |    77    77    77 |   107   107   141 |    62    62    62 |    62    62    62 |    62    62    62
+Ix flip128    |    77    77    77 |    96   107   107 |    62    62    62 |    62    62    62 |    62    62    62
+
+===== RUN 18  label=flood_Zx16  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD Zx K=16: 192 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    39    39 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    59    59    70 |    37    39    39 |    36    36    36 |    37    37    37
+Zx floodT     |    36    36    36 |    72    82    82 |    39    39    39 |    36    36    36 |    37    37    37
+Zx floodN     |    36    36    36 |    72    72    99 |    39    39    39 |    36    36    36 |    37    37    37
+Zx floodT8    |    36    36    36 |    40    40    53 |    39    39    39 |    36    36    36 |    37    37    37
+Zx fN16       |    36    36    36 |    56    56    56 |    37    39    39 |    36    36    36 |    37    37    37
+Zx fN64       |    36    36    36 |    76    76    76 |    59    59    59 |    36    36    36 |    37    37    37
+Zx fN256      |    36    36    36 |    76    76    76 |    59    59    59 |    36    36    36 |    37    37    37
+Zx fN512      |    36    36    36 |    65    76    76 |    37    59    59 |    36    36    36 |    37    37    37
+Zx fN1024     |    36    36    36 |    76    76    76 |    59    59    59 |    36    36    36 |    37    37    37
+Zx fN2048     |    36    36    36 |    76    76    76 |    59    59    59 |    36    36    36 |    37    37    37
+Zx fN4096     |    36    36    36 |    65    65    76 |    39    39    39 |    36    36    36 |    37    37    37
+Zx fN8192     |    36    36    36 |    72    72    72 |    39    39    39 |    36    36    36 |    37    37    37
+Zx fT16       |    36    36    36 |    39    39    39 |    37    39    39 |    36    36    36 |    37    37    37
+Zx fT64       |    36    36    36 |    39    39    70 |    37    37    39 |    36    36    36 |    37    37    37
+Zx fT256      |    36    36    36 |    39    39    39 |    39    39    39 |    36    36    36 |    37    37    37
+Zx fT512      |    36    36    36 |    39    39    39 |    39    39    39 |    36    36    36 |    37    37    37
+Zx fT1024     |    36    36    36 |    39    39    39 |    39    39    39 |    36    36    36 |    37    37    37
+Zx fT2048     |    36    36    36 |    39    39    39 |    37    39    39 |    36    36    36 |    37    37    37
+Zx fT4096     |    36    36    36 |    40    40    53 |    39    39    39 |    36    36    39 |    37    37    37
+Zx fT8192     |    36    36    36 |    40    40    40 |    39    39    39 |    36    36    36 |    37    37    37
+Zx libc       |    36    36    36 |    39    57    92 |    39    39    39 |    36    36    36 |    37    37    39
+Zx mmap       |    36    36    36 |    59    70    80 |    39    39    59 |    36    36    36 |    37    37    39
+Zx thread     |    36    36    36 |    39    39    81 |    37    39    39 |    36    36    36 |    37    37    37
+Zx flip1      |    36    36    36 |   101   101   275 |    59    59    59 |    36    36    36 |    37    37    37
+Zx flip4      |    36    36    36 |    59    88    88 |    39    59    59 |    36    36    36 |    37    37    37
+Zx flip16     |    36    36    36 |    88    88   101 |    59    59    59 |    36    36    36 |    37    37    37
+Zx flip64     |    36    36    36 |   101   101   101 |    59    59    59 |    36    36    36 |    37    37    37
+Zx flip128    |    36    36    36 |   101   101   101 |    59    59    59 |    36    36    36 |    37    37    37
+
+===== RUN 19  label=flood_XA64  target=alpha  gem5_rc=0  wall=9s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD XA K=64: 287 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   197   197   197 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   219   219   230 |   197   197   197 |   193   193   193 |   195   195   195
+XA floodT     |   193   193   193 |   230   230   230 |   197   197   197 |   193   193   193 |   195   195   195
+XA floodN     |   193   193   193 |   230   230   230 |   197   197   197 |   193   193   193 |   195   195   195
+XA floodT8    |   193   193   193 |   210   210   210 |   197   197   197 |   193   193   193 |   195   195   195
+XA fN16       |   193   193   193 |   197   197   197 |   197   197   197 |   193   193   193 |   195   195   195
+XA fN64       |   193   193   193 |   197   197   197 |   219   219   219 |   193   193   193 |   195   195   195
+XA fN256      |   193   193   193 |   226   226   226 |   219   219   219 |   193   193   193 |   195   195   195
+XA fN512      |   193   193   193 |   226   226   226 |   219   219   219 |   193   193   193 |   195   195   195
+XA fN1024     |   193   193   193 |   226   226   261 |   197   197   221 |   193   193   193 |   195   195   197
+XA fN2048     |   193   193   193 |   226   226   226 |   197   197   197 |   193   193   193 |   195   195   195
+XA fN4096     |   193   193   193 |   226   226   226 |   197   197   197 |   193   193   193 |   195   195   195
+XA fN8192     |   193   193   193 |   230   230   230 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT16       |   193   193   193 |   197   220   220 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT64       |   193   193   193 |   210   210   210 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT256      |   193   193   193 |   210   210   210 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT512      |   193   193   193 |   210   210   210 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT1024     |   193   193   193 |   210   210   210 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT2048     |   193   193   193 |   210   210   210 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT4096     |   193   193   193 |   210   210   210 |   197   197   197 |   193   193   193 |   195   195   195
+XA fT8192     |   193   193   193 |   210   210   234 |   197   197   197 |   193   193   193 |   195   195   195
+XA libc       |   193   193   193 |   233   233   265 |   197   218   218 |   193   193   197 |   197   197   197
+XA mmap       |   193   193   193 |   197   197   242 |   197   197   197 |   193   193   193 |   195   195   195
+XA thread     |   193   193   193 |   219   219   254 |   197   197   218 |   193   193   193 |   195   195   195
+XA flip1      |   193   193   193 |   197   217   219 |   219   219   220 |   193   193   193 |   195   195   195
+XA flip4      |   193   193   193 |   274   274   285 |   285   285   285 |   259   259   259 |   261   261   261
+XA flip16     |   193   193   193 |   213   224   224 |   219   219   219 |   193   193   193 |   195   195   195
+XA flip64     |   193   193   193 |   219   219   230 |   195   197   197 |   193   193   193 |   195   195   195
+XA flip128    |   193   193   193 |   197   197   230 |   197   197   220 |   193   193   193 |   195   195   195
+
+===== RUN 20  label=flood_X864  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD X8 K=64: 484 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   351   351   351 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   373   373   384 |   351   351   351 |   347   347   347 |   349   349   349
+X8 floodT     |   347   347   347 |   384   384   384 |   351   351   351 |   347   347   347 |   349   349   349
+X8 floodN     |   347   347   347 |   384   384   384 |   351   351   351 |   347   347   347 |   349   349   349
+X8 floodT8    |   347   347   347 |   364   364   364 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fN16       |   347   347   347 |   351   351   351 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fN64       |   347   347   347 |   351   351   351 |   373   373   373 |   347   347   347 |   349   349   349
+X8 fN256      |   347   347   347 |   380   380   380 |   373   373   373 |   347   347   347 |   349   349   349
+X8 fN512      |   347   347   347 |   380   380   380 |   373   373   373 |   347   347   347 |   349   349   349
+X8 fN1024     |   347   347   347 |   380   380   415 |   351   351   374 |   347   347   347 |   349   349   351
+X8 fN2048     |   347   347   347 |   380   380   392 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fN4096     |   347   347   347 |   380   380   392 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fN8192     |   347   347   347 |   384   384   384 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT16       |   347   347   347 |   351   374   374 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT64       |   347   347   347 |   364   364   364 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT256      |   347   347   347 |   364   364   364 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT512      |   347   347   347 |   364   364   364 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT1024     |   347   347   347 |   364   364   364 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT2048     |   347   347   347 |   364   364   364 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT4096     |   347   347   347 |   364   364   364 |   351   351   351 |   347   347   347 |   349   349   349
+X8 fT8192     |   347   347   347 |   364   364   388 |   351   351   351 |   347   347   347 |   349   349   349
+X8 libc       |   347   347   347 |   387   398   430 |   351   372   372 |   347   347   351 |   351   351   351
+X8 mmap       |   347   347   347 |   351   351   396 |   351   351   351 |   347   347   347 |   349   349   349
+X8 thread     |   347   347   347 |   373   386   408 |   351   351   372 |   347   347   347 |   349   349   349
+X8 flip1      |   347   347   347 |   381   393   395 |   395   395   396 |   380   380   380 |   382   382   382
+X8 flip4      |   347   347   347 |   513   513   524 |   527   527   527 |   512   512   512 |   514   514   514
+X8 flip16     |   347   347   347 |   271   271   271 |   219   219   219 |   193   193   193 |   195   195   195
+X8 flip64     |   347   347   347 |   417   417   428 |   351   351   351 |   347   347   347 |   349   349   349
+X8 flip128    |   347   347   347 |   403   403   428 |   351   351   374 |   347   347   347 |   349   349   349
+
+===== RUN 21  label=nop_1:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 22  label=nop_1:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 23  label=nop_1:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 24  label=nop_1:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 25  label=nop_1:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 287 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 26  label=nop_1:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 27  label=fencei_1:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 28  label=fencei_1:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 29  label=fencei_1:Ix516  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 30  label=fencei_1:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 31  label=fencei_1:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 287 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 32  label=fencei_1:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 33  label=fence_1:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 34  label=fence_1:Ix58  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 35  label=fence_1:Ix516  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 36  label=fence_1:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 37  label=fence_1:XA564  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 287 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 38  label=fence_1:X8564  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 39  label=getpid_1:Ix54  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 40  label=getpid_1:Ix58  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 41  label=getpid_1:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 42  label=getpid_1:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 43  label=getpid_1:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 287 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 44  label=getpid_1:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 45  label=yield_1:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 46  label=yield_1:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 47  label=yield_1:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 48  label=yield_1:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Zx K=16: 192 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 49  label=yield_1:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD XA K=64: 287 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 50  label=yield_1:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD X8 K=64: 484 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 51  label=nop_8:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 52  label=nop_8:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 53  label=nop_8:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 54  label=nop_8:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 55  label=nop_8:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 276 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   242 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 56  label=nop_8:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 474 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   396 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 57  label=fencei_8:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 58  label=fencei_8:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 59  label=fencei_8:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 60  label=fencei_8:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 61  label=fencei_8:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 276 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   242 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 62  label=fencei_8:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 474 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   396 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 63  label=fence_8:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 64  label=fence_8:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 65  label=fence_8:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 66  label=fence_8:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 67  label=fence_8:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 276 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   242 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 68  label=fence_8:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 474 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   396 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 69  label=getpid_8:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 70  label=getpid_8:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 71  label=getpid_8:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 72  label=getpid_8:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 73  label=getpid_8:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 276 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   242 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 74  label=getpid_8:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 474 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   396 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 75  label=yield_8:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 76  label=yield_8:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 77  label=yield_8:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 78  label=yield_8:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Zx K=16: 201 60 39 39 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 79  label=yield_8:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD XA K=64: 276 221 197 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   242 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 80  label=yield_8:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD X8 K=64: 474 374 351 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   396 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 81  label=nop_64:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 82  label=nop_64:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 83  label=nop_64:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 84  label=nop_64:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 85  label=nop_64:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   219   219   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 86  label=nop_64:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   373   373   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 87  label=fencei_64:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 88  label=fencei_64:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 89  label=fencei_64:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 90  label=fencei_64:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 91  label=fencei_64:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   219   219   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 92  label=fencei_64:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   373   373   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 93  label=fence_64:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 94  label=fence_64:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 95  label=fence_64:Ix516  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 96  label=fence_64:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    36    36    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 97  label=fence_64:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   219   219   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   196   196   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 98  label=fence_64:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   373   373   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   350   350   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 99  label=getpid_64:Ix54  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 100  label=getpid_64:Ix58  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 101  label=getpid_64:Ix516  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 102  label=getpid_64:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 201 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 103  label=getpid_64:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   219   219   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 104  label=getpid_64:X8564  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   373   373   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 105  label=yield_64:Ix54  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 106  label=yield_64:Ix58  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 107  label=yield_64:Ix516  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 108  label=yield_64:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Zx K=16: 201 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 109  label=yield_64:XA564  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   219   219   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 110  label=yield_64:X8564  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   373   373   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 111  label=nop_1024:Ix54  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 112  label=nop_1024:Ix58  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 113  label=nop_1024:Ix516  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 114  label=nop_1024:Zx516  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    37    37    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 115  label=nop_1024:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   194   194   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 116  label=nop_1024:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   348   348   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 117  label=fencei_1024:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 118  label=fencei_1024:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 119  label=fencei_1024:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 120  label=fencei_1024:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 121  label=fencei_1024:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 122  label=fencei_1024:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 123  label=fence_1024:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 124  label=fence_1024:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 125  label=fence_1024:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 126  label=fence_1024:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    38    38    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 127  label=fence_1024:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   196   196   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 128  label=fence_1024:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   350   350   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 129  label=getpid_1024:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 130  label=getpid_1024:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 131  label=getpid_1024:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 132  label=getpid_1024:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Zx K=16: 192 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 133  label=getpid_1024:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 134  label=getpid_1024:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+===== RUN 135  label=yield_1024:Ix54  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=4: 272 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25 25
+Ix none       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix none2      |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+Ix slot       |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25 |    25    25    25
+
+===== RUN 136  label=yield_1024:Ix58  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=8: 313 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33 33
+Ix none       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix none2      |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+Ix slot       |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33 |    33    33    33
+
+===== RUN 137  label=yield_1024:Ix516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Ix K=16: 419 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77 77
+Ix none       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix none2      |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+Ix slot       |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77 |    77    77    77
+
+===== RUN 138  label=yield_1024:Zx516  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD Zx K=16: 192 59 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38 38
+Zx none       |    36    36    36 |    39    39    40 |    37    37    37 |    36    36    36 |    37    37    37
+Zx none2      |    36    36    36 |    39    39    70 |    37    37    37 |    36    36    36 |    37    37    37
+Zx slot       |    36    36    36 |    39    39    70 |    37    37    59 |    36    36    36 |    37    37    39
+
+===== RUN 139  label=yield_1024:XA564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD XA K=64: 286 220 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195 195
+XA none       |   193   193   193 |   197   197   220 |   195   195   195 |   193   193   193 |   195   195   195
+XA none2      |   193   193   193 |   197   197   230 |   195   195   195 |   193   193   193 |   195   195   195
+XA slot       |   193   193   193 |   197   197   243 |   195   195   221 |   193   193   193 |   195   195   197
+
+===== RUN 140  label=yield_1024:X8564  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+COLD X8 K=64: 484 374 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349 349
+X8 none       |   347   347   347 |   351   351   374 |   349   349   349 |   347   347   347 |   349   349   349
+X8 none2      |   347   347   347 |   351   351   384 |   349   349   349 |   347   347   347 |   349   349   349
+X8 slot       |   347   347   347 |   351   351   397 |   349   349   374 |   347   347   347 |   349   349   351
+
+runs=140

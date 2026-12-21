@@ -1,0 +1,140 @@
+I_1 alpha nop_1 I x 0 1
+I_4 alpha nop_1 I x 0 4
+I_8 alpha nop_1 I x 0 8
+I_16 alpha nop_1 I x 0 16
+I_64 alpha nop_1 I x 0 64
+Z_1 alpha nop_1 Z x 0 1
+Z_4 alpha nop_1 Z x 0 4
+Z_16 alpha nop_1 Z x 0 16
+Z_64 alpha nop_1 Z x 0 64
+XT_64 alpha nop_1 X T 0 64
+XA_64 alpha nop_1 X A 0 64
+X4_64 alpha nop_1 X 4 0 64
+X8_64 alpha nop_1 X 8 0 64
+Xr_64 alpha nop_1 X r 0 64
+flood_Ix4 alpha nop_1 I x 5 4 flood
+flood_Ix8 alpha nop_1 I x 5 8 flood
+flood_Ix16 alpha nop_1 I x 5 16 flood
+flood_Zx16 alpha nop_1 Z x 5 16 flood
+flood_XA64 alpha nop_1 X A 5 64 flood
+flood_X864 alpha nop_1 X 8 5 64 flood
+nop_1:Ix54 alpha nop_1 I x 5 4 slot
+nop_1:Ix58 alpha nop_1 I x 5 8 slot
+nop_1:Ix516 alpha nop_1 I x 5 16 slot
+nop_1:Zx516 alpha nop_1 Z x 5 16 slot
+nop_1:XA564 alpha nop_1 X A 5 64 slot
+nop_1:X8564 alpha nop_1 X 8 5 64 slot
+fencei_1:Ix54 alpha fencei_1 I x 5 4 slot
+fencei_1:Ix58 alpha fencei_1 I x 5 8 slot
+fencei_1:Ix516 alpha fencei_1 I x 5 16 slot
+fencei_1:Zx516 alpha fencei_1 Z x 5 16 slot
+fencei_1:XA564 alpha fencei_1 X A 5 64 slot
+fencei_1:X8564 alpha fencei_1 X 8 5 64 slot
+fence_1:Ix54 alpha fence_1 I x 5 4 slot
+fence_1:Ix58 alpha fence_1 I x 5 8 slot
+fence_1:Ix516 alpha fence_1 I x 5 16 slot
+fence_1:Zx516 alpha fence_1 Z x 5 16 slot
+fence_1:XA564 alpha fence_1 X A 5 64 slot
+fence_1:X8564 alpha fence_1 X 8 5 64 slot
+getpid_1:Ix54 alpha getpid_1 I x 5 4 slot
+getpid_1:Ix58 alpha getpid_1 I x 5 8 slot
+getpid_1:Ix516 alpha getpid_1 I x 5 16 slot
+getpid_1:Zx516 alpha getpid_1 Z x 5 16 slot
+getpid_1:XA564 alpha getpid_1 X A 5 64 slot
+getpid_1:X8564 alpha getpid_1 X 8 5 64 slot
+yield_1:Ix54 alpha yield_1 I x 5 4 slot
+yield_1:Ix58 alpha yield_1 I x 5 8 slot
+yield_1:Ix516 alpha yield_1 I x 5 16 slot
+yield_1:Zx516 alpha yield_1 Z x 5 16 slot
+yield_1:XA564 alpha yield_1 X A 5 64 slot
+yield_1:X8564 alpha yield_1 X 8 5 64 slot
+nop_8:Ix54 alpha nop_8 I x 5 4 slot
+nop_8:Ix58 alpha nop_8 I x 5 8 slot
+nop_8:Ix516 alpha nop_8 I x 5 16 slot
+nop_8:Zx516 alpha nop_8 Z x 5 16 slot
+nop_8:XA564 alpha nop_8 X A 5 64 slot
+nop_8:X8564 alpha nop_8 X 8 5 64 slot
+fencei_8:Ix54 alpha fencei_8 I x 5 4 slot
+fencei_8:Ix58 alpha fencei_8 I x 5 8 slot
+fencei_8:Ix516 alpha fencei_8 I x 5 16 slot
+fencei_8:Zx516 alpha fencei_8 Z x 5 16 slot
+fencei_8:XA564 alpha fencei_8 X A 5 64 slot
+fencei_8:X8564 alpha fencei_8 X 8 5 64 slot
+fence_8:Ix54 alpha fence_8 I x 5 4 slot
+fence_8:Ix58 alpha fence_8 I x 5 8 slot
+fence_8:Ix516 alpha fence_8 I x 5 16 slot
+fence_8:Zx516 alpha fence_8 Z x 5 16 slot
+fence_8:XA564 alpha fence_8 X A 5 64 slot
+fence_8:X8564 alpha fence_8 X 8 5 64 slot
+getpid_8:Ix54 alpha getpid_8 I x 5 4 slot
+getpid_8:Ix58 alpha getpid_8 I x 5 8 slot
+getpid_8:Ix516 alpha getpid_8 I x 5 16 slot
+getpid_8:Zx516 alpha getpid_8 Z x 5 16 slot
+getpid_8:XA564 alpha getpid_8 X A 5 64 slot
+getpid_8:X8564 alpha getpid_8 X 8 5 64 slot
+yield_8:Ix54 alpha yield_8 I x 5 4 slot
+yield_8:Ix58 alpha yield_8 I x 5 8 slot
+yield_8:Ix516 alpha yield_8 I x 5 16 slot
+yield_8:Zx516 alpha yield_8 Z x 5 16 slot
+yield_8:XA564 alpha yield_8 X A 5 64 slot
+yield_8:X8564 alpha yield_8 X 8 5 64 slot
+nop_64:Ix54 alpha nop_64 I x 5 4 slot
+nop_64:Ix58 alpha nop_64 I x 5 8 slot
+nop_64:Ix516 alpha nop_64 I x 5 16 slot
+nop_64:Zx516 alpha nop_64 Z x 5 16 slot
+nop_64:XA564 alpha nop_64 X A 5 64 slot
+nop_64:X8564 alpha nop_64 X 8 5 64 slot
+fencei_64:Ix54 alpha fencei_64 I x 5 4 slot
+fencei_64:Ix58 alpha fencei_64 I x 5 8 slot
+fencei_64:Ix516 alpha fencei_64 I x 5 16 slot
+fencei_64:Zx516 alpha fencei_64 Z x 5 16 slot
+fencei_64:XA564 alpha fencei_64 X A 5 64 slot
+fencei_64:X8564 alpha fencei_64 X 8 5 64 slot
+fence_64:Ix54 alpha fence_64 I x 5 4 slot
+fence_64:Ix58 alpha fence_64 I x 5 8 slot
+fence_64:Ix516 alpha fence_64 I x 5 16 slot
+fence_64:Zx516 alpha fence_64 Z x 5 16 slot
+fence_64:XA564 alpha fence_64 X A 5 64 slot
+fence_64:X8564 alpha fence_64 X 8 5 64 slot
+getpid_64:Ix54 alpha getpid_64 I x 5 4 slot
+getpid_64:Ix58 alpha getpid_64 I x 5 8 slot
+getpid_64:Ix516 alpha getpid_64 I x 5 16 slot
+getpid_64:Zx516 alpha getpid_64 Z x 5 16 slot
+getpid_64:XA564 alpha getpid_64 X A 5 64 slot
+getpid_64:X8564 alpha getpid_64 X 8 5 64 slot
+yield_64:Ix54 alpha yield_64 I x 5 4 slot
+yield_64:Ix58 alpha yield_64 I x 5 8 slot
+yield_64:Ix516 alpha yield_64 I x 5 16 slot
+yield_64:Zx516 alpha yield_64 Z x 5 16 slot
+yield_64:XA564 alpha yield_64 X A 5 64 slot
+yield_64:X8564 alpha yield_64 X 8 5 64 slot
+nop_1024:Ix54 alpha nop_1024 I x 5 4 slot
+nop_1024:Ix58 alpha nop_1024 I x 5 8 slot
+nop_1024:Ix516 alpha nop_1024 I x 5 16 slot
+nop_1024:Zx516 alpha nop_1024 Z x 5 16 slot
+nop_1024:XA564 alpha nop_1024 X A 5 64 slot
+nop_1024:X8564 alpha nop_1024 X 8 5 64 slot
+fencei_1024:Ix54 alpha fencei_1024 I x 5 4 slot
+fencei_1024:Ix58 alpha fencei_1024 I x 5 8 slot
+fencei_1024:Ix516 alpha fencei_1024 I x 5 16 slot
+fencei_1024:Zx516 alpha fencei_1024 Z x 5 16 slot
+fencei_1024:XA564 alpha fencei_1024 X A 5 64 slot
+fencei_1024:X8564 alpha fencei_1024 X 8 5 64 slot
+fence_1024:Ix54 alpha fence_1024 I x 5 4 slot
+fence_1024:Ix58 alpha fence_1024 I x 5 8 slot
+fence_1024:Ix516 alpha fence_1024 I x 5 16 slot
+fence_1024:Zx516 alpha fence_1024 Z x 5 16 slot
+fence_1024:XA564 alpha fence_1024 X A 5 64 slot
+fence_1024:X8564 alpha fence_1024 X 8 5 64 slot
+getpid_1024:Ix54 alpha getpid_1024 I x 5 4 slot
+getpid_1024:Ix58 alpha getpid_1024 I x 5 8 slot
+getpid_1024:Ix516 alpha getpid_1024 I x 5 16 slot
+getpid_1024:Zx516 alpha getpid_1024 Z x 5 16 slot
+getpid_1024:XA564 alpha getpid_1024 X A 5 64 slot
+getpid_1024:X8564 alpha getpid_1024 X 8 5 64 slot
+yield_1024:Ix54 alpha yield_1024 I x 5 4 slot
+yield_1024:Ix58 alpha yield_1024 I x 5 8 slot
+yield_1024:Ix516 alpha yield_1024 I x 5 16 slot
+yield_1024:Zx516 alpha yield_1024 Z x 5 16 slot
+yield_1024:XA564 alpha yield_1024 X A 5 64 slot
+yield_1024:X8564 alpha yield_1024 X 8 5 64 slot
