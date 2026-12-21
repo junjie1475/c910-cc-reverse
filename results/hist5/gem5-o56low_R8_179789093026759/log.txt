@@ -1,0 +1,346 @@
+===== RUN 1  label=m_0x10004  target=gamma  gem5_rc=0  wall=42s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x10004 flip None Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.485 0.534 0.482 [113:785 122:815 ] [113:824 122:776 ] [113:746 122:854 ] [113:829 122:771 ] corr 0.500 0.188 0.500 0.177 oppose 0.499 0.446 0.494 0.472
+two d 0x10004 flip 0 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.144 0.500 0.177 oppose 0.493 0.142 0.482 0.000
+two d 0x10004 flip 1 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.173 0.511 0.000 oppose 0.536 0.160 0.502 0.000
+two d 0x10004 flip 2 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.515 0.174 0.497 0.000 oppose 0.509 0.158 0.505 0.000
+two d 0x10004 flip 3 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.174 0.484 0.000 oppose 0.509 0.159 0.502 0.000
+two d 0x10004 flip 4 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.506 0.166 0.527 0.000 oppose 0.519 0.171 0.494 0.000
+two d 0x10004 flip 5 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.177 0.480 0.000 oppose 0.497 0.171 0.522 0.000
+two d 0x10004 flip 6 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.510 0.181 0.511 0.000 oppose 0.501 0.156 0.496 0.000
+two d 0x10004 flip 7 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.172 0.501 0.176 oppose 0.521 0.337 0.499 0.000
+two d 0x10004 flip 9 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.179 0.501 0.171 oppose 0.514 0.166 0.477 0.000
+two d 0x10004 flip 10 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.179 0.492 0.000 oppose 0.511 0.149 0.491 0.000
+two d 0x10004 flip 11 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.172 0.489 0.000 oppose 0.502 0.149 0.515 0.000
+two d 0x10004 flip 12 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.173 0.507 0.000 oppose 0.488 0.151 0.489 0.000
+two d 0x10004 flip 13 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.132 0.496 0.146 oppose 0.497 0.403 0.490 0.491
+two d 0x10004 flip 14 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.166 0.509 0.167 oppose 0.487 0.414 0.492 0.498
+two d 0x10004 flip 15 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.474 0.171 0.492 0.178 oppose 0.514 0.463 0.501 0.453
+
+===== RUN 2  label=m_0x10008  target=gamma  gem5_rc=0  wall=42s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x10008 flip None Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.483 0.532 0.482 [113:786 122:375 123:439 ] [113:827 122:773 ] [113:749 122:851 ] [113:828 122:772 ] corr 0.502 0.186 0.499 0.176 oppose 0.501 0.444 0.496 0.471
+two d 0x10008 flip 0 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.144 0.501 0.178 oppose 0.496 0.141 0.482 0.000
+two d 0x10008 flip 1 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.171 0.512 0.000 oppose 0.534 0.160 0.504 0.000
+two d 0x10008 flip 2 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.174 0.498 0.000 oppose 0.508 0.156 0.504 0.000
+two d 0x10008 flip 3 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.174 0.482 0.000 oppose 0.511 0.159 0.506 0.000
+two d 0x10008 flip 4 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.164 0.527 0.000 oppose 0.519 0.172 0.496 0.000
+two d 0x10008 flip 5 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.176 0.478 0.000 oppose 0.498 0.171 0.521 0.000
+two d 0x10008 flip 6 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.181 0.511 0.000 oppose 0.502 0.153 0.494 0.000
+two d 0x10008 flip 7 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.172 0.502 0.173 oppose 0.521 0.338 0.497 0.000
+two d 0x10008 flip 9 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.178 0.500 0.169 oppose 0.512 0.167 0.477 0.000
+two d 0x10008 flip 10 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.499 0.182 0.489 0.000 oppose 0.506 0.147 0.492 0.000
+two d 0x10008 flip 11 Bpc 0x150 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.174 0.490 0.000 oppose 0.504 0.151 0.516 0.000
+two d 0x10008 flip 12 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.169 0.509 0.000 oppose 0.490 0.150 0.490 0.000
+two d 0x10008 flip 13 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.133 0.495 0.144 oppose 0.498 0.399 0.490 0.495
+two d 0x10008 flip 14 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.167 0.507 0.168 oppose 0.487 0.411 0.492 0.495
+two d 0x10008 flip 15 Bpc 0x174 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.472 0.172 0.490 0.180 oppose 0.515 0.454 0.496 0.453
+
+===== RUN 3  label=m_0x10010  target=gamma  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x10010 flip None Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.484 0.533 0.482 [113:785 122:815 ] [113:826 122:774 ] [113:747 122:853 ] [113:829 122:470 123:301 ] corr 0.502 0.186 0.500 0.176 oppose 0.499 0.439 0.494 0.473
+two d 0x10010 flip 0 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.144 0.502 0.177 oppose 0.497 0.141 0.482 0.000
+two d 0x10010 flip 1 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.171 0.511 0.000 oppose 0.537 0.161 0.503 0.000
+two d 0x10010 flip 2 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.174 0.496 0.000 oppose 0.506 0.156 0.502 0.000
+two d 0x10010 flip 3 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.172 0.484 0.000 oppose 0.509 0.159 0.504 0.000
+two d 0x10010 flip 4 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.503 0.166 0.526 0.000 oppose 0.517 0.172 0.493 0.000
+two d 0x10010 flip 5 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.179 0.480 0.000 oppose 0.497 0.173 0.522 0.000
+two d 0x10010 flip 6 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.181 0.509 0.000 oppose 0.501 0.156 0.497 0.000
+two d 0x10010 flip 7 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.174 0.501 0.174 oppose 0.521 0.335 0.498 0.000
+two d 0x10010 flip 9 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.179 0.501 0.170 oppose 0.512 0.168 0.478 0.000
+two d 0x10010 flip 10 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.499 0.180 0.488 0.000 oppose 0.508 0.147 0.493 0.000
+two d 0x10010 flip 11 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.172 0.489 0.000 oppose 0.505 0.151 0.515 0.000
+two d 0x10010 flip 12 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.168 0.511 0.000 oppose 0.489 0.149 0.489 0.000
+two d 0x10010 flip 13 Bpc 0x1e8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.131 0.495 0.145 oppose 0.498 0.401 0.494 0.496
+two d 0x10010 flip 14 Bpc 0x120 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.167 0.507 0.168 oppose 0.490 0.411 0.492 0.495
+two d 0x10010 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.474 0.172 0.492 0.177 oppose 0.516 0.464 0.498 0.454
+
+===== RUN 4  label=m_0x10020  target=gamma  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x10020 flip None Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.485 0.534 0.482 [113:785 122:815 ] [113:824 122:776 ] [113:746 122:460 123:394 ] [113:829 122:771 ] corr 0.501 0.187 0.499 0.174 oppose 0.499 0.446 0.497 0.471
+two d 0x10020 flip 0 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.145 0.501 0.175 oppose 0.495 0.141 0.483 0.000
+two d 0x10020 flip 1 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.172 0.513 0.000 oppose 0.534 0.162 0.507 0.000
+two d 0x10020 flip 2 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.174 0.500 0.000 oppose 0.508 0.157 0.501 0.000
+two d 0x10020 flip 3 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.173 0.482 0.000 oppose 0.506 0.158 0.504 0.000
+two d 0x10020 flip 4 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.166 0.523 0.000 oppose 0.518 0.172 0.494 0.000
+two d 0x10020 flip 5 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.179 0.477 0.000 oppose 0.501 0.169 0.522 0.000
+two d 0x10020 flip 6 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.511 0.181 0.507 0.000 oppose 0.502 0.158 0.499 0.000
+two d 0x10020 flip 7 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.173 0.504 0.174 oppose 0.521 0.334 0.499 0.000
+two d 0x10020 flip 9 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.498 0.179 0.501 0.170 oppose 0.514 0.169 0.479 0.000
+two d 0x10020 flip 10 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.499 0.179 0.490 0.000 oppose 0.507 0.149 0.494 0.000
+two d 0x10020 flip 11 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.173 0.488 0.000 oppose 0.504 0.151 0.515 0.000
+two d 0x10020 flip 12 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.170 0.508 0.000 oppose 0.489 0.149 0.491 0.000
+two d 0x10020 flip 13 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.130 0.496 0.146 oppose 0.497 0.402 0.492 0.493
+two d 0x10020 flip 14 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.493 0.169 0.508 0.168 oppose 0.487 0.415 0.493 0.494
+two d 0x10020 flip 15 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.473 0.171 0.491 0.178 oppose 0.514 0.459 0.495 0.452
+
+===== RUN 5  label=m_0x10040  target=gamma  gem5_rc=0  wall=44s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x10040 flip None Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.493 0.499 0.499 0.473 [113:811 122:789 ] [113:801 122:799 ] [113:802 122:798 ] [113:843 122:757 ] corr 0.492 0.173 0.507 0.247 oppose 0.483 0.451 0.499 0.477
+two d 0x10040 flip 0 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.148 0.494 0.214 oppose 0.489 0.149 0.510 0.000
+two d 0x10040 flip 1 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.504 0.174 0.498 0.000 oppose 0.539 0.174 0.511 0.000
+two d 0x10040 flip 2 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.171 0.506 0.000 oppose 0.509 0.162 0.492 0.000
+two d 0x10040 flip 3 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.519 0.174 0.501 0.000 oppose 0.504 0.177 0.506 0.000
+two d 0x10040 flip 4 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.508 0.168 0.511 0.000 oppose 0.503 0.181 0.501 0.000
+two d 0x10040 flip 5 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.499 0.179 0.481 0.000 oppose 0.505 0.181 0.513 0.000
+two d 0x10040 flip 6 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.171 0.509 0.000 oppose 0.506 0.163 0.490 0.000
+two d 0x10040 flip 7 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.167 0.486 0.253 oppose 0.512 0.371 0.501 0.000
+two d 0x10040 flip 9 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.167 0.482 0.201 oppose 0.510 0.181 0.503 0.000
+two d 0x10040 flip 10 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.511 0.183 0.491 0.000 oppose 0.495 0.156 0.509 0.000
+two d 0x10040 flip 11 Bpc 0x220 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.522 0.233 0.507 0.000 oppose 0.531 0.243 0.513 0.000
+two d 0x10040 flip 12 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.499 0.174 0.508 0.000 oppose 0.489 0.162 0.486 0.000
+two d 0x10040 flip 13 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.504 0.126 0.509 0.179 oppose 0.489 0.404 0.478 0.503
+two d 0x10040 flip 14 Bpc 0x2a4 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.507 0.173 0.474 0.239 oppose 0.497 0.431 0.486 0.463
+two d 0x10040 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.464 0.164 0.464 0.230 oppose 0.507 0.449 0.511 0.449
+
+===== RUN 6  label=m_0x10080  target=gamma  gem5_rc=0  wall=46s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x10080 flip None Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.484 0.534 0.482 [113:785 122:815 ] [113:825 122:775 ] [113:746 122:854 ] [113:829 122:771 ] corr 0.502 0.187 0.499 0.172 oppose 0.497 0.449 0.497 0.475
+two d 0x10080 flip 0 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.145 0.501 0.175 oppose 0.495 0.142 0.485 0.000
+two d 0x10080 flip 1 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.173 0.511 0.000 oppose 0.534 0.160 0.504 0.000
+two d 0x10080 flip 2 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.174 0.499 0.000 oppose 0.511 0.155 0.499 0.000
+two d 0x10080 flip 3 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.174 0.482 0.000 oppose 0.508 0.158 0.506 0.000
+two d 0x10080 flip 4 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.506 0.168 0.524 0.000 oppose 0.521 0.172 0.496 0.000
+two d 0x10080 flip 5 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.176 0.477 0.000 oppose 0.497 0.172 0.522 0.000
+two d 0x10080 flip 6 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.511 0.182 0.508 0.000 oppose 0.501 0.158 0.497 0.000
+two d 0x10080 flip 7 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.173 0.504 0.176 oppose 0.519 0.335 0.500 0.000
+two d 0x10080 flip 9 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.498 0.178 0.501 0.172 oppose 0.514 0.170 0.478 0.000
+two d 0x10080 flip 10 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.499 0.180 0.490 0.000 oppose 0.507 0.151 0.496 0.000
+two d 0x10080 flip 11 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.175 0.488 0.000 oppose 0.500 0.150 0.515 0.000
+two d 0x10080 flip 12 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.169 0.507 0.000 oppose 0.491 0.150 0.490 0.000
+two d 0x10080 flip 13 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.131 0.494 0.145 oppose 0.500 0.401 0.492 0.492
+two d 0x10080 flip 14 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.167 0.510 0.167 oppose 0.489 0.407 0.489 0.494
+two d 0x10080 flip 15 Bpc 0x214 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.474 0.171 0.491 0.178 oppose 0.516 0.461 0.495 0.453
+
+===== RUN 7  label=m_0x10100  target=gamma  gem5_rc=0  wall=44s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x10100 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.482 0.534 0.482 [113:786 122:814 ] [113:828 122:772 ] [113:746 122:854 ] [113:829 122:771 ] corr 0.502 0.186 0.500 0.175 oppose 0.501 0.443 0.496 0.473
+two d 0x10100 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.488 0.145 0.504 0.177 oppose 0.496 0.142 0.481 0.000
+two d 0x10100 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.172 0.511 0.000 oppose 0.536 0.163 0.507 0.000
+two d 0x10100 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.514 0.175 0.496 0.000 oppose 0.509 0.157 0.506 0.000
+two d 0x10100 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.173 0.487 0.000 oppose 0.507 0.159 0.505 0.000
+two d 0x10100 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.506 0.168 0.526 0.000 oppose 0.518 0.172 0.493 0.000
+two d 0x10100 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.176 0.479 0.000 oppose 0.496 0.174 0.521 0.000
+two d 0x10100 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.511 0.181 0.511 0.000 oppose 0.501 0.156 0.502 0.000
+two d 0x10100 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.172 0.501 0.174 oppose 0.521 0.333 0.499 0.000
+two d 0x10100 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.177 0.501 0.170 oppose 0.513 0.169 0.477 0.000
+two d 0x10100 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.180 0.492 0.000 oppose 0.511 0.148 0.492 0.000
+two d 0x10100 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.172 0.489 0.000 oppose 0.506 0.149 0.515 0.000
+two d 0x10100 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.169 0.507 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x10100 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.131 0.496 0.145 oppose 0.498 0.398 0.490 0.491
+two d 0x10100 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.167 0.509 0.168 oppose 0.487 0.412 0.492 0.499
+two d 0x10100 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.472 0.169 0.491 0.179 oppose 0.518 0.459 0.499 0.454
+
+===== RUN 8  label=m_0x500  target=gamma  gem5_rc=0  wall=45s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x500 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.483 0.529 0.483 [113:785 122:815 ] [113:827 122:773 ] [113:753 122:847 ] [113:827 122:773 ] corr 0.503 0.187 0.500 0.175 oppose 0.496 0.447 0.497 0.473
+two d 0x500 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.488 0.146 0.500 0.178 oppose 0.491 0.144 0.481 0.000
+two d 0x500 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.175 0.512 0.000 oppose 0.533 0.162 0.504 0.000
+two d 0x500 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.510 0.175 0.494 0.000 oppose 0.509 0.158 0.503 0.000
+two d 0x500 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.504 0.172 0.486 0.000 oppose 0.511 0.161 0.504 0.000
+two d 0x500 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.504 0.167 0.526 0.000 oppose 0.518 0.173 0.492 0.000
+two d 0x500 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.176 0.477 0.000 oppose 0.497 0.172 0.521 0.000
+two d 0x500 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.181 0.511 0.000 oppose 0.497 0.158 0.496 0.000
+two d 0x500 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.171 0.500 0.176 oppose 0.519 0.334 0.500 0.000
+two d 0x500 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.179 0.501 0.172 oppose 0.512 0.169 0.476 0.000
+two d 0x500 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.498 0.183 0.494 0.000 oppose 0.508 0.151 0.494 0.000
+two d 0x500 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.172 0.489 0.000 oppose 0.504 0.148 0.516 0.000
+two d 0x500 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.169 0.507 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x500 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.133 0.496 0.145 oppose 0.496 0.396 0.492 0.488
+two d 0x500 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.500 0.169 0.509 0.169 oppose 0.489 0.411 0.493 0.499
+two d 0x500 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.474 0.171 0.489 0.179 oppose 0.517 0.456 0.499 0.453
+
+===== RUN 9  label=m_0x900  target=gamma  gem5_rc=0  wall=46s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x900 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.511 0.482 0.529 0.482 [113:782 122:818 ] [113:829 122:771 ] [113:753 122:847 ] [113:828 122:772 ] corr 0.502 0.186 0.501 0.174 oppose 0.499 0.443 0.497 0.472
+two d 0x900 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.490 0.144 0.501 0.177 oppose 0.494 0.144 0.482 0.000
+two d 0x900 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.171 0.512 0.000 oppose 0.536 0.161 0.502 0.000
+two d 0x900 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.513 0.173 0.497 0.000 oppose 0.509 0.156 0.504 0.000
+two d 0x900 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.174 0.486 0.000 oppose 0.508 0.159 0.504 0.000
+two d 0x900 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.506 0.168 0.525 0.000 oppose 0.521 0.171 0.492 0.000
+two d 0x900 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.177 0.478 0.000 oppose 0.497 0.171 0.522 0.000
+two d 0x900 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.179 0.512 0.000 oppose 0.499 0.156 0.498 0.000
+two d 0x900 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.171 0.501 0.174 oppose 0.519 0.333 0.500 0.000
+two d 0x900 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.177 0.501 0.171 oppose 0.512 0.168 0.476 0.000
+two d 0x900 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.180 0.492 0.000 oppose 0.509 0.148 0.492 0.000
+two d 0x900 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.173 0.489 0.000 oppose 0.504 0.148 0.516 0.000
+two d 0x900 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.168 0.507 0.000 oppose 0.488 0.149 0.490 0.000
+two d 0x900 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.133 0.496 0.144 oppose 0.497 0.397 0.492 0.491
+two d 0x900 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.167 0.509 0.167 oppose 0.487 0.411 0.491 0.497
+two d 0x900 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.471 0.172 0.491 0.178 oppose 0.518 0.459 0.497 0.453
+
+===== RUN 10  label=m_0x1100  target=gamma  gem5_rc=0  wall=46s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x1100 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.483 0.529 0.481 [113:785 122:815 ] [113:827 122:773 ] [113:754 122:846 ] [113:831 122:769 ] corr 0.501 0.186 0.501 0.176 oppose 0.501 0.446 0.496 0.472
+two d 0x1100 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.490 0.145 0.503 0.177 oppose 0.494 0.142 0.479 0.000
+two d 0x1100 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.171 0.509 0.000 oppose 0.532 0.159 0.504 0.000
+two d 0x1100 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.175 0.497 0.000 oppose 0.509 0.157 0.504 0.000
+two d 0x1100 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.174 0.487 0.000 oppose 0.509 0.159 0.504 0.000
+two d 0x1100 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.168 0.526 0.000 oppose 0.518 0.172 0.493 0.000
+two d 0x1100 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.176 0.476 0.000 oppose 0.499 0.173 0.521 0.000
+two d 0x1100 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.180 0.511 0.000 oppose 0.503 0.157 0.496 0.000
+two d 0x1100 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.487 0.171 0.501 0.176 oppose 0.519 0.334 0.498 0.000
+two d 0x1100 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.498 0.177 0.502 0.170 oppose 0.513 0.168 0.476 0.000
+two d 0x1100 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.179 0.492 0.000 oppose 0.510 0.148 0.492 0.000
+two d 0x1100 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.171 0.490 0.000 oppose 0.502 0.149 0.515 0.000
+two d 0x1100 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.169 0.506 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x1100 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.132 0.496 0.146 oppose 0.497 0.398 0.491 0.491
+two d 0x1100 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.168 0.510 0.167 oppose 0.487 0.411 0.491 0.497
+two d 0x1100 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.473 0.171 0.490 0.178 oppose 0.516 0.460 0.499 0.452
+
+===== RUN 11  label=m_0x2100  target=gamma  gem5_rc=0  wall=44s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x2100 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.483 0.529 0.481 [113:785 122:815 ] [113:827 122:773 ] [113:754 122:846 ] [113:831 122:769 ] corr 0.501 0.186 0.501 0.176 oppose 0.501 0.446 0.496 0.472
+two d 0x2100 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.490 0.145 0.503 0.177 oppose 0.494 0.142 0.479 0.000
+two d 0x2100 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.171 0.509 0.000 oppose 0.532 0.159 0.504 0.000
+two d 0x2100 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.175 0.497 0.000 oppose 0.509 0.157 0.504 0.000
+two d 0x2100 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.174 0.487 0.000 oppose 0.509 0.159 0.504 0.000
+two d 0x2100 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.168 0.526 0.000 oppose 0.518 0.172 0.493 0.000
+two d 0x2100 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.176 0.476 0.000 oppose 0.499 0.173 0.521 0.000
+two d 0x2100 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.180 0.511 0.000 oppose 0.503 0.157 0.496 0.000
+two d 0x2100 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.487 0.171 0.501 0.176 oppose 0.519 0.334 0.498 0.000
+two d 0x2100 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.498 0.177 0.502 0.170 oppose 0.513 0.168 0.476 0.000
+two d 0x2100 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.179 0.492 0.000 oppose 0.510 0.148 0.492 0.000
+two d 0x2100 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.171 0.490 0.000 oppose 0.502 0.149 0.515 0.000
+two d 0x2100 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.169 0.506 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x2100 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.132 0.496 0.146 oppose 0.497 0.398 0.491 0.491
+two d 0x2100 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.168 0.510 0.167 oppose 0.487 0.411 0.491 0.497
+two d 0x2100 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.473 0.171 0.490 0.178 oppose 0.516 0.460 0.499 0.452
+
+===== RUN 12  label=m_0x4100  target=gamma  gem5_rc=0  wall=43s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x4100 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.483 0.529 0.481 [113:785 122:815 ] [113:827 122:773 ] [113:754 122:846 ] [113:831 122:769 ] corr 0.501 0.186 0.501 0.176 oppose 0.501 0.446 0.496 0.472
+two d 0x4100 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.490 0.145 0.503 0.177 oppose 0.494 0.142 0.479 0.000
+two d 0x4100 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.171 0.509 0.000 oppose 0.532 0.159 0.504 0.000
+two d 0x4100 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.175 0.497 0.000 oppose 0.509 0.157 0.504 0.000
+two d 0x4100 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.174 0.487 0.000 oppose 0.509 0.159 0.504 0.000
+two d 0x4100 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.168 0.526 0.000 oppose 0.518 0.172 0.493 0.000
+two d 0x4100 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.176 0.476 0.000 oppose 0.499 0.173 0.521 0.000
+two d 0x4100 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.180 0.511 0.000 oppose 0.503 0.157 0.496 0.000
+two d 0x4100 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.487 0.171 0.501 0.176 oppose 0.519 0.334 0.498 0.000
+two d 0x4100 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.498 0.177 0.502 0.170 oppose 0.513 0.168 0.476 0.000
+two d 0x4100 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.179 0.492 0.000 oppose 0.510 0.148 0.492 0.000
+two d 0x4100 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.171 0.490 0.000 oppose 0.502 0.149 0.515 0.000
+two d 0x4100 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.169 0.506 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x4100 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.132 0.496 0.146 oppose 0.497 0.398 0.491 0.491
+two d 0x4100 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.168 0.510 0.167 oppose 0.487 0.411 0.491 0.497
+two d 0x4100 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.473 0.171 0.490 0.178 oppose 0.516 0.460 0.499 0.452
+
+===== RUN 13  label=m_0x8100  target=gamma  gem5_rc=0  wall=42s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x8100 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.483 0.529 0.481 [113:785 122:815 ] [113:827 122:773 ] [113:754 122:846 ] [113:831 122:769 ] corr 0.501 0.186 0.501 0.176 oppose 0.501 0.446 0.496 0.472
+two d 0x8100 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.490 0.145 0.503 0.177 oppose 0.494 0.142 0.479 0.000
+two d 0x8100 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.492 0.171 0.509 0.000 oppose 0.532 0.159 0.504 0.000
+two d 0x8100 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.512 0.175 0.497 0.000 oppose 0.509 0.157 0.504 0.000
+two d 0x8100 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.174 0.487 0.000 oppose 0.509 0.159 0.504 0.000
+two d 0x8100 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.505 0.168 0.526 0.000 oppose 0.518 0.172 0.493 0.000
+two d 0x8100 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.176 0.476 0.000 oppose 0.499 0.173 0.521 0.000
+two d 0x8100 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.509 0.180 0.511 0.000 oppose 0.503 0.157 0.496 0.000
+two d 0x8100 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.487 0.171 0.501 0.176 oppose 0.519 0.334 0.498 0.000
+two d 0x8100 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.498 0.177 0.502 0.170 oppose 0.513 0.168 0.476 0.000
+two d 0x8100 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.179 0.492 0.000 oppose 0.510 0.148 0.492 0.000
+two d 0x8100 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.171 0.490 0.000 oppose 0.502 0.149 0.515 0.000
+two d 0x8100 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.169 0.506 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x8100 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.132 0.496 0.146 oppose 0.497 0.398 0.491 0.491
+two d 0x8100 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.495 0.168 0.510 0.167 oppose 0.487 0.411 0.491 0.497
+two d 0x8100 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.473 0.171 0.490 0.178 oppose 0.516 0.460 0.499 0.452
+
+===== RUN 14  label=m_0x20100  target=gamma  gem5_rc=0  wall=42s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x20100 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.482 0.534 0.482 [113:786 122:814 ] [113:828 122:772 ] [113:746 122:854 ] [113:829 122:771 ] corr 0.502 0.186 0.500 0.175 oppose 0.501 0.443 0.496 0.473
+two d 0x20100 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.488 0.145 0.504 0.177 oppose 0.496 0.142 0.481 0.000
+two d 0x20100 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.172 0.511 0.000 oppose 0.536 0.163 0.507 0.000
+two d 0x20100 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.514 0.175 0.496 0.000 oppose 0.509 0.157 0.506 0.000
+two d 0x20100 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.173 0.487 0.000 oppose 0.507 0.159 0.505 0.000
+two d 0x20100 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.506 0.168 0.526 0.000 oppose 0.518 0.172 0.493 0.000
+two d 0x20100 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.176 0.479 0.000 oppose 0.496 0.174 0.521 0.000
+two d 0x20100 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.511 0.181 0.511 0.000 oppose 0.501 0.156 0.502 0.000
+two d 0x20100 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.172 0.501 0.174 oppose 0.521 0.333 0.499 0.000
+two d 0x20100 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.177 0.501 0.170 oppose 0.513 0.169 0.477 0.000
+two d 0x20100 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.180 0.492 0.000 oppose 0.511 0.148 0.492 0.000
+two d 0x20100 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.172 0.489 0.000 oppose 0.506 0.149 0.515 0.000
+two d 0x20100 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.169 0.507 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x20100 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.131 0.496 0.145 oppose 0.498 0.398 0.490 0.491
+two d 0x20100 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.167 0.509 0.168 oppose 0.487 0.412 0.492 0.499
+two d 0x20100 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.472 0.169 0.491 0.179 oppose 0.518 0.459 0.499 0.454
+
+===== RUN 15  label=m_0x40100  target=gamma  gem5_rc=0  wall=37s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+two d 0x40100 flip None Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 indep 0.509 0.482 0.534 0.482 [113:786 122:814 ] [113:828 122:772 ] [113:746 122:854 ] [113:829 122:771 ] corr 0.502 0.186 0.500 0.175 oppose 0.501 0.443 0.496 0.473
+two d 0x40100 flip 0 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.488 0.145 0.504 0.177 oppose 0.496 0.142 0.481 0.000
+two d 0x40100 flip 1 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.172 0.511 0.000 oppose 0.536 0.163 0.507 0.000
+two d 0x40100 flip 2 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.514 0.175 0.496 0.000 oppose 0.509 0.157 0.506 0.000
+two d 0x40100 flip 3 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.502 0.173 0.487 0.000 oppose 0.507 0.159 0.505 0.000
+two d 0x40100 flip 4 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.506 0.168 0.526 0.000 oppose 0.518 0.172 0.493 0.000
+two d 0x40100 flip 5 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.494 0.176 0.479 0.000 oppose 0.496 0.174 0.521 0.000
+two d 0x40100 flip 6 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.511 0.181 0.511 0.000 oppose 0.501 0.156 0.502 0.000
+two d 0x40100 flip 7 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.491 0.172 0.501 0.174 oppose 0.521 0.333 0.499 0.000
+two d 0x40100 flip 9 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.497 0.177 0.501 0.170 oppose 0.513 0.169 0.477 0.000
+two d 0x40100 flip 10 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.501 0.180 0.492 0.000 oppose 0.511 0.148 0.492 0.000
+two d 0x40100 flip 11 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.489 0.172 0.489 0.000 oppose 0.506 0.149 0.515 0.000
+two d 0x40100 flip 12 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.169 0.507 0.000 oppose 0.489 0.149 0.490 0.000
+two d 0x40100 flip 13 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.131 0.496 0.145 oppose 0.498 0.398 0.490 0.491
+two d 0x40100 flip 14 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.496 0.167 0.509 0.168 oppose 0.487 0.412 0.492 0.499
+two d 0x40100 flip 15 Bpc 0x2a8 | T 0.000 0.000 0.000 0.000 NT 0.000 0.000 0.000 0.000 corr 0.472 0.169 0.491 0.179 oppose 0.518 0.459 0.499 0.454
+
+runs=15
