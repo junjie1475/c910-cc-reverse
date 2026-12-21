@@ -1,0 +1,202 @@
+===== RUN 1  label=fr  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+F+R same-core victim: exact-decode 100/100, total below-threshold(60)=100
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=132 p10=132 med=132 p90=161 max=888 mean=148.2
+F+R same-core victim idle: exact-decode 0/100, total below-threshold(60)=0
+   secret line                     n=100 min=132 p10=132 med=132 p90=161 max=837 mean=145.1
+   other lines                     n=1500 min=132 p10=132 med=132 p90=161 max=887 mean=149.8
+no-reset control: exact-decode 0/100, total below-threshold(60)=1600
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=23 p10=23 med=23 p90=23 max=37 mean=23.0
+E+R L1-evict same-core (thr 30): exact-decode 100/100, total below-threshold(30)=100
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=37 p10=37 med=37 p90=37 max=37 mean=37.0
+E+R L1-evict idle: exact-decode 0/100, total below-threshold(30)=0
+   secret line                     n=100 min=37 p10=37 med=37 p90=37 max=37 mean=37.0
+   other lines                     n=1500 min=37 p10=37 med=37 p90=37 max=37 mean=37.0
+E+R L2-evict same-core: exact-decode 100/100, total below-threshold(60)=100
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=132 p10=161 med=189 p90=189 max=875 mean=189.9
+E+R L2-evict idle: exact-decode 0/100, total below-threshold(60)=0
+   secret line                     n=100 min=132 p10=161 med=189 p90=189 max=712 mean=183.6
+   other lines                     n=1500 min=132 p10=161 med=189 p90=189 max=883 mean=188.6
+
+===== RUN 2  label=frx  target=alpha  gem5_rc=0  wall=9s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+F+R cross-core: exact-decode 100/100, total below-threshold(100)=100
+   secret line                     n=100 min=39 p10=39 med=39 p90=39 max=39 mean=39.0
+   other lines                     n=1500 min=132 p10=132 med=134 p90=163 max=882 mean=152.4
+F+R cross-core idle: exact-decode 0/100, total below-threshold(100)=0
+   secret line                     n=100 min=134 p10=134 med=134 p90=163 max=731 mean=150.3
+   other lines                     n=1500 min=134 p10=134 med=134 p90=163 max=883 mean=150.5
+E+R L2-evict cross-core: exact-decode 16/100, total below-threshold(100)=16
+   secret line                     n=100 min=39 p10=39 med=191 p90=191 max=879 mean=171.6
+   other lines                     n=1500 min=134 p10=163 med=191 p90=191 max=882 mean=189.8
+E+R L2-evict cross-core idle: exact-decode 0/100, total below-threshold(100)=0
+   secret line                     n=100 min=163 p10=163 med=191 p90=191 max=734 mean=187.5
+   other lines                     n=1500 min=134 p10=163 med=191 p90=191 max=886 mean=190.8
+
+===== RUN 3  label=x  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+flushed, other idle                n=64 min=132 p10=132 med=132 p90=132 max=697 mean=149.4
+flushed, other loaded              n=64 min=39 p10=39 med=39 p90=39 max=39 mean=39.0
+flushed, other stored(dirty)       n=64 min=29 p10=29 med=29 p90=29 max=29 mean=29.0
+both loaded                        n=64 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+mine then other stored             n=64 min=29 p10=29 med=29 p90=29 max=29 mean=29.0
+other: load,reload                 n=64 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+other: load,[me nop],reload        n=64 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+other: load,[me flush],reload      n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+other: load,[me inval],reload      n=64 min=77 p10=77 med=77 p90=161 max=161 mean=94.1
+other: load,[me clean],reload      n=64 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+other: load,[me L2-evict],reload   n=64 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+other dirty,me flush: new=64 old=0
+other dirty,me inval: new=0 old=64
+other dirty,me clean+inval: new=64 old=0
+
+===== RUN 4  label=sem  target=alpha  gem5_rc=0  wall=24s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+store,inval: new=0 old=64
+store,clean,inval: new=64 old=0
+store,evict-to-L2,inval: new=0 old=64
+clean,flush,delay 0                n=64 min=161 p10=161 med=161 p90=189 max=873 mean=187.8
+dirty,flush,delay 0                n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+clean,flush,delay 100              n=64 min=77 p10=77 med=77 p90=161 max=189 mean=101.1
+dirty,flush,delay 100              n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+clean,flush,delay 1000             n=64 min=77 p10=77 med=77 p90=77 max=161 mean=82.2
+dirty,flush,delay 1000             n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+clean,flush,delay 10000            n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+dirty,flush,delay 10000            n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+clean,flush,delay 100000           n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+dirty,flush,delay 100000           n=64 min=77 p10=77 med=77 p90=77 max=77 mean=77.0
+dirty,flush,+8 other dirty flush   n=64 min=77 p10=77 med=77 p90=132 max=161 mean=83.5
+dirty,flush,+16 other dirty flush  n=64 min=77 p10=77 med=77 p90=77 max=132 mean=81.3
+dirty,flush,+32 other dirty flush  n=64 min=77 p10=77 med=132 p90=161 max=869 mean=162.9
+dirty,flush,+64 other dirty flush  n=64 min=77 p10=132 med=132 p90=184 max=816 mean=186.0
+dirty,flush,+128 other dirty flush n=64 min=161 p10=161 med=161 p90=161 max=348 mean=165.2
+dirty,flush,+256 other dirty flush n=64 min=161 p10=161 med=161 p90=161 max=700 mean=178.0
+dirty,flush,+512 other dirty flush n=64 min=161 p10=161 med=394 p90=809 max=837 mean=414.4
+dirty,flush,ld,flush,ld2           n=64 min=77 p10=77 med=77 p90=78 max=78 mean=77.2
+
+===== RUN 5  label=optime  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cbo.flush time on uncached         n=64 min=60 p10=60 med=60 p90=60 max=367 mean=65.2
+cbo.flush time on L1 clean         n=64 min=60 p10=60 med=60 p90=60 max=69 mean=60.4
+cbo.flush time on L1 dirty         n=64 min=65 p10=65 med=65 p90=65 max=65 mean=65.0
+cbo.flush time on L2-only clean    n=64 min=60 p10=60 med=60 p90=60 max=60 mean=60.0
+cbo.flush time on other-core clean n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.flush time on other-core dirty n=64 min=67 p10=67 med=67 p90=67 max=67 mean=67.0
+cbo.clean time on uncached         n=64 min=62 p10=62 med=62 p90=62 max=71 mean=62.6
+cbo.clean time on L1 clean         n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.clean time on L1 dirty         n=64 min=61 p10=61 med=61 p90=61 max=61 mean=61.0
+cbo.clean time on L2-only clean    n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.clean time on other-core clean n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.clean time on other-core dirty n=64 min=67 p10=67 med=67 p90=67 max=67 mean=67.0
+cbo.inval time on uncached         n=64 min=62 p10=62 med=62 p90=62 max=71 mean=62.6
+cbo.inval time on L1 clean         n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.inval time on L1 dirty         n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.inval time on L2-only clean    n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.inval time on other-core clean n=64 min=62 p10=62 med=62 p90=62 max=62 mean=62.0
+cbo.inval time on other-core dirty n=64 min=34 p10=34 med=34 p90=34 max=34 mean=34.0
+
+===== RUN 6  label=pp1  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+P+P L1 same-core: argmax-decode 60/60 (chance 1.9)
+   victim set probe                n=60 min=108 p10=108 med=108 p90=108 max=122 mean=108.2
+   other sets probe                n=1860 min=94 p10=94 med=94 p90=94 max=108 mean=94.4
+P+P L1 idle: argmax-decode 2/60 (chance 1.9)
+   victim set probe                n=60 min=94 p10=94 med=94 p90=94 max=108 mean=94.5
+   other sets probe                n=1860 min=94 p10=94 med=94 p90=94 max=108 mean=94.4
+P+P L1 same-core: argmax-decode 60/60 (chance 1.9)
+   victim set probe                n=60 min=108 p10=108 med=108 p90=108 max=122 mean=108.2
+   other sets probe                n=1860 min=94 p10=94 med=94 p90=94 max=108 mean=94.4
+P+P L1 idle: argmax-decode 1/60 (chance 1.9)
+   victim set probe                n=60 min=94 p10=94 med=94 p90=94 max=108 mean=94.7
+   other sets probe                n=1860 min=94 p10=94 med=94 p90=94 max=108 mean=94.4
+
+===== RUN 7  label=ppx  target=alpha  gem5_rc=0  wall=16s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+P+P L2 same-core: argmax-decode 60/60 (chance 3.8)
+   victim set probe                n=60 min=684 p10=684 med=712 p90=712 max=971 mean=709.3
+   other sets probe                n=900 min=546 p10=546 med=546 p90=546 max=546 mean=546.0
+P+P L2 same-core idle: argmax-decode 5/60 (chance 3.8)
+   victim set probe                n=60 min=546 p10=546 med=546 p90=546 max=546 mean=546.0
+   other sets probe                n=900 min=546 p10=546 med=546 p90=546 max=546 mean=546.0
+P+P L2 cross-core: argmax-decode 19/60 (chance 3.8)
+   victim set probe                n=60 min=537 p10=537 med=546 p90=698 max=712 mean=581.4
+   other sets probe                n=900 min=537 p10=546 med=546 p90=546 max=546 mean=545.5
+P+P L2 cross-core idle: argmax-decode 2/60 (chance 3.8)
+   victim set probe                n=60 min=537 p10=546 med=546 p90=546 max=546 mean=545.7
+   other sets probe                n=900 min=537 p10=546 med=546 p90=546 max=546 mean=545.5
+P+P L2 cross-core,victim self-flush first: argmax-decode 60/60 (chance 3.8)
+   victim set probe                n=60 min=670 p10=670 med=698 p90=698 max=1033 mean=703.1
+   other sets probe                n=900 min=537 p10=546 med=546 p90=546 max=546 mean=545.5
+
+===== RUN 8  label=scan  target=alpha  gem5_rc=0  wall=37s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+victim va=0x4000000001806a40 big=0x4000000000000000
+set 617 signalled 3/3 (page-offset set bits match)
+
+===== RUN 9  label=ic  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+call hot                           n=32 min=13 p10=13 med=13 p90=13 max=21 mean=13.8
+after cbo.flush                    n=32 min=97 p10=104 med=133 p90=133 max=684 mean=153.7
+after cbo.inval                    n=32 min=84 p10=104 med=133 p90=133 max=627 mean=135.6
+after cbo.clean                    n=32 min=13 p10=13 med=13 p90=13 max=21 mean=13.5
+after fence.i                      n=32 min=13 p10=13 med=13 p90=13 max=21 mean=13.5
+after prefetch.i of flushed        n=32 min=13 p10=16 med=16 p90=16 max=332 mean=27.0
+text F+R: flush,victim EXECUTES,load n=32 min=38 p10=38 med=38 p90=38 max=38 mean=38.0
+text F+R: flush,no exec,load       n=32 min=132 p10=133 med=162 p90=162 max=869 mean=171.5
+
+runs=9
