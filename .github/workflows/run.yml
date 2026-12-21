@@ -1,0 +1,39 @@
+name: run-experiment
+
+on:
+  workflow_dispatch:
+    inputs:
+      exp:
+        description: "Experiment directory under exp/"
+        required: true
+      tag:
+        description: "Free-form tag so the driver can find this run"
+        required: false
+        default: ""
+
+run-name: "${{ inputs.exp }} ${{ inputs.tag }}"
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04-riscv
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run experiment
+        env:
+          EXP: ${{ inputs.exp }}
+        run: |
+          set -u
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          cd "exp/$EXP"
+          chmod +x run.sh
+          # Everything goes to the log and to out/log.txt
+          OUT="$GITHUB_WORKSPACE/out" timeout 50m ./run.sh 2>&1 | tee "$GITHUB_WORKSPACE/out/log.txt"
+          echo "exit=${PIPESTATUS[0]}" | tee -a "$GITHUB_WORKSPACE/out/log.txt"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out
+          path: out/
