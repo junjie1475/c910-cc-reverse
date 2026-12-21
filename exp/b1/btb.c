@@ -40,7 +40,7 @@ static uint8_t *build(int N,int isz,int stride,int G,void **entry){
   // fill with nops
   for(size_t o=0;o+1<pg;o+=2){ uint16_t n=0x0001; if(isz==4){ if(o%4==0){uint32_t w=0x13; memcpy(b+o,&w,4);} } else memcpy(b+o,&n,2); }
   if(isz==4) for(size_t o=0;o<pg;o+=4){uint32_t w=0x13; memcpy(b+o,&w,4);}
-  int g=G<N?G:N; if(N%g){fprintf(stderr,"N%%G\n");exit(4);}
+  int g=G<N?G:N; while(N%g) g/=2; if(g<2||(g&1)){fprintf(stderr,"N%%G\n");exit(4);}
   int *ord=malloc(sizeof(int)*N); int k=0;
   for(int base=0;base<N;base+=g){ for(int j=1;j<g;j+=2) ord[k++]=base+j; for(int j=0;j<g;j+=2) ord[k++]=base+j; }
   size_t tail=((size_t)N*stride+3)&~3ul;
