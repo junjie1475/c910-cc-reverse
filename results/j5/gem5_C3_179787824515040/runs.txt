@@ -1,0 +1,2 @@
+srepl alpha srepl irepl
+dclean alpha srepl dclean
