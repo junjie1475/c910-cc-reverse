@@ -1,0 +1,43 @@
+t1_same alpha d s16 same g_divloop 1 700 20 8 54 3
+t1_opp alpha d s16 opp g_divloop 1 700 20 8 54 3
+t10_same alpha d s16 same g_divloop 10 700 20 8 54 3
+t10_opp alpha d s16 opp g_divloop 10 700 20 8 54 3
+t100_same alpha d s16 same g_divloop 100 700 20 8 54 3
+t100_opp alpha d s16 opp g_divloop 100 700 20 8 54 3
+t1000_same alpha d s16 same g_divloop 1000 700 20 8 54 3
+t1000_opp alpha d s16 opp g_divloop 1000 700 20 8 54 3
+t10000_same alpha d s16 same g_divloop 10000 700 20 4 54 3
+t10000_opp alpha d s16 opp g_divloop 10000 700 20 4 54 3
+t80000_same alpha d s16 same g_divloop 80000 700 20 2 54 3
+t80000_opp alpha d s16 opp g_divloop 80000 700 20 2 54 3
+t800000_same alpha d s16 same g_divloop 800000 700 20 1 54 3
+t800000_opp alpha d s16 opp g_divloop 800000 700 20 1 54 3
+t0_same alpha d s16 same g_ret 1 700 20 8 54 3
+divline_same alpha d s16 same g_div_line 1 1 20 4 54 3
+nopline_same alpha d s16 same g_nop_line 1 1 20 4 54 3
+t0_opp alpha d s16 opp g_ret 1 700 20 8 54 3
+divline_opp alpha d s16 opp g_div_line 1 1 20 4 54 3
+nopline_opp alpha d s16 opp g_nop_line 1 1 20 4 54 3
+dense_n32 alpha d s16 same n_32 6 700 20 10 54 5
+dense_m32 alpha d s16 same m_32 6 700 20 10 54 5
+dense_n64 alpha d s16 same n_64 6 700 20 10 54 5
+dense_m64 alpha d s16 same m_64 6 700 20 10 54 5
+dense_n128 alpha d s16 same n_128 6 700 20 10 54 5
+dense_m128 alpha d s16 same m_128 6 700 20 10 54 5
+dense_n256 alpha d s16 same n_256 6 700 20 10 54 5
+dense_m256 alpha d s16 same m_256 6 700 20 10 54 5
+dense_n1024 alpha d s16 same n_1024 6 700 20 10 54 5
+dense_m1024 alpha d s16 same m_1024 6 700 20 10 54 5
+b_o0_0 alpha d s16 same b_o0 16 700 20 6 54 5
+b_o0_1 alpha d s16 same b_o0 17 700 20 6 54 5
+b_o4_0 alpha d s16 same b_o4 16 700 20 6 54 5
+b_o4_1 alpha d s16 same b_o4 17 700 20 6 54 5
+b_r0_0 alpha d s16 same b_r0 16 700 20 6 54 5
+b_r0_1 alpha d s16 same b_r0 17 700 20 6 54 5
+b_r4_0 alpha d s16 same b_r4 16 700 20 6 54 5
+b_r4_1 alpha d s16 same b_r4 17 700 20 6 54 5
+weak alpha s 3 N*8,T*8,N*1,g_ret,T*3 N*8,T*8,N*1,g_ret,N*3 T*8,N*8,T*1,g_ret,N*3 T*8,N*8,T*1,g_ret,T*3 T*8,N*8,g_ret,N*3 T*8,N*8,g_ret,T*3 N*8,T*8,g_ret,T*3 N*8,T*8,g_ret,N*3 N*8,T*8,N*1,g_divloop:10000,T*3 N*8,T*8,N*1,g_divloop:10000,N*3 T*8,N*8,T*1,g_divloop:10000,N*3 T*8,N*8,T*1,g_divloop:10000,T*3 T*8,N*8,g_divloop:10000,N*3 T*8,N*8,g_divloop:10000,T*3 N*8,T*8,g_divloop:10000,T*3 N*8,T*8,g_divloop:10000,N*3 N*8,T*8,N*1,g_div_line,T*3 N*8,T*8,N*1,g_div_line,N*3 T*8,N*8,T*1,g_div_line,N*3 T*8,N*8,T*1,g_div_line,T*3 T*8,N*8,g_div_line,N*3 T*8,N*8,g_div_line,T*3 N*8,T*8,g_div_line,T*3 N*8,T*8,g_div_line,N*3 N*8,T*8,N*1,g_nop_line,T*3 N*8,T*8,N*1,g_nop_line,N*3 T*8,N*8,T*1,g_nop_line,N*3 T*8,N*8,T*1,g_nop_line,T*3 T*8,N*8,g_nop_line,N*3 T*8,N*8,g_nop_line,T*3 N*8,T*8,g_nop_line,T*3 N*8,T*8,g_nop_line,N*3
+dose alpha s 3 N*8,T*8,al10*1,T*4 T*8,N*8,al10:1*1,T*4 N*8,T*8,ct10*1,T*4 T*8,N*8,ct10:1*1,T*4 N*8,T*8,al9*1,T*4 T*8,N*8,al9:1*1,T*4 N*8,T*8,al10*2,T*4 T*8,N*8,al10:1*2,T*4 N*8,T*8,ct10*2,T*4 T*8,N*8,ct10:1*2,T*4 N*8,T*8,al9*2,T*4 T*8,N*8,al9:1*2,T*4 N*8,T*8,al10*3,T*4 T*8,N*8,al10:1*3,T*4 N*8,T*8,ct10*3,T*4 T*8,N*8,ct10:1*3,T*4 N*8,T*8,al9*3,T*4 T*8,N*8,al9:1*3,T*4 N*8,T*8,al10*4,T*4 T*8,N*8,al10:1*4,T*4 N*8,T*8,ct10*4,T*4 T*8,N*8,ct10:1*4,T*4 N*8,T*8,al9*4,T*4 T*8,N*8,al9:1*4,T*4 N*8,T*8,al10*8,T*4 T*8,N*8,al10:1*8,T*4 N*8,T*8,ct10*8,T*4 T*8,N*8,ct10:1*8,T*4 N*8,T*8,al9*8,T*4 T*8,N*8,al9:1*8,T*4 N*8,T*8,T*4 T*8,N*8,T*4
+gran alpha s 3 N*8,T*8,p0*8,T*4 T*8,N*8,p0:1*8,T*4 N*8,T*8,p2*8,T*4 T*8,N*8,p2:1*8,T*4 N*8,T*8,p4*8,T*4 T*8,N*8,p4:1*8,T*4
+gapalias alpha s 3 N*8,T*8,al10*2,g_divloop:1000,T*4 N*8,T*8,al10*1,g_divloop:1000,T*4 N*8,T*8,al10*1,g_divloop:1000,al10*1,T*4
+alt alpha s 1 T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T,N,T T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T,T,T,N,T
