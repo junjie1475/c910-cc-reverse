@@ -1,0 +1,10 @@
+pre_none alpha probe pre_none 90 4 777
+pre_fcsr alpha probe pre_fcsr 90 4 777
+pre_fflags alpha probe pre_fflags 90 4 777
+pre_frm alpha probe pre_frm 90 4 777
+pre_cycle alpha probe pre_cycle 90 4 777
+none_r2 alpha probe none 90 4 999
+fcsr_r2 alpha probe fcsr 90 4 999
+fflags_r2 alpha probe fflags 90 4 999
+frm_r2 alpha probe frm 90 4 999
+noload_r2 alpha probe noload 90 4 999

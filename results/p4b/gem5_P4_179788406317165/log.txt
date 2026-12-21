@@ -1,0 +1,101 @@
+===== RUN 1  label=pre_none  target=alpha  gem5_rc=0  wall=96s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant pre_none trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA pre_none: slotA (wrong-path load before CSR in pre_* variants) hit 90/90
+RESULT pre_none: slotV hit 90/90 (100.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 27 other 136
+
+===== RUN 2  label=pre_fcsr  target=alpha  gem5_rc=0  wall=96s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant pre_fcsr trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA pre_fcsr: slotA (wrong-path load before CSR in pre_* variants) hit 90/90
+RESULT pre_fcsr: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 136 other 136
+
+===== RUN 3  label=pre_fflags  target=alpha  gem5_rc=0  wall=80s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant pre_fflags trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA pre_fflags: slotA (wrong-path load before CSR in pre_* variants) hit 90/90
+RESULT pre_fflags: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 136 other 165
+
+===== RUN 4  label=pre_frm  target=alpha  gem5_rc=0  wall=80s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant pre_frm trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA pre_frm: slotA (wrong-path load before CSR in pre_* variants) hit 90/90
+RESULT pre_frm: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 136 other 165
+
+===== RUN 5  label=pre_cycle  target=alpha  gem5_rc=0  wall=78s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant pre_cycle trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA pre_cycle: slotA (wrong-path load before CSR in pre_* variants) hit 90/90
+RESULT pre_cycle: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 136 other 136
+
+===== RUN 6  label=none_r2  target=alpha  gem5_rc=0  wall=78s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant none trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA none: slotA (wrong-path load before CSR in pre_* variants) hit 0/90
+RESULT none: slotV hit 90/90 (100.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 27 other 165
+
+===== RUN 7  label=fcsr_r2  target=alpha  gem5_rc=0  wall=82s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant fcsr trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA fcsr: slotA (wrong-path load before CSR in pre_* variants) hit 0/90
+RESULT fcsr: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 136 other 165
+
+===== RUN 8  label=fflags_r2  target=alpha  gem5_rc=0  wall=81s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant fflags trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA fflags: slotA (wrong-path load before CSR in pre_* variants) hit 0/90
+RESULT fflags: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 136 other 165
+
+===== RUN 9  label=frm_r2  target=alpha  gem5_rc=0  wall=81s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant frm trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA frm: slotA (wrong-path load before CSR in pre_* variants) hit 0/90
+RESULT frm: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 90/90  medlat V 136 other 165
+
+===== RUN 10  label=noload_r2  target=alpha  gem5_rc=0  wall=80s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+variant noload trials 90 ev 4.00MB timer 0: hit-med 27 miss-med 165 thr 96
+SLOTA noload: slotA (wrong-path load before CSR in pre_* variants) hit 0/90
+RESULT noload: slotV hit 0/90 (0.0%)  other-slots hit 0/1170 (0.0%)  train-slot0 hit 0/90  medlat V 165 other 165
+
+runs=10
