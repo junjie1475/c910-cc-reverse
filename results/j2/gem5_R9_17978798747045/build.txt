@@ -1,0 +1,5 @@
+-rwxr-xr-x 1 root root 9289848 Dec 21 19:04 alias
+-rwxr-xr-x 1 root root 9286824 Dec 21 19:04 fk2
+-rwxr-xr-x 1 root root 9281752 Dec 21 19:04 hist
+-rwxr-xr-x 1 root root 9369048 Dec 21 19:04 mt2
+build_rc=0

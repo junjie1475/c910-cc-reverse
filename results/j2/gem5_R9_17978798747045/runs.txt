@@ -1,0 +1,7 @@
+hist alpha hist
+mt2 alpha mt2
+fk0 alpha fk2 0
+fk1 alpha fk2 1
+al0 alpha alias 0 0 2000
+al32a alpha alias 32 0 520
+al32b alpha alias 32 520 2000
