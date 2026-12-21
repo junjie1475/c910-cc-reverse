@@ -1,0 +1,322 @@
+===== RUN 1  label=probe  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+affinity ret=8 errno=0 count=2
+cal n=1 cyc=22174 time=111 inst=130010 (expected inst ~130000)
+cal n=2 cyc=43385 time=217 inst=260010 (expected inst ~260000)
+cal n=4 cyc=86718 time=434 inst=520010 (expected inst ~520000)
+pthread_create #2 failed err=11 (Resource temporarily unavailable)
+contexts usable N=2
+INFO id=0 getcpu ret=0 cpu=0 node=0 tid=100 cyc=329600 time=1648 inst=1062122
+INFO id=1 getcpu ret=0 cpu=1 node=0 tid=101 cyc=332769 time=1663 inst=1112
+END
+
+===== RUN 2  label=alu  target=alpha  gem5_rc=0  wall=13s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+pthread_create #2 failed err=11 (Resource temporarily unavailable)
+contexts usable N=2
+INFO id=0 getcpu ret=0 cpu=0 node=0 tid=100 cyc=167563 time=837 inst=143553
+INFO id=1 getcpu ret=0 cpu=1 node=0 tid=101 cyc=171303 time=856 inst=1112
+M alu v=0 a=- none rep0 cyc=21699
+M alu v=0 a=- none rep1 cyc=21699
+M alu v=0 a=- none rep2 cyc=21699
+M alu v=0 a=1 spin rep0 cyc=21699 aprog=21537
+M alu v=0 a=1 spin rep1 cyc=21699 aprog=21713
+M alu v=0 a=1 spin rep2 cyc=21699 aprog=21721
+M alu v=0 a=1 alu rep0 cyc=21699 aprog=434
+M alu v=0 a=1 alu rep1 cyc=21699 aprog=435
+M alu v=0 a=1 alu rep2 cyc=21699 aprog=435
+M alu v=0 a=1 div rep0 cyc=21699 aprog=69
+M alu v=0 a=1 div rep1 cyc=21699 aprog=69
+M alu v=0 a=1 div rep2 cyc=21699 aprog=69
+M alu v=0 a=1 fmul rep0 cyc=21699 aprog=337
+M alu v=0 a=1 fmul rep1 cyc=21699 aprog=340
+M alu v=0 a=1 fmul rep2 cyc=21699 aprog=340
+M alu v=0 a=1 sweep64K rep0 cyc=21699 aprog=30
+M alu v=0 a=1 sweep64K rep1 cyc=21699 aprog=42
+M alu v=0 a=1 sweep64K rep2 cyc=21699 aprog=42
+M alu v=1 a=- none rep0 cyc=21719
+M alu v=1 a=- none rep1 cyc=21699
+M alu v=1 a=- none rep2 cyc=21699
+M alu v=1 a=0 spin rep0 cyc=21699 aprog=21677
+M alu v=1 a=0 spin rep1 cyc=21699 aprog=21717
+M alu v=1 a=0 spin rep2 cyc=21699 aprog=21722
+M alu v=1 a=0 alu rep0 cyc=21699 aprog=435
+M alu v=1 a=0 alu rep1 cyc=21699 aprog=435
+M alu v=1 a=0 alu rep2 cyc=21699 aprog=435
+M alu v=1 a=0 div rep0 cyc=21699 aprog=69
+M alu v=1 a=0 div rep1 cyc=21699 aprog=69
+M alu v=1 a=0 div rep2 cyc=21699 aprog=69
+M alu v=1 a=0 fmul rep0 cyc=21699 aprog=340
+M alu v=1 a=0 fmul rep1 cyc=21699 aprog=340
+M alu v=1 a=0 fmul rep2 cyc=21699 aprog=340
+M alu v=1 a=0 sweep64K rep0 cyc=21699 aprog=29
+M alu v=1 a=0 sweep64K rep1 cyc=21699 aprog=42
+M alu v=1 a=0 sweep64K rep2 cyc=21699 aprog=42
+SELF alu ctx=0 with alu cyc=55147
+SELF alu ctx=0 with div cyc=184765
+SELF alu ctx=0 with fmul cyc=58288
+SELF alu ctx=0 with sweep64K cyc=30000
+SELF alu ctx=1 with alu cyc=55028
+SELF alu ctx=1 with div cyc=184766
+SELF alu ctx=1 with fmul cyc=58288
+SELF alu ctx=1 with sweep64K cyc=30000
+END
+
+===== RUN 3  label=div  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+pthread_create #2 failed err=11 (Resource temporarily unavailable)
+contexts usable N=2
+INFO id=0 getcpu ret=0 cpu=0 node=0 tid=100 cyc=167563 time=837 inst=143549
+INFO id=1 getcpu ret=0 cpu=1 node=0 tid=101 cyc=171303 time=856 inst=1112
+M div v=0 a=- none rep0 cyc=32028
+M div v=0 a=- none rep1 cyc=32028
+M div v=0 a=- none rep2 cyc=32028
+M div v=0 a=1 spin rep0 cyc=32028 aprog=31866
+M div v=0 a=1 spin rep1 cyc=32028 aprog=32037
+M div v=0 a=1 spin rep2 cyc=32028 aprog=32044
+M div v=0 a=1 alu rep0 cyc=32028 aprog=636
+M div v=0 a=1 alu rep1 cyc=32028 aprog=641
+M div v=0 a=1 alu rep2 cyc=32028 aprog=641
+M div v=0 a=1 div rep0 cyc=32028 aprog=102
+M div v=0 a=1 div rep1 cyc=32028 aprog=102
+M div v=0 a=1 div rep2 cyc=32028 aprog=102
+M div v=0 a=1 fmul rep0 cyc=32028 aprog=499
+M div v=0 a=1 fmul rep1 cyc=32028 aprog=501
+M div v=0 a=1 fmul rep2 cyc=32028 aprog=501
+M div v=0 a=1 sweep64K rep0 cyc=32028 aprog=50
+M div v=0 a=1 sweep64K rep1 cyc=32028 aprog=62
+M div v=0 a=1 sweep64K rep2 cyc=32028 aprog=62
+M div v=1 a=- none rep0 cyc=32028
+M div v=1 a=- none rep1 cyc=32028
+M div v=1 a=- none rep2 cyc=32028
+M div v=1 a=0 spin rep0 cyc=32028 aprog=32007
+M div v=1 a=0 spin rep1 cyc=32028 aprog=32045
+M div v=1 a=0 spin rep2 cyc=32028 aprog=32045
+M div v=1 a=0 alu rep0 cyc=32028 aprog=641
+M div v=1 a=0 alu rep1 cyc=32028 aprog=641
+M div v=1 a=0 alu rep2 cyc=32028 aprog=641
+M div v=1 a=0 div rep0 cyc=32028 aprog=102
+M div v=1 a=0 div rep1 cyc=32028 aprog=102
+M div v=1 a=0 div rep2 cyc=32028 aprog=102
+M div v=1 a=0 fmul rep0 cyc=32028 aprog=501
+M div v=1 a=0 fmul rep1 cyc=32028 aprog=501
+M div v=1 a=0 fmul rep2 cyc=32028 aprog=501
+M div v=1 a=0 sweep64K rep0 cyc=32028 aprog=49
+M div v=1 a=0 sweep64K rep1 cyc=32028 aprog=61
+M div v=1 a=0 sweep64K rep2 cyc=32028 aprog=61
+SELF div ctx=0 with alu cyc=37987
+SELF div ctx=0 with div cyc=64964
+SELF div ctx=0 with fmul cyc=38638
+SELF div ctx=0 with sweep64K cyc=32950
+SELF div ctx=1 with alu cyc=37947
+SELF div ctx=1 with div cyc=64964
+SELF div ctx=1 with fmul cyc=38638
+SELF div ctx=1 with sweep64K cyc=32950
+END
+
+===== RUN 4  label=fmul  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+pthread_create #2 failed err=11 (Resource temporarily unavailable)
+contexts usable N=2
+INFO id=0 getcpu ret=0 cpu=0 node=0 tid=100 cyc=167563 time=837 inst=143549
+INFO id=1 getcpu ret=0 cpu=1 node=0 tid=101 cyc=171303 time=856 inst=1112
+M fmul v=0 a=- none rep0 cyc=16024
+M fmul v=0 a=- none rep1 cyc=16024
+M fmul v=0 a=- none rep2 cyc=16024
+M fmul v=0 a=1 spin rep0 cyc=16024 aprog=15862
+M fmul v=0 a=1 spin rep1 cyc=16024 aprog=16033
+M fmul v=0 a=1 spin rep2 cyc=16024 aprog=16040
+M fmul v=0 a=1 alu rep0 cyc=16024 aprog=317
+M fmul v=0 a=1 alu rep1 cyc=16024 aprog=321
+M fmul v=0 a=1 alu rep2 cyc=16024 aprog=321
+M fmul v=0 a=1 div rep0 cyc=16024 aprog=52
+M fmul v=0 a=1 div rep1 cyc=16024 aprog=52
+M fmul v=0 a=1 div rep2 cyc=16024 aprog=52
+M fmul v=0 a=1 fmul rep0 cyc=16024 aprog=251
+M fmul v=0 a=1 fmul rep1 cyc=16024 aprog=251
+M fmul v=0 a=1 fmul rep2 cyc=16024 aprog=251
+M fmul v=0 a=1 sweep64K rep0 cyc=16024 aprog=19
+M fmul v=0 a=1 sweep64K rep1 cyc=16024 aprog=31
+M fmul v=0 a=1 sweep64K rep2 cyc=16024 aprog=31
+M fmul v=1 a=- none rep0 cyc=16025
+M fmul v=1 a=- none rep1 cyc=16024
+M fmul v=1 a=- none rep2 cyc=16024
+M fmul v=1 a=0 spin rep0 cyc=16024 aprog=16003
+M fmul v=1 a=0 spin rep1 cyc=16024 aprog=16041
+M fmul v=1 a=0 spin rep2 cyc=16024 aprog=16041
+M fmul v=1 a=0 alu rep0 cyc=16024 aprog=321
+M fmul v=1 a=0 alu rep1 cyc=16024 aprog=321
+M fmul v=1 a=0 alu rep2 cyc=16024 aprog=321
+M fmul v=1 a=0 div rep0 cyc=16024 aprog=52
+M fmul v=1 a=0 div rep1 cyc=16024 aprog=52
+M fmul v=1 a=0 div rep2 cyc=16024 aprog=52
+M fmul v=1 a=0 fmul rep0 cyc=16024 aprog=251
+M fmul v=1 a=0 fmul rep1 cyc=16024 aprog=251
+M fmul v=1 a=0 fmul rep2 cyc=16024 aprog=251
+M fmul v=1 a=0 sweep64K rep0 cyc=16024 aprog=18
+M fmul v=1 a=0 sweep64K rep1 cyc=16024 aprog=31
+M fmul v=1 a=0 sweep64K rep2 cyc=16024 aprog=31
+SELF fmul ctx=0 with alu cyc=31521
+SELF fmul ctx=0 with div cyc=88394
+SELF fmul ctx=0 with fmul cyc=35037
+SELF fmul ctx=0 with sweep64K cyc=19036
+SELF fmul ctx=1 with alu cyc=31527
+SELF fmul ctx=1 with div cyc=88392
+SELF fmul ctx=1 with fmul cyc=35037
+SELF fmul ctx=1 with sweep64K cyc=19036
+END
+
+===== RUN 5  label=chase  target=alpha  gem5_rc=0  wall=19s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+pthread_create #2 failed err=11 (Resource temporarily unavailable)
+contexts usable N=2
+INFO id=0 getcpu ret=0 cpu=0 node=0 tid=100 cyc=167563 time=837 inst=143549
+INFO id=1 getcpu ret=0 cpu=1 node=0 tid=101 cyc=171303 time=856 inst=1112
+M chase8K v=0 a=- none rep0 cyc=49177
+M chase8K v=0 a=- none rep1 cyc=49177
+M chase8K v=0 a=- none rep2 cyc=49177
+M chase8K v=0 a=1 spin rep0 cyc=49177 aprog=49015
+M chase8K v=0 a=1 spin rep1 cyc=49177 aprog=49185
+M chase8K v=0 a=1 spin rep2 cyc=49177 aprog=49193
+M chase8K v=0 a=1 alu rep0 cyc=49177 aprog=979
+M chase8K v=0 a=1 alu rep1 cyc=49177 aprog=984
+M chase8K v=0 a=1 alu rep2 cyc=49177 aprog=984
+M chase8K v=0 a=1 div rep0 cyc=49177 aprog=155
+M chase8K v=0 a=1 div rep1 cyc=49177 aprog=155
+M chase8K v=0 a=1 div rep2 cyc=49177 aprog=155
+M chase8K v=0 a=1 fmul rep0 cyc=49177 aprog=767
+M chase8K v=0 a=1 fmul rep1 cyc=49177 aprog=769
+M chase8K v=0 a=1 fmul rep2 cyc=49177 aprog=769
+M chase8K v=0 a=1 sweep64K rep0 cyc=49177 aprog=83
+M chase8K v=0 a=1 sweep64K rep1 cyc=49177 aprog=95
+M chase8K v=0 a=1 sweep64K rep2 cyc=49177 aprog=95
+M chase8K v=1 a=- none rep0 cyc=49194
+M chase8K v=1 a=- none rep1 cyc=49177
+M chase8K v=1 a=- none rep2 cyc=49177
+M chase8K v=1 a=0 spin rep0 cyc=49177 aprog=49155
+M chase8K v=1 a=0 spin rep1 cyc=49177 aprog=49193
+M chase8K v=1 a=0 spin rep2 cyc=49177 aprog=49194
+M chase8K v=1 a=0 alu rep0 cyc=49177 aprog=984
+M chase8K v=1 a=0 alu rep1 cyc=49177 aprog=984
+M chase8K v=1 a=0 alu rep2 cyc=49177 aprog=984
+M chase8K v=1 a=0 div rep0 cyc=49177 aprog=155
+M chase8K v=1 a=0 div rep1 cyc=49177 aprog=155
+M chase8K v=1 a=0 div rep2 cyc=49177 aprog=155
+M chase8K v=1 a=0 fmul rep0 cyc=49177 aprog=769
+M chase8K v=1 a=0 fmul rep1 cyc=49177 aprog=769
+M chase8K v=1 a=0 fmul rep2 cyc=49177 aprog=769
+M chase8K v=1 a=0 sweep64K rep0 cyc=49177 aprog=81
+M chase8K v=1 a=0 sweep64K rep1 cyc=49177 aprog=94
+M chase8K v=1 a=0 sweep64K rep2 cyc=49177 aprog=94
+SELF chase8K ctx=0 with alu cyc=66828
+SELF chase8K ctx=0 with div cyc=122510
+SELF chase8K ctx=0 with fmul cyc=66735
+SELF chase8K ctx=0 with sweep64K cyc=281618
+SELF chase8K ctx=1 with alu cyc=65051
+SELF chase8K ctx=1 with div cyc=122505
+SELF chase8K ctx=1 with fmul cyc=66735
+SELF chase8K ctx=1 with sweep64K cyc=281618
+END
+
+===== RUN 6  label=pingpong  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+pthread_create #2 failed err=11 (Resource temporarily unavailable)
+contexts usable N=2
+INFO id=0 getcpu ret=0 cpu=0 node=0 tid=100 cyc=167563 time=837 inst=143549
+INFO id=1 getcpu ret=0 cpu=1 node=0 tid=101 cyc=171303 time=856 inst=1112
+M pingpong v=0 a=1 - rep0 cyc=55 aprog=0
+M pingpong v=0 a=1 - rep1 cyc=55 aprog=0
+M pingpong v=0 a=1 - rep2 cyc=55 aprog=0
+M pingpong v=1 a=0 - rep0 cyc=55 aprog=0
+M pingpong v=1 a=0 - rep1 cyc=55 aprog=0
+M pingpong v=1 a=0 - rep2 cyc=55 aprog=0
+END
+
+===== RUN 7  label=scale  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+pthread_create #2 failed err=11 (Resource temporarily unavailable)
+contexts usable N=2
+INFO id=0 getcpu ret=0 cpu=0 node=0 tid=100 cyc=167349 time=836 inst=143310
+INFO id=1 getcpu ret=0 cpu=1 node=0 tid=101 cyc=171125 time=855 inst=1112
+SCALE alu active=1 rep0 cyc: 21701
+SCALE alu active=1 rep1 cyc: 21701
+SCALE alu active=2 rep0 cyc: 21701 21709
+SCALE alu active=2 rep1 cyc: 21701 21702
+SCALE div active=1 rep0 cyc: 32028
+SCALE div active=1 rep1 cyc: 32028
+SCALE div active=2 rep0 cyc: 32028 32039
+SCALE div active=2 rep1 cyc: 32028 32030
+SCALE fmul active=1 rep0 cyc: 16022
+SCALE fmul active=1 rep1 cyc: 16022
+SCALE fmul active=2 rep0 cyc: 16022 16032
+SCALE fmul active=2 rep1 cyc: 16022 16022
+SCALE chase8K active=1 rep0 cyc: 49193
+SCALE chase8K active=1 rep1 cyc: 49177
+SCALE chase8K active=2 rep0 cyc: 49177 49192
+SCALE chase8K active=2 rep1 cyc: 49188 49175
+END
+
+runs=7
