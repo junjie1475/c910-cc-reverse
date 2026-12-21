@@ -1,0 +1,341 @@
+cat: /sys/kernel/mm/transparent_hugepage/enabled: No such file or directory
+cat: /sys/kernel/mm/transparent_hugepage/defrag: No such file or directory
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+[thp] Rss=66772kB AnonHugePages=0kB
+core 0 add-chain GHz 1.760
+core 1 add-chain GHz 1.797
+core 2 add-chain GHz 1.793
+core 3 add-chain GHz 1.783
+== single-core latency, page-local chase, two independent processes ==
+core 0 GHz~1.666
+LAT core=0 kb=8 ns=1.70 (min 1.69 max 1.70)
+LAT core=0 kb=16 ns=1.71 (min 1.70 max 1.75)
+LAT core=0 kb=24 ns=1.82 (min 1.76 max 1.84)
+LAT core=0 kb=32 ns=1.82 (min 1.81 max 1.86)
+LAT core=0 kb=40 ns=1.65 (min 1.65 max 1.67)
+LAT core=0 kb=48 ns=8.23 (min 7.91 max 8.30)
+LAT core=0 kb=56 ns=12.40 (min 12.24 max 12.57)
+LAT core=0 kb=64 ns=12.90 (min 12.81 max 13.05)
+LAT core=0 kb=80 ns=19.22 (min 19.22 max 20.04)
+LAT core=0 kb=96 ns=21.11 (min 21.04 max 22.94)
+LAT core=0 kb=128 ns=30.59 (min 29.91 max 31.13)
+LAT core=0 kb=192 ns=26.51 (min 25.76 max 31.12)
+LAT core=0 kb=256 ns=28.29 (min 27.80 max 40.13)
+LAT core=0 kb=320 ns=28.89 (min 28.39 max 34.23)
+LAT core=0 kb=384 ns=30.02 (min 29.19 max 37.26)
+LAT core=0 kb=448 ns=29.69 (min 29.26 max 37.24)
+LAT core=0 kb=512 ns=30.11 (min 29.29 max 42.30)
+LAT core=0 kb=576 ns=81.74 (min 79.53 max 81.89)
+LAT core=0 kb=640 ns=88.13 (min 78.73 max 97.23)
+LAT core=0 kb=704 ns=39.16 (min 31.47 max 98.57)
+LAT core=0 kb=768 ns=45.73 (min 44.32 max 45.82)
+LAT core=0 kb=832 ns=60.58 (min 60.08 max 70.26)
+LAT core=0 kb=896 ns=75.15 (min 73.26 max 77.62)
+LAT core=0 kb=960 ns=82.69 (min 80.15 max 83.23)
+LAT core=0 kb=1024 ns=87.42 (min 86.91 max 88.39)
+LAT core=0 kb=1152 ns=119.28 (min 102.28 max 134.33)
+LAT core=0 kb=1280 ns=136.15 (min 133.20 max 136.19)
+LAT core=0 kb=1536 ns=132.00 (min 131.91 max 133.26)
+LAT core=0 kb=2048 ns=131.47 (min 131.46 max 132.40)
+LAT core=0 kb=4096 ns=132.49 (min 132.39 max 132.83)
+LAT core=0 kb=8192 ns=133.68 (min 133.14 max 133.73)
+LAT core=0 kb=16384 ns=137.99 (min 134.94 max 138.58)
+[thp] Rss=111260kB AnonHugePages=0kB
+core 0 GHz~1.817
+LAT core=0 kb=8 ns=1.66 (min 1.65 max 1.67)
+LAT core=0 kb=16 ns=1.65 (min 1.64 max 1.66)
+LAT core=0 kb=24 ns=1.64 (min 1.64 max 1.66)
+LAT core=0 kb=32 ns=1.66 (min 1.66 max 1.67)
+LAT core=0 kb=40 ns=9.09 (min 9.09 max 9.11)
+LAT core=0 kb=48 ns=7.88 (min 7.71 max 7.88)
+LAT core=0 kb=56 ns=17.98 (min 17.90 max 18.96)
+LAT core=0 kb=64 ns=21.20 (min 20.87 max 23.01)
+LAT core=0 kb=80 ns=27.18 (min 25.12 max 27.58)
+LAT core=0 kb=96 ns=22.00 (min 21.84 max 23.41)
+LAT core=0 kb=128 ns=25.84 (min 25.83 max 25.90)
+LAT core=0 kb=192 ns=28.15 (min 27.77 max 28.21)
+LAT core=0 kb=256 ns=30.52 (min 28.32 max 31.45)
+LAT core=0 kb=320 ns=28.73 (min 28.58 max 29.94)
+LAT core=0 kb=384 ns=64.71 (min 29.34 max 96.59)
+LAT core=0 kb=448 ns=72.07 (min 41.97 max 75.15)
+LAT core=0 kb=512 ns=63.84 (min 61.53 max 73.58)
+LAT core=0 kb=576 ns=61.36 (min 59.45 max 79.49)
+LAT core=0 kb=640 ns=61.60 (min 58.64 max 73.65)
+LAT core=0 kb=704 ns=59.16 (min 58.46 max 63.44)
+LAT core=0 kb=768 ns=58.73 (min 57.99 max 59.10)
+LAT core=0 kb=832 ns=118.42 (min 116.99 max 120.57)
+LAT core=0 kb=896 ns=116.00 (min 67.20 max 121.52)
+LAT core=0 kb=960 ns=70.06 (min 68.03 max 80.57)
+LAT core=0 kb=1024 ns=72.24 (min 70.87 max 75.27)
+LAT core=0 kb=1152 ns=105.02 (min 104.98 max 112.49)
+LAT core=0 kb=1280 ns=119.76 (min 119.71 max 122.54)
+LAT core=0 kb=1536 ns=129.08 (min 128.96 max 131.50)
+LAT core=0 kb=2048 ns=136.88 (min 135.89 max 139.10)
+LAT core=0 kb=4096 ns=132.82 (min 132.26 max 134.28)
+LAT core=0 kb=8192 ns=133.58 (min 133.38 max 135.61)
+LAT core=0 kb=16384 ns=134.02 (min 133.59 max 135.03)
+[thp] Rss=111172kB AnonHugePages=0kB
+core 2 GHz~1.828
+LAT core=2 kb=16 ns=1.68 (min 1.66 max 1.69)
+LAT core=2 kb=32 ns=11.33 (min 11.12 max 11.38)
+LAT core=2 kb=48 ns=17.98 (min 17.55 max 18.95)
+LAT core=2 kb=64 ns=13.42 (min 12.93 max 13.67)
+LAT core=2 kb=128 ns=25.76 (min 25.66 max 26.48)
+LAT core=2 kb=256 ns=27.98 (min 27.96 max 28.35)
+LAT core=2 kb=512 ns=29.93 (min 29.59 max 37.07)
+LAT core=2 kb=768 ns=34.12 (min 32.37 max 35.50)
+LAT core=2 kb=1024 ns=93.73 (min 93.54 max 98.35)
+LAT core=2 kb=2048 ns=136.07 (min 135.56 max 136.62)
+[thp] Rss=82584kB AnonHugePages=0kB
+== same, fully random chase (control for TLB effect) ==
+core 0 GHz~1.805
+LAT core=0 kb=256 ns=31.28 (min 30.42 max 40.11)
+LAT core=0 kb=512 ns=31.24 (min 30.92 max 32.21)
+LAT core=0 kb=768 ns=34.47 (min 33.84 max 42.56)
+LAT core=0 kb=1024 ns=89.36 (min 85.61 max 89.71)
+LAT core=0 kb=2048 ns=134.26 (min 134.06 max 134.42)
+[thp] Rss=72564kB AnonHugePages=0kB
+== parallel aggregate, page-local ==
+[thp] Rss=68952kB AnonHugePages=0kB
+PAR total_kb=256 n=1 per_kb=256 ns: c0=35.47
+[thp] Rss=70984kB AnonHugePages=0kB
+PAR total_kb=256 n=2 per_kb=128 ns: c0=29.19 c1=31.10
+[thp] Rss=71060kB AnonHugePages=0kB
+PAR total_kb=256 n=2 per_kb=128 ns: c2=24.26 c3=24.94
+[thp] Rss=75168kB AnonHugePages=0kB
+PAR total_kb=256 n=4 per_kb=64 ns: c0=25.47 c1=12.99 c2=20.05 c3=12.01
+[thp] Rss=68964kB AnonHugePages=0kB
+PAR total_kb=512 n=1 per_kb=512 ns: c0=29.08
+[thp] Rss=71036kB AnonHugePages=0kB
+PAR total_kb=512 n=2 per_kb=256 ns: c0=29.10 c1=28.75
+[thp] Rss=71036kB AnonHugePages=0kB
+PAR total_kb=512 n=2 per_kb=256 ns: c2=35.85 c3=27.97
+[thp] Rss=75092kB AnonHugePages=0kB
+PAR total_kb=512 n=4 per_kb=128 ns: c0=28.58 c1=30.06 c2=30.17 c3=28.94
+[thp] Rss=69028kB AnonHugePages=0kB
+PAR total_kb=640 n=1 per_kb=640 ns: c0=31.47
+[thp] Rss=71108kB AnonHugePages=0kB
+PAR total_kb=640 n=2 per_kb=320 ns: c0=61.04 c1=59.81
+[thp] Rss=71044kB AnonHugePages=0kB
+PAR total_kb=640 n=2 per_kb=320 ns: c2=67.70 c3=69.53
+[thp] Rss=75100kB AnonHugePages=0kB
+PAR total_kb=640 n=4 per_kb=160 ns: c0=34.16 c1=32.28 c2=33.97 c3=30.73
+[thp] Rss=69000kB AnonHugePages=0kB
+PAR total_kb=768 n=1 per_kb=768 ns: c0=55.31
+[thp] Rss=71084kB AnonHugePages=0kB
+PAR total_kb=768 n=2 per_kb=384 ns: c0=35.67 c1=35.27
+[thp] Rss=71008kB AnonHugePages=0kB
+PAR total_kb=768 n=2 per_kb=384 ns: c2=38.52 c3=39.60
+[thp] Rss=75180kB AnonHugePages=0kB
+PAR total_kb=768 n=4 per_kb=192 ns: c0=59.24 c1=59.58 c2=59.92 c3=49.40
+[thp] Rss=69060kB AnonHugePages=0kB
+PAR total_kb=896 n=1 per_kb=896 ns: c0=74.12
+[thp] Rss=71104kB AnonHugePages=0kB
+PAR total_kb=896 n=2 per_kb=448 ns: c0=39.48 c1=38.32
+[thp] Rss=71016kB AnonHugePages=0kB
+PAR total_kb=896 n=2 per_kb=448 ns: c2=108.95 c3=109.97
+[thp] Rss=75136kB AnonHugePages=0kB
+PAR total_kb=896 n=4 per_kb=224 ns: c0=45.48 c1=72.54 c2=78.12 c3=44.92
+[thp] Rss=69052kB AnonHugePages=0kB
+PAR total_kb=1024 n=1 per_kb=1024 ns: c0=86.69
+[thp] Rss=71016kB AnonHugePages=0kB
+PAR total_kb=1024 n=2 per_kb=512 ns: c0=63.45 c1=63.48
+[thp] Rss=71016kB AnonHugePages=0kB
+PAR total_kb=1024 n=2 per_kb=512 ns: c2=81.07 c3=80.37
+[thp] Rss=75100kB AnonHugePages=0kB
+PAR total_kb=1024 n=4 per_kb=256 ns: c0=53.70 c1=52.72 c2=55.72 c3=56.58
+[thp] Rss=68908kB AnonHugePages=0kB
+PAR total_kb=1152 n=1 per_kb=1152 ns: c0=111.52
+[thp] Rss=71032kB AnonHugePages=0kB
+PAR total_kb=1152 n=2 per_kb=576 ns: c0=105.17 c1=105.52
+[thp] Rss=71048kB AnonHugePages=0kB
+PAR total_kb=1152 n=2 per_kb=576 ns: c2=85.30 c3=84.46
+[thp] Rss=75116kB AnonHugePages=0kB
+PAR total_kb=1152 n=4 per_kb=288 ns: c0=98.74 c1=96.45 c2=97.78 c3=109.96
+[thp] Rss=68908kB AnonHugePages=0kB
+PAR total_kb=1280 n=1 per_kb=1280 ns: c0=135.46
+[thp] Rss=71068kB AnonHugePages=0kB
+PAR total_kb=1280 n=2 per_kb=640 ns: c0=129.08 c1=129.77
+[thp] Rss=71044kB AnonHugePages=0kB
+PAR total_kb=1280 n=2 per_kb=640 ns: c2=108.48 c3=108.33
+[thp] Rss=75220kB AnonHugePages=0kB
+PAR total_kb=1280 n=4 per_kb=320 ns: c0=29.06 c1=75.04 c2=79.34 c3=154.22
+[thp] Rss=68924kB AnonHugePages=0kB
+PAR total_kb=1536 n=1 per_kb=1536 ns: c0=127.65
+[thp] Rss=71144kB AnonHugePages=0kB
+PAR total_kb=1536 n=2 per_kb=768 ns: c0=122.89 c1=119.75
+[thp] Rss=71092kB AnonHugePages=0kB
+PAR total_kb=1536 n=2 per_kb=768 ns: c2=126.11 c3=125.92
+[thp] Rss=75164kB AnonHugePages=0kB
+PAR total_kb=1536 n=4 per_kb=384 ns: c0=140.86 c1=132.73 c2=131.26 c3=132.82
+[thp] Rss=68996kB AnonHugePages=0kB
+PAR total_kb=2048 n=1 per_kb=2048 ns: c0=135.66
+[thp] Rss=71108kB AnonHugePages=0kB
+PAR total_kb=2048 n=2 per_kb=1024 ns: c0=135.83 c1=136.01
+[thp] Rss=71132kB AnonHugePages=0kB
+PAR total_kb=2048 n=2 per_kb=1024 ns: c2=132.74 c3=132.99
+[thp] Rss=75244kB AnonHugePages=0kB
+PAR total_kb=2048 n=4 per_kb=512 ns: c0=140.57 c1=145.46 c2=138.35 c3=137.18
+[thp] Rss=70956kB AnonHugePages=0kB
+PAR total_kb=3072 n=1 per_kb=3072 ns: c0=133.08
+[thp] Rss=71260kB AnonHugePages=0kB
+PAR total_kb=3072 n=2 per_kb=1536 ns: c0=134.14 c1=135.44
+[thp] Rss=71196kB AnonHugePages=0kB
+PAR total_kb=3072 n=2 per_kb=1536 ns: c2=133.47 c3=135.44
+[thp] Rss=75184kB AnonHugePages=0kB
+PAR total_kb=3072 n=4 per_kb=768 ns: c0=150.97 c1=160.81 c2=144.65 c3=159.86
+== interference: victim c0 128KB, thrasher size sweep ==
+[thp] Rss=68788kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c-1 tkb=0 wr=0 ns=25.60 (min 25.22 max 27.72)
+[thp] Rss=71004kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=16 wr=0 ns=25.87 (min 24.49 max 31.13)
+[thp] Rss=70984kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=128 wr=0 ns=61.48 (min 60.18 max 68.48)
+[thp] Rss=71052kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=384 wr=0 ns=54.65 (min 54.22 max 56.63)
+[thp] Rss=71032kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=640 wr=0 ns=61.11 (min 57.99 max 62.01)
+[thp] Rss=71036kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=768 wr=0 ns=96.45 (min 95.45 max 125.19)
+[thp] Rss=71056kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=896 wr=0 ns=113.44 (min 112.40 max 117.50)
+[thp] Rss=71004kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=1024 wr=0 ns=185.99 (min 177.93 max 189.31)
+[thp] Rss=71036kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c1 tkb=2048 wr=0 ns=203.10 (min 189.62 max 205.52)
+[thp] Rss=71044kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=16 wr=0 ns=25.54 (min 22.79 max 26.83)
+[thp] Rss=71076kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=128 wr=0 ns=56.67 (min 55.83 max 58.10)
+[thp] Rss=70984kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=384 wr=0 ns=59.33 (min 58.65 max 77.60)
+[thp] Rss=71076kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=640 wr=0 ns=63.70 (min 61.00 max 74.03)
+[thp] Rss=71036kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=768 wr=0 ns=107.85 (min 80.51 max 111.81)
+[thp] Rss=71040kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=896 wr=0 ns=173.66 (min 162.86 max 184.83)
+[thp] Rss=71044kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=1024 wr=0 ns=182.69 (min 168.47 max 185.01)
+[thp] Rss=71044kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c2 tkb=2048 wr=0 ns=191.81 (min 143.07 max 194.94)
+[thp] Rss=70988kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=16 wr=0 ns=24.48 (min 24.34 max 25.19)
+[thp] Rss=71024kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=128 wr=0 ns=61.06 (min 60.87 max 63.16)
+[thp] Rss=71012kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=384 wr=0 ns=54.91 (min 53.91 max 63.07)
+[thp] Rss=71024kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=640 wr=0 ns=99.60 (min 89.34 max 115.42)
+[thp] Rss=71044kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=768 wr=0 ns=122.39 (min 107.31 max 124.61)
+[thp] Rss=71044kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=896 wr=0 ns=182.42 (min 138.58 max 205.60)
+[thp] Rss=71052kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=1024 wr=0 ns=162.26 (min 159.26 max 169.01)
+[thp] Rss=70996kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c3 tkb=2048 wr=0 ns=188.32 (min 185.90 max 200.45)
+[thp] Rss=68796kB AnonHugePages=0kB
+INTF victim=c0 vkb=128 thrash=c-1 tkb=0 wr=0 ns=25.88 (min 24.71 max 26.26)
+== interference: victim c0 16KB (L1) ==
+[thp] Rss=68872kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c-1 tkb=0 wr=0 ns=1.66 (min 1.65 max 1.68)
+[thp] Rss=71064kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c1 tkb=16 wr=0 ns=1.67 (min 1.66 max 1.68)
+[thp] Rss=73052kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c1 tkb=4096 wr=0 ns=2.17 (min 2.15 max 2.24)
+[thp] Rss=70992kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c2 tkb=16 wr=0 ns=1.66 (min 1.64 max 1.73)
+[thp] Rss=73072kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c2 tkb=4096 wr=0 ns=2.17 (min 2.17 max 2.17)
+[thp] Rss=71040kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c3 tkb=16 wr=0 ns=1.64 (min 1.64 max 1.65)
+[thp] Rss=73040kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c3 tkb=4096 wr=0 ns=2.10 (min 2.09 max 2.15)
+[thp] Rss=68856kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c-1 tkb=0 wr=0 ns=1.66 (min 1.64 max 1.68)
+[thp] Rss=70984kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c1 tkb=16 wr=0 ns=1.68 (min 1.67 max 1.96)
+[thp] Rss=73088kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c1 tkb=4096 wr=0 ns=2.23 (min 2.20 max 2.28)
+[thp] Rss=71040kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c2 tkb=16 wr=0 ns=1.64 (min 1.64 max 1.69)
+[thp] Rss=73048kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c2 tkb=4096 wr=0 ns=2.15 (min 2.11 max 2.30)
+[thp] Rss=70976kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c3 tkb=16 wr=0 ns=1.64 (min 1.63 max 1.67)
+[thp] Rss=73112kB AnonHugePages=0kB
+INTF victim=c0 vkb=16 thrash=c3 tkb=4096 wr=0 ns=2.09 (min 2.09 max 2.11)
+== interference: victim c2 384KB ==
+[thp] Rss=68816kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c-1 tkb=0 wr=0 ns=38.32 (min 28.43 max 50.45)
+[thp] Rss=71088kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c0 tkb=16 wr=0 ns=46.38 (min 42.17 max 58.32)
+[thp] Rss=71064kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c0 tkb=256 wr=0 ns=80.37 (min 78.84 max 82.04)
+[thp] Rss=71036kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c0 tkb=1024 wr=0 ns=178.25 (min 176.48 max 199.11)
+[thp] Rss=71060kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c1 tkb=16 wr=0 ns=28.60 (min 28.24 max 30.37)
+[thp] Rss=71028kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c1 tkb=256 wr=0 ns=66.62 (min 65.14 max 73.25)
+[thp] Rss=71044kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c1 tkb=1024 wr=0 ns=204.62 (min 156.18 max 214.32)
+[thp] Rss=71108kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c3 tkb=16 wr=0 ns=45.75 (min 41.56 max 46.76)
+[thp] Rss=71044kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c3 tkb=256 wr=0 ns=67.68 (min 65.60 max 101.33)
+[thp] Rss=71064kB AnonHugePages=0kB
+INTF victim=c2 vkb=384 thrash=c3 tkb=1024 wr=0 ns=194.15 (min 186.85 max 211.74)
+== xfer ==
+[thp] Rss=68776kB AnonHugePages=0kB
+XFER kb=16 warm=c-1 read=c0 first_ns=149.74 (min 140.63 max 154.95) second_ns=2.61
+[thp] Rss=68924kB AnonHugePages=0kB
+XFER kb=16 warm=c0 read=c0 first_ns=3.91 (min 2.61 max 3.91) second_ns=2.60
+[thp] Rss=68864kB AnonHugePages=0kB
+XFER kb=16 warm=c1 read=c0 first_ns=32.55 (min 24.74 max 37.76) second_ns=2.61
+[thp] Rss=68772kB AnonHugePages=0kB
+XFER kb=16 warm=c2 read=c0 first_ns=27.34 (min 24.74 max 37.76) second_ns=2.61
+[thp] Rss=68856kB AnonHugePages=0kB
+XFER kb=16 warm=c3 read=c0 first_ns=28.65 (min 26.04 max 118.50) second_ns=2.61
+[thp] Rss=68884kB AnonHugePages=0kB
+XFER kb=16 warm=c-1 read=c3 first_ns=138.03 (min 131.52 max 162.77) second_ns=2.60
+[thp] Rss=68856kB AnonHugePages=0kB
+XFER kb=16 warm=c0 read=c3 first_ns=41.67 (min 32.55 max 48.18) second_ns=2.60
+[thp] Rss=68884kB AnonHugePages=0kB
+XFER kb=16 warm=c1 read=c3 first_ns=40.37 (min 32.55 max 45.57) second_ns=2.61
+[thp] Rss=68852kB AnonHugePages=0kB
+XFER kb=16 warm=c2 read=c3 first_ns=33.86 (min 31.25 max 42.97) second_ns=2.60
+[thp] Rss=68856kB AnonHugePages=0kB
+XFER kb=16 warm=c3 read=c3 first_ns=2.61 (min 2.60 max 5.21) second_ns=2.61
+[thp] Rss=68868kB AnonHugePages=0kB
+XFER kb=128 warm=c-1 read=c0 first_ns=134.28 (min 131.68 max 154.30) second_ns=25.39
+[thp] Rss=68884kB AnonHugePages=0kB
+XFER kb=128 warm=c0 read=c0 first_ns=27.83 (min 26.21 max 30.60) second_ns=25.88
+[thp] Rss=68884kB AnonHugePages=0kB
+XFER kb=128 warm=c1 read=c0 first_ns=28.97 (min 27.18 max 35.48) second_ns=25.07
+[thp] Rss=68784kB AnonHugePages=0kB
+XFER kb=128 warm=c2 read=c0 first_ns=28.32 (min 26.04 max 49.15) second_ns=25.07
+[thp] Rss=68796kB AnonHugePages=0kB
+XFER kb=128 warm=c3 read=c0 first_ns=28.97 (min 27.02 max 38.09) second_ns=28.00
+[thp] Rss=68796kB AnonHugePages=0kB
+XFER kb=128 warm=c-1 read=c3 first_ns=132.16 (min 131.68 max 132.82) second_ns=27.83
+[thp] Rss=68884kB AnonHugePages=0kB
+XFER kb=128 warm=c0 read=c3 first_ns=30.76 (min 28.81 max 125.00) second_ns=27.83
+[thp] Rss=68868kB AnonHugePages=0kB
+XFER kb=128 warm=c1 read=c3 first_ns=30.93 (min 29.46 max 36.62) second_ns=25.72
+[thp] Rss=68784kB AnonHugePages=0kB
+XFER kb=128 warm=c2 read=c3 first_ns=30.93 (min 30.27 max 98.47) second_ns=25.72
+[thp] Rss=68780kB AnonHugePages=0kB
+XFER kb=128 warm=c3 read=c3 first_ns=23.93 (min 23.76 max 40.04) second_ns=23.93
+[thp] Rss=66736kB AnonHugePages=0kB
+core 0 add-chain GHz 1.828
+core 1 add-chain GHz 1.821
+core 2 add-chain GHz 1.819
+core 3 add-chain GHz 1.822
+exit=0
