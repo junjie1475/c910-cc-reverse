@@ -1,0 +1,395 @@
+===== RUN 1  label=hpm3  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0302573 at pc (0x10ab4=>0x10ab8).(0=>1): Counter HPMCOUNTER03 is disabled from mcounteren bit 3
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb316f1ccf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb316f1ccf814]
+----- program output
+[hpm3] about to read
+
+===== RUN 2  label=hpm4  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0402573 at pc (0x10aae=>0x10ab2).(0=>1): Counter HPMCOUNTER04 is disabled from mcounteren bit 4
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xbfae9854f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xbfae9854f814]
+----- program output
+[hpm4] about to read
+
+===== RUN 3  label=hpm5  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0502573 at pc (0x10aa8=>0x10aac).(0=>1): Counter HPMCOUNTER05 is disabled from mcounteren bit 5
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc85b9e81f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc85b9e81f814]
+----- program output
+[hpm5] about to read
+
+===== RUN 4  label=hpm6  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0602573 at pc (0x10aa2=>0x10aa6).(0=>1): Counter HPMCOUNTER06 is disabled from mcounteren bit 6
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb6965d68f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb6965d68f814]
+----- program output
+[hpm6] about to read
+
+===== RUN 5  label=hpm7  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0702573 at pc (0x10a9c=>0x10aa0).(0=>1): Counter HPMCOUNTER07 is disabled from mcounteren bit 7
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb48a11ccf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb48a11ccf814]
+----- program output
+[hpm7] about to read
+
+===== RUN 6  label=hpm8  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0802573 at pc (0x10a96=>0x10a9a).(0=>1): Counter HPMCOUNTER08 is disabled from mcounteren bit 8
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb340f0d4f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb340f0d4f814]
+----- program output
+[hpm8] about to read
+
+===== RUN 7  label=hpm9  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0902573 at pc (0x10a90=>0x10a94).(0=>1): Counter HPMCOUNTER09 is disabled from mcounteren bit 9
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xae4f48bdf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xae4f48bdf814]
+----- program output
+[hpm9] about to read
+
+===== RUN 8  label=hpm10  target=alpha  gem5_rc=134  wall=3s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0a02573 at pc (0x10a8a=>0x10a8e).(0=>1): Counter HPMCOUNTER10 is disabled from mcounteren bit 10
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc4ed04b5f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc4ed04b5f814]
+----- program output
+[hpm10] about to read
+
+===== RUN 9  label=hpm11  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0b02573 at pc (0x10a84=>0x10a88).(0=>1): Counter HPMCOUNTER11 is disabled from mcounteren bit 11
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc3343d92f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc3343d92f814]
+----- program output
+[hpm11] about to read
+
+===== RUN 10  label=hpm12  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0c02573 at pc (0x10a7e=>0x10a82).(0=>1): Counter HPMCOUNTER12 is disabled from mcounteren bit 12
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xba6e840af3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xba6e840af814]
+----- program output
+[hpm12] about to read
+
+===== RUN 11  label=hpm13  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0d02573 at pc (0x10a78=>0x10a7c).(0=>1): Counter HPMCOUNTER13 is disabled from mcounteren bit 13
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xaddbfce7f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xaddbfce7f814]
+----- program output
+[hpm13] about to read
+
+===== RUN 12  label=hpm14  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0e02573 at pc (0x10a72=>0x10a76).(0=>1): Counter HPMCOUNTER14 is disabled from mcounteren bit 14
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc60bfc8ff3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc60bfc8ff814]
+----- program output
+[hpm14] about to read
+
+===== RUN 13  label=hpm15  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0f02573 at pc (0x10a6c=>0x10a70).(0=>1): Counter HPMCOUNTER15 is disabled from mcounteren bit 15
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xbdd77acaf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xbdd77acaf814]
+----- program output
+[hpm15] about to read
+
+===== RUN 14  label=hpm16  target=alpha  gem5_rc=134  wall=0s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1002573 at pc (0x10a66=>0x10a6a).(0=>1): Counter HPMCOUNTER16 is disabled from mcounteren bit 16
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xbb369076f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xbb369076f814]
+----- program output
+[hpm16] about to read
+
+===== RUN 15  label=hpm17  target=alpha  gem5_rc=134  wall=0s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1102573 at pc (0x10a60=>0x10a64).(0=>1): Counter HPMCOUNTER17 is disabled from mcounteren bit 17
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xba6e2707f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xba6e2707f814]
+----- program output
+[hpm17] about to read
+
+===== RUN 16  label=hpm18  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1202573 at pc (0x10a5a=>0x10a5e).(0=>1): Counter HPMCOUNTER18 is disabled from mcounteren bit 18
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb47be46bf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb47be46bf814]
+----- program output
+[hpm18] about to read
+
+===== RUN 17  label=hpm19  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1302573 at pc (0x10a54=>0x10a58).(0=>1): Counter HPMCOUNTER19 is disabled from mcounteren bit 19
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb9fb83cdf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb9fb83cdf814]
+----- program output
+[hpm19] about to read
+
+===== RUN 18  label=hpm20  target=alpha  gem5_rc=134  wall=0s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1402573 at pc (0x10a4e=>0x10a52).(0=>1): Counter HPMCOUNTER20 is disabled from mcounteren bit 20
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc19d8ce3f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc19d8ce3f814]
+----- program output
+[hpm20] about to read
+
+===== RUN 19  label=hpm21  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1502573 at pc (0x10a48=>0x10a4c).(0=>1): Counter HPMCOUNTER21 is disabled from mcounteren bit 21
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc439c8e2f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc439c8e2f814]
+----- program output
+[hpm21] about to read
+
+===== RUN 20  label=hpm22  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1602573 at pc (0x10a42=>0x10a46).(0=>1): Counter HPMCOUNTER22 is disabled from mcounteren bit 22
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xaaea6da0f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xaaea6da0f814]
+----- program output
+[hpm22] about to read
+
+===== RUN 21  label=hpm23  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1702573 at pc (0x10a3c=>0x10a40).(0=>1): Counter HPMCOUNTER23 is disabled from mcounteren bit 23
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xaf64520af3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xaf64520af814]
+----- program output
+[hpm23] about to read
+
+===== RUN 22  label=hpm24  target=alpha  gem5_rc=134  wall=0s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1802573 at pc (0x10a36=>0x10a3a).(0=>1): Counter HPMCOUNTER24 is disabled from mcounteren bit 24
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb4d184fdf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb4d184fdf814]
+----- program output
+[hpm24] about to read
+
+===== RUN 23  label=hpm25  target=alpha  gem5_rc=134  wall=0s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1902573 at pc (0x10a30=>0x10a34).(0=>1): Counter HPMCOUNTER25 is disabled from mcounteren bit 25
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb2f000cbf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb2f000cbf814]
+----- program output
+[hpm25] about to read
+
+===== RUN 24  label=hpm26  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1a02573 at pc (0x10a2a=>0x10a2e).(0=>1): Counter HPMCOUNTER26 is disabled from mcounteren bit 26
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc5df46c4f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc5df46c4f814]
+----- program output
+[hpm26] about to read
+
+===== RUN 25  label=hpm27  target=alpha  gem5_rc=134  wall=0s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1b02573 at pc (0x10a24=>0x10a28).(0=>1): Counter HPMCOUNTER27 is disabled from mcounteren bit 27
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xbd08cbb2f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xbd08cbb2f814]
+----- program output
+[hpm27] about to read
+
+===== RUN 26  label=hpm28  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1c02573 at pc (0x10a1e=>0x10a22).(0=>1): Counter HPMCOUNTER28 is disabled from mcounteren bit 28
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb976ca6ef3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb976ca6ef814]
+----- program output
+[hpm28] about to read
+
+===== RUN 27  label=hpm29  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1d02573 at pc (0x10a18=>0x10a1c).(0=>1): Counter HPMCOUNTER29 is disabled from mcounteren bit 29
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xbe1c9dfdf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xbe1c9dfdf814]
+----- program output
+[hpm29] about to read
+
+===== RUN 28  label=hpm30  target=alpha  gem5_rc=134  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1e02573 at pc (0x10a12=>0x10a16).(0=>1): Counter HPMCOUNTER30 is disabled from mcounteren bit 30
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc3cf0e3bf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc3cf0e3bf814]
+----- program output
+[hpm30] about to read
+
+===== RUN 29  label=hpm31  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1f02573 at pc (0x10aba=>0x10abe).(0=>1): Counter HPMCOUNTER31 is disabled from mcounteren bit 31
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xba95ca28f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xba95ca28f814]
+----- program output
+[hpm31] about to read
+
+===== RUN 30  label=clkint  target=alpha  gem5_rc=0  wall=52s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[clk REALTIME] scan3000: nonmono=0 zero=0 min=24 max=133 gcd=1
+[clk REALTIME] b2b: 24 20 19 20 19 20 19 20 19 20 19 20 19 20 19
+[clk REALTIME] addchain n=1000 dns=4039 dcyc=8015
+[clk REALTIME] addchain n=10000 dns=40033 dcyc=80012
+[clk REALTIME] addchain n=100000 dns=400033 dcyc=800012
+[clk REALTIME] addchain n=1000000 dns=4000033 dcyc=8000012
+[clk MONOTONIC] scan3000: nonmono=0 zero=0 min=20 max=115 gcd=1
+[clk MONOTONIC] b2b: 19 20 19 20 19 20 19 20 19 20 19 20 19 20 19
+[clk MONOTONIC] addchain n=1000 dns=4039 dcyc=8016
+[clk MONOTONIC] addchain n=10000 dns=40033 dcyc=80012
+[clk MONOTONIC] addchain n=100000 dns=400033 dcyc=800012
+[clk MONOTONIC] addchain n=1000000 dns=4000033 dcyc=8000012
+[clk MONOTONIC_RAW] scan3000: nonmono=0 zero=0 min=20 max=114 gcd=1
+[clk MONOTONIC_RAW] b2b: 19 20 19 20 19 20 19 20 19 20 19 20 19 20 19
+[clk MONOTONIC_RAW] addchain n=1000 dns=4039 dcyc=8016
+[clk MONOTONIC_RAW] addchain n=10000 dns=40033 dcyc=80012
+[clk MONOTONIC_RAW] addchain n=100000 dns=400033 dcyc=800012
+[clk MONOTONIC_RAW] addchain n=1000000 dns=4000033 dcyc=8000012
+[clk PROCESS_CPUTIME] scan3000: nonmono=0 zero=0 min=20 max=115 gcd=1
+[clk PROCESS_CPUTIME] b2b: 20 19 20 19 20 19 20 19 20 19 20 19 20 19 20
+[clk PROCESS_CPUTIME] addchain n=1000 dns=4039 dcyc=8016
+[clk PROCESS_CPUTIME] addchain n=10000 dns=40033 dcyc=80012
+[clk PROCESS_CPUTIME] addchain n=100000 dns=400033 dcyc=800012
+[clk PROCESS_CPUTIME] addchain n=1000000 dns=4000033 dcyc=8000012
+[clk THREAD_CPUTIME] scan3000: nonmono=0 zero=0 min=20 max=115 gcd=1
+[clk THREAD_CPUTIME] b2b: 19 20 19 20 19 20 19 20 19 20 19 20 19 20 19
+[clk THREAD_CPUTIME] addchain n=1000 dns=4039 dcyc=8016
+[clk THREAD_CPUTIME] addchain n=10000 dns=40033 dcyc=80012
+[clk THREAD_CPUTIME] addchain n=100000 dns=400033 dcyc=800012
+[clk THREAD_CPUTIME] addchain n=1000000 dns=4000033 dcyc=8000012
+[clk BOOTTIME] scan3000: nonmono=0 zero=0 min=20 max=114 gcd=1
+[clk BOOTTIME] b2b: 20 19 20 19 20 19 20 19 20 19 20 19 20 19 20
+[clk BOOTTIME] addchain n=1000 dns=4039 dcyc=8016
+[clk BOOTTIME] addchain n=10000 dns=40033 dcyc=80012
+[clk BOOTTIME] addchain n=100000 dns=400033 dcyc=800012
+[clk BOOTTIME] addchain n=1000000 dns=4000033 dcyc=8000012
+[clk REALTIME_COARSE] scan3000: nonmono=0 zero=0 min=20 max=115 gcd=1
+[clk REALTIME_COARSE] b2b: 19 20 19 20 19 20 19 20 19 20 19 20 19 20 19
+[clk REALTIME_COARSE] addchain n=1000 dns=4039 dcyc=8016
+[clk REALTIME_COARSE] addchain n=10000 dns=40033 dcyc=80012
+[clk REALTIME_COARSE] addchain n=100000 dns=400033 dcyc=800012
+[clk REALTIME_COARSE] addchain n=1000000 dns=4000033 dcyc=8000012
+[clk MONOTONIC_COARSE] scan3000: nonmono=0 zero=0 min=20 max=114 gcd=1
+[clk MONOTONIC_COARSE] b2b: 20 19 20 19 20 19 20 19 20 19 20 19 20 19 20
+[clk MONOTONIC_COARSE] addchain n=1000 dns=4039 dcyc=8016
+[clk MONOTONIC_COARSE] addchain n=10000 dns=40033 dcyc=80012
+[clk MONOTONIC_COARSE] addchain n=100000 dns=400033 dcyc=800012
+[clk MONOTONIC_COARSE] addchain n=1000000 dns=4000033 dcyc=8000012
+DONE clk
+
+===== RUN 31  label=thrclk  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+[thrclk] main blocked in join while child ran 1e6 addchain: main dcyc=8017407
+[thrclk] REALTIME d=4008881 ns
+[thrclk] MONOTONIC d=4008877 ns
+[thrclk] MONOTONIC_RAW d=4008877 ns
+[thrclk] PROCESS_CPUTIME d=4008877 ns
+[thrclk] THREAD_CPUTIME d=4008877 ns
+[thrclk] BOOTTIME d=4008877 ns
+[thrclk] REALTIME_COARSE d=4008877 ns
+[thrclk] MONOTONIC_COARSE d=4008877 ns
+DONE thr
+
+===== RUN 32  label=cyc_repeat  target=alpha  gem5_rc=0  wall=23s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[cycle] about to read
+[cycle] first=131409 last=133041
+[cycle] deltas: 19 15 15 15 15 124 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 153 15 15 15 15 15 15 15 15 15
+[cycle] nonmono=0 zerodeltas=0
+[cycle] scan200k: nonmono=0 zero=0 mindelta=13 maxdelta=143
+[cycle] rep0 addchain n=1000 (insts~10000) delta=8024
+[cycle] rep0 addchain n=10000 (insts~100000) delta=80012
+[cycle] rep0 addchain n=100000 (insts~1000000) delta=800012
+[cycle] rep0 addchain n=1000000 (insts~10000000) delta=8000012
+[cycle] rep1 addchain n=1000 (insts~10000) delta=8016
+[cycle] rep1 addchain n=10000 (insts~100000) delta=80012
+[cycle] rep1 addchain n=100000 (insts~1000000) delta=800012
+[cycle] rep1 addchain n=1000000 (insts~10000000) delta=8000012
+[cycle] rep0 divchain n=1000 (insts~6000) delta=80016
+[cycle] rep0 divchain n=10000 (insts~60000) delta=800012
+[cycle] rep0 divchain n=100000 (insts~600000) delta=8000016
+[cycle] rep1 divchain n=1000 (insts~6000) delta=80012
+[cycle] rep1 divchain n=10000 (insts~60000) delta=800016
+[cycle] rep1 divchain n=100000 (insts~600000) delta=8000016
+DONE cyc
+
+runs=32

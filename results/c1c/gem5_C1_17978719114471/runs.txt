@@ -1,0 +1,32 @@
+hpm3 alpha probe hpm 3 3
+hpm4 alpha probe hpm 4 4
+hpm5 alpha probe hpm 5 5
+hpm6 alpha probe hpm 6 6
+hpm7 alpha probe hpm 7 7
+hpm8 alpha probe hpm 8 8
+hpm9 alpha probe hpm 9 9
+hpm10 alpha probe hpm 10 10
+hpm11 alpha probe hpm 11 11
+hpm12 alpha probe hpm 12 12
+hpm13 alpha probe hpm 13 13
+hpm14 alpha probe hpm 14 14
+hpm15 alpha probe hpm 15 15
+hpm16 alpha probe hpm 16 16
+hpm17 alpha probe hpm 17 17
+hpm18 alpha probe hpm 18 18
+hpm19 alpha probe hpm 19 19
+hpm20 alpha probe hpm 20 20
+hpm21 alpha probe hpm 21 21
+hpm22 alpha probe hpm 22 22
+hpm23 alpha probe hpm 23 23
+hpm24 alpha probe hpm 24 24
+hpm25 alpha probe hpm 25 25
+hpm26 alpha probe hpm 26 26
+hpm27 alpha probe hpm 27 27
+hpm28 alpha probe hpm 28 28
+hpm29 alpha probe hpm 29 29
+hpm30 alpha probe hpm 30 30
+hpm31 alpha probe hpm 31 31
+clkint alpha probe3 clk
+thrclk alpha probe3 thr
+cyc_repeat alpha probe cyc
