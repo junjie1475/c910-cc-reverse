@@ -15,7 +15,7 @@
 
 Timer check: `rdcycle` counts core cycles. 100000 dependent `addi` take 100064 to 100424 cycles, `rdinstret` reads 102041, and `clock_gettime` reads 50 µs, so the clock is 2 GHz. All results below are rdcycle per taken branch. Each loop iteration also includes about 1 cycle of tail overhead. Repeated runs gave identical numbers (min = median = max).
 
-### 1. Capacity sweep: a chain of N taken jumps at a fixed byte stride (results/b1/gem5_R7_17978766915706, results/b2/..., confirmed in results/b3/...)
+### 1. Capacity sweep: a chain of N taken jumps at a fixed byte stride (results/b1/gem5_R7_17978766915706, results/b2/gem5_R7_17978771675808, confirmed in results/b3/gem5_R7_179787761428026)
 
 | kind / stride | last N that fits | first N that misses | footprint at the knee | plateau (cyc/branch) |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Timer check: `rdcycle` counts core cycles. 100000 dependent `addi` take 100064 t
 - Plateaus are flat out to N=32768 (jal at 2 B and 4 B spacing) and N=16384 (beq at 4 B spacing). That means no second level.
 - At wider spacing, cost rises again at 32 KB of footprint: N=4096 at 8 B, 2560 at 16 B, 1280 at 32 B. The rise starts at the same footprint for every stride, which points to the instruction cache.
 
-### 2. Conflict tests: K jal at a large power-of-two stride (results/b2/..., results/b3/...)
+### 2. Conflict tests: K jal at a large power-of-two stride (results/b2/gem5_R7_17978771675808, results/b3/gem5_R7_179787761428026)
 
 All values are cycles per branch.
 
