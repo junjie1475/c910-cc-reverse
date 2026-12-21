@@ -35,7 +35,7 @@ Notation: `A63`/`B63` = return address of the newest push in group A/B, `B62` th
 
 ### 2. No BTB / indirect fallback on stale slots (e1 `..._179788811326147`, e2)
 
-Nine push/pop states, seven of them reading a popped (stale) or refilled-after-underflow slot, 3 repetitions each. The probe `ret` was (a) trained to T1, (b) never executed before, (c) trained T1x4 then T2x1, (d) trained with T1 and T2 under two different path histories. T1, T2 and SL were never touched; the stale RAS address was used every time.
+Nine push/pop states, six of them reading an already-popped (stale) slot and three a live one, 3 repetitions each. The probe `ret` was (a) trained to T1, (b) never executed before, (c) trained T1x4 then T2x1, (d) trained with T1 and T2 under two different path histories. T1, T2 and SL were never touched; the stale RAS address was used every time.
 
 Controls in the same runs: dummy base register: no line touched. Trained non-return `jr`: T1. Not-taken-trained branch: SL. So the detector sees both T1 and SL when they are predicted.
 
@@ -73,7 +73,7 @@ Every return target is constant here, so a BTB fallback would remove the overflo
 
 ### 5. Wrong-path pushes corrupt popped slots (e1 against e2)
 
-With push sites packed 32 bytes apart (e1), the second pass around the ring often showed an address one push too new (for example `B63 B62 B62 B61 B60 B59 B58 B57`). Filling the space after each site with jumps, so that wrong-path fetch cannot reach the next `jal` (e2), made every map exactly periodic. The first 8 pops were nearly always correct in both; the exceptions in e1 are a few already-popped slots in the U=64 and N=4 maps.
+With push sites packed 32 bytes apart (e1), the second pass around the ring often showed an address one push too new (for example `B63 B62 B62 B61 B60 B59 B58 B57`). Filling the space after each site with jumps, so that wrong-path fetch cannot reach the next `jal` (e2), made every map exactly periodic. The first 8 pops were nearly always correct in both; the exceptions in e1 are a few already-popped slots in the U=64 map (N=4, 5, 6).
 
 ## Method and caveats
 
