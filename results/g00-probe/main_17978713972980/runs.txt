@@ -1,2 +1,0 @@
-small alpha probe 100000
-big alpha probe 3000000
