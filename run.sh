@@ -7,8 +7,10 @@
 set -euo pipefail
 EXP="$1"
 cd "$(dirname "$0")"
-[ -f "exp/$EXP/run.sh" ] || { echo "no exp/$EXP/run.sh"; exit 1; }
-chmod +x "exp/$EXP/run.sh"
+WF="${WF:-run.yml}"
+ENTRY="${ENTRY:-run.sh}"
+[ -f "exp/$EXP/$ENTRY" ] || { echo "no exp/$EXP/$ENTRY"; exit 1; }
+chmod +x "exp/$EXP/$ENTRY"
 
 BR=$(git rev-parse --abbrev-ref HEAD)
 git add -A
@@ -16,11 +18,11 @@ git commit -qm "exp: $EXP" || true
 git push -q origin "HEAD:refs/heads/$BR"
 
 TAG="t$(date +%s)$RANDOM"
-gh workflow run run.yml --ref "$BR" -f exp="$EXP" -f tag="$TAG"
+gh workflow run "$WF" --ref "$BR" -f exp="$EXP" -f tag="$TAG"
 
 RID=""
 for _ in $(seq 1 40); do
-  RID=$(gh run list --workflow run.yml --branch "$BR" --limit 30 --json databaseId,displayTitle \
+  RID=$(gh run list --workflow "$WF" --branch "$BR" --limit 30 --json databaseId,displayTitle \
         --jq ".[] | select(.displayTitle | contains(\"$TAG\")) | .databaseId" | head -1)
   [ -n "$RID" ] && break
   sleep 3
