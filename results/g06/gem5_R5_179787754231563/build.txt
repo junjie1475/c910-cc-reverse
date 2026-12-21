@@ -1,0 +1,89 @@
+== i16
+0000000000018000 <interf_base>:
+   18000:	00000593          	li	a1,0
+   18004:	00054283          	lbu	t0,0(a0)
+   18008:	00150513          	addi	a0,a0,1
+   1800c:	00029463          	bnez	t0,18014 <interf_base+0x14>
+   18010:	00158593          	addi	a1,a1,1
+   18014:	00054283          	lbu	t0,0(a0)
+   18018:	00150513          	addi	a0,a0,1
+   1801c:	00029463          	bnez	t0,18024 <interf_base+0x24>
+   18020:	00158593          	addi	a1,a1,1
+   18024:	00054283          	lbu	t0,0(a0)
+   18028:	00150513          	addi	a0,a0,1
+   1802c:	00029463          	bnez	t0,18034 <interf_base+0x34>
+--
+   8d3da:	8782                	jr	a5
+   8d3dc:	00031537          	lui	a0,0x31
+   8d3e0:	74e6                	ld	s1,120(sp)
+   8d3e2:	06950513          	addi	a0,a0,105 # 31069 <interf_base+0x19069>
+   8d3e6:	bb3d                	j	8d124 <__sysconf+0x60>
+   8d3e8:	6505                	lui	a0,0x1
+   8d3ea:	74e6                	ld	s1,120(sp)
+== i20
+0000000000018000 <interf_base>:
+   18000:	00000593          	li	a1,0
+   18004:	00054283          	lbu	t0,0(a0)
+   18008:	00150513          	addi	a0,a0,1
+   1800c:	00029463          	bnez	t0,18014 <interf_base+0x14>
+   18010:	00158593          	addi	a1,a1,1
+   18014:	00000013          	nop
+   18018:	00054283          	lbu	t0,0(a0)
+   1801c:	00150513          	addi	a0,a0,1
+   18020:	00029463          	bnez	t0,18028 <interf_base+0x28>
+   18024:	00158593          	addi	a1,a1,1
+   18028:	00000013          	nop
+   1802c:	00054283          	lbu	t0,0(a0)
+--
+   9d3da:	8782                	jr	a5
+   9d3dc:	00031537          	lui	a0,0x31
+   9d3e0:	74e6                	ld	s1,120(sp)
+   9d3e2:	06950513          	addi	a0,a0,105 # 31069 <interf_base+0x19069>
+   9d3e6:	bb3d                	j	9d124 <__sysconf+0x60>
+   9d3e8:	6505                	lui	a0,0x1
+   9d3ea:	74e6                	ld	s1,120(sp)
+== i12
+0000000000018000 <interf_base>:
+   18000:	00000593          	li	a1,0
+   18004:	00054283          	lbu	t0,0(a0)
+   18008:	0505                	addi	a0,a0,1
+   1800a:	00029363          	bnez	t0,18010 <interf_base+0x10>
+   1800e:	0585                	addi	a1,a1,1
+   18010:	00054283          	lbu	t0,0(a0)
+   18014:	0505                	addi	a0,a0,1
+   18016:	00029363          	bnez	t0,1801c <interf_base+0x1c>
+   1801a:	0585                	addi	a1,a1,1
+   1801c:	00054283          	lbu	t0,0(a0)
+   18020:	0505                	addi	a0,a0,1
+   18022:	00029363          	bnez	t0,18028 <interf_base+0x28>
+--
+   7d3da:	8782                	jr	a5
+   7d3dc:	00031537          	lui	a0,0x31
+   7d3e0:	74e6                	ld	s1,120(sp)
+   7d3e2:	06950513          	addi	a0,a0,105 # 31069 <interf_base+0x19069>
+   7d3e6:	bb3d                	j	7d124 <__sysconf+0x60>
+   7d3e8:	6505                	lui	a0,0x1
+   7d3ea:	74e6                	ld	s1,120(sp)
+== i18
+0000000000018000 <interf_base>:
+   18000:	00000593          	li	a1,0
+   18004:	00054283          	lbu	t0,0(a0)
+   18008:	0505                	addi	a0,a0,1
+   1800a:	00029363          	bnez	t0,18010 <interf_base+0x10>
+   1800e:	0585                	addi	a1,a1,1
+   18010:	0001                	nop
+   18012:	0001                	nop
+   18014:	0001                	nop
+   18016:	00054283          	lbu	t0,0(a0)
+   1801a:	0505                	addi	a0,a0,1
+   1801c:	00029363          	bnez	t0,18022 <interf_base+0x22>
+   18020:	0585                	addi	a1,a1,1
+--
+   953da:	8782                	jr	a5
+   953dc:	00031537          	lui	a0,0x31
+   953e0:	74e6                	ld	s1,120(sp)
+   953e2:	06950513          	addi	a0,a0,105 # 31069 <interf_base+0x19069>
+   953e6:	bb3d                	j	95124 <__sysconf+0x60>
+   953e8:	6505                	lui	a0,0x1
+   953ea:	74e6                	ld	s1,120(sp)
+build_rc=0

@@ -1,0 +1,145 @@
+===== RUN 1  label=i16  target=alpha  gem5_rc=0  wall=38s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=3 ISTRIDE=16
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=825 A=825 B=825 | segs15=233,168,190,199 segsA=233,168,190,199 segsB=233,168,190,199 | nt=117,117 slot_pre=12385
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=790 A=2769 B=2537 | segs15=232,156,179,188 segsA=630,700,725,679 segsB=565,645,648,645 | nt=139,139 slot_pre=12385
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=801 A=868 B=812 | segs15=232,156,190,188 segsA=277,156,212,188 segsB=243,156,190,188 | nt=117,117 slot_pre=14519
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=801 A=2658 B=2427 | segs15=232,156,190,188 segsA=586,700,670,667 segsB=521,645,582,645 | nt=139,139 slot_pre=12715
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=801 A=890 B=824 | segs15=232,156,190,188 segsA=277,156,234,188 segsB=244,156,201,188 | nt=117,117 slot_pre=18860
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=801 A=2636 B=2427 | segs15=232,156,190,188 segsA=586,700,648,667 segsB=521,645,582,645 | nt=139,139 slot_pre=13954
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=42278
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=19088
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=131599
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=38975
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=491026
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=118652
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=437512
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=437488
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=801 A=801 B=801 | segs15=232,156,190,188 segsA=232,156,190,188 segsB=232,156,190,188 | nt=117,117 slot_pre=12385
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=801 A=2769 B=2537 | segs15=232,156,190,188 segsA=630,700,725,679 segsB=565,645,648,645 | nt=139,139 slot_pre=12385
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=801 A=883 B=812 | segs15=232,156,190,188 segsA=277,156,212,188 segsB=243,156,190,188 | nt=117,117 slot_pre=12734
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=801 A=2658 B=2427 | segs15=232,156,190,188 segsA=586,700,670,667 segsB=521,645,582,645 | nt=139,139 slot_pre=12693
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=801 A=890 B=824 | segs15=232,156,190,188 segsA=277,156,234,188 segsB=244,156,201,188 | nt=117,117 slot_pre=13963
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=801 A=2636 B=2427 | segs15=232,156,190,188 segsA=586,700,648,667 segsB=521,645,582,645 | nt=139,139 slot_pre=13954
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=19096
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=19088
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=38983
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=38975
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=118660
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=118652
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=801 A=1151 B=835 | segs15=232,156,190,188 segsA=312,247,278,262 segsB=244,156,212,188 | nt=117,117 slot_pre=437488
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=801 A=2667 B=2405 | segs15=232,156,190,188 segsA=590,702,654,669 segsB=510,645,571,645 | nt=139,139 slot_pre=437488
+
+===== RUN 2  label=i20  target=alpha  gem5_rc=0  wall=38s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=3 ISTRIDE=20
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=814 A=814 B=814 | segs15=233,168,190,188 segsA=233,168,190,188 segsB=233,168,190,188 | nt=117,117 slot_pre=12391
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=779 A=2758 B=2524 | segs15=232,156,179,177 segsA=630,700,714,679 segsB=563,634,648,645 | nt=139,139 slot_pre=12391
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=790 A=901 B=779 | segs15=232,156,190,177 segsA=288,145,256,177 segsB=221,156,190,177 | nt=117,117 slot_pre=15056
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=779 A=2647 B=2315 | segs15=221,156,190,177 segsA=574,711,648,679 segsB=475,634,527,645 | nt=139,139 slot_pre=12713
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=779 A=1126 B=769 | segs15=221,156,190,177 segsA=415,145,354,177 segsB=211,156,190,177 | nt=117,117 slot_pre=21245
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=746 A=2374 B=1808 | segs15=188,156,190,177 segsA=444,711,505,679 segsB=234,634,261,645 | nt=139,139 slot_pre=13913
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=746 A=1471 B=858 | segs15=188,156,190,177 segsA=486,243,444,246 segsB=244,156,246,177 | nt=117,117 slot_pre=48331
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=746 A=2242 B=1812 | segs15=188,156,190,177 segsA=380,712,418,680 segsB=211,634,288,645 | nt=139,139 slot_pre=19113
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=735 A=1471 B=925 | segs15=177,156,190,177 segsA=486,243,444,246 segsB=278,156,279,177 | nt=117,117 slot_pre=159985
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=757 A=2242 B=1712 | segs15=199,156,190,177 segsA=380,712,418,680 segsB=144,634,255,645 | nt=139,139 slot_pre=39187
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=746 A=1471 B=936 | segs15=188,156,190,177 segsA=486,243,444,246 segsB=289,156,279,177 | nt=117,117 slot_pre=599398
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=768 A=2242 B=1712 | segs15=210,156,190,177 segsA=380,712,418,680 segsB=144,634,255,645 | nt=139,139 slot_pre=119571
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=757 A=1471 B=936 | segs15=199,156,190,177 segsA=486,243,444,246 segsB=289,156,279,177 | nt=117,117 slot_pre=441160
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=768 A=2242 B=1712 | segs15=210,156,190,177 segsA=380,712,418,680 segsB=144,634,255,645 | nt=139,139 slot_pre=441126
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=757 A=757 B=757 | segs15=199,156,190,177 segsA=199,156,190,177 segsB=199,156,190,177 | nt=117,117 slot_pre=12391
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=768 A=2780 B=2524 | segs15=210,156,190,177 segsA=652,700,714,679 segsB=563,634,648,645 | nt=139,139 slot_pre=12391
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=768 A=894 B=757 | segs15=210,156,190,177 segsA=266,145,256,177 segsB=199,156,190,177 | nt=117,117 slot_pre=12724
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=757 A=2669 B=2315 | segs15=199,156,190,177 segsA=596,711,648,679 segsB=475,634,527,645 | nt=139,139 slot_pre=12702
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=757 A=1126 B=769 | segs15=199,156,190,177 segsA=415,145,354,177 segsB=211,156,190,177 | nt=117,117 slot_pre=13925
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=746 A=2374 B=1808 | segs15=188,156,190,177 segsA=444,711,505,679 segsB=234,634,261,645 | nt=139,139 slot_pre=13858
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=746 A=1471 B=858 | segs15=188,156,190,177 segsA=486,243,444,246 segsB=244,156,246,177 | nt=117,117 slot_pre=19138
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=746 A=2242 B=1812 | segs15=188,156,190,177 segsA=380,712,418,680 segsB=211,634,288,645 | nt=139,139 slot_pre=19113
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=735 A=1471 B=925 | segs15=177,156,190,177 segsA=486,243,444,246 segsB=278,156,279,177 | nt=117,117 slot_pre=39228
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=757 A=2242 B=1712 | segs15=199,156,190,177 segsA=380,712,418,680 segsB=144,634,255,645 | nt=139,139 slot_pre=39187
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=746 A=1471 B=936 | segs15=188,156,190,177 segsA=486,243,444,246 segsB=289,156,279,177 | nt=117,117 slot_pre=119594
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=768 A=2242 B=1712 | segs15=210,156,190,177 segsA=380,712,418,680 segsB=144,634,255,645 | nt=139,139 slot_pre=119571
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=757 A=1471 B=936 | segs15=199,156,190,177 segsA=486,243,444,246 segsB=289,156,279,177 | nt=117,117 slot_pre=441144
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=768 A=2242 B=1712 | segs15=210,156,190,177 segsA=380,712,418,680 segsB=144,634,255,645 | nt=139,139 slot_pre=441118
+
+===== RUN 3  label=i12  target=alpha  gem5_rc=0  wall=47s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=3 ISTRIDE=12
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=814 A=1417 B=814 | segs15=233,168,190,188 segsA=836,168,190,188 segsB=233,168,190,188 | nt=117,117 slot_pre=12391
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=779 A=2758 B=2524 | segs15=232,156,179,177 segsA=630,700,714,679 segsB=563,634,648,645 | nt=139,139 slot_pre=12391
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=790 A=889 B=757 | segs15=232,156,190,177 segsA=232,145,190,287 segsB=232,145,190,155 | nt=117,117 slot_pre=14442
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=768 A=2637 B=2150 | segs15=232,145,190,166 segsA=630,711,714,547 segsB=563,623,648,282 | nt=139,139 slot_pre=12733
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=779 A=1188 B=769 | segs15=232,145,190,177 segsA=232,377,190,354 segsB=232,157,190,155 | nt=117,117 slot_pre=18323
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=757 A=2362 B=1776 | segs15=232,145,190,155 segsA=630,480,714,503 segsB=563,249,648,282 | nt=139,139 slot_pre=13886
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=779 A=1392 B=868 | segs15=232,145,190,177 segsA=232,443,190,475 segsB=232,201,190,210 | nt=117,117 slot_pre=34107
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=780 A=2193 B=1723 | segs15=232,157,190,166 segsA=630,415,714,382 segsB=564,217,648,260 | nt=139,139 slot_pre=19081
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=779 A=1531 B=947 | segs15=232,145,190,177 segsA=293,444,261,481 segsB=232,223,190,267 | nt=117,117 slot_pre=104611
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=791 A=2204 B=1678 | segs15=232,157,190,177 segsA=632,417,719,384 segsB=564,216,648,216 | nt=139,139 slot_pre=39011
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=790 A=1531 B=947 | segs15=232,145,190,188 segsA=293,444,261,481 segsB=232,223,190,267 | nt=117,117 slot_pre=380357
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=791 A=2204 B=1678 | segs15=232,157,190,177 segsA=632,417,719,384 segsB=564,216,648,216 | nt=139,139 slot_pre=118895
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=790 A=1531 B=947 | segs15=232,145,190,188 segsA=293,444,261,481 segsB=232,223,190,267 | nt=117,117 slot_pre=438524
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=791 A=2204 B=1678 | segs15=232,157,190,177 segsA=632,417,719,384 segsB=564,216,648,216 | nt=139,139 slot_pre=438508
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=790 A=790 B=790 | segs15=232,145,190,188 segsA=232,145,190,188 segsB=232,145,190,188 | nt=117,117 slot_pre=12391
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=779 A=2769 B=2503 | segs15=232,145,190,177 segsA=630,711,714,679 segsB=563,613,648,645 | nt=139,139 slot_pre=12391
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=779 A=904 B=757 | segs15=232,145,190,177 segsA=232,145,190,287 segsB=232,145,190,155 | nt=117,117 slot_pre=12744
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=768 A=2637 B=2150 | segs15=232,145,190,166 segsA=630,711,714,547 segsB=563,623,648,282 | nt=139,139 slot_pre=12733
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=779 A=1188 B=769 | segs15=232,145,190,177 segsA=232,377,190,354 segsB=232,157,190,155 | nt=117,117 slot_pre=13898
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=757 A=2362 B=1776 | segs15=232,145,190,155 segsA=630,480,714,503 segsB=563,249,648,282 | nt=139,139 slot_pre=13853
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=779 A=1392 B=868 | segs15=232,145,190,177 segsA=232,443,190,475 segsB=232,201,190,210 | nt=117,117 slot_pre=19105
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=780 A=2193 B=1723 | segs15=232,157,190,166 segsA=630,415,714,382 segsB=564,217,648,260 | nt=139,139 slot_pre=19081
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=779 A=1531 B=947 | segs15=232,145,190,177 segsA=293,444,261,481 segsB=232,223,190,267 | nt=117,117 slot_pre=39037
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=791 A=2204 B=1678 | segs15=232,157,190,177 segsA=632,417,719,384 segsB=564,216,648,216 | nt=139,139 slot_pre=39011
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=790 A=1531 B=947 | segs15=232,145,190,188 segsA=293,444,261,481 segsB=232,223,190,267 | nt=117,117 slot_pre=118918
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=791 A=2204 B=1678 | segs15=232,157,190,177 segsA=632,417,719,384 segsB=564,216,648,216 | nt=139,139 slot_pre=118895
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=790 A=1531 B=947 | segs15=232,145,190,188 segsA=293,444,261,481 segsB=232,223,190,267 | nt=117,117 slot_pre=438508
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=791 A=2204 B=1678 | segs15=232,157,190,177 segsA=632,417,719,384 segsB=564,216,648,216 | nt=139,139 slot_pre=438500
+
+===== RUN 4  label=i18  target=alpha  gem5_rc=0  wall=47s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=3 ISTRIDE=18
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=814 A=814 B=814 | segs15=233,168,190,188 segsA=233,168,190,188 segsB=233,168,190,188 | nt=117,117 slot_pre=12391
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=779 A=2758 B=2524 | segs15=232,156,179,177 segsA=630,700,714,679 segsB=563,634,648,645 | nt=139,139 slot_pre=12391
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=790 A=873 B=790 | segs15=232,156,190,177 segsA=271,156,223,188 segsB=232,156,190,177 | nt=117,117 slot_pre=15029
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=790 A=2672 B=2262 | segs15=232,156,190,177 segsA=588,700,681,668 segsB=521,634,537,536 | nt=139,139 slot_pre=12709
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=790 A=1273 B=801 | segs15=232,156,190,177 segsA=339,278,322,299 segsB=232,156,190,188 | nt=117,117 slot_pre=19749
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=790 A=2239 B=1563 | segs15=232,156,190,177 segsA=521,578,559,546 segsB=366,410,360,393 | nt=139,139 slot_pre=13871
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=790 A=1910 B=801 | segs15=232,156,190,177 segsA=486,447,446,479 segsB=243,156,190,177 | nt=117,117 slot_pre=45800
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=801 A=1653 B=1177 | segs15=232,156,190,188 segsA=380,418,420,383 segsB=245,266,327,305 | nt=139,139 slot_pre=19239
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=801 A=1910 B=958 | segs15=232,156,190,188 segsA=486,447,446,479 segsB=288,157,245,233 | nt=117,117 slot_pre=147802
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=757 A=1653 B=990 | segs15=221,134,190,177 segsA=380,418,420,383 segsB=223,222,261,250 | nt=139,139 slot_pre=39869
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=768 A=1910 B=1014 | segs15=221,134,190,188 segsA=486,447,446,479 segsB=288,168,267,256 | nt=117,117 slot_pre=552283
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=757 A=1653 B=958 | segs15=221,134,190,177 segsA=380,418,420,383 segsB=212,211,261,240 | nt=139,139 slot_pre=122426
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=768 A=1910 B=1014 | segs15=221,134,190,188 segsA=486,447,446,479 segsB=288,168,267,256 | nt=117,117 slot_pre=452582
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=757 A=1653 B=958 | segs15=221,134,190,177 segsA=380,418,420,383 segsB=212,211,261,240 | nt=139,139 slot_pre=452558
+INTF s1=0 s2=0 w=0 r=0 M=1 ds=0 | t15=768 A=768 B=768 | segs15=221,134,190,188 segsA=221,134,190,188 segsB=221,134,190,188 | nt=117,117 slot_pre=12391
+INTF s1=1 s2=1 w=0 r=0 M=1 ds=0 | t15=768 A=2791 B=2524 | segs15=221,134,190,188 segsA=641,722,714,679 segsB=574,623,648,645 | nt=139,139 slot_pre=12391
+INTF s1=0 s2=0 w=0 r=1 M=64 ds=0 | t15=757 A=866 B=768 | segs15=221,134,190,177 segsA=260,145,223,188 segsB=221,145,190,177 | nt=117,117 slot_pre=12742
+INTF s1=1 s2=1 w=0 r=1 M=64 ds=0 | t15=768 A=2694 B=2263 | segs15=221,145,190,177 segsA=599,711,681,668 segsB=532,624,537,536 | nt=139,139 slot_pre=12698
+INTF s1=0 s2=0 w=0 r=1 M=256 ds=0 | t15=768 A=1262 B=768 | segs15=221,145,190,177 segsA=339,267,322,299 segsB=221,145,190,177 | nt=117,117 slot_pre=13930
+INTF s1=1 s2=1 w=0 r=1 M=256 ds=0 | t15=757 A=2250 B=1574 | segs15=221,145,190,166 segsA=521,589,559,546 segsB=377,410,360,393 | nt=139,139 slot_pre=13773
+INTF s1=0 s2=0 w=0 r=1 M=1024 ds=0 | t15=768 A=1910 B=779 | segs15=221,145,190,177 segsA=486,447,446,479 segsB=232,145,190,177 | nt=117,117 slot_pre=19261
+INTF s1=1 s2=1 w=0 r=1 M=1024 ds=0 | t15=779 A=1653 B=1188 | segs15=221,145,190,188 segsA=380,418,420,383 segsB=256,266,327,305 | nt=139,139 slot_pre=19229
+INTF s1=0 s2=0 w=0 r=1 M=4096 ds=0 | t15=779 A=1910 B=958 | segs15=221,145,190,188 segsA=486,447,446,479 segsB=288,157,245,233 | nt=117,117 slot_pre=39912
+INTF s1=1 s2=1 w=0 r=1 M=4096 ds=0 | t15=757 A=1653 B=990 | segs15=221,134,190,177 segsA=380,418,420,383 segsB=223,222,261,250 | nt=139,139 slot_pre=39869
+INTF s1=0 s2=0 w=0 r=1 M=16384 ds=0 | t15=768 A=1910 B=1014 | segs15=221,134,190,188 segsA=486,447,446,479 segsB=288,168,267,256 | nt=117,117 slot_pre=122450
+INTF s1=1 s2=1 w=0 r=1 M=16384 ds=0 | t15=757 A=1653 B=958 | segs15=221,134,190,177 segsA=380,418,420,383 segsB=212,211,261,240 | nt=139,139 slot_pre=122426
+INTF s1=0 s2=0 w=0 r=4 M=16384 ds=0 | t15=768 A=1910 B=1014 | segs15=221,134,190,188 segsA=486,447,446,479 segsB=288,168,267,256 | nt=117,117 slot_pre=452558
+INTF s1=1 s2=1 w=0 r=4 M=16384 ds=0 | t15=757 A=1653 B=958 | segs15=221,134,190,177 segsA=380,418,420,383 segsB=212,211,261,240 | nt=139,139 slot_pre=452558
+
+runs=4
