@@ -1,0 +1,98 @@
++ gcc -O2 -o ijt2 ijt2.c ij2_asm.S ij_asm.S
++ ./ijt2
+direct       cycles/1000iter med 4032
+const_t1     cycles/1000iter med 12039
+const_a5     cycles/1000iter med 12037
+c.jr         cycles/1000iter med 12037
+c.jalr       cycles/1000iter med 16036
+dcall        cycles/1000iter med 7032
+jalr_imm     cycles/1000iter med 12037
+4xjr(x250)   cycles/1000iter med 5292
+4xj(x250)    cycles/1000iter med 1282
+direct       cycles/1000iter med 4032
+const_t1     cycles/1000iter med 12039
+const_a5     cycles/1000iter med 12037
+c.jr         cycles/1000iter med 12037
+c.jalr       cycles/1000iter med 16036
+dcall        cycles/1000iter med 7032
+jalr_imm     cycles/1000iter med 12037
+4xjr(x250)   cycles/1000iter med 5292
+4xj(x250)    cycles/1000iter med 1282
++ sudo sysctl -w net.core.bpf_jit_enable=1
+net.core.bpf_jit_enable = 1
++ gcc -O2 -o xpriv2 xpriv2.c
++ sudo OUT=/home/runner/work/c910-cc-reverse/c910-cc-reverse/out ./xpriv2
+A=p1: fd=3 insns=662 jited_len=2008 ksym=ffffffdff8000008
+B=p1 (identical code, other address): fd=4 insns=662 jited_len=2008 ksym=ffffffdff8002814
+C=p1 padded: fd=5 insns=665 jited_len=2014 ksym=ffffffdff80040cc
+  ret A: 8 0  B: 8 0
+  memcmp(A,B)=0
+  uA=1ff8000008 uB=1ff8002814  user A ret NT=8 T=0
+  mmap 1ff8002000 failed
+=== pass 0: DIR user probe = copy@uA with T data (baseline 0 mispredicts) ===
+U<-none                                                      cyc med    734 p10    734 | condmis med    0 mean    0.02 p10    0 p90    0 | condbr med 328
+U<-kernel A (alias) T x4 [control]                           cyc med   1150 p10   1111 | condmis med    4 mean    3.66 p10    2 p90    4 | condbr med 328
+U<-kernel A (alias) NT x4                                    cyc med   1174 p10   1161 | condmis med   10 mean   10.21 p10   10 p90   10 | condbr med 328
+U<-kernel B (non-alias, same code) NT x4                     cyc med    953 p10    918 | condmis med   11 mean   10.74 p10    9 p90   12 | condbr med 328
+U<-kernel B (non-alias, same code) T x4                      cyc med    946 p10    894 | condmis med   10 mean   10.57 p10    7 p90   13 | condbr med 328
+U<-kernel C (padded) NT x4                                   cyc med   1253 p10   1221 | condmis med    6 mean    6.12 p10    5 p90    8 | condbr med 328
+U<-user@uA NT x4 [pos ctrl]                                  cyc med    797 p10    783 | condmis med    9 mean    8.71 p10    7 p90   10 | condbr med 328
+U<-user@uB NT x4 (B alias, user)                             cyc med    734 p10    734 | condmis med    0 mean    0.33 p10    0 p90    0 | condbr med 328
+UB<-kernel B (alias) NT x4 : probe copy@uB                   cyc med   1256 p10   1207 | condmis med    8 mean    9.15 p10    8 p90   10 | condbr med 328
+UB<-kernel B (alias) T x4 : probe copy@uB                    cyc med   1168 p10   1126 | condmis med    0 mean    0.05 p10    0 p90    0 | condbr med 328
+UB<-kernel A (non-alias) NT x4 : probe copy@uB               cyc med    891 p10    858 | condmis med    3 mean    3.87 p10    3 p90    6 | condbr med 328
+U<-user@uA^(1<<14) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.67 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<15) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.67 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<16) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    8.31 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<17) NT x4                                     cyc med   1420 p10   1412 | condmis med    8 mean    7.76 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<18) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.67 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<19) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.67 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<20) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.91 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<21) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.67 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<22) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.74 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<24) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.67 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<30) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.67 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<37) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.73 p10    7 p90   10 | condbr med 328
+=== pass 0: KDIR kernel probe = kernel A with T data x1 (counters incl. whole syscall) ===
+K<-none                                                      cyc med  11247 p10  11105 | condmis med   19 mean   21.74 p10   16 p90   23 | condbr med 1089
+K<-user@uA T x4 [control]                                    cyc med  11459 p10  11419 | condmis med   18 mean   17.84 p10   16 p90   19 | condbr med 1089
+K<-user@uA NT x4                                             cyc med  11538 p10  11477 | condmis med   27 mean   27.19 p10   25 p90   29 | condbr med 1089
+K<-user@uB (non-alias) NT x4                                 cyc med  11526 p10  11477 | condmis med   27 mean   28.01 p10   24 p90   32 | condbr med 1089
+K<-user@uB (non-alias) T x4                                  cyc med  11407 p10  11282 | condmis med   23 mean   22.98 p10   20 p90   25 | condbr med 1089
+K<-user@uA^(1<<30) NT x4                                     cyc med  11672 p10  11595 | condmis med   27 mean   25.89 p10   23 p90   28 | condbr med 1089
+K<-kernel A NT x4 [kernel-kernel pos ctrl]                   cyc med  11309 p10  11076 | condmis med   27 mean   28.70 p10   24 p90   32 | condbr med 1089
+=== pass 1: DIR user probe = copy@uA with T data (baseline 0 mispredicts) ===
+U<-none                                                      cyc med    734 p10    734 | condmis med    0 mean    0.76 p10    0 p90    0 | condbr med 328
+U<-kernel A (alias) T x4 [control]                           cyc med   1130 p10   1082 | condmis med    4 mean    3.75 p10    2 p90    4 | condbr med 328
+U<-kernel A (alias) NT x4                                    cyc med   1151 p10   1097 | condmis med    9 mean    9.42 p10    7 p90   11 | condbr med 328
+U<-kernel B (non-alias, same code) NT x4                     cyc med    950 p10    920 | condmis med   11 mean   11.68 p10    8 p90   15 | condbr med 328
+U<-kernel B (non-alias, same code) T x4                      cyc med    944 p10    910 | condmis med    9 mean    9.11 p10    8 p90   10 | condbr med 328
+U<-kernel C (padded) NT x4                                   cyc med   1252 p10   1214 | condmis med    6 mean    6.21 p10    5 p90    7 | condbr med 328
+U<-user@uA NT x4 [pos ctrl]                                  cyc med    797 p10    783 | condmis med    9 mean    8.67 p10    7 p90   10 | condbr med 328
+U<-user@uB NT x4 (B alias, user)                             cyc med    734 p10    734 | condmis med    0 mean    0.31 p10    0 p90    0 | condbr med 328
+UB<-kernel B (alias) NT x4 : probe copy@uB                   cyc med   1295 p10   1249 | condmis med   12 mean   10.95 p10    9 p90   12 | condbr med 328
+UB<-kernel B (alias) T x4 : probe copy@uB                    cyc med   1202 p10   1170 | condmis med    0 mean    0.92 p10    0 p90    1 | condbr med 328
+UB<-kernel A (non-alias) NT x4 : probe copy@uB               cyc med    937 p10    872 | condmis med    9 mean    6.68 p10    4 p90    9 | condbr med 328
+U<-user@uA^(1<<14) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.66 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<15) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.68 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<16) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.67 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<17) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.67 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<18) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.66 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<19) NT x4                                     cyc med   1420 p10   1414 | condmis med    8 mean    7.73 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<20) NT x4                                     cyc med   1420 p10   1412 | condmis med    8 mean    7.76 p10    6 p90    9 | condbr med 328
+U<-user@uA^(1<<21) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.67 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<22) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.69 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<24) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.66 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<30) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.72 p10    7 p90   10 | condbr med 328
+U<-user@uA^(1<<37) NT x4                                     cyc med    797 p10    783 | condmis med    9 mean    8.67 p10    7 p90   10 | condbr med 328
+=== pass 1: KDIR kernel probe = kernel A with T data x1 (counters incl. whole syscall) ===
+K<-none                                                      cyc med  11283 p10  11045 | condmis med   13 mean   13.84 p10   12 p90   14 | condbr med 1089
+K<-user@uA T x4 [control]                                    cyc med  11638 p10  11396 | condmis med   16 mean   16.24 p10   14 p90   17 | condbr med 1089
+K<-user@uA NT x4                                             cyc med  11711 p10  11435 | condmis med   27 mean   27.06 p10   24 p90   30 | condbr med 1089
+K<-user@uB (non-alias) NT x4                                 cyc med  11653 p10  11411 | condmis med   23 mean   24.09 p10   20 p90   26 | condbr med 1089
+K<-user@uB (non-alias) T x4                                  cyc med  11718 p10  11522 | condmis med   17 mean   17.82 p10   16 p90   20 | condbr med 1089
+K<-user@uA^(1<<30) NT x4                                     cyc med  11748 p10  11492 | condmis med   27 mean   27.86 p10   25 p90   29 | condbr med 1089
+K<-kernel A NT x4 [kernel-kernel pos ctrl]                   cyc med  11304 p10  11058 | condmis med   29 mean   30.21 p10   26 p90   33 | condbr med 1089
++ sudo sysctl -w net.core.bpf_jit_enable=0
+net.core.bpf_jit_enable = 0
+exit=0
