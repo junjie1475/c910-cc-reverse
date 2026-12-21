@@ -1,0 +1,6 @@
+scrub_s1 alpha bp scrub 1
+nest_s1 alpha bp nest 1
+btb_s1 alpha bp btb 1
+scrub_s2 alpha bp scrub 2
+nest_s2 alpha bp nest 2
+btb_s2 alpha bp btb 2

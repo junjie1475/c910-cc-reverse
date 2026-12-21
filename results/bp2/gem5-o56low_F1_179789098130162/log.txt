@@ -1,0 +1,307 @@
+===== RUN 1  label=scrub_s1  target=alpha  gem5_rc=0  wall=84s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+ret          0   rnd=0 cyc/it: 6.02 6.04 6.02 6.02 6.02
+jr_nohint    0   rnd=0 cyc/it: 6.02 6.05 6.02 6.02 6.02
+ret_mismatch 0   rnd=0 cyc/it: 32.02 32.03 32.02 32.02 32.02
+ret          0   rnd=1 cyc/it: 18.30 18.51 18.40 18.42 18.53
+jr_nohint    0   rnd=1 cyc/it: 18.62 18.66 18.65 18.58 18.64
+ret_mismatch 0   rnd=1 cyc/it: 32.07 32.07 32.07 32.06 32.05
+ret          1   rnd=0 cyc/it: 8.02 8.04 8.02 8.02 8.02
+jr_nohint    1   rnd=0 cyc/it: 8.02 8.04 8.02 8.02 8.02
+ret_mismatch 1   rnd=0 cyc/it: 35.02 35.04 35.02 35.02 35.02
+ret          1   rnd=1 cyc/it: 34.97 35.05 34.84 34.76 34.87
+jr_nohint    1   rnd=1 cyc/it: 59.24 59.03 59.06 58.93 58.80
+ret_mismatch 1   rnd=1 cyc/it: 47.16 47.31 47.41 47.21 47.21
+ret          2   rnd=0 cyc/it: 10.02 10.06 10.03 10.03 10.03
+jr_nohint    2   rnd=0 cyc/it: 10.02 10.06 10.03 10.03 10.03
+ret_mismatch 2   rnd=0 cyc/it: 37.02 37.05 37.02 37.02 37.02
+ret          2   rnd=1 cyc/it: 51.91 51.89 52.25 51.87 51.94
+jr_nohint    2   rnd=1 cyc/it: 73.48 73.68 73.70 73.76 73.65
+ret_mismatch 2   rnd=1 cyc/it: 64.79 65.13 64.87 64.78 64.96
+ret          3   rnd=0 cyc/it: 12.02 12.06 12.04 12.04 12.04
+jr_nohint    3   rnd=0 cyc/it: 12.02 12.06 12.04 12.04 12.04
+ret_mismatch 3   rnd=0 cyc/it: 39.02 39.05 39.03 39.03 39.03
+ret          3   rnd=1 cyc/it: 71.38 71.27 71.11 71.37 71.38
+jr_nohint    3   rnd=1 cyc/it: 93.05 93.05 93.12 92.98 92.84
+ret_mismatch 3   rnd=1 cyc/it: 84.05 83.77 83.76 83.63 83.74
+ret          4   rnd=0 cyc/it: 14.02 14.06 14.04 14.04 14.04
+jr_nohint    4   rnd=0 cyc/it: 14.02 14.06 14.04 14.04 14.04
+ret_mismatch 4   rnd=0 cyc/it: 41.02 41.05 41.03 41.03 41.03
+ret          4   rnd=1 cyc/it: 87.60 87.54 87.48 87.34 87.73
+jr_nohint    4   rnd=1 cyc/it: 110.32 110.72 110.74 110.73 110.48
+ret_mismatch 4   rnd=1 cyc/it: 100.08 100.45 100.42 100.14 100.30
+ret          6   rnd=0 cyc/it: 18.02 18.05 18.03 18.03 18.03
+jr_nohint    6   rnd=0 cyc/it: 18.02 18.05 18.03 18.03 18.03
+ret_mismatch 6   rnd=0 cyc/it: 51.02 51.05 51.03 51.03 51.03
+ret          6   rnd=1 cyc/it: 122.82 122.72 122.71 122.70 122.90
+jr_nohint    6   rnd=1 cyc/it: 145.78 146.04 145.78 145.76 145.80
+ret_mismatch 6   rnd=1 cyc/it: 135.50 135.34 135.31 135.37 135.56
+
+===== RUN 2  label=nest_s1  target=alpha  gem5_rc=0  wall=91s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+nest_ret     1   rnd=0 cyc/it: 5.22 5.26 5.25 5.22 5.22
+nest_jr      1   rnd=0 cyc/it: 5.14 5.55 5.25 5.22 5.22
+nest_ret     2   rnd=0 cyc/it: 7.23 7.28 7.24 7.22 7.22
+nest_jr      2   rnd=0 cyc/it: 7.16 7.55 7.25 7.22 7.22
+nest_ret     3   rnd=0 cyc/it: 11.23 11.27 11.26 11.24 11.24
+nest_jr      3   rnd=0 cyc/it: 11.16 11.71 11.27 11.24 11.24
+nest_ret     4   rnd=0 cyc/it: 13.24 13.30 13.27 13.24 13.24
+nest_jr      4   rnd=0 cyc/it: 13.16 13.58 13.27 13.26 13.26
+nest_ret     6   rnd=0 cyc/it: 19.23 19.32 19.29 19.27 19.27
+nest_jr      6   rnd=0 cyc/it: 19.16 19.60 19.29 19.27 19.27
+nest_ret     7   rnd=0 cyc/it: 23.26 23.34 23.31 23.30 23.30
+nest_jr      7   rnd=0 cyc/it: 23.18 23.76 23.31 23.30 23.30
+nest_ret     8   rnd=0 cyc/it: 25.27 25.36 25.32 25.30 25.30
+nest_jr      8   rnd=0 cyc/it: 25.18 25.64 25.30 25.30 25.30
+nest_ret     9   rnd=0 cyc/it: 63.25 63.31 63.28 63.28 63.28
+nest_jr      9   rnd=0 cyc/it: 29.18 29.64 29.32 29.32 29.32
+nest_ret     10  rnd=0 cyc/it: 93.24 93.32 93.30 93.28 93.28
+nest_jr      10  rnd=0 cyc/it: 31.18 31.79 31.50 31.34 31.34
+nest_ret     12  rnd=0 cyc/it: 155.25 155.34 155.30 155.28 155.28
+nest_jr      12  rnd=0 cyc/it: 37.19 37.69 37.38 37.37 37.37
+nest_ret     14  rnd=0 cyc/it: 217.25 217.35 217.34 217.32 217.32
+nest_jr      14  rnd=0 cyc/it: 43.26 43.75 43.41 43.41 43.41
+nest_ret     15  rnd=0 cyc/it: 249.25 249.36 249.32 249.31 249.31
+nest_jr      15  rnd=0 cyc/it: 47.55 47.72 47.41 47.40 47.40
+nest_ret     16  rnd=0 cyc/it: 279.25 279.36 279.33 279.31 279.31
+nest_jr      16  rnd=0 cyc/it: 50.24 50.73 50.42 50.41 50.41
+nest_ret     17  rnd=0 cyc/it: 311.24 311.39 311.36 311.35 311.35
+nest_jr      17  rnd=0 cyc/it: 53.25 53.74 53.45 53.44 53.44
+nest_ret     18  rnd=0 cyc/it: 341.24 341.39 341.36 341.35 341.35
+nest_jr      18  rnd=0 cyc/it: 55.66 56.10 55.91 55.89 55.89
+nest_ret     20  rnd=0 cyc/it: 403.25 403.39 403.36 403.35 403.35
+nest_jr      20  rnd=0 cyc/it: 65.27 65.75 65.47 65.45 65.45
+nest_ret     24  rnd=0 cyc/it: 538.15 538.28 538.25 538.23 538.23
+nest_jr      24  rnd=0 cyc/it: 94.19 94.78 94.39 94.37 94.37
+nest_ret     28  rnd=0 cyc/it: 662.15 662.32 662.28 662.26 662.26
+nest_jr      28  rnd=0 cyc/it: 111.31 111.71 111.50 111.49 111.49
+nest_ret     31  rnd=0 cyc/it: 756.13 756.36 756.32 756.30 756.30
+nest_jr      31  rnd=0 cyc/it: 123.25 123.76 123.47 123.45 123.45
+nest_ret     32  rnd=0 cyc/it: 786.15 786.36 786.32 786.30 786.30
+nest_jr      32  rnd=0 cyc/it: 126.51 126.86 126.46 126.44 126.44
+nest_ret     33  rnd=0 cyc/it: 818.14 818.39 818.35 818.33 818.33
+nest_jr      33  rnd=0 cyc/it: 131.20 131.76 131.60 131.59 131.59
+nest_ret     34  rnd=0 cyc/it: 852.15 852.38 852.34 852.33 852.33
+nest_jr      34  rnd=0 cyc/it: 139.20 139.74 139.46 139.44 139.44
+nest_ret     36  rnd=0 cyc/it: 922.12 922.32 922.30 922.29 922.29
+nest_jr      36  rnd=0 cyc/it: 157.19 157.74 157.56 157.54 157.54
+nest_ret     40  rnd=0 cyc/it: 1064.11 1064.29 1064.27 1064.26 1064.26
+nest_jr      40  rnd=0 cyc/it: 190.23 190.92 190.41 190.44 190.44
+nest_ret     48  rnd=0 cyc/it: 1348.11 1348.24 1348.21 1348.20 1348.20
+nest_jr      48  rnd=0 cyc/it: 258.31 258.80 258.35 258.38 258.38
+nest_ret     64  rnd=0 cyc/it: 1914.12 1914.11 1914.09 1914.08 1914.08
+nest_jr      64  rnd=0 cyc/it: 391.21 391.80 391.24 391.27 391.27
+nest_ret     65  rnd=0 cyc/it: 1952.13 1952.12 1952.10 1952.09 1952.09
+nest_jr      65  rnd=0 cyc/it: 400.23 400.70 400.24 400.27 400.27
+nest_ret     80  rnd=0 cyc/it: 2449.11 2449.09 2449.07 2449.07 2449.07
+nest_jr      80  rnd=0 cyc/it: 493.22 493.70 493.24 493.27 493.27
+
+===== RUN 3  label=btb_s1  target=alpha  gem5_rc=0  wall=30s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j_stride8    8   rnd=0 cyc/it: 1.16 1.22 1.17 1.17 1.17
+j_stride8    16  rnd=0 cyc/it: 1.08 1.12 1.09 1.09 1.09
+j_stride8    32  rnd=0 cyc/it: 1.04 1.06 1.05 1.05 1.05
+j_stride8    48  rnd=0 cyc/it: 1.03 1.04 1.04 1.04 1.04
+j_stride8    64  rnd=0 cyc/it: 1.02 1.04 1.03 1.03 1.03
+j_stride8    96  rnd=0 cyc/it: 2.94 2.95 2.94 2.94 2.94
+j_stride8    128 rnd=0 cyc/it: 3.89 3.90 3.89 3.89 3.89
+j_stride8    192 rnd=0 cyc/it: 3.89 3.89 3.89 3.89 3.89
+j_stride8    256 rnd=0 cyc/it: 3.88 3.89 3.88 3.88 3.88
+j_stride8    512 rnd=0 cyc/it: 3.88 3.88 3.88 3.88 3.88
+j_stride16   8   rnd=0 cyc/it: 1.17 1.23 1.17 1.17 1.17
+j_stride16   16  rnd=0 cyc/it: 1.08 1.11 1.09 1.08 1.08
+j_stride16   32  rnd=0 cyc/it: 1.04 1.07 1.05 1.05 1.05
+j_stride16   48  rnd=0 cyc/it: 2.88 2.90 2.89 2.89 2.89
+j_stride16   64  rnd=0 cyc/it: 3.78 3.79 3.79 3.78 3.78
+j_stride16   96  rnd=0 cyc/it: 3.77 3.78 3.77 3.77 3.77
+j_stride16   128 rnd=0 cyc/it: 3.77 3.77 3.77 3.77 3.77
+j_stride16   192 rnd=0 cyc/it: 3.76 3.76 3.76 3.76 3.76
+j_stride16   256 rnd=0 cyc/it: 3.76 3.76 3.76 3.76 3.76
+j_stride16   512 rnd=0 cyc/it: 3.75 3.76 3.75 3.75 3.75
+j_stride32   8   rnd=0 cyc/it: 1.16 1.22 1.16 1.16 1.16
+j_stride32   16  rnd=0 cyc/it: 1.08 1.12 1.09 1.09 1.09
+j_stride32   32  rnd=0 cyc/it: 3.57 3.58 3.57 3.57 3.57
+j_stride32   48  rnd=0 cyc/it: 3.55 3.56 3.55 3.55 3.55
+j_stride32   64  rnd=0 cyc/it: 3.54 3.54 3.54 3.54 3.54
+j_stride32   96  rnd=0 cyc/it: 3.52 3.53 3.52 3.52 3.52
+j_stride32   128 rnd=0 cyc/it: 3.52 3.52 3.52 3.52 3.52
+j_stride32   192 rnd=0 cyc/it: 3.51 3.51 3.51 3.51 3.51
+j_stride32   256 rnd=0 cyc/it: 3.51 3.51 3.51 3.51 3.51
+j_stride32   512 rnd=0 cyc/it: 3.50 3.51 3.51 3.51 3.51
+j_stride64   8   rnd=0 cyc/it: 1.14 1.23 1.17 1.17 1.17
+j_stride64   16  rnd=0 cyc/it: 3.08 3.11 3.08 3.08 3.08
+j_stride64   32  rnd=0 cyc/it: 3.04 3.05 3.04 3.04 3.04
+j_stride64   48  rnd=0 cyc/it: 3.03 3.04 3.03 3.03 3.03
+j_stride64   64  rnd=0 cyc/it: 3.02 3.03 3.02 3.02 3.02
+j_stride64   96  rnd=0 cyc/it: 3.01 3.02 3.01 3.01 3.01
+j_stride64   128 rnd=0 cyc/it: 3.01 3.02 3.01 3.01 3.01
+j_stride64   192 rnd=0 cyc/it: 3.01 3.02 3.01 3.01 3.01
+j_stride64   256 rnd=0 cyc/it: 3.00 3.01 3.01 3.01 3.01
+j_stride64   512 rnd=0 cyc/it: 3.13 3.22 3.21 3.21 3.21
+
+===== RUN 4  label=scrub_s2  target=alpha  gem5_rc=0  wall=77s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+ret          0   rnd=0 cyc/it: 6.02 6.04 6.02 6.02 6.02
+jr_nohint    0   rnd=0 cyc/it: 6.02 6.05 6.02 6.02 6.02
+ret_mismatch 0   rnd=0 cyc/it: 32.02 32.03 32.02 32.02 32.02
+ret          0   rnd=1 cyc/it: 18.48 18.55 18.34 18.50 18.58
+jr_nohint    0   rnd=1 cyc/it: 18.42 18.60 18.41 18.56 18.54
+ret_mismatch 0   rnd=1 cyc/it: 32.08 32.08 32.09 32.05 32.07
+ret          1   rnd=0 cyc/it: 8.02 8.04 8.02 8.02 8.02
+jr_nohint    1   rnd=0 cyc/it: 8.02 8.04 8.02 8.02 8.02
+ret_mismatch 1   rnd=0 cyc/it: 35.02 35.04 35.02 35.02 35.02
+ret          1   rnd=1 cyc/it: 35.10 34.73 34.92 34.97 35.12
+jr_nohint    1   rnd=1 cyc/it: 58.94 59.07 59.07 59.13 58.90
+ret_mismatch 1   rnd=1 cyc/it: 47.22 47.26 47.16 47.20 47.27
+ret          2   rnd=0 cyc/it: 10.02 10.05 10.03 10.03 10.03
+jr_nohint    2   rnd=0 cyc/it: 10.02 10.05 10.03 10.03 10.03
+ret_mismatch 2   rnd=0 cyc/it: 37.02 37.04 37.02 37.02 37.02
+ret          2   rnd=1 cyc/it: 51.86 52.00 51.91 52.03 51.73
+jr_nohint    2   rnd=1 cyc/it: 73.36 73.29 73.67 73.37 73.47
+ret_mismatch 2   rnd=1 cyc/it: 65.20 64.88 64.82 65.03 65.11
+ret          3   rnd=0 cyc/it: 12.02 12.06 12.04 12.04 12.04
+jr_nohint    3   rnd=0 cyc/it: 12.02 12.06 12.04 12.04 12.04
+ret_mismatch 3   rnd=0 cyc/it: 39.02 39.05 39.03 39.03 39.03
+ret          3   rnd=1 cyc/it: 71.49 71.55 71.30 71.40 71.51
+jr_nohint    3   rnd=1 cyc/it: 93.06 93.04 93.06 93.25 92.96
+ret_mismatch 3   rnd=1 cyc/it: 83.92 83.67 83.68 83.57 84.01
+ret          4   rnd=0 cyc/it: 14.02 14.06 14.04 14.04 14.04
+jr_nohint    4   rnd=0 cyc/it: 14.02 14.06 14.04 14.04 14.04
+ret_mismatch 4   rnd=0 cyc/it: 41.02 41.05 41.03 41.03 41.03
+ret          4   rnd=1 cyc/it: 87.61 87.57 87.60 87.82 87.53
+jr_nohint    4   rnd=1 cyc/it: 110.60 110.68 110.80 110.68 110.49
+ret_mismatch 4   rnd=1 cyc/it: 100.06 100.19 100.39 99.99 100.23
+ret          6   rnd=0 cyc/it: 18.02 18.05 18.04 18.03 18.03
+jr_nohint    6   rnd=0 cyc/it: 18.02 18.06 18.03 18.03 18.03
+ret_mismatch 6   rnd=0 cyc/it: 51.02 51.05 51.03 51.03 51.03
+ret          6   rnd=1 cyc/it: 122.77 122.71 122.88 122.69 122.63
+jr_nohint    6   rnd=1 cyc/it: 146.09 145.65 145.73 146.00 145.82
+ret_mismatch 6   rnd=1 cyc/it: 135.34 135.36 135.01 135.28 135.53
+
+===== RUN 5  label=nest_s2  target=alpha  gem5_rc=0  wall=87s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+nest_ret     1   rnd=0 cyc/it: 5.22 5.26 5.25 5.22 5.22
+nest_jr      1   rnd=0 cyc/it: 5.14 5.55 5.25 5.22 5.22
+nest_ret     2   rnd=0 cyc/it: 7.23 7.28 7.24 7.22 7.22
+nest_jr      2   rnd=0 cyc/it: 7.16 7.55 7.25 7.22 7.22
+nest_ret     3   rnd=0 cyc/it: 11.23 11.27 11.26 11.24 11.24
+nest_jr      3   rnd=0 cyc/it: 11.16 11.71 11.27 11.24 11.24
+nest_ret     4   rnd=0 cyc/it: 13.24 13.30 13.27 13.24 13.24
+nest_jr      4   rnd=0 cyc/it: 13.16 13.58 13.27 13.26 13.26
+nest_ret     6   rnd=0 cyc/it: 19.23 19.32 19.29 19.27 19.27
+nest_jr      6   rnd=0 cyc/it: 19.16 19.60 19.29 19.27 19.27
+nest_ret     7   rnd=0 cyc/it: 23.26 23.34 23.31 23.30 23.30
+nest_jr      7   rnd=0 cyc/it: 23.18 23.76 23.31 23.30 23.30
+nest_ret     8   rnd=0 cyc/it: 25.27 25.36 25.32 25.30 25.30
+nest_jr      8   rnd=0 cyc/it: 25.18 25.64 25.30 25.30 25.30
+nest_ret     9   rnd=0 cyc/it: 63.25 63.31 63.28 63.28 63.28
+nest_jr      9   rnd=0 cyc/it: 29.18 29.64 29.32 29.32 29.32
+nest_ret     10  rnd=0 cyc/it: 93.24 93.32 93.30 93.28 93.28
+nest_jr      10  rnd=0 cyc/it: 31.18 31.79 31.50 31.34 31.34
+nest_ret     12  rnd=0 cyc/it: 155.25 155.34 155.30 155.28 155.28
+nest_jr      12  rnd=0 cyc/it: 37.19 37.69 37.38 37.37 37.37
+nest_ret     14  rnd=0 cyc/it: 217.25 217.35 217.34 217.32 217.32
+nest_jr      14  rnd=0 cyc/it: 43.26 43.75 43.41 43.41 43.41
+nest_ret     15  rnd=0 cyc/it: 249.25 249.36 249.32 249.31 249.31
+nest_jr      15  rnd=0 cyc/it: 47.55 47.72 47.41 47.40 47.40
+nest_ret     16  rnd=0 cyc/it: 279.25 279.36 279.33 279.31 279.31
+nest_jr      16  rnd=0 cyc/it: 50.24 50.73 50.42 50.41 50.41
+nest_ret     17  rnd=0 cyc/it: 311.24 311.39 311.36 311.35 311.35
+nest_jr      17  rnd=0 cyc/it: 53.25 53.74 53.45 53.44 53.44
+nest_ret     18  rnd=0 cyc/it: 341.24 341.39 341.36 341.35 341.35
+nest_jr      18  rnd=0 cyc/it: 55.66 56.10 55.91 55.89 55.89
+nest_ret     20  rnd=0 cyc/it: 403.25 403.39 403.36 403.35 403.35
+nest_jr      20  rnd=0 cyc/it: 65.27 65.75 65.47 65.45 65.45
+nest_ret     24  rnd=0 cyc/it: 538.15 538.28 538.25 538.23 538.23
+nest_jr      24  rnd=0 cyc/it: 94.19 94.78 94.39 94.37 94.37
+nest_ret     28  rnd=0 cyc/it: 662.15 662.32 662.28 662.26 662.26
+nest_jr      28  rnd=0 cyc/it: 111.31 111.71 111.50 111.49 111.49
+nest_ret     31  rnd=0 cyc/it: 756.13 756.36 756.32 756.30 756.30
+nest_jr      31  rnd=0 cyc/it: 123.25 123.76 123.47 123.45 123.45
+nest_ret     32  rnd=0 cyc/it: 786.15 786.36 786.32 786.30 786.30
+nest_jr      32  rnd=0 cyc/it: 126.51 126.86 126.46 126.44 126.44
+nest_ret     33  rnd=0 cyc/it: 818.14 818.39 818.35 818.33 818.33
+nest_jr      33  rnd=0 cyc/it: 131.20 131.76 131.60 131.59 131.59
+nest_ret     34  rnd=0 cyc/it: 852.15 852.38 852.34 852.33 852.33
+nest_jr      34  rnd=0 cyc/it: 139.20 139.74 139.46 139.44 139.44
+nest_ret     36  rnd=0 cyc/it: 922.12 922.32 922.30 922.29 922.29
+nest_jr      36  rnd=0 cyc/it: 157.19 157.74 157.56 157.54 157.54
+nest_ret     40  rnd=0 cyc/it: 1064.11 1064.29 1064.27 1064.26 1064.26
+nest_jr      40  rnd=0 cyc/it: 190.23 190.92 190.41 190.44 190.44
+nest_ret     48  rnd=0 cyc/it: 1348.11 1348.24 1348.21 1348.20 1348.20
+nest_jr      48  rnd=0 cyc/it: 258.31 258.80 258.35 258.38 258.38
+nest_ret     64  rnd=0 cyc/it: 1914.12 1914.11 1914.09 1914.08 1914.08
+nest_jr      64  rnd=0 cyc/it: 391.21 391.80 391.24 391.27 391.27
+nest_ret     65  rnd=0 cyc/it: 1952.13 1952.12 1952.10 1952.09 1952.09
+nest_jr      65  rnd=0 cyc/it: 400.23 400.70 400.24 400.27 400.27
+nest_ret     80  rnd=0 cyc/it: 2449.11 2449.09 2449.07 2449.07 2449.07
+nest_jr      80  rnd=0 cyc/it: 493.22 493.70 493.24 493.27 493.27
+
+===== RUN 6  label=btb_s2  target=alpha  gem5_rc=0  wall=33s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j_stride8    8   rnd=0 cyc/it: 1.16 1.22 1.17 1.17 1.17
+j_stride8    16  rnd=0 cyc/it: 1.08 1.12 1.09 1.09 1.09
+j_stride8    32  rnd=0 cyc/it: 1.04 1.06 1.05 1.05 1.05
+j_stride8    48  rnd=0 cyc/it: 1.03 1.04 1.04 1.04 1.04
+j_stride8    64  rnd=0 cyc/it: 1.02 1.04 1.03 1.03 1.03
+j_stride8    96  rnd=0 cyc/it: 2.94 2.95 2.94 2.94 2.94
+j_stride8    128 rnd=0 cyc/it: 3.89 3.90 3.89 3.89 3.89
+j_stride8    192 rnd=0 cyc/it: 3.89 3.89 3.89 3.89 3.89
+j_stride8    256 rnd=0 cyc/it: 3.88 3.89 3.88 3.88 3.88
+j_stride8    512 rnd=0 cyc/it: 3.88 3.88 3.88 3.88 3.88
+j_stride16   8   rnd=0 cyc/it: 1.17 1.23 1.17 1.17 1.17
+j_stride16   16  rnd=0 cyc/it: 1.08 1.11 1.09 1.08 1.08
+j_stride16   32  rnd=0 cyc/it: 1.04 1.07 1.05 1.05 1.05
+j_stride16   48  rnd=0 cyc/it: 2.88 2.90 2.89 2.89 2.89
+j_stride16   64  rnd=0 cyc/it: 3.78 3.79 3.79 3.78 3.78
+j_stride16   96  rnd=0 cyc/it: 3.77 3.78 3.77 3.77 3.77
+j_stride16   128 rnd=0 cyc/it: 3.77 3.77 3.77 3.77 3.77
+j_stride16   192 rnd=0 cyc/it: 3.76 3.76 3.76 3.76 3.76
+j_stride16   256 rnd=0 cyc/it: 3.76 3.76 3.76 3.76 3.76
+j_stride16   512 rnd=0 cyc/it: 3.75 3.76 3.75 3.75 3.75
+j_stride32   8   rnd=0 cyc/it: 1.16 1.22 1.16 1.16 1.16
+j_stride32   16  rnd=0 cyc/it: 1.08 1.12 1.09 1.09 1.09
+j_stride32   32  rnd=0 cyc/it: 3.57 3.58 3.57 3.57 3.57
+j_stride32   48  rnd=0 cyc/it: 3.55 3.56 3.55 3.55 3.55
+j_stride32   64  rnd=0 cyc/it: 3.54 3.54 3.54 3.54 3.54
+j_stride32   96  rnd=0 cyc/it: 3.52 3.53 3.52 3.52 3.52
+j_stride32   128 rnd=0 cyc/it: 3.52 3.52 3.52 3.52 3.52
+j_stride32   192 rnd=0 cyc/it: 3.51 3.51 3.51 3.51 3.51
+j_stride32   256 rnd=0 cyc/it: 3.51 3.51 3.51 3.51 3.51
+j_stride32   512 rnd=0 cyc/it: 3.50 3.51 3.51 3.51 3.51
+j_stride64   8   rnd=0 cyc/it: 1.14 1.23 1.17 1.17 1.17
+j_stride64   16  rnd=0 cyc/it: 3.08 3.11 3.08 3.08 3.08
+j_stride64   32  rnd=0 cyc/it: 3.04 3.05 3.04 3.04 3.04
+j_stride64   48  rnd=0 cyc/it: 3.03 3.04 3.03 3.03 3.03
+j_stride64   64  rnd=0 cyc/it: 3.02 3.03 3.02 3.02 3.02
+j_stride64   96  rnd=0 cyc/it: 3.01 3.02 3.01 3.01 3.01
+j_stride64   128 rnd=0 cyc/it: 3.01 3.02 3.01 3.01 3.01
+j_stride64   192 rnd=0 cyc/it: 3.01 3.02 3.01 3.01 3.01
+j_stride64   256 rnd=0 cyc/it: 3.00 3.01 3.01 3.01 3.01
+j_stride64   512 rnd=0 cyc/it: 3.13 3.22 3.21 3.21 3.21
+
+runs=6
