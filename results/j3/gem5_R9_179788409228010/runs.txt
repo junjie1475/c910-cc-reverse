@@ -1,0 +1,4 @@
+a0 alpha alias 0 1400
+a1 alpha alias 1400 2800
+a2 alpha alias 2800 4200
+a3 alpha alias 4200 5000
