@@ -1,0 +1,46 @@
+===== RUN 1  label=n1  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 2  label=n2  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 3  label=n4  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 4  label=n8  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 5  label=n16  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 6  label=n32  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 7  label=n64  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 8  label=s64  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+===== RUN 9  label=s16  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 10  label=n4f1  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 11  label=hyst  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 12  label=alNT  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 13  label=alT  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 14  label=alTonN  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 15  label=blk  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+runs=15

@@ -1,0 +1,32 @@
+k.S: Assembler messages:
+k.S:210: Error: attempt to move .org backwards
+k.S:215: Error: attempt to move .org backwards
+k.S:220: Error: attempt to move .org backwards
+k.S:225: Error: attempt to move .org backwards
+k.S:230: Error: attempt to move .org backwards
+k.S:235: Error: attempt to move .org backwards
+k.S:240: Error: attempt to move .org backwards
+k.S:245: Error: attempt to move .org backwards
+k.S:250: Error: attempt to move .org backwards
+k.S:255: Error: attempt to move .org backwards
+k.S:260: Error: attempt to move .org backwards
+k.S:265: Error: attempt to move .org backwards
+k.S:270: Error: attempt to move .org backwards
+k.S:275: Error: attempt to move .org backwards
+k.S:280: Error: attempt to move .org backwards
+k.S:285: Error: attempt to move .org backwards
+k.S:290: Error: attempt to move .org backwards
+k.S:295: Error: attempt to move .org backwards
+k.S:300: Error: attempt to move .org backwards
+k.S:305: Error: attempt to move .org backwards
+k.S:310: Error: attempt to move .org backwards
+k.S:315: Error: attempt to move .org backwards
+k.S:320: Error: attempt to move .org backwards
+k.S:325: Error: attempt to move .org backwards
+k.S:330: Error: attempt to move .org backwards
+k.S:335: Error: attempt to move .org backwards
+k.S:340: Error: attempt to move .org backwards
+k.S:345: Error: attempt to move .org backwards
+k.S:350: Error: attempt to move .org backwards
+k.S:355: Error: attempt to move .org backwards
+build_rc=1

@@ -1,3 +1,4 @@
+.option norelax
 .option norvc
 .text
 # pass(data a0, out a1, gapfn a2, gaparg a3, flush a4); out[64]=gap cycles
