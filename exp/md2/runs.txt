@@ -1,0 +1,5 @@
+pc alpha md2 pc
+pair1 alpha md2 pair1
+pair2 alpha md2 pair2
+long alpha md2 long 1500000
+pc_rep alpha md2 pc

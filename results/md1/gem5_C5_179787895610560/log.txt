@@ -1,0 +1,497 @@
+===== RUN 1  label=probe  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+probe add-chain 200000 dep adds: cyc=200340 inst=204020 time=1001 ns=100161 x=200000
+probe mul-chain 200000 dep muls: cyc=600286 inst=204019 ns=300139 x=1
+probe add-chain 200000 dep adds: cyc=200071 inst=204020 time=1000 ns=100035 x=200000
+probe mul-chain 200000 dep muls: cyc=600058 inst=204019 ns=300029 x=1
+probe add-chain 200000 dep adds: cyc=200071 inst=204020 time=1001 ns=100035 x=200000
+probe mul-chain 200000 dep muls: cyc=600058 inst=204019 ns=300029 x=1
+
+===== RUN 2  label=A0_al0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=0 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=175371 per_iter=5.352 inst_per_iter=18.28 x=0
+  first chunks per_iter: 6.14 5.52 5.52 5.52 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38
+  chunk per_iter min=5.28 p10=5.28 med=5.28 p90=5.38 max=13.52
+  spikes(>1.5x med): 262:11.9 398:13.5 (n=2)
+  timeline32: 5.45 5.37 5.34 5.37 5.34 5.37 5.34 5.37 5.32 5.33 5.28 5.32 5.28 5.32 5.28 5.32 5.73 5.32 5.28 5.32 5.28 5.32 5.28 5.32 5.84 5.32 5.28 5.32 5.28 5.32 5.28 5.32
+round 1: total=174513 per_iter=5.326 inst_per_iter=18.28 x=0
+  first chunks per_iter: 5.67 5.52 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38
+  chunk per_iter min=5.28 p10=5.28 med=5.30 p90=5.38 max=5.67
+  spikes(>1.5x med): (n=0)
+  timeline32: 5.40 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.32 5.33 5.28 5.32 5.28 5.32 5.28 5.32 5.32 5.32 5.28 5.32 5.28 5.32 5.28 5.32 5.32 5.32 5.28 5.32 5.28 5.32 5.28 5.32
+round 2: total=174474 per_iter=5.325 inst_per_iter=18.28 x=0
+  first chunks per_iter: 5.52 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38 5.38
+  chunk per_iter min=5.28 p10=5.28 med=5.30 p90=5.38 max=5.52
+  spikes(>1.5x med): (n=0)
+  timeline32: 5.38 5.37 5.38 5.37 5.38 5.37 5.38 5.37 5.32 5.33 5.28 5.32 5.28 5.32 5.28 5.32 5.32 5.32 5.28 5.32 5.28 5.32 5.28 5.32 5.32 5.32 5.28 5.32 5.28 5.32 5.28 5.32
+
+===== RUN 3  label=A0_al1  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=0 aliasN=1 iters=32768 chunk=64 timer=cyc
+round 0: total=246610 per_iter=7.526 inst_per_iter=18.28 x=0
+  first chunks per_iter: 7.98 7.66 7.66 7.66 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55
+  chunk per_iter min=7.33 p10=7.33 med=7.33 p90=7.55 max=14.39
+  spikes(>1.5x med): 310:14.4 342:14.4 374:14.4 406:12.8 438:14.2 470:14.2 502:14.2 (n=7)
+  timeline32: 7.59 7.55 7.46 7.55 7.48 7.55 7.48 7.55 7.44 7.42 7.34 7.42 7.34 7.42 7.34 7.42 7.44 7.58 7.34 7.86 7.34 7.87 7.34 7.87 7.44 7.77 7.36 7.85 7.36 7.85 7.36 7.85
+round 1: total=243634 per_iter=7.435 inst_per_iter=18.28 x=0
+  first chunks per_iter: 7.72 7.66 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55
+  chunk per_iter min=7.33 p10=7.33 med=7.33 p90=7.55 max=7.72
+  spikes(>1.5x med): (n=0)
+  timeline32: 7.56 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.44 7.42 7.34 7.42 7.34 7.42 7.34 7.42 7.44 7.42 7.34 7.42 7.34 7.42 7.34 7.42 7.44 7.42 7.36 7.42 7.36 7.42 7.36 7.42
+round 2: total=243619 per_iter=7.435 inst_per_iter=18.28 x=0
+  first chunks per_iter: 7.59 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55
+  chunk per_iter min=7.33 p10=7.33 med=7.33 p90=7.55 max=7.59
+  spikes(>1.5x med): (n=0)
+  timeline32: 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.55 7.44 7.42 7.34 7.42 7.34 7.42 7.34 7.42 7.44 7.42 7.34 7.42 7.34 7.42 7.34 7.42 7.44 7.42 7.36 7.42 7.36 7.42 7.36 7.42
+
+===== RUN 4  label=A8_al0  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=8 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=200977 per_iter=6.133 inst_per_iter=26.28 x=0
+  first chunks per_iter: 10.14 6.19 6.19 6.19 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16
+  chunk per_iter min=6.06 p10=6.11 med=6.11 p90=6.16 max=10.14
+  spikes(>1.5x med): 0:10.1 (n=1)
+  timeline32: 6.41 6.15 6.13 6.15 6.13 6.15 6.13 6.15 6.13 6.12 6.11 6.13 6.11 6.13 6.10 6.13 6.12 6.13 6.11 6.13 6.11 6.13 6.11 6.13 6.13 6.13 6.10 6.13 6.10 6.13 6.10 6.13
+round 1: total=200830 per_iter=6.129 inst_per_iter=26.28 x=0
+  first chunks per_iter: 6.47 6.19 6.19 6.19 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16
+  chunk per_iter min=6.06 p10=6.11 med=6.11 p90=6.16 max=6.47
+  spikes(>1.5x med): (n=0)
+  timeline32: 6.18 6.16 6.16 6.16 6.16 6.16 6.15 6.15 6.13 6.12 6.11 6.13 6.11 6.13 6.11 6.13 6.13 6.13 6.11 6.13 6.11 6.13 6.11 6.13 6.13 6.13 6.10 6.13 6.10 6.13 6.10 6.13
+round 2: total=200795 per_iter=6.128 inst_per_iter=26.28 x=0
+  first chunks per_iter: 6.17 6.16 6.16 6.19 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16 6.16
+  chunk per_iter min=6.06 p10=6.11 med=6.11 p90=6.16 max=6.19
+  spikes(>1.5x med): (n=0)
+  timeline32: 6.16 6.15 6.16 6.15 6.16 6.15 6.15 6.15 6.13 6.12 6.11 6.13 6.11 6.13 6.11 6.13 6.13 6.13 6.11 6.13 6.11 6.13 6.11 6.13 6.13 6.13 6.10 6.13 6.10 6.13 6.10 6.13
+
+===== RUN 5  label=A8_al1  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=8 aliasN=1 iters=32768 chunk=64 timer=cyc
+round 0: total=1024232 per_iter=31.257 inst_per_iter=26.28 x=0
+  first chunks per_iter: 34.55 31.36 31.36 31.36 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+  chunk per_iter min=31.25 p10=31.25 med=31.25 p90=31.25 max=34.55
+  spikes(>1.5x med): (n=0)
+  timeline32: 31.48 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+round 1: total=1024025 per_iter=31.251 inst_per_iter=26.28 x=0
+  first chunks per_iter: 31.42 31.36 31.36 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+  chunk per_iter min=31.25 p10=31.25 med=31.25 p90=31.25 max=31.42
+  spikes(>1.5x med): (n=0)
+  timeline32: 31.27 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+round 2: total=1024003 per_iter=31.250 inst_per_iter=26.28 x=0
+  first chunks per_iter: 31.30 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+  chunk per_iter min=31.25 p10=31.25 med=31.25 p90=31.25 max=31.30
+  spikes(>1.5x med): (n=0)
+  timeline32: 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+
+===== RUN 6  label=A32_al0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=956647 per_iter=29.195 inst_per_iter=50.28 x=0
+  first chunks per_iter: 34.17 29.16 29.16 29.16 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34
+  chunk per_iter min=29.08 p10=29.08 med=29.08 p90=29.34 max=34.17
+  spikes(>1.5x med): (n=0)
+  timeline32: 29.61 29.32 29.23 29.33 29.23 29.33 29.23 29.33 29.19 29.20 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19
+round 1: total=956754 per_iter=29.198 inst_per_iter=50.28 x=0
+  first chunks per_iter: 29.78 29.16 29.16 29.16 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34
+  chunk per_iter min=29.08 p10=29.08 med=29.08 p90=29.34 max=29.78
+  spikes(>1.5x med): (n=0)
+  timeline32: 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.19 29.20 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19
+round 2: total=956686 per_iter=29.196 inst_per_iter=50.28 x=0
+  first chunks per_iter: 29.16 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34
+  chunk per_iter min=29.08 p10=29.08 med=29.08 p90=29.34 max=29.34
+  spikes(>1.5x med): (n=0)
+  timeline32: 29.33 29.33 29.34 29.33 29.34 29.33 29.34 29.32 29.19 29.20 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19
+
+===== RUN 7  label=A32_al1  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=1 iters=32768 chunk=64 timer=cyc
+round 0: total=3383583 per_iter=103.259 inst_per_iter=50.28 x=0
+  first chunks per_iter: 107.41 103.36 103.36 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=107.41
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.53 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+round 1: total=3383341 per_iter=103.251 inst_per_iter=50.28 x=0
+  first chunks per_iter: 103.62 103.36 103.36 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=103.62
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.29 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+round 2: total=3383306 per_iter=103.250 inst_per_iter=50.28 x=0
+  first chunks per_iter: 103.30 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=103.36
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.26 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+
+===== RUN 8  label=B0_al0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=B M=0 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=240995 per_iter=7.355 inst_per_iter=18.28 x=0
+  first chunks per_iter: 9.70 7.45 7.45 7.45 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34
+  chunk per_iter min=7.27 p10=7.27 med=7.27 p90=7.34 max=17.45
+  spikes(>1.5x med): 390:17.1 422:17.5 (n=2)
+  timeline32: 7.51 7.34 7.31 7.34 7.31 7.34 7.31 7.34 7.30 7.52 7.27 7.30 7.27 7.30 7.27 7.30 7.30 7.30 7.27 7.30 7.27 7.30 7.43 7.30 7.91 7.30 7.90 7.30 7.27 7.30 7.27 7.30
+round 1: total=239296 per_iter=7.303 inst_per_iter=18.28 x=0
+  first chunks per_iter: 7.62 7.45 7.45 7.45 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34
+  chunk per_iter min=7.27 p10=7.27 med=7.28 p90=7.34 max=7.62
+  spikes(>1.5x med): (n=0)
+  timeline32: 7.38 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.30 7.30 7.27 7.30 7.27 7.30 7.27 7.30 7.30 7.30 7.27 7.30 7.27 7.30 7.27 7.30 7.30 7.30 7.27 7.30 7.27 7.30 7.27 7.30
+round 2: total=239246 per_iter=7.301 inst_per_iter=18.28 x=0
+  first chunks per_iter: 7.48 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.34
+  chunk per_iter min=7.27 p10=7.27 med=7.27 p90=7.34 max=7.48
+  spikes(>1.5x med): (n=0)
+  timeline32: 7.35 7.34 7.34 7.34 7.34 7.34 7.34 7.34 7.30 7.30 7.27 7.30 7.27 7.30 7.27 7.30 7.30 7.30 7.27 7.30 7.27 7.30 7.27 7.30 7.30 7.30 7.27 7.30 7.27 7.30 7.27 7.30
+
+===== RUN 9  label=C0_al0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=C M=0 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=174583 per_iter=5.328 inst_per_iter=17.28 x=0
+  first chunks per_iter: 9.31 5.39 5.39 5.39 5.30 5.30 5.31 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30
+  chunk per_iter min=5.28 p10=5.30 med=5.30 p90=5.30 max=13.30
+  spikes(>1.5x med): 0:9.3 126:8.6 446:13.3 (n=3)
+  timeline32: 5.57 5.30 5.30 5.30 5.30 5.30 5.30 5.51 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.29 5.80 5.29 5.30 5.30 5.30
+round 1: total=173634 per_iter=5.299 inst_per_iter=17.28 x=0
+  first chunks per_iter: 5.88 5.39 5.39 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30
+  chunk per_iter min=5.28 p10=5.30 med=5.30 p90=5.30 max=5.88
+  spikes(>1.5x med): (n=0)
+  timeline32: 5.34 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.29 5.30 5.29 5.30 5.29 5.30
+round 2: total=173612 per_iter=5.298 inst_per_iter=17.28 x=0
+  first chunks per_iter: 5.72 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30
+  chunk per_iter min=5.28 p10=5.30 med=5.30 p90=5.30 max=5.72
+  spikes(>1.5x med): (n=0)
+  timeline32: 5.32 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.30 5.29 5.30 5.29 5.30 5.29 5.30
+
+===== RUN 10  label=B8_al0  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=B M=8 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=1024368 per_iter=31.261 inst_per_iter=26.28 x=0
+  first chunks per_iter: 36.62 31.38 31.38 31.38 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+  chunk per_iter min=31.25 p10=31.25 med=31.25 p90=31.25 max=36.62
+  spikes(>1.5x med): (n=0)
+  timeline32: 31.61 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+round 1: total=1024028 per_iter=31.251 inst_per_iter=26.28 x=0
+  first chunks per_iter: 31.44 31.38 31.38 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+  chunk per_iter min=31.25 p10=31.25 med=31.25 p90=31.25 max=31.44
+  spikes(>1.5x med): (n=0)
+  timeline32: 31.28 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+round 2: total=1024003 per_iter=31.250 inst_per_iter=26.28 x=0
+  first chunks per_iter: 31.30 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+  chunk per_iter min=31.25 p10=31.25 med=31.25 p90=31.25 max=31.30
+  spikes(>1.5x med): (n=0)
+  timeline32: 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25 31.25
+
+===== RUN 11  label=C8_al0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=C M=8 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=187499 per_iter=5.722 inst_per_iter=25.28 x=0
+  first chunks per_iter: 9.75 5.80 5.80 5.80 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75
+  chunk per_iter min=5.62 p10=5.62 med=5.62 p90=5.75 max=13.38
+  spikes(>1.5x med): 0:9.8 158:13.4 286:11.1 414:11.1 (n=4)
+  timeline32: 6.01 5.75 5.70 5.75 5.70 5.75 5.70 5.75 5.68 6.16 5.63 5.68 5.63 5.68 5.63 5.68 5.68 6.01 5.63 5.68 5.63 5.68 5.63 5.68 5.68 6.02 5.63 5.68 5.63 5.68 5.63 5.68
+round 1: total=186253 per_iter=5.684 inst_per_iter=25.28 x=0
+  first chunks per_iter: 6.02 5.80 5.80 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75
+  chunk per_iter min=5.62 p10=5.62 med=5.64 p90=5.75 max=6.02
+  spikes(>1.5x med): (n=0)
+  timeline32: 5.77 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.68 5.68 5.63 5.68 5.63 5.68 5.63 5.68 5.68 5.68 5.63 5.68 5.63 5.68 5.63 5.68 5.68 5.68 5.63 5.68 5.63 5.68 5.63 5.68
+round 2: total=186227 per_iter=5.683 inst_per_iter=25.28 x=0
+  first chunks per_iter: 5.89 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.75
+  chunk per_iter min=5.62 p10=5.62 med=5.64 p90=5.75 max=5.89
+  spikes(>1.5x med): (n=0)
+  timeline32: 5.76 5.75 5.75 5.75 5.75 5.75 5.75 5.75 5.68 5.68 5.63 5.68 5.63 5.68 5.63 5.68 5.68 5.68 5.63 5.68 5.63 5.68 5.63 5.68 5.68 5.68 5.63 5.68 5.63 5.68 5.63 5.68
+
+===== RUN 12  label=B32_al0  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=B M=32 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=3383675 per_iter=103.262 inst_per_iter=50.28 x=0
+  first chunks per_iter: 108.84 103.36 103.36 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=108.84
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.62 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+round 1: total=3383321 per_iter=103.251 inst_per_iter=50.28 x=0
+  first chunks per_iter: 103.42 103.36 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=103.42
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.27 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+round 2: total=3383299 per_iter=103.250 inst_per_iter=50.28 x=0
+  first chunks per_iter: 103.30 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=103.30
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+
+===== RUN 13  label=C32_al0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=C M=32 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=921549 per_iter=28.123 inst_per_iter=49.28 x=0
+  first chunks per_iter: 34.88 28.23 28.23 28.23 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11
+  chunk per_iter min=28.09 p10=28.11 med=28.11 p90=28.11 max=34.88
+  spikes(>1.5x med): (n=0)
+  timeline32: 28.56 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11
+round 1: total=921118 per_iter=28.110 inst_per_iter=49.28 x=0
+  first chunks per_iter: 28.30 28.23 28.23 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11
+  chunk per_iter min=28.09 p10=28.11 med=28.11 p90=28.11 max=28.30
+  spikes(>1.5x med): (n=0)
+  timeline32: 28.14 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11
+round 2: total=921096 per_iter=28.110 inst_per_iter=49.28 x=0
+  first chunks per_iter: 28.14 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11
+  chunk per_iter min=28.09 p10=28.11 med=28.11 p90=28.11 max=28.14
+  spikes(>1.5x med): (n=0)
+  timeline32: 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11 28.11
+
+===== RUN 14  label=A32_al2  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=2 iters=32768 chunk=64 timer=cyc
+round 0: total=3399958 per_iter=103.758 inst_per_iter=50.28 x=0
+  first chunks per_iter: 107.77 103.86 103.86 103.86 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75
+  chunk per_iter min=103.75 p10=103.75 med=103.75 p90=103.75 max=107.77
+  spikes(>1.5x med): (n=0)
+  timeline32: 104.02 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75
+round 1: total=3399725 per_iter=103.751 inst_per_iter=50.28 x=0
+  first chunks per_iter: 104.12 103.86 103.86 103.86 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75
+  chunk per_iter min=103.75 p10=103.75 med=103.75 p90=103.75 max=104.12
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.79 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75
+round 2: total=3399690 per_iter=103.750 inst_per_iter=50.28 x=0
+  first chunks per_iter: 103.80 103.86 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75
+  chunk per_iter min=103.75 p10=103.75 med=103.75 p90=103.75 max=103.86
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.76 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75 103.75
+
+===== RUN 15  label=A32_al16  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=16 iters=32768 chunk=64 timer=cyc
+round 0: total=3413213 per_iter=104.163 inst_per_iter=50.28 x=0
+  first chunks per_iter: 91.31 104.30 104.30 104.30 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19
+  chunk per_iter min=91.31 p10=104.19 med=104.19 p90=104.19 max=104.30
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.40 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19
+round 1: total=3414054 per_iter=104.189 inst_per_iter=50.28 x=0
+  first chunks per_iter: 104.56 104.30 104.30 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19
+  chunk per_iter min=104.19 p10=104.19 med=104.19 p90=104.19 max=104.56
+  spikes(>1.5x med): (n=0)
+  timeline32: 104.22 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19
+round 2: total=3414019 per_iter=104.188 inst_per_iter=50.28 x=0
+  first chunks per_iter: 104.23 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19
+  chunk per_iter min=104.19 p10=104.19 med=104.19 p90=104.19 max=104.23
+  spikes(>1.5x med): (n=0)
+  timeline32: 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19 104.19
+
+===== RUN 16  label=A32_al256  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=256 iters=32768 chunk=64 timer=cyc
+round 0: total=3397054 per_iter=103.670 inst_per_iter=50.28 x=0
+  first chunks per_iter: 34.17 29.16 29.16 29.47 104.25 104.25 104.25 104.23 104.25 104.25 104.25 104.23 104.25 104.25 104.25 104.23
+  chunk per_iter min=29.16 p10=104.23 med=104.25 p90=104.25 max=104.25
+  spikes(>1.5x med): (n=0)
+  timeline32: 85.81 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+round 1: total=3415974 per_iter=104.247 inst_per_iter=50.28 x=0
+  first chunks per_iter: 104.62 104.36 104.36 104.23 104.25 104.25 104.25 104.23 104.25 104.25 104.25 104.23 104.25 104.25 104.25 104.23
+  chunk per_iter min=104.23 p10=104.23 med=104.25 p90=104.25 max=104.62
+  spikes(>1.5x med): (n=0)
+  timeline32: 104.28 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+round 2: total=3415939 per_iter=104.246 inst_per_iter=50.28 x=0
+  first chunks per_iter: 104.30 104.25 104.25 104.23 104.25 104.25 104.25 104.23 104.25 104.25 104.25 104.23 104.25 104.25 104.25 104.23
+  chunk per_iter min=104.23 p10=104.23 med=104.25 p90=104.25 max=104.30
+  spikes(>1.5x med): (n=0)
+  timeline32: 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+
+===== RUN 17  label=A32_al4096  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=4096 iters=32768 chunk=64 timer=cyc
+round 0: total=3109378 per_iter=94.891 inst_per_iter=50.28 x=0
+  first chunks per_iter: 34.17 29.16 29.16 29.16 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34
+  chunk per_iter min=29.08 p10=29.34 med=104.25 p90=104.25 max=104.25
+  spikes(>1.5x med): (n=0)
+  timeline32: 29.61 29.32 29.23 29.35 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+round 1: total=3416101 per_iter=104.251 inst_per_iter=50.28 x=0
+  first chunks per_iter: 104.62 104.36 104.36 104.36 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+  chunk per_iter min=104.23 p10=104.25 med=104.25 p90=104.25 max=104.62
+  spikes(>1.5x med): (n=0)
+  timeline32: 104.29 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+round 2: total=3416066 per_iter=104.250 inst_per_iter=50.28 x=0
+  first chunks per_iter: 104.30 104.25 104.25 104.36 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+  chunk per_iter min=104.23 p10=104.25 med=104.25 p90=104.25 max=104.36
+  spikes(>1.5x med): (n=0)
+  timeline32: 104.26 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25 104.25
+
+===== RUN 18  label=A8_al256  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=8 aliasN=256 iters=32768 chunk=64 timer=cyc
+round 0: total=1050218 per_iter=32.050 inst_per_iter=26.28 x=0
+  first chunks per_iter: 9.78 6.19 6.19 6.48 32.25 32.25 32.25 32.23 32.25 32.25 32.25 32.23 32.25 32.25 32.25 32.23
+  chunk per_iter min=6.19 p10=32.23 med=32.25 p90=32.25 max=32.25
+  spikes(>1.5x med): (n=0)
+  timeline32: 25.97 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25
+round 1: total=1056665 per_iter=32.247 inst_per_iter=26.28 x=0
+  first chunks per_iter: 32.42 32.36 32.36 32.23 32.25 32.25 32.25 32.23 32.25 32.25 32.25 32.23 32.25 32.25 32.25 32.23
+  chunk per_iter min=32.23 p10=32.23 med=32.25 p90=32.25 max=32.42
+  spikes(>1.5x med): (n=0)
+  timeline32: 32.27 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25
+round 2: total=1056643 per_iter=32.246 inst_per_iter=26.28 x=0
+  first chunks per_iter: 32.30 32.25 32.25 32.23 32.25 32.25 32.25 32.23 32.25 32.25 32.25 32.23 32.25 32.25 32.25 32.23
+  chunk per_iter min=32.23 p10=32.23 med=32.25 p90=32.25 max=32.30
+  spikes(>1.5x med): (n=0)
+  timeline32: 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25 32.25
+
+===== RUN 19  label=A32_al0_ns  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=0 iters=32768 chunk=64 timer=ns
+round 0: total=481715 per_iter=14.701 inst_per_iter=50.56 x=0
+  first chunks per_iter: 17.25 14.81 14.73 14.75 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70
+  chunk per_iter min=14.69 p10=14.69 med=14.70 p90=14.70 max=17.25
+  spikes(>1.5x med): (n=0)
+  timeline32: 14.87 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70
+round 1: total=481572 per_iter=14.696 inst_per_iter=50.56 x=0
+  first chunks per_iter: 15.03 14.81 14.80 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70
+  chunk per_iter min=14.69 p10=14.69 med=14.70 p90=14.70 max=15.03
+  spikes(>1.5x med): (n=0)
+  timeline32: 14.73 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70
+round 2: total=481551 per_iter=14.696 inst_per_iter=50.56 x=0
+  first chunks per_iter: 14.83 14.75 14.75 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69 14.70 14.69
+  chunk per_iter min=14.69 p10=14.69 med=14.70 p90=14.70 max=14.83
+  spikes(>1.5x med): (n=0)
+  timeline32: 14.71 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70 14.70
+
+===== RUN 20  label=A32_al1_ns  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=1 iters=32768 chunk=64 timer=ns
+round 0: total=1697683 per_iter=51.809 inst_per_iter=50.56 x=0
+  first chunks per_iter: 53.88 51.92 51.86 51.86 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80
+  chunk per_iter min=51.80 p10=51.80 med=51.81 p90=51.81 max=53.88
+  spikes(>1.5x med): (n=0)
+  timeline32: 51.95 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80
+round 1: total=1697562 per_iter=51.805 inst_per_iter=50.56 x=0
+  first chunks per_iter: 51.98 51.92 51.92 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80
+  chunk per_iter min=51.80 p10=51.80 med=51.81 p90=51.81 max=51.98
+  spikes(>1.5x med): (n=0)
+  timeline32: 51.83 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80
+round 2: total=1697546 per_iter=51.805 inst_per_iter=50.56 x=0
+  first chunks per_iter: 51.84 51.86 51.86 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81 51.80 51.81
+  chunk per_iter min=51.80 p10=51.80 med=51.81 p90=51.81 max=51.86
+  spikes(>1.5x med): (n=0)
+  timeline32: 51.81 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80 51.80
+
+===== RUN 21  label=A32_al0_rep  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=0 iters=32768 chunk=64 timer=cyc
+round 0: total=956647 per_iter=29.195 inst_per_iter=50.28 x=0
+  first chunks per_iter: 34.17 29.16 29.16 29.16 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34
+  chunk per_iter min=29.08 p10=29.08 med=29.08 p90=29.34 max=34.17
+  spikes(>1.5x med): (n=0)
+  timeline32: 29.61 29.32 29.23 29.33 29.23 29.33 29.23 29.33 29.19 29.20 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19
+round 1: total=956754 per_iter=29.198 inst_per_iter=50.28 x=0
+  first chunks per_iter: 29.78 29.16 29.16 29.16 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34
+  chunk per_iter min=29.08 p10=29.08 med=29.08 p90=29.34 max=29.78
+  spikes(>1.5x med): (n=0)
+  timeline32: 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.19 29.20 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19
+round 2: total=956686 per_iter=29.196 inst_per_iter=50.28 x=0
+  first chunks per_iter: 29.16 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34 29.34
+  chunk per_iter min=29.08 p10=29.08 med=29.08 p90=29.34 max=29.34
+  spikes(>1.5x med): (n=0)
+  timeline32: 29.33 29.33 29.34 29.33 29.34 29.33 29.34 29.32 29.19 29.20 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19 29.19 29.19 29.08 29.19 29.08 29.19 29.08 29.19
+
+===== RUN 22  label=A32_al1_rep  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cfg kind=A M=32 aliasN=1 iters=32768 chunk=64 timer=cyc
+round 0: total=3383583 per_iter=103.259 inst_per_iter=50.28 x=0
+  first chunks per_iter: 107.41 103.36 103.36 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=107.41
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.53 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+round 1: total=3383341 per_iter=103.251 inst_per_iter=50.28 x=0
+  first chunks per_iter: 103.62 103.36 103.36 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=103.62
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.29 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+round 2: total=3383306 per_iter=103.250 inst_per_iter=50.28 x=0
+  first chunks per_iter: 103.30 103.36 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+  chunk per_iter min=103.25 p10=103.25 med=103.25 p90=103.25 max=103.36
+  spikes(>1.5x med): (n=0)
+  timeline32: 103.26 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25 103.25
+
+runs=22
