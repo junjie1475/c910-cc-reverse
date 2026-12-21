@@ -1,0 +1,91 @@
+===== RUN 1  label=block  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+  worker: start_cycle=152048 cyc=320054 instret=360002(first 969) threadcpu_ns=160059
+blocked main, worker 320000 cyc: main dcycle=344068 dtime=1720 dinstret=308 dmono=172172 dthreadcpu=172117 dproccpu=172068
+  worker: start_cycle=497524 cyc=640027 instret=720002(first 371973) threadcpu_ns=320042
+blocked main, worker 640000 cyc: main dcycle=643287 dtime=3217 dinstret=308 dmono=321771 dthreadcpu=321723 dproccpu=321675
+  worker: start_cycle=1144582 cyc=1280027 instret=1440002(first 1096446) threadcpu_ns=640042
+blocked main, worker 1280000 cyc: main dcycle=1283069 dtime=6416 dinstret=308 dmono=641662 dthreadcpu=641614 dproccpu=641566
+done
+
+===== RUN 2  label=edge  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+2000 rdtime edges: cycle-200*time at first sight of new tick: min=8 max=188 (last time=2701)
+done
+
+===== RUN 3  label=phase  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+phase 0 cyc=1035 instret=1136 mono=566
+phase 1 cyc=1035 instret=1136 mono=548
+phase 2 cyc=1035 instret=1136 mono=548
+phase 3 cyc=1035 instret=1136 mono=548
+phase 4 cyc=1035 instret=1136 mono=548
+phase 5 cyc=1035 instret=1136 mono=547
+phase 6 cyc=1035 instret=1136 mono=547
+phase 7 cyc=1035 instret=1136 mono=548
+phase 8 cyc=1035 instret=1136 mono=548
+phase 9 cyc=1035 instret=1136 mono=548
+phase 10 cyc=1035 instret=1136 mono=547
+phase 11 cyc=1035 instret=1136 mono=547
+phase 12 cyc=1035 instret=1136 mono=548
+phase 13 cyc=1035 instret=1136 mono=548
+phase 14 cyc=1035 instret=1136 mono=547
+phase 15 cyc=1035 instret=1136 mono=547
+phase 16 cyc=1035 instret=1136 mono=548
+phase 17 cyc=1035 instret=1136 mono=548
+phase 18 cyc=1035 instret=1136 mono=547
+phase 19 cyc=1035 instret=1136 mono=547
+done
+
+===== RUN 4  label=times  target=alpha  gem5_rc=0  wall=38s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+times 0 -> 3 utime 0 -> 3 mono_ns=32000050 tck=100
+done
+
+===== RUN 5  label=nanosleep  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall nanosleep(...)
+----- program output
+raw nanosleep(1ms) ret=0 errno=0 cyc=48 mono=70
+done
+
+===== RUN 6  label=v  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+raw sys113 id=0 ret=0 1000000000.000068821
+raw sys113 id=1 ret=0 1000000000.000074947
+raw sys113 id=2 ret=0 1000000000.000075898
+raw sys113 id=3 ret=0 1000000000.000076644
+control: clock_gettime(99) ret=0 errno=0 t=1000000000.000077384
+done
+
+runs=6
