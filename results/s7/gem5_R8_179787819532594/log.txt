@@ -1,0 +1,189 @@
+===== RUN 1  label=a1  target=gamma  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+S pair_p0_j0_conf 20.534
+S pair_p0_j0_agree 17.935
+S pair_p0_j0_c_ne 17.961
+S pair_p0_j0_eq_c 17.429
+S pair_p0_j0_c_c 17.036
+S pair_p0_j0_ind 21.170
+S pair_p0_j1_conf 18.217
+S pair_p0_j1_agree 17.312
+S pair_p0_j1_c_ne 16.748
+S pair_p0_j2_conf 16.712
+S pair_p0_j2_agree 16.983
+S pair_p0_j2_c_ne 16.263
+S pair_p0_j3_conf 17.350
+S pair_p0_j3_agree 17.936
+S pair_p0_j3_c_ne 16.099
+S pair_p0_j5_conf 18.125
+S pair_p0_j5_agree 17.332
+S pair_p0_j5_c_ne 17.909
+S pair_p0_j6_conf 17.198
+S pair_p0_j6_agree 17.428
+S pair_p0_j6_c_ne 16.923
+S pair_p0_j8_conf 17.243
+S pair_p0_j8_agree 17.249
+S pair_p0_j8_c_ne 16.869
+S pair_p0_j10_conf 17.455
+S pair_p0_j10_agree 17.448
+S pair_p0_j10_c_ne 17.118
+S pair_p0_j11_conf 17.784
+S pair_p0_j11_agree 17.453
+S pair_p0_j11_c_ne 17.011
+S pair_p0_j12_conf 17.418
+S pair_p0_j12_agree 17.514
+S pair_p0_j12_c_ne 16.942
+S pair_p0_j13_conf 17.157
+S pair_p0_j13_agree 17.295
+S pair_p0_j13_c_ne 16.871
+S pair_p0_j14_conf 20.341
+S pair_p0_j14_agree 18.297
+S pair_p0_j14_c_ne 18.078
+S pair_p0_j15_conf 20.627
+S pair_p0_j15_agree 18.422
+S pair_p0_j15_c_ne 18.149
+S pair_p1_j0_conf 20.043
+S pair_p1_j0_agree 18.096
+S pair_p1_j0_c_ne 17.800
+S pair_p1_j0_eq_c 17.403
+S pair_p1_j0_c_c 17.046
+S pair_p1_j0_ind 21.201
+S pair_p1_j6_conf 17.154
+S pair_p1_j6_agree 17.180
+
+===== RUN 2  label=a2  target=gamma  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+S pair_p1_j6_c_ne 16.701
+S pair_p1024_j0_conf 20.696
+S pair_p1024_j0_agree 18.844
+S pair_p1024_j0_c_ne 18.664
+S pair_p1024_j0_eq_c 18.717
+S pair_p1024_j0_c_c 17.851
+S pair_p1024_j0_ind 21.880
+S pair_p1024_j6_conf 18.009
+S pair_p1024_j6_agree 17.900
+S pair_p1024_j6_c_ne 17.583
+S lenJ8_n10_eq 20.703
+S lenJ8_n10_ne 21.506
+S lenJ8_n10_cT 20.284
+S lenJ8_n10_ind 24.197
+S lenJ8_n11_eq 21.429
+S lenJ8_n11_ne 23.309
+S lenJ8_n11_cT 21.715
+S lenJ8_n11_ind 25.266
+S lenJ8_n12_eq 22.387
+S lenJ8_n12_ne 24.891
+S lenJ8_n12_cT 23.057
+S lenJ8_n12_ind 26.607
+S lenJ8_n13_eq 26.174
+S lenJ8_n13_ne 27.928
+S lenJ8_n13_cT 23.957
+S lenJ8_n13_ind 27.764
+S lenJ8_n14_eq 27.297
+S lenJ8_n14_ne 28.976
+S lenJ8_n14_cT 25.010
+S lenJ8_n14_ind 29.107
+
+===== RUN 3  label=b1  target=gamma  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+S pair_p0_j0_conf 20.534
+S pair_p0_j0_agree 17.982
+S pair_p0_j0_c_ne 17.897
+S pair_p0_j0_eq_c 17.463
+S pair_p0_j0_c_c 17.084
+S pair_p0_j0_ind 21.063
+S pair_p0_j1_conf 18.276
+S pair_p0_j1_agree 17.396
+S pair_p0_j1_c_ne 16.566
+S pair_p0_j2_conf 16.939
+S pair_p0_j2_agree 16.924
+S pair_p0_j2_c_ne 16.223
+S pair_p0_j3_conf 17.213
+S pair_p0_j3_agree 17.901
+S pair_p0_j3_c_ne 16.275
+S pair_p0_j5_conf 18.151
+S pair_p0_j5_agree 17.358
+S pair_p0_j5_c_ne 17.760
+S pair_p0_j6_conf 17.209
+S pair_p0_j6_agree 17.436
+S pair_p0_j6_c_ne 17.114
+S pair_p0_j8_conf 17.519
+S pair_p0_j8_agree 17.497
+S pair_p0_j8_c_ne 17.058
+S pair_p0_j10_conf 17.443
+S pair_p0_j10_agree 17.533
+S pair_p0_j10_c_ne 17.090
+S pair_p0_j11_conf 17.500
+S pair_p0_j11_agree 17.473
+S pair_p0_j11_c_ne 17.020
+S pair_p0_j12_conf 17.375
+S pair_p0_j12_agree 17.570
+S pair_p0_j12_c_ne 17.059
+S pair_p0_j13_conf 17.122
+S pair_p0_j13_agree 17.552
+S pair_p0_j13_c_ne 16.670
+S pair_p0_j14_conf 20.480
+S pair_p0_j14_agree 18.508
+S pair_p0_j14_c_ne 18.141
+S pair_p0_j15_conf 20.497
+S pair_p0_j15_agree 18.510
+S pair_p0_j15_c_ne 18.257
+S pair_p1_j0_conf 20.258
+S pair_p1_j0_agree 18.054
+S pair_p1_j0_c_ne 17.750
+S pair_p1_j0_eq_c 17.477
+S pair_p1_j0_c_c 17.078
+S pair_p1_j0_ind 21.014
+S pair_p1_j6_conf 17.367
+S pair_p1_j6_agree 17.175
+
+===== RUN 4  label=b2  target=gamma  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+S pair_p1_j6_c_ne 16.660
+S pair_p1024_j0_conf 20.743
+S pair_p1024_j0_agree 18.643
+S pair_p1024_j0_c_ne 18.568
+S pair_p1024_j0_eq_c 18.684
+S pair_p1024_j0_c_c 17.721
+S pair_p1024_j0_ind 21.789
+S pair_p1024_j6_conf 17.875
+S pair_p1024_j6_agree 18.153
+S pair_p1024_j6_c_ne 17.628
+S lenJ8_n10_eq 19.870
+S lenJ8_n10_ne 21.426
+S lenJ8_n10_cT 20.372
+S lenJ8_n10_ind 24.152
+S lenJ8_n11_eq 21.390
+S lenJ8_n11_ne 23.355
+S lenJ8_n11_cT 21.598
+S lenJ8_n11_ind 25.380
+S lenJ8_n12_eq 22.422
+S lenJ8_n12_ne 24.805
+S lenJ8_n12_cT 22.671
+S lenJ8_n12_ind 26.596
+S lenJ8_n13_eq 26.271
+S lenJ8_n13_ne 28.082
+S lenJ8_n13_cT 23.988
+S lenJ8_n13_ind 27.643
+S lenJ8_n14_eq 27.255
+S lenJ8_n14_ne 29.009
+S lenJ8_n14_cT 24.903
+S lenJ8_n14_ind 28.871
+
+runs=4
