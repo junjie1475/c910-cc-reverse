@@ -1,0 +1,7 @@
+calib alpha calib
+probeA alpha probe 9 1000 1 0 11
+probeB alpha probe 9 1000 2 11 21
+probeA2 alpha probe 9 1000 3 0 11
+probeB2 alpha probe 9 1000 4 11 21
+stream0 alpha stream 0
+stream300 alpha stream 300
