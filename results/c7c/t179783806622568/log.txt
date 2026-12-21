@@ -1,0 +1,274 @@
+pc.c: In function 'thrash':
+pc.c:67:3: warning: this 'while' clause does not guard... [-Wmisleading-indentation]
+   67 |   while(!atomic_load_explicit(&stopflag,memory_order_relaxed))p=chase(p,4096); sinkp=p; return 0;}
+      |   ^~~~~
+pc.c:67:80: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'while'
+   67 |   while(!atomic_load_explicit(&stopflag,memory_order_relaxed))p=chase(p,4096); sinkp=p; return 0;}
+      |                                                                                ^~~~~
+pc.c: In function 'main':
+pc.c:80:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   80 |     for(int i=0;i<nc;i++)pthread_create(&th[i],0,chaser,&c[i]); for(int i=0;i<nc;i++)pthread_join(th[i],0);
+      |     ^~~
+pc.c:80:65: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   80 |     for(int i=0;i<nc;i++)pthread_create(&th[i],0,chaser,&c[i]); for(int i=0;i<nc;i++)pthread_join(th[i],0);
+      |                                                                 ^~~
+pc.c:87:5: warning: this 'while' clause does not guard... [-Wmisleading-indentation]
+   87 |     while(atomic_load(&ready)<nt); usleep(50000);
+      |     ^~~~~
+pc.c:87:36: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'while'
+   87 |     while(atomic_load(&ready)<nt); usleep(50000);
+      |                                    ^~~~~~
+== L1 region, balanced (contiguous-like) pages, cores 0 and 3, 2 reps ==
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=32
+BAL core=0 kb=16 ns=1.72
+BAL core=0 kb=24 ns=1.78
+BAL core=0 kb=32 ns=1.74
+BAL core=0 kb=40 ns=1.75
+BAL core=0 kb=48 ns=1.83
+BAL core=0 kb=56 ns=1.94
+BAL core=0 kb=60 ns=2.11
+BAL core=0 kb=64 ns=1.81
+BAL core=0 kb=68 ns=6.36
+BAL core=0 kb=72 ns=10.22
+BAL core=0 kb=80 ns=16.43
+BAL core=0 kb=96 ns=25.55
+BAL core=0 kb=128 ns=27.48
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=32
+BAL core=3 kb=16 ns=1.64
+BAL core=3 kb=32 ns=1.65
+BAL core=3 kb=48 ns=1.80
+BAL core=3 kb=60 ns=1.64
+BAL core=3 kb=64 ns=1.68
+BAL core=3 kb=68 ns=6.82
+BAL core=3 kb=72 ns=9.91
+BAL core=3 kb=96 ns=26.34
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=32
+BAL core=0 kb=16 ns=1.63
+BAL core=0 kb=24 ns=1.65
+BAL core=0 kb=32 ns=1.64
+BAL core=0 kb=40 ns=1.64
+BAL core=0 kb=48 ns=1.64
+BAL core=0 kb=56 ns=1.66
+BAL core=0 kb=60 ns=1.66
+BAL core=0 kb=64 ns=1.65
+BAL core=0 kb=68 ns=6.02
+BAL core=0 kb=72 ns=9.54
+BAL core=0 kb=80 ns=16.48
+BAL core=0 kb=96 ns=26.89
+BAL core=0 kb=128 ns=28.03
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=32
+BAL core=3 kb=16 ns=1.73
+BAL core=3 kb=32 ns=1.65
+BAL core=3 kb=48 ns=1.67
+BAL core=3 kb=60 ns=1.65
+BAL core=3 kb=64 ns=1.65
+BAL core=3 kb=68 ns=6.48
+BAL core=3 kb=72 ns=9.74
+BAL core=3 kb=96 ns=25.74
+== L2 region, balanced ==
+[pool] 256MB pages=65536 unknownPFN=0 per-residue min=39 max=87
+BAL core=0 kb=128 ns=27.72
+BAL core=0 kb=256 ns=32.37
+BAL core=0 kb=384 ns=42.32
+BAL core=0 kb=512 ns=56.26
+BAL core=0 kb=576 ns=35.65
+BAL core=0 kb=640 ns=31.33
+BAL core=0 kb=704 ns=33.13
+BAL core=0 kb=768 ns=33.83
+BAL core=0 kb=832 ns=34.86
+BAL core=0 kb=896 ns=39.69
+BAL core=0 kb=960 ns=59.02
+BAL core=0 kb=1024 ns=55.46
+BAL core=0 kb=1088 ns=131.43
+BAL core=0 kb=1152 ns=134.56
+BAL core=0 kb=1216 ns=134.91
+BAL core=0 kb=1280 ns=133.38
+BAL core=0 kb=1408 ns=133.09
+BAL core=0 kb=1536 ns=131.47
+BAL core=0 kb=2048 ns=132.90
+BAL core=0 kb=4096 ns=132.48
+[pool] 256MB pages=65536 unknownPFN=0 per-residue min=40 max=88
+BAL core=0 kb=128 ns=27.59
+BAL core=0 kb=256 ns=28.40
+BAL core=0 kb=384 ns=38.17
+BAL core=0 kb=512 ns=31.49
+BAL core=0 kb=576 ns=30.16
+BAL core=0 kb=640 ns=71.62
+BAL core=0 kb=704 ns=90.83
+BAL core=0 kb=768 ns=35.32
+BAL core=0 kb=832 ns=33.05
+BAL core=0 kb=896 ns=37.31
+BAL core=0 kb=960 ns=48.15
+BAL core=0 kb=1024 ns=59.33
+BAL core=0 kb=1088 ns=131.86
+BAL core=0 kb=1152 ns=131.70
+BAL core=0 kb=1216 ns=132.22
+BAL core=0 kb=1280 ns=131.46
+BAL core=0 kb=1408 ns=135.98
+BAL core=0 kb=1536 ns=134.54
+BAL core=0 kb=2048 ns=132.68
+BAL core=0 kb=4096 ns=136.31
+[pool] 256MB pages=65536 unknownPFN=0 per-residue min=39 max=88
+BAL core=2 kb=256 ns=30.33
+BAL core=2 kb=512 ns=30.25
+BAL core=2 kb=768 ns=33.17
+BAL core=2 kb=896 ns=41.30
+BAL core=2 kb=960 ns=42.47
+BAL core=2 kb=1024 ns=62.01
+BAL core=2 kb=1088 ns=131.82
+BAL core=2 kb=1152 ns=135.22
+BAL core=2 kb=1280 ns=135.17
+BAL core=2 kb=2048 ns=132.46
+== control: random (unbalanced) pages ==
+[pool] 256MB pages=65536 unknownPFN=0 per-residue min=38 max=89
+RND core=0 kb=32 ns=11.11
+RND core=0 kb=48 ns=19.85
+RND core=0 kb=64 ns=20.20
+RND core=0 kb=512 ns=30.36
+RND core=0 kb=768 ns=50.36
+RND core=0 kb=896 ns=61.32
+RND core=0 kb=1024 ns=48.39
+RND core=0 kb=1152 ns=113.25
+RND core=0 kb=1280 ns=74.44
+== parallel aggregate (balanced, disjoint regions) ==
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=34
+PAR total_kb=512 n=1 ns: c0=30.50  mean=30.50
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=34
+PAR total_kb=512 n=2 ns: c0=32.93 c1=33.24  mean=33.08
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=33
+PAR total_kb=512 n=2 ns: c2=29.15 c3=29.30  mean=29.23
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=512 n=4 ns: c0=31.89 c1=32.37 c2=32.41 c3=32.13  mean=32.20
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=768 n=1 ns: c0=33.59  mean=33.59
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=768 n=2 ns: c0=37.06 c1=37.19  mean=37.13
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=768 n=2 ns: c2=37.59 c3=37.81  mean=37.70
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=768 n=4 ns: c0=37.27 c1=46.85 c2=38.44 c3=40.47  mean=40.76
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=896 n=1 ns: c0=132.17  mean=132.17
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=896 n=2 ns: c0=37.52 c1=37.69  mean=37.61
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=896 n=2 ns: c2=36.20 c3=36.08  mean=36.14
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=896 n=4 ns: c0=36.42 c1=36.73 c2=36.37 c3=36.71  mean=36.56
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=960 n=1 ns: c0=43.50  mean=43.50
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=960 n=2 ns: c0=36.73 c1=37.13  mean=36.93
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=960 n=2 ns: c2=42.92 c3=42.79  mean=42.85
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=960 n=4 ns: c0=37.83 c1=37.66 c2=37.82 c3=37.32  mean=37.66
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1024 n=1 ns: c0=75.58  mean=75.58
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1024 n=2 ns: c0=135.87 c1=130.80  mean=133.34
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=1024 n=2 ns: c2=43.54 c3=43.33  mean=43.43
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=33
+PAR total_kb=1024 n=4 ns: c0=48.33 c1=48.02 c2=47.81 c3=48.30  mean=48.11
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1088 n=1 ns: c0=135.00  mean=135.00
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1088 n=2 ns: c0=29.52 c1=72.72  mean=51.12
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1088 n=2 ns: c2=29.97 c3=71.69  mean=50.83
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1088 n=4 ns: c0=69.31 c1=70.18 c2=68.38 c3=70.46  mean=69.58
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1152 n=1 ns: c0=138.11  mean=138.11
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1152 n=2 ns: c0=136.06 c1=137.61  mean=136.84
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1152 n=2 ns: c2=101.13 c3=104.36  mean=102.74
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1152 n=4 ns: c0=84.87 c1=84.80 c2=85.10 c3=85.78  mean=85.14
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=1280 n=1 ns: c0=134.01  mean=134.01
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=1280 n=2 ns: c0=132.75 c1=132.92  mean=132.84
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1280 n=2 ns: c2=132.14 c3=132.13  mean=132.14
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+PAR total_kb=1280 n=4 ns: c0=130.34 c1=129.27 c2=130.50 c3=131.65  mean=130.44
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+PAR total_kb=1536 n=1 ns: c0=132.46  mean=132.46
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=1536 n=2 ns: c0=135.70 c1=137.53  mean=136.62
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=1536 n=2 ns: c2=136.32 c3=134.43  mean=135.37
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=4 max=32
+PAR total_kb=1536 n=4 ns: c0=146.59 c1=145.63 c2=146.75 c3=149.27  mean=147.06
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=4 max=30
+PAR total_kb=2048 n=1 ns: c0=134.93  mean=134.93
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=2048 n=2 ns: c0=133.50 c1=134.40  mean=133.95
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+PAR total_kb=2048 n=2 ns: c2=132.39 c3=132.93  mean=132.66
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=32
+PAR total_kb=2048 n=4 ns: c0=137.70 c1=136.35 c2=137.09 c3=136.68  mean=136.96
+== interference: victim c0 256KB chase, thrashers chase their own region ==
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers= tkb_each=0 ns=27.74 (min 27.70 max 39.82)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=64 ns=34.12 (min 33.63 max 37.66)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=29
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=256 ns=29.40 (min 28.94 max 30.70)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=512 ns=33.15 (min 30.44 max 53.05)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=640 ns=31.79 (min 31.28 max 33.40)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=704 ns=31.90 (min 31.76 max 35.18)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=768 ns=34.57 (min 33.22 max 43.76)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=29
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=832 ns=49.70 (min 37.08 max 53.83)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=896 ns=49.39 (min 37.26 max 57.74)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=1024 ns=38.13 (min 37.83 max 43.62)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c1, tkb_each=1536 ns=37.48 (min 37.41 max 40.24)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c2, tkb_each=256 ns=28.88 (min 28.73 max 30.39)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c3, tkb_each=256 ns=29.07 (min 28.42 max 29.86)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c2, tkb_each=704 ns=36.58 (min 31.94 max 50.10)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c3, tkb_each=704 ns=49.95 (min 48.25 max 56.73)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c2, tkb_each=768 ns=33.64 (min 33.02 max 35.51)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c3, tkb_each=768 ns=34.00 (min 33.51 max 53.39)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c2, tkb_each=896 ns=38.24 (min 37.56 max 39.68)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=30
+INTF victim=c0 vkb=256 thrashers=c3, tkb_each=896 ns=37.65 (min 37.39 max 38.72)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=256 thrashers=c1,c2,c3, tkb_each=128 ns=35.87 (min 32.49 max 41.80)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=256 thrashers=c1,c2,c3, tkb_each=192 ns=51.57 (min 47.79 max 104.08)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=256 thrashers=c1,c2,c3, tkb_each=224 ns=37.20 (min 36.23 max 66.29)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+INTF victim=c0 vkb=256 thrashers=c1,c2,c3, tkb_each=256 ns=47.70 (min 43.10 max 55.13)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=32
+INTF victim=c0 vkb=256 thrashers=c1,c2,c3, tkb_each=320 ns=78.04 (min 74.30 max 80.81)
+== interference: victim c0 32KB (L1) with 1MB thrashers ==
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+INTF victim=c0 vkb=32 thrashers= tkb_each=0 ns=1.65 (min 1.64 max 1.71)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+INTF victim=c0 vkb=32 thrashers=c1, tkb_each=1024 ns=1.75 (min 1.73 max 1.86)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=3 max=31
+INTF victim=c0 vkb=32 thrashers=c2, tkb_each=1024 ns=1.79 (min 1.78 max 1.81)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=32 thrashers=c3, tkb_each=1024 ns=1.77 (min 1.75 max 1.93)
+[pool] 64MB pages=16384 unknownPFN=0 per-residue min=2 max=30
+INTF victim=c0 vkb=32 thrashers=c1,c2,c3, tkb_each=32 ns=1.66 (min 1.65 max 1.75)
+exit=0
