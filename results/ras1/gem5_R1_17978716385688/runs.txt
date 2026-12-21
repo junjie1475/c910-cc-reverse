@@ -1,0 +1,10 @@
+a_probe_clk alpha ras 0 probe
+a_probe_cyc alpha ras 1 probe
+a_probe_time alpha ras 2 probe
+a_probe_inst alpha ras 3 probe
+a_dist_clk alpha ras 0 dist 128 100 5
+a_same_clk alpha ras 0 same 128 100 5
+b_dist_clk beta ras 0 dist 128 100 5
+b_same_clk beta ras 0 same 128 100 5
+a_dist_cyc alpha ras 1 dist 128 100 5
+b_dist_cyc beta ras 1 dist 128 100 5
