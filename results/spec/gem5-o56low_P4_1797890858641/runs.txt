@@ -1,0 +1,5 @@
+none  alpha gadget_0 42 180 60 90
+fcsr  alpha gadget_1 42 180 60 90
+fflags alpha gadget_2 42 180 60 90
+frm   alpha gadget_3 42 180 60 90
+cycle alpha gadget_4 42 180 60 90
