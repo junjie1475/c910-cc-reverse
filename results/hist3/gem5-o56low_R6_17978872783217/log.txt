@@ -1,0 +1,375 @@
+===== RUN 1  label=a0f64  target=alpha  gem5_rc=0  wall=45s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000108 ns=1000089
+CAL dep-addi 2000000: cycles=2000017 ns=1000041
+CAL dep-addi 2000000: cycles=2000017 ns=1000041
+AK=0 F=64 K=0 N=5000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0         26175   26175   26175
+Aconst_Bconst1         26342   26342   26342
+Aconst_Brand           31169   31353   31099
+Aconst_B=hiddenA       31317   31070   31321
+Arand_Bconst0          34615   34746   34829
+Arand_Bconst1          34703   34767   34744
+Arand_Brand            39583   39542   39699
+Arand_B=A              39344   39173   39401
+Arand_B=notA           39764   39646   39913
+Arand_B=prevA          39580   39595   39910
+Arand_B=A^rand         39764   39686   39600
+Bper2_TN               31008   31008   31008
+Bper4_TTNN             33758   33758   33758
+Bper3_TTN              29674   29674   29674
+Bper8                  33508   33758   33508
+Bper16                 33571   33571   33571
+Bper32                 31600   31600   31600
+Fconst_Arand_per2      39673   39708   44406
+Frand_Bconst0          26175   26175   26175
+Frand_Bconst1          26342   26342   26342
+Frand_Brand            31124   31311   31242
+Frand_Bper2            31008   31008   31008
+Frand_Bper4            33758   33758   33758
+
+===== RUN 2  label=a0f400  target=alpha  gem5_rc=0  wall=50s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000108 ns=1000090
+CAL dep-addi 2000000: cycles=2000017 ns=1000041
+CAL dep-addi 2000000: cycles=2000017 ns=1000041
+AK=0 F=400 K=0 N=2000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0        138188  138188
+Aconst_Bconst1        138355  138355
+Aconst_Brand          142911  142706
+Aconst_B=hiddenA      142694  142591
+Arand_Bconst0         146994  146955
+Arand_Bconst1         147291  146862
+Arand_Brand           151446  151829
+Arand_B=A             151850  151528
+Arand_B=notA          151734  151188
+Arand_B=prevA         151849  151595
+Arand_B=A^rand        151749  152047
+Bper2_TN              142522  142522
+Bper4_TTNN            145022  145022
+Bper3_TTN             141352  141352
+Bper8                 145022  144772
+Bper16                144834  144834
+Bper32                143090  143090
+Fconst_Arand_per2     151479  155986
+Frand_Bconst0         138188  138188
+Frand_Bconst1         138355  138355
+Frand_Brand           142784  142712
+Frand_Bper2           142522  142522
+Frand_Bper4           145022  145022
+
+===== RUN 3  label=a1f64  target=alpha  gem5_rc=0  wall=47s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000120 ns=1000095
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=1 F=64 K=0 N=5000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0         26850   26846   26846
+Aconst_Bconst1         27008   27008   27008
+Aconst_Brand           31462   31628   31396
+Aconst_B=hiddenA       31598   31362   31595
+Arand_Bconst0          36336   36169   36334
+Arand_Bconst1          35597   36234   36206
+Arand_Brand            40508   40827   40623
+Arand_B=A              40434   40569   40997
+Arand_B=notA           40910   40916   40929
+Arand_B=prevA          41041   40680   41003
+Arand_B=A^rand         40666   40712   40778
+Bper2_TN               31508   31508   31508
+Bper4_TTNN             33758   33758   33758
+Bper3_TTN              30007   30007   30007
+Bper8                  33766   33758   33758
+Bper16                 33758   33758   33758
+Bper32                 31787   31787   31787
+Fconst_Arand_per2      40613   40469   45442
+Frand_Bconst0          26842   26846   26842
+Frand_Bconst1          27012   27008   27012
+Frand_Brand            31423   31591   31529
+Frand_Bper2            31512   31508   31508
+Frand_Bper4            33758   33758   33758
+
+===== RUN 4  label=a1f400  target=alpha  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000120 ns=1000095
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=1 F=400 K=0 N=2000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0        138874  138855
+Aconst_Bconst1        139022  139022
+Aconst_Brand          143174  142993
+Aconst_B=hiddenA      142984  142891
+Arand_Bconst0         148227  147982
+Arand_Bconst1         148218  148218
+Arand_Brand           152951  152696
+Arand_B=A             152844  152881
+Arand_B=notA          152324  152257
+Arand_B=prevA         152694  152471
+Arand_B=A^rand        152704  152714
+Bper2_TN              143021  143021
+Bper4_TTNN            145022  145022
+Bper3_TTN             141686  141686
+Bper8                 145041  145022
+Bper16                145022  145022
+Bper32                143278  143278
+Fconst_Arand_per2     152656  156873
+Frand_Bconst0         138855  138874
+Frand_Bconst1         139041  139022
+Frand_Brand           143065  143007
+Frand_Bper2           143041  143021
+Frand_Bper4           145022  145022
+
+===== RUN 5  label=a2f64  target=alpha  gem5_rc=0  wall=46s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000193 ns=1000133
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=2 F=64 K=0 N=5000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0         26508   26508   26508
+Aconst_Bconst1         26675   26675   26675
+Aconst_Brand           31346   31518   31272
+Aconst_B=hiddenA       31488   31246   31489
+Arand_Bconst0          35212   35358   35445
+Arand_Bconst1          35125   35185   35158
+Arand_Brand            39670   39628   39781
+Arand_B=A              39551   39385   39605
+Arand_B=notA           39720   39609   39864
+Arand_B=prevA          39657   39670   39973
+Arand_B=A^rand         39845   39773   39697
+Bper2_TN               31508   31508   31508
+Bper4_TTNN             33758   33758   33758
+Bper3_TTN              30007   30007   30007
+Bper8                  33758   33758   33758
+Bper16                 33758   33758   33758
+Bper32                 31725   31725   31725
+Fconst_Arand_per2      39423   39456   44152
+Frand_Bconst0          26508   26508   26508
+Frand_Bconst1          26675   26675   26675
+Frand_Brand            31303   31483   31417
+Frand_Bper2            31508   31508   31508
+Frand_Bper4            33758   33758   33758
+
+===== RUN 6  label=a2f400  target=alpha  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000193 ns=1000133
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=2 F=400 K=0 N=2000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0        138521  138521
+Aconst_Bconst1        138688  138688
+Aconst_Brand          142992  142800
+Aconst_B=hiddenA      142791  142695
+Arand_Bconst0         147280  147242
+Arand_Bconst1         147607  147176
+Arand_Brand           151432  151813
+Arand_B=A             151677  151362
+Arand_B=notA          151616  151093
+Arand_B=prevA         151822  151596
+Arand_B=A^rand        151736  152032
+Bper2_TN              143021  143021
+Bper4_TTNN            145021  145021
+Bper3_TTN             141352  141352
+Bper8                 145021  144896
+Bper16                144896  144896
+Bper32                143121  143121
+Fconst_Arand_per2     151656  155733
+Frand_Bconst0         138521  138521
+Frand_Bconst1         138688  138688
+Frand_Brand           142874  142821
+Frand_Bper2           143021  143021
+Frand_Bper4           145021  145021
+
+===== RUN 7  label=a3f64  target=alpha  gem5_rc=0  wall=47s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000120 ns=1000095
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=3 F=64 K=0 N=5000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0         27017   27008   27008
+Aconst_Bconst1         27175   27175   27175
+Aconst_Brand           31990   32168   31914
+Aconst_B=hiddenA       32133   31880   32137
+Arand_Bconst0          37299   37118   37293
+Arand_Bconst1          36601   37304   37277
+Arand_Brand            41399   41742   41523
+Arand_B=A              41315   41462   41900
+Arand_B=notA           41817   41820   41823
+Arand_B=prevA          41956   41590   41920
+Arand_B=A^rand         41578   41621   41697
+Bper2_TN               32008   32008   32008
+Bper4_TTNN             34512   34508   34512
+Bper3_TTN              30340   30340   30340
+Bper8                  34512   34508   34508
+Bper16                 34508   34508   34508
+Bper32                 32318   32322   32322
+Fconst_Arand_per2      41493   41341   46442
+Frand_Bconst0          27008   27008   27008
+Frand_Bconst1          27175   27175   27175
+Frand_Brand            31944   32128   32059
+Frand_Bper2            32008   32008   32008
+Frand_Bper4            34508   34508   34508
+
+===== RUN 8  label=a3f400  target=alpha  gem5_rc=0  wall=52s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000120 ns=1000095
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=3 F=400 K=0 N=2000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0        139042  139022
+Aconst_Bconst1        139188  139188
+Aconst_Brand          143499  143315
+Aconst_B=hiddenA      143304  143212
+Arand_Bconst0         148732  148462
+Arand_Bconst1         148967  148971
+Arand_Brand           153604  153376
+Arand_B=A             153530  153569
+Arand_B=notA          152982  152912
+Arand_B=prevA         153364  153138
+Arand_B=A^rand        153365  153382
+Bper2_TN              143521  143521
+Bper4_TTNN            145272  145272
+Bper3_TTN             142019  142019
+Bper8                 145407  145531
+Bper16                145459  145459
+Bper32                143590  143590
+Fconst_Arand_per2     153391  157621
+Frand_Bconst0         139022  139022
+Frand_Bconst1         139188  139188
+Frand_Brand           143395  143345
+Frand_Bper2           143531  143521
+Frand_Bper4           145272  145272
+
+===== RUN 9  label=a1f0  target=alpha  gem5_rc=0  wall=34s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000120 ns=1000095
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=1 F=0 K=0 N=8000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0          7010    7004    7004
+Aconst_Bconst1          6005    6005    6005
+Aconst_Brand           16028   15887   16121
+Aconst_B=hiddenA       15888   16063   15952
+Arand_Bconst0          16962   17087   17135
+Arand_Bconst1          15517   15550   15543
+Arand_Brand            23061   23013   22859
+Arand_B=A              22669   22822   22900
+Arand_B=notA           22776   22464   22498
+Arand_B=prevA          23017   23008   23035
+Arand_B=A^rand         23040   23208   23063
+Bper2_TN               16505   16505   16505
+Bper4_TTNN             20505   20505   20505
+Bper3_TTN              12337   12337   12339
+Bper8                  20508   21005   21005
+Bper16                 20880   20880   20880
+Bper32                 16349   16349   16349
+Fconst_Arand_per2      23531   29835   23402
+Frand_Bconst0           7004    7007    7007
+Frand_Bconst1           6010    6005    6005
+Frand_Brand            16058   16193   16121
+Frand_Bper2            16508   16505   16505
+Frand_Bper4            20506   20506   20506
+
+===== RUN 10  label=a2f0  target=alpha  gem5_rc=0  wall=31s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000193 ns=1000133
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=2 F=0 K=0 N=8000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0          7004    7004    7004
+Aconst_Bconst1          6005    6005    6005
+Aconst_Brand           16028   15887   16121
+Aconst_B=hiddenA       15889   16063   15952
+Arand_Bconst0          15922   15650   15758
+Arand_Bconst1          14829   14770   14858
+Arand_Brand            22094   21982   21963
+Arand_B=A              19351   19491   19587
+Arand_B=notA           19018   18865   18794
+Arand_B=prevA          22216   22137   22231
+Arand_B=A^rand         22114   22256   22006
+Bper2_TN               16505   16505   16505
+Bper4_TTNN             20505   20505   20505
+Bper3_TTN              12337   12337   12337
+Bper8                  20505   21005   21005
+Bper16                 20880   20880   20880
+Bper32                 16349   16349   16349
+Fconst_Arand_per2      22168   28868   22167
+Frand_Bconst0           7004    7004    7004
+Frand_Bconst1           6005    6005    6005
+Frand_Brand            16057   16193   16120
+Frand_Bper2            16505   16505   16505
+Frand_Bper4            20505   20505   20505
+
+===== RUN 11  label=a3f0  target=alpha  gem5_rc=0  wall=33s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CAL dep-addi 2000000: cycles=2000120 ns=1000095
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+CAL dep-addi 2000000: cycles=2000017 ns=1000039
+AK=3 F=0 K=0 N=8000 (warm N then measured N) cycles/iter x1000
+Aconst_Bconst0          8010    8004    8004
+Aconst_Bconst1          7004    7004    7004
+Aconst_Brand           16529   16391   16617
+Aconst_B=hiddenA       16398   16552   16460
+Arand_Bconst0          17464   17581   17625
+Arand_Bconst1          17017   17050   17045
+Arand_Brand            23835   23767   23605
+Arand_B=A              23740   23612   23686
+Arand_B=notA           23542   23248   23276
+Arand_B=prevA          23756   23756   23783
+Arand_B=A^rand         23793   23943   23818
+Bper2_TN               16505   16505   16505
+Bper4_TTNN             21005   21005   21005
+Bper3_TTN              13336   13336   13336
+Bper8                  21007   21005   21005
+Bper16                 21005   21005   21006
+Bper32                 17036   17036   17036
+Fconst_Arand_per2      23788   30346   23641
+Frand_Bconst0           8004    8004    8007
+Frand_Bconst1           7004    7004    7004
+Frand_Brand            16541   16680   16619
+Frand_Bper2            16507   16505   16505
+Frand_Bper4            21006   21006   21006
+
+runs=11
