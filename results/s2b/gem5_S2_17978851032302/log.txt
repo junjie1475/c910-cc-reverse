@@ -1,0 +1,161 @@
+===== RUN 1  label=dir  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+DIR data=rand N=1 learn(mask0): 195 25 17 17 17 17 17 17
+DIR data=rand N=1 r=0 tm=0 same=25 opp=26
+DIR data=rand N=1 r=0 tm=1 same=25 opp=26
+DIR data=rand N=1 r=1 tm=0 same=17 opp=26
+DIR data=rand N=1 r=1 tm=1 same=17 opp=26
+DIR data=rand N=1 r=2 tm=0 same=17 opp=26
+DIR data=rand N=1 r=2 tm=1 same=17 opp=26
+DIR data=rand N=2 learn(mask0): 175 26 18 18 18 18 18 18
+DIR data=rand N=2 r=0 tm=0 same=26 opp=39
+DIR data=rand N=2 r=0 tm=1 same=26 opp=39
+DIR data=rand N=2 r=1 tm=0 same=18 opp=39
+DIR data=rand N=2 r=1 tm=1 same=18 opp=39
+DIR data=rand N=2 r=2 tm=0 same=18 opp=39
+DIR data=rand N=2 r=2 tm=1 same=18 opp=39
+DIR data=rand N=4 learn(mask0): 643 27 31 19 19 19 19 19
+DIR data=rand N=4 r=0 tm=0 same=27 opp=66
+DIR data=rand N=4 r=0 tm=1 same=27 opp=65
+DIR data=rand N=4 r=1 tm=0 same=19 opp=66
+DIR data=rand N=4 r=1 tm=1 same=20 opp=65
+DIR data=rand N=4 r=2 tm=0 same=19 opp=66
+DIR data=rand N=4 r=2 tm=1 same=20 opp=65
+DIR data=rand N=8 learn(mask0): 351 67 48 48 48 48 48 48
+DIR data=rand N=8 r=0 tm=0 same=31 opp=118
+DIR data=rand N=8 r=0 tm=1 same=30 opp=118
+DIR data=rand N=8 r=1 tm=0 same=23 opp=118
+DIR data=rand N=8 r=1 tm=1 same=23 opp=118
+DIR data=rand N=8 r=2 tm=0 same=23 opp=118
+DIR data=rand N=8 r=2 tm=1 same=23 opp=118
+DIR data=rand N=16 learn(mask0): 602 97 41 41 41 41 41 41
+DIR data=rand N=16 r=0 tm=0 same=37 opp=223
+DIR data=rand N=16 r=0 tm=1 same=35 opp=223
+DIR data=rand N=16 r=1 tm=0 same=27 opp=223
+DIR data=rand N=16 r=1 tm=1 same=26 opp=223
+DIR data=rand N=16 r=2 tm=0 same=27 opp=223
+DIR data=rand N=16 r=2 tm=1 same=26 opp=223
+DIR data=rand N=32 learn(mask0): 1046 166 114 114 114 114 114 114
+DIR data=rand N=32 r=0 tm=0 same=49 opp=435
+DIR data=rand N=32 r=0 tm=1 same=47 opp=431
+DIR data=rand N=32 r=1 tm=0 same=36 opp=435
+DIR data=rand N=32 r=1 tm=1 same=35 opp=431
+DIR data=rand N=32 r=2 tm=0 same=36 opp=435
+DIR data=rand N=32 r=2 tm=1 same=35 opp=431
+DIR data=rand N=64 learn(mask0): 1962 379 371 371 371 371 371 371
+DIR data=rand N=64 r=0 tm=0 same=367 opp=608
+DIR data=rand N=64 r=0 tm=1 same=217 opp=705
+DIR data=rand N=64 r=1 tm=0 same=359 opp=608
+DIR data=rand N=64 r=1 tm=1 same=210 opp=705
+DIR data=rand N=64 r=2 tm=0 same=359 opp=608
+DIR data=rand N=64 r=2 tm=1 same=210 opp=705
+DIR data=rand N=128 learn(mask0): 3766 996 988 988 988 988 988 988
+DIR data=rand N=128 r=0 tm=0 same=996 opp=875
+DIR data=rand N=128 r=0 tm=1 same=779 opp=1050
+DIR data=rand N=128 r=1 tm=0 same=988 opp=875
+DIR data=rand N=128 r=1 tm=1 same=779 opp=1050
+DIR data=rand N=128 r=2 tm=0 same=988 opp=875
+DIR data=rand N=128 r=2 tm=1 same=779 opp=1050
+DIR data=rand N=256 learn(mask0): 8080 1868 1860 1860 1860 1860 1860 1860
+DIR data=rand N=256 r=0 tm=0 same=1868 opp=1686
+DIR data=rand N=256 r=0 tm=1 same=1694 opp=1860
+DIR data=rand N=256 r=1 tm=0 same=1860 opp=1686
+DIR data=rand N=256 r=1 tm=1 same=1686 opp=1860
+DIR data=rand N=256 r=2 tm=0 same=1860 opp=1686
+DIR data=rand N=256 r=2 tm=1 same=1686 opp=1860
+DIR data=zero N=1 learn(mask0): 34 25 17 17 17 17 17 17
+DIR data=zero N=1 r=0 tm=0 same=17 opp=26
+DIR data=zero N=1 r=0 tm=1 same=17 opp=26
+DIR data=zero N=1 r=1 tm=0 same=17 opp=26
+DIR data=zero N=1 r=1 tm=1 same=17 opp=26
+DIR data=zero N=1 r=2 tm=0 same=17 opp=26
+DIR data=zero N=1 r=2 tm=1 same=17 opp=26
+DIR data=zero N=2 learn(mask0): 47 26 18 18 18 18 18 18
+DIR data=zero N=2 r=0 tm=0 same=26 opp=39
+DIR data=zero N=2 r=0 tm=1 same=26 opp=39
+DIR data=zero N=2 r=1 tm=0 same=18 opp=39
+DIR data=zero N=2 r=1 tm=1 same=18 opp=39
+DIR data=zero N=2 r=2 tm=0 same=18 opp=39
+DIR data=zero N=2 r=2 tm=1 same=18 opp=39
+DIR data=zero N=4 learn(mask0): 73 28 20 20 20 20 20 20
+DIR data=zero N=4 r=0 tm=0 same=28 opp=66
+DIR data=zero N=4 r=0 tm=1 same=27 opp=65
+DIR data=zero N=4 r=1 tm=0 same=20 opp=66
+DIR data=zero N=4 r=1 tm=1 same=20 opp=65
+DIR data=zero N=4 r=2 tm=0 same=20 opp=66
+DIR data=zero N=4 r=2 tm=1 same=20 opp=65
+DIR data=zero N=8 learn(mask0): 125 65 47 47 47 47 47 47
+DIR data=zero N=8 r=0 tm=0 same=32 opp=119
+DIR data=zero N=8 r=0 tm=1 same=29 opp=117
+DIR data=zero N=8 r=1 tm=0 same=22 opp=119
+DIR data=zero N=8 r=1 tm=1 same=23 opp=117
+DIR data=zero N=8 r=2 tm=0 same=22 opp=119
+DIR data=zero N=8 r=2 tm=1 same=23 opp=117
+DIR data=zero N=16 learn(mask0): 229 76 42 42 42 42 42 42
+DIR data=zero N=16 r=0 tm=0 same=40 opp=225
+DIR data=zero N=16 r=0 tm=1 same=36 opp=221
+DIR data=zero N=16 r=1 tm=0 same=26 opp=225
+DIR data=zero N=16 r=1 tm=1 same=28 opp=221
+DIR data=zero N=16 r=2 tm=0 same=26 opp=225
+DIR data=zero N=16 r=2 tm=1 same=28 opp=221
+DIR data=zero N=32 learn(mask0): 437 212 143 143 143 143 143 143
+DIR data=zero N=32 r=0 tm=0 same=56 opp=437
+DIR data=zero N=32 r=0 tm=1 same=52 opp=429
+DIR data=zero N=32 r=1 tm=0 same=39 opp=437
+DIR data=zero N=32 r=1 tm=1 same=44 opp=429
+DIR data=zero N=32 r=2 tm=0 same=39 opp=437
+DIR data=zero N=32 r=2 tm=1 same=44 opp=429
+DIR data=zero N=64 learn(mask0): 853 853 845 845 845 845 845 845
+DIR data=zero N=64 r=0 tm=0 same=853 opp=455
+DIR data=zero N=64 r=0 tm=1 same=84 opp=845
+DIR data=zero N=64 r=1 tm=0 same=845 opp=455
+DIR data=zero N=64 r=1 tm=1 same=77 opp=845
+DIR data=zero N=64 r=2 tm=0 same=845 opp=455
+DIR data=zero N=64 r=2 tm=1 same=77 opp=845
+DIR data=zero N=128 learn(mask0): 1685 1685 1677 1677 1677 1677 1677 1677
+DIR data=zero N=128 r=0 tm=0 same=1685 opp=507
+DIR data=zero N=128 r=0 tm=1 same=148 opp=1677
+DIR data=zero N=128 r=1 tm=0 same=1677 opp=507
+DIR data=zero N=128 r=1 tm=1 same=140 opp=1677
+DIR data=zero N=128 r=2 tm=0 same=1677 opp=507
+DIR data=zero N=128 r=2 tm=1 same=140 opp=1677
+DIR data=zero N=256 learn(mask0): 3349 3349 3341 3341 3341 3341 3341 3341
+DIR data=zero N=256 r=0 tm=0 same=3349 opp=268
+DIR data=zero N=256 r=0 tm=1 same=276 opp=3341
+DIR data=zero N=256 r=1 tm=0 same=3341 opp=268
+DIR data=zero N=256 r=1 tm=1 same=269 opp=3341
+DIR data=zero N=256 r=2 tm=0 same=3341 opp=268
+DIR data=zero N=256 r=2 tm=1 same=269 opp=3341
+
+===== RUN 2  label=jc  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+JC N=4 passes: 188 25 16 16 16 16 16 16
+JC N=8 passes: 264 31 23 23 23 23 23 23
+JC N=16 passes: 351 43 34 34 34 34 34 34
+JC N=32 passes: 602 62 55 55 55 55 55 55
+JC N=64 passes: 1017 106 95 95 95 95 95 95
+JC N=128 passes: 1934 518 509 509 509 509 509 509
+JC N=256 passes: 3768 1014 1005 1005 1005 1005 1005 1005
+JC N=512 passes: 7378 2006 1997 1997 1997 1997 1997 1997
+JC N=1024 passes: 15286 3990 3981 3981 3981 3981 3981 3981
+JC N=2048 passes: 30356 7958 7949 7949 7949 7949 7949 7949
+JC2 N=4 after-all: 50
+JC2 N=8 after-all: 66
+JC2 N=16 after-all: 97
+JC2 N=32 after-all: 159
+JC2 N=64 after-all: 283
+JC2 N=128 after-all: 531
+JC2 N=256 after-all: 1027
+JC2 N=512 after-all: 2006
+JC2 N=1024 after-all: 3990
+JC2 N=2048 after-all: 7971
+
+runs=2
