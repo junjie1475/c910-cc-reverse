@@ -1,0 +1,27 @@
+0000000000010d00 <burst>:
+   10d00:	4781                	li	a5,0
+   10d02:	0ff00713          	li	a4,255
+   10d06:	86be                	mv	a3,a5
+   10d08:	40e68633          	sub	a2,a3,a4
+   10d0c:	967d                	srai	a2,a2,0x3f
+   10d0e:	8ef1                	and	a3,a3,a2
+   10d10:	fff64613          	not	a2,a2
+   10d14:	8e79                	and	a2,a2,a4
+   10d16:	8ed1                	or	a3,a3,a2
+   10d18:	02b686b3          	mul	a3,a3,a1
+   10d1c:	96aa                	add	a3,a3,a0
+   10d1e:	00068003          	lb	zero,0(a3)
+   10d22:	0785                	addi	a5,a5,1
+   10d24:	fef751e3          	bge	a4,a5,10d06 <burst+0x6>
+   10d28:	0ff0000f          	fence
+   10d2c:	8082                	ret
+   10d2e:	00000013          	nop
+   10d32:	00000013          	nop
+   10d36:	00000013          	nop
+   10d3a:	00000013          	nop
+   10d3e:	0001                	nop
+
+0000000000010d40 <chain>:
+   10d40:	0ff0000f          	fence
+   10d44:	c0002773          	rdcycle	a4
+build_rc=0
