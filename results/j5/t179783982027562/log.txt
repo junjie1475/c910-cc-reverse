@@ -1,0 +1,202 @@
++ sudo sysctl -w net.core.bpf_jit_enable=1
+net.core.bpf_jit_enable = 1
++ gcc -O2 -o xmat xmat.c
++ sudo OUT=/home/runner/work/c910-cc-reverse/c910-cc-reverse/out ./xmat
+A: fd=3 insns=662 jited_len=2008 ksym=ffffffdff8000638
+B: fd=4 insns=662 jited_len=2008 ksym=ffffffdff8002030
+C: fd=5 insns=662 jited_len=2008 ksym=ffffffdff8004294
+  A: kernel ret NT=8 T=0  user ret NT=8 T=0  ucopy=1ff8000638
+  B: kernel ret NT=8 T=0  user ret NT=8 T=0  ucopy=1ff8002030
+  C: kernel ret NT=8 T=0  user ret NT=8 T=0  ucopy=1ff8004294
+=== pass 0: K->U matrix: trainer kernel prog i (x4, dir d), probe user copy j with T data ===
+KU none -> UA                                                cyc med    734 p10    734 | condmis med    0 mean    0.03 p10    0 p90    0 | condbr med 328
+KU none -> UB                                                cyc med    734 p10    734 | condmis med    0 mean    0.06 p10    0 p90    0 | condbr med 328
+KU none -> UC                                                cyc med    734 p10    734 | condmis med    0 mean    0.32 p10    0 p90    0 | condbr med 328
+KU KA NT -> UA (alias)                                       cyc med   1198 p10   1148 | condmis med   11 mean   10.94 p10    9 p90   12 | condbr med 328
+KU KA T -> UA (alias)                                        cyc med   1129 p10   1084 | condmis med    0 mean    0.91 p10    0 p90    0 | condbr med 328
+KU KA NT -> UB                                               cyc med   1354 p10   1295 | condmis med   10 mean   10.12 p10    8 p90   12 | condbr med 328
+KU KA T -> UB                                                cyc med   1374 p10   1335 | condmis med   10 mean    8.95 p10    7 p90   10 | condbr med 328
+KU KA NT -> UC                                               cyc med   1490 p10   1424 | condmis med   10 mean   10.41 p10   10 p90   11 | condbr med 328
+KU KA T -> UC                                                cyc med   1368 p10   1282 | condmis med    0 mean    0.56 p10    0 p90    0 | condbr med 328
+KU KB NT -> UA                                               cyc med   1001 p10    915 | condmis med    6 mean    6.80 p10    5 p90    8 | condbr med 328
+KU KB T -> UA                                                cyc med    975 p10    911 | condmis med    4 mean    4.15 p10    3 p90    6 | condbr med 328
+KU KB NT -> UB (alias)                                       cyc med   1359 p10   1317 | condmis med   10 mean   10.53 p10    9 p90   12 | condbr med 328
+KU KB T -> UB (alias)                                        cyc med   1307 p10   1275 | condmis med    1 mean    1.68 p10    0 p90    1 | condbr med 328
+KU KB NT -> UC                                               cyc med   2027 p10   1580 | condmis med   14 mean   13.91 p10   11 p90   16 | condbr med 328
+KU KB T -> UC                                                cyc med   1982 p10   1476 | condmis med    4 mean    4.58 p10    4 p90    5 | condbr med 328
+KU KC NT -> UA                                               cyc med   1433 p10   1332 | condmis med    8 mean    9.29 p10    8 p90   10 | condbr med 328
+KU KC T -> UA                                                cyc med   1398 p10   1044 | condmis med    2 mean    2.75 p10    0 p90    7 | condbr med 328
+KU KC NT -> UB                                               cyc med   1653 p10   1527 | condmis med   10 mean    8.89 p10    5 p90   10 | condbr med 328
+KU KC T -> UB                                                cyc med   1712 p10   1571 | condmis med    2 mean    3.02 p10    1 p90    4 | condbr med 328
+KU KC NT -> UC (alias)                                       cyc med   1403 p10   1383 | condmis med    7 mean    6.98 p10    6 p90    7 | condbr med 328
+KU KC T -> UC (alias)                                        cyc med   1335 p10   1304 | condmis med    2 mean    1.87 p10    1 p90    2 | condbr med 328
+=== pass 0: U->U matrix: trainer user copy i (x4, dir d), probe user copy j with T data ===
+UU UA NT -> UA (same)                                        cyc med    828 p10    815 | condmis med   14 mean   15.59 p10   12 p90   15 | condbr med 328
+UU UA T -> UA (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.56 p10    0 p90    0 | condbr med 328
+UU UA NT -> UB                                               cyc med    820 p10    820 | condmis med    0 mean    0.19 p10    0 p90    0 | condbr med 328
+UU UA T -> UB                                                cyc med    822 p10    822 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UA NT -> UC                                               cyc med   1006 p10   1006 | condmis med   10 mean   10.01 p10   10 p90   10 | condbr med 328
+UU UA T -> UC                                                cyc med    950 p10    950 | condmis med    0 mean    0.04 p10    0 p90    0 | condbr med 328
+UU UB NT -> UA                                               cyc med    851 p10    849 | condmis med    5 mean    5.27 p10    5 p90    6 | condbr med 328
+UU UB T -> UA                                                cyc med    822 p10    822 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UB NT -> UB (same)                                        cyc med    815 p10    795 | condmis med   12 mean   12.15 p10    9 p90   15 | condbr med 328
+UU UB T -> UB (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UB NT -> UC                                               cyc med   1225 p10   1225 | condmis med    9 mean    9.01 p10    9 p90    9 | condbr med 328
+UU UB T -> UC                                                cyc med   1189 p10   1189 | condmis med    1 mean    1.00 p10    1 p90    1 | condbr med 328
+UU UC NT -> UA                                               cyc med    962 p10    962 | condmis med    2 mean    2.42 p10    2 p90    4 | condbr med 328
+UU UC T -> UA                                                cyc med    950 p10    950 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UC NT -> UB                                               cyc med   1210 p10   1210 | condmis med    6 mean    6.01 p10    6 p90    6 | condbr med 328
+UU UC T -> UB                                                cyc med   1186 p10   1186 | condmis med    0 mean    0.01 p10    0 p90    0 | condbr med 328
+UU UC NT -> UC (same)                                        cyc med    772 p10    772 | condmis med    6 mean    6.03 p10    6 p90    6 | condbr med 328
+UU UC T -> UC (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.01 p10    0 p90    0 | condbr med 328
+=== pass 0: U->K matrix: trainer user copy i (x4, dir d), probe kernel prog j with T data (counts whole syscall) ===
+UK none -> KA                                                cyc med  10760 p10  10420 | condmis med   11 mean   14.03 p10   10 p90   11 | condbr med 989
+UK none -> KB                                                cyc med  12213 p10  11793 | condmis med   12 mean   17.76 p10   12 p90   18 | condbr med 989
+UK none -> KC                                                cyc med  12083 p10  11603 | condmis med   11 mean   11.76 p10   10 p90   11 | condbr med 989
+UK UA NT -> KA (alias)                                       cyc med  11959 p10  11428 | condmis med   30 mean   37.45 p10   28 p90   35 | condbr med 989
+UK UA T -> KA (alias)                                        cyc med  11590 p10  11211 | condmis med   16 mean   16.66 p10   14 p90   16 | condbr med 989
+UK UA NT -> KB                                               cyc med  12564 p10  12094 | condmis med   20 mean   29.63 p10   20 p90   28 | condbr med 989
+UK UA T -> KB                                                cyc med  12342 p10  11907 | condmis med   22 mean   24.56 p10   20 p90   26 | condbr med 989
+UK UA NT -> KC                                               cyc med  12944 p10  12376 | condmis med   23 mean   24.27 p10   21 p90   26 | condbr med 989
+UK UA T -> KC                                                cyc med  12435 p10  12009 | condmis med   17 mean   17.82 p10   16 p90   18 | condbr med 989
+UK UB NT -> KA                                               cyc med  11802 p10  11588 | condmis med   27 mean   30.63 p10   25 p90   29 | condbr med 989
+UK UB T -> KA                                                cyc med  11650 p10  11547 | condmis med   19 mean   21.11 p10   19 p90   20 | condbr med 989
+UK UB NT -> KB (alias)                                       cyc med  12140 p10  11938 | condmis med   26 mean   25.69 p10   23 p90   28 | condbr med 989
+UK UB T -> KB (alias)                                        cyc med  12103 p10  11891 | condmis med   14 mean   15.29 p10   14 p90   16 | condbr med 989
+UK UB NT -> KC                                               cyc med  13229 p10  12545 | condmis med   28 mean   30.77 p10   27 p90   35 | condbr med 989
+UK UB T -> KC                                                cyc med  12777 p10  12523 | condmis med   21 mean   27.58 p10   20 p90   24 | condbr med 989
+UK UC NT -> KA                                               cyc med  11764 p10  11563 | condmis med   21 mean   22.17 p10   19 p90   24 | condbr med 989
+UK UC T -> KA                                                cyc med  11803 p10  11596 | condmis med   19 mean   20.12 p10   18 p90   21 | condbr med 989
+UK UC NT -> KB                                               cyc med  12853 p10  12484 | condmis med   23 mean   25.34 p10   21 p90   25 | condbr med 989
+UK UC T -> KB                                                cyc med  12738 p10  12480 | condmis med   20 mean   20.10 p10   17 p90   22 | condbr med 989
+UK UC NT -> KC (alias)                                       cyc med  12614 p10  12330 | condmis med   24 mean   26.82 p10   21 p90   26 | condbr med 989
+UK UC T -> KC (alias)                                        cyc med  12364 p10  12186 | condmis med   19 mean   19.92 p10   18 p90   19 | condbr med 989
+=== pass 1: K->U matrix: trainer kernel prog i (x4, dir d), probe user copy j with T data ===
+KU none -> UA                                                cyc med    734 p10    734 | condmis med    0 mean    1.09 p10    0 p90    0 | condbr med 328
+KU none -> UB                                                cyc med    734 p10    734 | condmis med    0 mean    0.65 p10    0 p90    0 | condbr med 328
+KU none -> UC                                                cyc med    734 p10    734 | condmis med    0 mean    0.22 p10    0 p90    0 | condbr med 328
+KU KA NT -> UA (alias)                                       cyc med   1193 p10   1148 | condmis med   14 mean   13.69 p10   12 p90   15 | condbr med 328
+KU KA T -> UA (alias)                                        cyc med   1095 p10   1051 | condmis med    0 mean    0.02 p10    0 p90    0 | condbr med 328
+KU KA NT -> UB                                               cyc med   1368 p10   1326 | condmis med   12 mean   11.80 p10    7 p90   13 | condbr med 328
+KU KA T -> UB                                                cyc med   1355 p10   1344 | condmis med    6 mean    6.82 p10    5 p90    9 | condbr med 328
+KU KA NT -> UC                                               cyc med   1447 p10   1405 | condmis med   11 mean   11.96 p10   11 p90   13 | condbr med 328
+KU KA T -> UC                                                cyc med   1320 p10   1304 | condmis med    3 mean    2.57 p10    0 p90    3 | condbr med 328
+KU KB NT -> UA                                               cyc med   1070 p10    971 | condmis med   11 mean   12.13 p10    9 p90   15 | condbr med 328
+KU KB T -> UA                                                cyc med   1087 p10    989 | condmis med    3 mean    3.51 p10    3 p90    6 | condbr med 328
+KU KB NT -> UB (alias)                                       cyc med   1396 p10   1346 | condmis med   10 mean    9.24 p10    6 p90   12 | condbr med 328
+KU KB T -> UB (alias)                                        cyc med   1358 p10   1302 | condmis med    1 mean    1.24 p10    1 p90    1 | condbr med 328
+KU KB NT -> UC                                               cyc med   1931 p10   1506 | condmis med   12 mean   12.26 p10    9 p90   15 | condbr med 328
+KU KB T -> UC                                                cyc med   1856 p10   1433 | condmis med    0 mean    0.57 p10    0 p90    1 | condbr med 328
+KU KC NT -> UA                                               cyc med   1424 p10   1359 | condmis med    8 mean    8.32 p10    7 p90   10 | condbr med 328
+KU KC T -> UA                                                cyc med   1240 p10   1023 | condmis med    2 mean    2.78 p10    0 p90    5 | condbr med 328
+KU KC NT -> UB                                               cyc med   1696 p10   1557 | condmis med   12 mean   11.45 p10    9 p90   13 | condbr med 328
+KU KC T -> UB                                                cyc med   1546 p10   1462 | condmis med    3 mean    3.02 p10    3 p90    3 | condbr med 328
+KU KC NT -> UC (alias)                                       cyc med   1389 p10   1374 | condmis med    6 mean    6.27 p10    6 p90    7 | condbr med 328
+KU KC T -> UC (alias)                                        cyc med   1335 p10   1322 | condmis med    2 mean    1.60 p10    1 p90    2 | condbr med 328
+=== pass 1: U->U matrix: trainer user copy i (x4, dir d), probe user copy j with T data ===
+UU UA NT -> UA (same)                                        cyc med    828 p10    815 | condmis med   14 mean   15.27 p10   12 p90   15 | condbr med 328
+UU UA T -> UA (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UA NT -> UB                                               cyc med    820 p10    820 | condmis med    0 mean    0.03 p10    0 p90    0 | condbr med 328
+UU UA T -> UB                                                cyc med    822 p10    822 | condmis med    0 mean    0.17 p10    0 p90    0 | condbr med 328
+UU UA NT -> UC                                               cyc med   1006 p10   1006 | condmis med   10 mean   10.15 p10   10 p90   10 | condbr med 328
+UU UA T -> UC                                                cyc med    950 p10    950 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UB NT -> UA                                               cyc med    837 p10    820 | condmis med    3 mean    2.21 p10    0 p90    3 | condbr med 328
+UU UB T -> UA                                                cyc med    822 p10    822 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UB NT -> UB (same)                                        cyc med    829 p10    809 | condmis med   11 mean   12.62 p10   11 p90   14 | condbr med 328
+UU UB T -> UB (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UB NT -> UC                                               cyc med   1205 p10   1205 | condmis med    5 mean    5.00 p10    5 p90    5 | condbr med 328
+UU UB T -> UC                                                cyc med   1186 p10   1186 | condmis med    0 mean    1.51 p10    0 p90    1 | condbr med 328
+UU UC NT -> UA                                               cyc med    974 p10    974 | condmis med    4 mean    4.24 p10    4 p90    4 | condbr med 328
+UU UC T -> UA                                                cyc med    950 p10    950 | condmis med    0 mean    0.13 p10    0 p90    0 | condbr med 328
+UU UC NT -> UB                                               cyc med   1202 p10   1202 | condmis med    4 mean    4.00 p10    4 p90    4 | condbr med 328
+UU UC T -> UB                                                cyc med   1186 p10   1186 | condmis med    0 mean    0.02 p10    0 p90    0 | condbr med 328
+UU UC NT -> UC (same)                                        cyc med    759 p10    759 | condmis med    4 mean    4.04 p10    4 p90    4 | condbr med 328
+UU UC T -> UC (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+=== pass 1: U->K matrix: trainer user copy i (x4, dir d), probe kernel prog j with T data (counts whole syscall) ===
+UK none -> KA                                                cyc med  11065 p10  10603 | condmis med   13 mean   23.59 p10   12 p90   26 | condbr med 989
+UK none -> KB                                                cyc med  12091 p10  11710 | condmis med   24 mean   22.23 p10   18 p90   25 | condbr med 989
+UK none -> KC                                                cyc med  12859 p10  11884 | condmis med   12 mean   77.35 p10    8 p90   18 | condbr med 989
+UK UA NT -> KA (alias)                                       cyc med  12489 p10  11633 | condmis med   29 mean   32.69 p10   26 p90   31 | condbr med 989
+UK UA T -> KA (alias)                                        cyc med  12025 p10  11261 | condmis med   13 mean   71.01 p10   12 p90   15 | condbr med 989
+UK UA NT -> KB                                               cyc med  12502 p10  12060 | condmis med   21 mean   21.90 p10   18 p90   24 | condbr med 989
+UK UA T -> KB                                                cyc med  12556 p10  12055 | condmis med   18 mean   17.92 p10   17 p90   18 | condbr med 989
+UK UA NT -> KC                                               cyc med  12907 p10  12348 | condmis med   20 mean   20.20 p10   18 p90   20 | condbr med 989
+UK UA T -> KC                                                cyc med  12856 p10  12399 | condmis med   14 mean   14.92 p10   12 p90   16 | condbr med 989
+UK UB NT -> KA                                               cyc med  12180 p10  11659 | condmis med   22 mean   22.92 p10   20 p90   24 | condbr med 989
+UK UB T -> KA                                                cyc med  12397 p10  11803 | condmis med   17 mean   17.79 p10   17 p90   19 | condbr med 989
+UK UB NT -> KB (alias)                                       cyc med  12708 p10  12205 | condmis med   24 mean   24.34 p10   20 p90   27 | condbr med 989
+UK UB T -> KB (alias)                                        cyc med  12527 p10  12054 | condmis med   12 mean   14.92 p10   11 p90   17 | condbr med 989
+UK UB NT -> KC                                               cyc med  13603 p10  12661 | condmis med   26 mean   26.93 p10   21 p90   29 | condbr med 989
+UK UB T -> KC                                                cyc med  13121 p10  12411 | condmis med   14 mean   17.23 p10   13 p90   16 | condbr med 989
+UK UC NT -> KA                                               cyc med  12221 p10  11749 | condmis med   21 mean   20.84 p10   17 p90   25 | condbr med 989
+UK UC T -> KA                                                cyc med  12473 p10  11936 | condmis med   14 mean   15.04 p10   14 p90   15 | condbr med 989
+UK UC NT -> KB                                               cyc med  13622 p10  13024 | condmis med   24 mean   24.80 p10   22 p90   26 | condbr med 989
+UK UC T -> KB                                                cyc med  13495 p10  12948 | condmis med   15 mean   15.18 p10   14 p90   17 | condbr med 989
+UK UC NT -> KC (alias)                                       cyc med  13162 p10  12644 | condmis med   15 mean   16.34 p10   15 p90   16 | condbr med 989
+UK UC T -> KC (alias)                                        cyc med  12885 p10  12387 | condmis med   14 mean   13.26 p10   12 p90   14 | condbr med 989
+=== pass 2: K->U matrix: trainer kernel prog i (x4, dir d), probe user copy j with T data ===
+KU none -> UA                                                cyc med    734 p10    734 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+KU none -> UB                                                cyc med    734 p10    734 | condmis med    0 mean    0.15 p10    0 p90    0 | condbr med 328
+KU none -> UC                                                cyc med    736 p10    736 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+KU KA NT -> UA (alias)                                       cyc med   1217 p10   1172 | condmis med   14 mean   13.23 p10   12 p90   15 | condbr med 328
+KU KA T -> UA (alias)                                        cyc med   1122 p10   1086 | condmis med    0 mean    0.02 p10    0 p90    0 | condbr med 328
+KU KA NT -> UB                                               cyc med   1362 p10   1294 | condmis med   11 mean   10.99 p10   10 p90   12 | condbr med 328
+KU KA T -> UB                                                cyc med   1372 p10   1286 | condmis med    6 mean    6.61 p10    4 p90    9 | condbr med 328
+KU KA NT -> UC                                               cyc med   1441 p10   1336 | condmis med   11 mean   11.42 p10   11 p90   13 | condbr med 328
+KU KA T -> UC                                                cyc med   1380 p10   1367 | condmis med    3 mean    3.00 p10    3 p90    3 | condbr med 328
+KU KB NT -> UA                                               cyc med   1053 p10    936 | condmis med    9 mean    8.26 p10    2 p90   10 | condbr med 328
+KU KB T -> UA                                                cyc med    985 p10    965 | condmis med    6 mean    6.15 p10    4 p90    8 | condbr med 328
+KU KB NT -> UB (alias)                                       cyc med   1358 p10   1341 | condmis med   10 mean   10.63 p10   10 p90   12 | condbr med 328
+KU KB T -> UB (alias)                                        cyc med   1289 p10   1247 | condmis med    2 mean    3.60 p10    2 p90    2 | condbr med 328
+KU KB NT -> UC                                               cyc med   1569 p10   1476 | condmis med   12 mean   12.31 p10   12 p90   13 | condbr med 328
+KU KB T -> UC                                                cyc med   1705 p10   1510 | condmis med    4 mean    4.32 p10    4 p90    5 | condbr med 328
+KU KC NT -> UA                                               cyc med   1408 p10   1115 | condmis med    8 mean    8.65 p10    6 p90   12 | condbr med 328
+KU KC T -> UA                                                cyc med   1411 p10   1122 | condmis med    2 mean    2.04 p10    2 p90    2 | condbr med 328
+KU KC NT -> UB                                               cyc med   1518 p10   1470 | condmis med    7 mean    6.45 p10    5 p90    9 | condbr med 328
+KU KC T -> UB                                                cyc med   1462 p10   1456 | condmis med    2 mean    2.12 p10    2 p90    3 | condbr med 328
+KU KC NT -> UC (alias)                                       cyc med   1379 p10   1373 | condmis med    7 mean    7.11 p10    6 p90   10 | condbr med 328
+KU KC T -> UC (alias)                                        cyc med   1325 p10   1322 | condmis med    2 mean    1.99 p10    2 p90    2 | condbr med 328
+=== pass 2: U->U matrix: trainer user copy i (x4, dir d), probe user copy j with T data ===
+UU UA NT -> UA (same)                                        cyc med    828 p10    815 | condmis med   14 mean   13.67 p10   12 p90   15 | condbr med 328
+UU UA T -> UA (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UA NT -> UB                                               cyc med    828 p10    820 | condmis med    2 mean    1.49 p10    0 p90    2 | condbr med 328
+UU UA T -> UB                                                cyc med    822 p10    822 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UA NT -> UC                                               cyc med   1006 p10   1006 | condmis med   10 mean   10.00 p10   10 p90   10 | condbr med 328
+UU UA T -> UC                                                cyc med    950 p10    950 | condmis med    0 mean    0.30 p10    0 p90    0 | condbr med 328
+UU UB NT -> UA                                               cyc med    856 p10    844 | condmis med    6 mean    5.46 p10    4 p90    6 | condbr med 328
+UU UB T -> UA                                                cyc med    822 p10    822 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UB NT -> UB (same)                                        cyc med    815 p10    795 | condmis med   12 mean   12.16 p10    9 p90   15 | condbr med 328
+UU UB T -> UB (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.15 p10    0 p90    0 | condbr med 328
+UU UB NT -> UC                                               cyc med   1217 p10   1217 | condmis med    7 mean    7.00 p10    7 p90    7 | condbr med 328
+UU UB T -> UC                                                cyc med   1189 p10   1189 | condmis med    1 mean    1.37 p10    1 p90    1 | condbr med 328
+UU UC NT -> UA                                               cyc med    974 p10    974 | condmis med    4 mean    4.00 p10    4 p90    4 | condbr med 328
+UU UC T -> UA                                                cyc med    950 p10    950 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+UU UC NT -> UB                                               cyc med   1202 p10   1202 | condmis med    4 mean    4.09 p10    4 p90    4 | condbr med 328
+UU UC T -> UB                                                cyc med   1186 p10   1186 | condmis med    0 mean    0.06 p10    0 p90    0 | condbr med 328
+UU UC NT -> UC (same)                                        cyc med    772 p10    772 | condmis med    6 mean    6.00 p10    6 p90    6 | condbr med 328
+UU UC T -> UC (same)                                         cyc med    734 p10    734 | condmis med    0 mean    0.00 p10    0 p90    0 | condbr med 328
+=== pass 2: U->K matrix: trainer user copy i (x4, dir d), probe kernel prog j with T data (counts whole syscall) ===
+UK none -> KA                                                cyc med  10640 p10  10450 | condmis med    8 mean    9.37 p10    8 p90   10 | condbr med 989
+UK none -> KB                                                cyc med  12464 p10  11869 | condmis med   20 mean   20.34 p10   18 p90   22 | condbr med 989
+UK none -> KC                                                cyc med  12387 p10  11899 | condmis med    9 mean   10.40 p10    8 p90   12 | condbr med 989
+UK UA NT -> KA (alias)                                       cyc med  11861 p10  11515 | condmis med   26 mean   26.04 p10   24 p90   27 | condbr med 989
+UK UA T -> KA (alias)                                        cyc med  11908 p10  11455 | condmis med   18 mean   22.08 p10   18 p90   19 | condbr med 989
+UK UA NT -> KB                                               cyc med  12756 p10  12083 | condmis med   23 mean   26.91 p10   21 p90   26 | condbr med 989
+UK UA T -> KB                                                cyc med  12721 p10  12254 | condmis med   16 mean   16.82 p10   15 p90   18 | condbr med 989
+UK UA NT -> KC                                               cyc med  13111 p10  12509 | condmis med   19 mean   20.05 p10   19 p90   21 | condbr med 989
+UK UA T -> KC                                                cyc med  13001 p10  12390 | condmis med   13 mean   13.48 p10   12 p90   16 | condbr med 989
+UK UB NT -> KA                                               cyc med  12229 p10  11797 | condmis med   25 mean   24.17 p10   20 p90   26 | condbr med 989
+UK UB T -> KA                                                cyc med  12324 p10  11828 | condmis med   14 mean   14.32 p10   13 p90   14 | condbr med 989
+UK UB NT -> KB (alias)                                       cyc med  13033 p10  12375 | condmis med   25 mean   25.88 p10   23 p90   26 | condbr med 989
+UK UB T -> KB (alias)                                        cyc med  13045 p10  12340 | condmis med   11 mean   11.65 p10   11 p90   12 | condbr med 989
+UK UB NT -> KC                                               cyc med  13802 p10  13026 | condmis med   25 mean   24.90 p10   19 p90   27 | condbr med 989
+UK UB T -> KC                                                cyc med  13838 p10  12949 | condmis med   17 mean   18.43 p10   15 p90   17 | condbr med 989
+UK UC NT -> KA                                               cyc med  12651 p10  12021 | condmis med   18 mean   19.09 p10   17 p90   21 | condbr med 989
+UK UC T -> KA                                                cyc med  12345 p10  11912 | condmis med   12 mean   12.33 p10   11 p90   13 | condbr med 989
+UK UC NT -> KB                                               cyc med  13477 p10  13010 | condmis med   20 mean   21.58 p10   20 p90   23 | condbr med 989
+UK UC T -> KB                                                cyc med  13281 p10  12720 | condmis med   14 mean   15.48 p10   11 p90   16 | condbr med 989
+UK UC NT -> KC (alias)                                       cyc med  12694 p10  12351 | condmis med   18 mean   17.43 p10   15 p90   18 | condbr med 989
+UK UC T -> KC (alias)                                        cyc med  13381 p10  12478 | condmis med   13 mean   14.09 p10   12 p90   14 | condbr med 989
++ sudo sysctl -w net.core.bpf_jit_enable=0
+net.core.bpf_jit_enable = 0
+exit=0
