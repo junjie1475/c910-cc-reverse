@@ -1,0 +1,53 @@
+csr_0xC00 alpha probe 0xC00
+csr_0xC01 alpha probe 0xC01
+csr_0xC02 alpha probe 0xC02
+csr_0xC03 alpha probe 0xC03
+csr_0xC04 alpha probe 0xC04
+csr_0xC05 alpha probe 0xC05
+csr_0xC06 alpha probe 0xC06
+csr_0xC07 alpha probe 0xC07
+csr_0xC08 alpha probe 0xC08
+csr_0xC09 alpha probe 0xC09
+csr_0xC0A alpha probe 0xC0A
+csr_0xC0B alpha probe 0xC0B
+csr_0xC0C alpha probe 0xC0C
+csr_0xC0D alpha probe 0xC0D
+csr_0xC0E alpha probe 0xC0E
+csr_0xC0F alpha probe 0xC0F
+csr_0xC10 alpha probe 0xC10
+csr_0xC11 alpha probe 0xC11
+csr_0xC12 alpha probe 0xC12
+csr_0xC13 alpha probe 0xC13
+csr_0xC14 alpha probe 0xC14
+csr_0xC15 alpha probe 0xC15
+csr_0xC16 alpha probe 0xC16
+csr_0xC17 alpha probe 0xC17
+csr_0xC18 alpha probe 0xC18
+csr_0xC19 alpha probe 0xC19
+csr_0xC1A alpha probe 0xC1A
+csr_0xC1B alpha probe 0xC1B
+csr_0xC1C alpha probe 0xC1C
+csr_0xC1D alpha probe 0xC1D
+csr_0xC1E alpha probe 0xC1E
+csr_0xC1F alpha probe 0xC1F
+ctl_0xC80 alpha probe 0xC80
+ctl_0x8FF alpha probe 0x8FF
+ctl_0xB00 alpha probe 0xB00
+ctl_0xB02 alpha probe 0xB02
+b2b_r1 alpha timing b2b
+rates_r1 alpha timing rates
+small_r1 alpha timing small
+clocks_r1 alpha timing clocks
+order_r1 alpha timing order
+thr_r1 alpha timing thr
+b2b_r2 alpha timing b2b
+rates_r2 alpha timing rates
+small_r2 alpha timing small
+clocks_r2 alpha timing clocks
+order_r2 alpha timing order
+thr_r2 alpha timing thr
+misc0 alpha timing misc 0
+misc1 alpha timing misc 1
+misc2 alpha timing misc 2
+misc3 alpha timing misc 3
+misc4 alpha timing misc 4
