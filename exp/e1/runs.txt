@@ -1,0 +1,5 @@
+kind1 alpha t kind
+kind2 alpha t kind
+nat alpha t nat
+mapU0 alpha t map 0 0 48 4 48
+mapU64 alpha t map 64 0 48 1 48
