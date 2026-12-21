@@ -1,0 +1,174 @@
+===== RUN 1  label=timer  target=alpha  gem5_rc=0  wall=29s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer: cyc 4000179 tim 20001 ins 5000044 gtns 2000075
+timer4x: cyc 16000107 tim 80000 ins 20000043 gtns 8000049
+
+===== RUN 2  label=lat  target=alpha  gem5_rc=0  wall=363s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+lat fp=8KB cyc/acc=3.00
+lat fp=16KB cyc/acc=3.00
+lat fp=32KB cyc/acc=3.00
+lat fp=64KB cyc/acc=3.00
+lat fp=128KB cyc/acc=17.00
+lat fp=256KB cyc/acc=17.00
+lat fp=512KB cyc/acc=17.00
+lat fp=1024KB cyc/acc=17.00
+lat fp=2048KB cyc/acc=17.03
+lat fp=4096KB cyc/acc=164.51
+lat fp=8192KB cyc/acc=165.76
+lat fp=16384KB cyc/acc=166.38
+lat fp=32768KB cyc/acc=166.77
+lat fp=65536KB cyc/acc=166.95
+
+===== RUN 3  label=pat1  target=alpha  gem5_rc=0  wall=53s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pat rep=0 stride=64 ordered=119.07 random=120.97 pagelocalrand=118.78
+pat rep=0 stride=-64 ordered=119.14 random=121.01 pagelocalrand=117.63
+pat rep=0 stride=128 ordered=119.12 random=125.02 pagelocalrand=118.75
+pat rep=0 stride=-128 ordered=119.13 random=124.71 pagelocalrand=118.81
+pat rep=0 stride=256 ordered=119.14 random=147.09 pagelocalrand=119.16
+pat rep=0 stride=-256 ordered=118.81 random=147.07 pagelocalrand=118.69
+pat rep=0 stride=512 ordered=119.13 random=157.02 pagelocalrand=118.74
+pat rep=0 stride=-512 ordered=119.13 random=157.65 pagelocalrand=118.77
+pat rep=0 stride=1024 ordered=120.87 random=162.07 pagelocalrand=120.86
+pat rep=0 stride=-1024 ordered=120.94 random=162.21 pagelocalrand=120.54
+pat rep=0 stride=2048 ordered=124.79 random=165.40 pagelocalrand=124.56
+pat rep=0 stride=-2048 ordered=124.66 random=165.24 pagelocalrand=124.91
+pat rep=0 stride=4096 ordered=138.82 random=166.35 pagelocalrand=-1.00
+pat rep=0 stride=-4096 ordered=138.85 random=166.88 pagelocalrand=-1.00
+pat rep=1 stride=64 ordered=119.08 random=121.01 pagelocalrand=118.81
+pat rep=1 stride=-64 ordered=118.77 random=121.00 pagelocalrand=118.37
+pat rep=1 stride=128 ordered=118.74 random=125.14 pagelocalrand=118.74
+pat rep=1 stride=-128 ordered=119.08 random=124.70 pagelocalrand=118.72
+pat rep=1 stride=256 ordered=119.07 random=146.45 pagelocalrand=119.07
+pat rep=1 stride=-256 ordered=118.82 random=147.72 pagelocalrand=118.76
+pat rep=1 stride=512 ordered=119.13 random=157.71 pagelocalrand=118.86
+pat rep=1 stride=-512 ordered=119.13 random=158.12 pagelocalrand=118.56
+pat rep=1 stride=1024 ordered=120.86 random=162.83 pagelocalrand=121.04
+pat rep=1 stride=-1024 ordered=120.96 random=162.80 pagelocalrand=120.86
+pat rep=1 stride=2048 ordered=124.59 random=165.05 pagelocalrand=124.60
+pat rep=1 stride=-2048 ordered=124.81 random=165.36 pagelocalrand=124.48
+pat rep=1 stride=4096 ordered=138.86 random=166.20 pagelocalrand=-1.00
+pat rep=1 stride=-4096 ordered=138.99 random=166.16 pagelocalrand=-1.00
+pat rep=2 stride=64 ordered=119.08 random=120.91 pagelocalrand=118.73
+pat rep=2 stride=-64 ordered=119.07 random=121.04 pagelocalrand=118.05
+pat rep=2 stride=128 ordered=119.08 random=124.70 pagelocalrand=119.06
+pat rep=2 stride=-128 ordered=119.13 random=124.72 pagelocalrand=118.70
+pat rep=2 stride=256 ordered=118.74 random=146.82 pagelocalrand=118.82
+pat rep=2 stride=-256 ordered=119.09 random=147.16 pagelocalrand=119.04
+pat rep=2 stride=512 ordered=119.13 random=157.50 pagelocalrand=119.09
+pat rep=2 stride=-512 ordered=119.13 random=156.81 pagelocalrand=119.01
+pat rep=2 stride=1024 ordered=120.85 random=161.92 pagelocalrand=120.96
+pat rep=2 stride=-1024 ordered=120.93 random=162.63 pagelocalrand=120.82
+pat rep=2 stride=2048 ordered=124.88 random=165.04 pagelocalrand=124.79
+pat rep=2 stride=-2048 ordered=124.66 random=165.03 pagelocalrand=124.63
+pat rep=2 stride=4096 ordered=139.19 random=166.31 pagelocalrand=-1.00
+pat rep=2 stride=-4096 ordered=138.78 random=166.33 pagelocalrand=-1.00
+
+===== RUN 4  label=pat2  target=alpha  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pat rep=0 stride=64 ordered=118.78 random=120.98 pagelocalrand=119.15
+pat rep=0 stride=-64 ordered=118.81 random=120.50 pagelocalrand=118.28
+pat rep=0 stride=128 ordered=119.12 random=124.58 pagelocalrand=119.09
+pat rep=0 stride=-128 ordered=118.80 random=125.02 pagelocalrand=118.25
+pat rep=0 stride=256 ordered=119.07 random=147.17 pagelocalrand=119.08
+pat rep=0 stride=-256 ordered=119.20 random=147.18 pagelocalrand=118.86
+pat rep=0 stride=512 ordered=118.81 random=157.26 pagelocalrand=119.17
+pat rep=0 stride=-512 ordered=118.81 random=157.56 pagelocalrand=119.13
+pat rep=0 stride=1024 ordered=120.87 random=162.53 pagelocalrand=120.91
+pat rep=0 stride=-1024 ordered=120.99 random=162.41 pagelocalrand=120.97
+pat rep=0 stride=2048 ordered=124.61 random=164.95 pagelocalrand=124.92
+pat rep=0 stride=-2048 ordered=124.54 random=165.41 pagelocalrand=124.61
+pat rep=0 stride=4096 ordered=139.02 random=166.53 pagelocalrand=-1.00
+pat rep=0 stride=-4096 ordered=139.18 random=166.54 pagelocalrand=-1.00
+pat rep=1 stride=64 ordered=119.13 random=120.94 pagelocalrand=118.77
+pat rep=1 stride=-64 ordered=119.07 random=121.01 pagelocalrand=117.92
+pat rep=1 stride=128 ordered=119.12 random=124.62 pagelocalrand=119.09
+pat rep=1 stride=-128 ordered=119.13 random=124.78 pagelocalrand=118.58
+pat rep=1 stride=256 ordered=118.74 random=146.82 pagelocalrand=118.77
+pat rep=1 stride=-256 ordered=119.13 random=148.07 pagelocalrand=118.63
+pat rep=1 stride=512 ordered=119.08 random=158.46 pagelocalrand=118.82
+pat rep=1 stride=-512 ordered=119.13 random=157.38 pagelocalrand=118.82
+pat rep=1 stride=1024 ordered=120.89 random=162.81 pagelocalrand=120.56
+pat rep=1 stride=-1024 ordered=120.83 random=162.48 pagelocalrand=121.04
+pat rep=1 stride=2048 ordered=124.53 random=165.05 pagelocalrand=124.61
+pat rep=1 stride=-2048 ordered=124.93 random=164.83 pagelocalrand=124.85
+pat rep=1 stride=4096 ordered=138.78 random=166.48 pagelocalrand=-1.00
+pat rep=1 stride=-4096 ordered=138.93 random=166.71 pagelocalrand=-1.00
+pat rep=2 stride=64 ordered=119.06 random=120.87 pagelocalrand=118.77
+pat rep=2 stride=-64 ordered=119.07 random=121.02 pagelocalrand=118.07
+pat rep=2 stride=128 ordered=119.12 random=124.71 pagelocalrand=119.12
+pat rep=2 stride=-128 ordered=119.13 random=124.70 pagelocalrand=118.79
+pat rep=2 stride=256 ordered=118.74 random=148.07 pagelocalrand=119.18
+pat rep=2 stride=-256 ordered=118.81 random=148.16 pagelocalrand=118.65
+pat rep=2 stride=512 ordered=119.13 random=157.71 pagelocalrand=118.83
+pat rep=2 stride=-512 ordered=119.09 random=157.63 pagelocalrand=118.73
+pat rep=2 stride=1024 ordered=120.89 random=163.23 pagelocalrand=120.97
+pat rep=2 stride=-1024 ordered=120.96 random=162.89 pagelocalrand=120.99
+pat rep=2 stride=2048 ordered=124.57 random=165.40 pagelocalrand=124.61
+pat rep=2 stride=-2048 ordered=124.81 random=165.11 pagelocalrand=124.53
+pat rep=2 stride=4096 ordered=138.86 random=166.58 pagelocalrand=-1.00
+pat rep=2 stride=-4096 ordered=139.03 random=166.10 pagelocalrand=-1.00
+
+===== RUN 5  label=pair  target=alpha  gem5_rc=0  wall=25s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pair rep=0 delta=0 cyc/pair=166.58
+pair rep=0 delta=8 cyc/pair=169.54
+pair rep=0 delta=32 cyc/pair=170.31
+pair rep=0 delta=64 cyc/pair=279.66
+pair rep=0 delta=-64 cyc/pair=280.36
+pair rep=0 delta=128 cyc/pair=280.16
+pair rep=0 delta=-128 cyc/pair=279.57
+pair rep=0 delta=192 cyc/pair=280.58
+pair rep=0 delta=256 cyc/pair=279.74
+pair rep=0 delta=512 cyc/pair=280.86
+pair rep=0 delta=4096 cyc/pair=280.38
+pair rep=1 delta=0 cyc/pair=167.20
+pair rep=1 delta=8 cyc/pair=169.65
+pair rep=1 delta=32 cyc/pair=169.86
+pair rep=1 delta=64 cyc/pair=279.71
+pair rep=1 delta=-64 cyc/pair=281.04
+pair rep=1 delta=128 cyc/pair=279.52
+pair rep=1 delta=-128 cyc/pair=280.56
+pair rep=1 delta=192 cyc/pair=280.11
+pair rep=1 delta=256 cyc/pair=280.57
+pair rep=1 delta=512 cyc/pair=280.67
+pair rep=1 delta=4096 cyc/pair=280.11
+
+===== RUN 6  label=patg  target=alpha  gem5_rc=0  wall=31s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pat rep=0 stride=64 ordered=59.40 random=60.49 pagelocalrand=59.55
+pat rep=0 stride=-64 ordered=59.56 random=60.23 pagelocalrand=58.75
+pat rep=0 stride=4096 ordered=69.34 random=83.13 pagelocalrand=-1.00
+pat rep=1 stride=64 ordered=59.39 random=60.49 pagelocalrand=59.57
+pat rep=1 stride=-64 ordered=59.56 random=60.23 pagelocalrand=58.58
+pat rep=1 stride=4096 ordered=69.30 random=83.31 pagelocalrand=-1.00
+pat rep=2 stride=64 ordered=59.38 random=60.46 pagelocalrand=59.55
+pat rep=2 stride=-64 ordered=59.56 random=60.23 pagelocalrand=58.75
+pat rep=2 stride=4096 ordered=69.34 random=83.26 pagelocalrand=-1.00
+
+runs=6
