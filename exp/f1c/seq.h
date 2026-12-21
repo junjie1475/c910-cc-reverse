@@ -1,0 +1,13 @@
+long rasseq_1(const unsigned char*,long,long);
+long rasseq_2(const unsigned char*,long,long);
+long rasseq_4(const unsigned char*,long,long);
+long rasseq_6(const unsigned char*,long,long);
+long rasseq_7(const unsigned char*,long,long);
+long rasseq_8(const unsigned char*,long,long);
+long rasseq_9(const unsigned char*,long,long);
+long rasseq_10(const unsigned char*,long,long);
+long rasseq_12(const unsigned char*,long,long);
+long rasseq_16(const unsigned char*,long,long);
+long rasseq_20(const unsigned char*,long,long);
+long rasseq_24(const unsigned char*,long,long);
+static struct {int d; long(*f)(const unsigned char*,long,long);} SEQ[]={{1,rasseq_1},{2,rasseq_2},{4,rasseq_4},{6,rasseq_6},{7,rasseq_7},{8,rasseq_8},{9,rasseq_9},{10,rasseq_10},{12,rasseq_12},{16,rasseq_16},{20,rasseq_20},{24,rasseq_24}};

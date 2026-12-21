@@ -1,0 +1,122 @@
+===== RUN 1  label=cond  target=alpha  gem5_rc=0  wall=22s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cond pat=T                     cyc/it=   2.002 ins/it=   5.000 | cyc/it=   2.002 ins/it=   5.000 | cyc/it=   2.001 ins/it=   5.000 |
+cond pat=N                     cyc/it=   1.001 ins/it=   6.000 | cyc/it=   1.002 ins/it=   6.000 | cyc/it=   1.002 ins/it=   6.000 |
+cond pat=TN                    cyc/it=   6.501 ins/it=   5.500 | cyc/it=   6.502 ins/it=   5.500 | cyc/it=   6.502 ins/it=   5.500 |
+cond pat=TTTN                  cyc/it=   4.501 ins/it=   5.250 | cyc/it=   4.501 ins/it=   5.250 | cyc/it=   4.501 ins/it=   5.250 |
+cond pat=NNNT                  cyc/it=   3.751 ins/it=   5.750 | cyc/it=   3.752 ins/it=   5.750 | cyc/it=   3.752 ins/it=   5.750 |
+cond pat=TTNN                  cyc/it=   9.501 ins/it=   5.500 | cyc/it=   9.502 ins/it=   5.500 | cyc/it=   9.502 ins/it=   5.500 |
+cond pat=TTTTNNNN              cyc/it=   6.751 ins/it=   5.500 | cyc/it=   6.752 ins/it=   5.500 | cyc/it=   6.752 ins/it=   5.500 |
+cond pat=TTN                   cyc/it=   5.334 ins/it=   5.334 | cyc/it=   5.334 ins/it=   5.334 | cyc/it=   5.335 ins/it=   5.334 |
+cond pat=NNT                   cyc/it=   4.667 ins/it=   5.667 | cyc/it=   4.668 ins/it=   5.667 | cyc/it=   4.668 ins/it=   5.667 |
+cond pat=TTTTTTTN              cyc/it=   3.251 ins/it=   5.125 | cyc/it=   3.251 ins/it=   5.125 | cyc/it=   3.251 ins/it=   5.125 |
+cond pat=NNNNNNNT              cyc/it=   2.376 ins/it=   5.875 | cyc/it=   2.377 ins/it=   5.875 | cyc/it=   2.377 ins/it=   5.875 |
+cond rand                      cyc/it=   6.735 ins/it=   5.501 | cyc/it=   6.736 ins/it=   5.501 | cyc/it=   6.736 ins/it=   5.501 |
+cond_alu mask=268435456        cyc/it=   2.001 ins/it=   4.000 | cyc/it=   2.002 ins/it=   4.000 | cyc/it=   2.001 ins/it=   4.000 |
+cond_alu mask=1                cyc/it=   5.501 ins/it=   4.500 | cyc/it=   5.501 ins/it=   4.500 | cyc/it=   5.501 ins/it=   4.500 |
+cond_alu mask=3                cyc/it=   3.251 ins/it=   4.750 | cyc/it=   3.251 ins/it=   4.750 | cyc/it=   3.251 ins/it=   4.750 |
+cond_alu mask=7                cyc/it=   2.126 ins/it=   4.875 | cyc/it=   2.126 ins/it=   4.875 | cyc/it=   2.126 ins/it=   4.875 |
+
+===== RUN 2  label=site8  target=alpha  gem5_rc=0  wall=19s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+site8R inner=0 const           cyc/it=   5.003 ins/it=  13.001 | cyc/it=   5.004 ins/it=  13.001 | cyc/it=   5.003 ins/it=  13.001 |
+site8J inner=0 const           cyc/it=   7.004 ins/it=  14.001 | cyc/it=   7.004 ins/it=  14.001 | cyc/it=   7.003 ins/it=  14.001 |
+site8R inner=0 seq8            cyc/it=   5.880 ins/it=  13.001 | cyc/it=   5.880 ins/it=  13.001 | cyc/it=   5.880 ins/it=  13.001 |
+site8J inner=0 seq8            cyc/it=   7.003 ins/it=  14.001 | cyc/it=   7.006 ins/it=  14.001 | cyc/it=   7.006 ins/it=  14.001 |
+site8R inner=0 rand8           cyc/it=  20.045 ins/it=  13.001 | cyc/it=  20.044 ins/it=  13.001 | cyc/it=  20.043 ins/it=  13.001 |
+site8J inner=0 rand8           cyc/it=  19.868 ins/it=  14.001 | cyc/it=  19.869 ins/it=  14.001 | cyc/it=  19.868 ins/it=  14.001 |
+site8R inner=300 const         cyc/it= 314.073 ins/it= 614.016 | cyc/it= 314.059 ins/it= 614.016 | cyc/it= 314.052 ins/it= 614.016 |
+site8J inner=300 const         cyc/it= 315.068 ins/it= 615.016 | cyc/it= 315.049 ins/it= 615.016 | cyc/it= 315.041 ins/it= 615.016 |
+site8R inner=300 seq8          cyc/it= 314.081 ins/it= 614.016 | cyc/it= 314.089 ins/it= 614.016 | cyc/it= 314.079 ins/it= 614.016 |
+site8J inner=300 seq8          cyc/it= 315.049 ins/it= 615.016 | cyc/it= 315.076 ins/it= 615.016 | cyc/it= 315.068 ins/it= 615.016 |
+site8R inner=300 rand8         cyc/it= 327.940 ins/it= 614.016 | cyc/it= 327.962 ins/it= 614.016 | cyc/it= 327.938 ins/it= 614.016 |
+site8J inner=300 rand8         cyc/it= 328.172 ins/it= 615.016 | cyc/it= 328.195 ins/it= 615.016 | cyc/it= 328.182 ins/it= 615.016 |
+
+===== RUN 3  label=ras  target=alpha  gem5_rc=0  wall=130s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+ras const D=1                  cyc/it=   6.024 ins/it=  15.006 | cyc/it=   6.032 ins/it=  15.006 | cyc/it=   6.028 ins/it=  15.006 |
+ras const D=2                  cyc/it=   8.024 ins/it=  23.006 | cyc/it=   8.033 ins/it=  23.006 | cyc/it=   8.029 ins/it=  23.006 |
+ras const D=3                  cyc/it=  10.018 ins/it=  31.006 | cyc/it=  10.031 ins/it=  31.006 | cyc/it=  10.031 ins/it=  31.006 |
+ras const D=4                  cyc/it=  12.032 ins/it=  39.006 | cyc/it=  12.033 ins/it=  39.006 | cyc/it=  12.033 ins/it=  39.006 |
+ras const D=6                  cyc/it=  16.020 ins/it=  55.006 | cyc/it=  16.069 ins/it=  55.006 | cyc/it=  16.075 ins/it=  55.006 |
+ras const D=8                  cyc/it=  20.055 ins/it=  71.006 | cyc/it=  20.089 ins/it=  71.006 | cyc/it=  20.085 ins/it=  71.006 |
+ras const D=10                 cyc/it=  46.022 ins/it=  87.006 | cyc/it=  46.035 ins/it=  87.006 | cyc/it=  46.035 ins/it=  87.006 |
+ras const D=12                 cyc/it=  72.023 ins/it= 103.006 | cyc/it=  72.108 ins/it= 103.006 | cyc/it=  72.108 ins/it= 103.006 |
+ras const D=14                 cyc/it=  98.025 ins/it= 119.006 | cyc/it=  98.074 ins/it= 119.006 | cyc/it=  98.074 ins/it= 119.006 |
+ras const D=15                 cyc/it= 125.023 ins/it= 127.006 | cyc/it= 125.047 ins/it= 127.006 | cyc/it= 125.047 ins/it= 127.006 |
+ras const D=16                 cyc/it= 144.043 ins/it= 135.006 | cyc/it= 144.061 ins/it= 135.006 | cyc/it= 144.061 ins/it= 135.006 |
+ras const D=17                 cyc/it= 157.038 ins/it= 143.006 | cyc/it= 157.062 ins/it= 143.006 | cyc/it= 157.062 ins/it= 143.006 |
+ras const D=18                 cyc/it= 173.040 ins/it= 151.006 | cyc/it= 173.047 ins/it= 151.006 | cyc/it= 173.047 ins/it= 151.006 |
+ras const D=20                 cyc/it= 208.040 ins/it= 167.006 | cyc/it= 208.064 ins/it= 167.006 | cyc/it= 208.064 ins/it= 167.006 |
+ras const D=24                 cyc/it= 284.040 ins/it= 199.006 | cyc/it= 284.061 ins/it= 199.006 | cyc/it= 284.061 ins/it= 199.006 |
+ras const D=28                 cyc/it= 360.020 ins/it= 231.006 | cyc/it= 360.057 ins/it= 231.006 | cyc/it= 360.057 ins/it= 231.006 |
+ras const D=32                 cyc/it= 430.035 ins/it= 263.006 | cyc/it= 430.054 ins/it= 263.006 | cyc/it= 430.054 ins/it= 263.006 |
+ras const D=33                 cyc/it= 480.019 ins/it= 271.006 | cyc/it= 480.036 ins/it= 271.006 | cyc/it= 480.036 ins/it= 271.006 |
+ras const D=40                 cyc/it= 592.019 ins/it= 327.006 | cyc/it= 592.036 ins/it= 327.006 | cyc/it= 592.036 ins/it= 327.006 |
+ras const D=48                 cyc/it= 720.019 ins/it= 391.006 | cyc/it= 720.036 ins/it= 391.006 | cyc/it= 720.036 ins/it= 391.006 |
+ras const D=64                 cyc/it= 954.019 ins/it= 519.006 | cyc/it= 954.036 ins/it= 519.006 | cyc/it= 954.036 ins/it= 519.006 |
+ras rand2 D=1                  cyc/it=  11.387 ins/it=  16.525 | cyc/it=  11.397 ins/it=  16.525 | cyc/it=  11.397 ins/it=  16.525 |
+ras rand2 D=2                  cyc/it=  13.640 ins/it=  24.525 | cyc/it=  13.651 ins/it=  24.525 | cyc/it=  13.651 ins/it=  24.525 |
+ras rand2 D=3                  cyc/it=  15.400 ins/it=  32.525 | cyc/it=  15.416 ins/it=  32.525 | cyc/it=  15.416 ins/it=  32.525 |
+ras rand2 D=4                  cyc/it=  17.394 ins/it=  40.525 | cyc/it=  17.402 ins/it=  40.525 | cyc/it=  17.402 ins/it=  40.525 |
+ras rand2 D=6                  cyc/it=  21.639 ins/it=  56.525 | cyc/it=  21.691 ins/it=  56.525 | cyc/it=  21.696 ins/it=  56.525 |
+ras rand2 D=8                  cyc/it=  25.674 ins/it=  72.525 | cyc/it=  25.707 ins/it=  72.525 | cyc/it=  25.707 ins/it=  72.525 |
+ras rand2 D=10                 cyc/it=  51.641 ins/it=  88.525 | cyc/it=  51.657 ins/it=  88.525 | cyc/it=  51.657 ins/it=  88.525 |
+ras rand2 D=12                 cyc/it=  77.643 ins/it= 104.525 | cyc/it=  77.712 ins/it= 104.525 | cyc/it=  77.712 ins/it= 104.525 |
+ras rand2 D=14                 cyc/it= 103.644 ins/it= 120.525 | cyc/it= 103.683 ins/it= 120.525 | cyc/it= 103.683 ins/it= 120.525 |
+ras rand2 D=15                 cyc/it= 117.934 ins/it= 128.525 | cyc/it= 117.960 ins/it= 128.525 | cyc/it= 117.960 ins/it= 128.525 |
+ras rand2 D=16                 cyc/it= 133.919 ins/it= 136.525 | cyc/it= 133.937 ins/it= 136.525 | cyc/it= 133.937 ins/it= 136.525 |
+ras rand2 D=17                 cyc/it= 146.914 ins/it= 144.525 | cyc/it= 146.940 ins/it= 144.525 | cyc/it= 146.940 ins/it= 144.525 |
+ras rand2 D=18                 cyc/it= 164.433 ins/it= 152.525 | cyc/it= 164.441 ins/it= 152.525 | cyc/it= 164.441 ins/it= 152.525 |
+ras rand2 D=20                 cyc/it= 200.951 ins/it= 168.525 | cyc/it= 200.977 ins/it= 168.525 | cyc/it= 200.977 ins/it= 168.525 |
+ras rand2 D=24                 cyc/it= 276.951 ins/it= 200.525 | cyc/it= 276.974 ins/it= 200.525 | cyc/it= 276.974 ins/it= 200.525 |
+ras rand2 D=28                 cyc/it= 352.931 ins/it= 232.525 | cyc/it= 352.969 ins/it= 232.525 | cyc/it= 352.969 ins/it= 232.525 |
+ras rand2 D=32                 cyc/it= 425.984 ins/it= 264.525 | cyc/it= 426.004 ins/it= 264.525 | cyc/it= 426.004 ins/it= 264.525 |
+ras rand2 D=33                 cyc/it= 475.968 ins/it= 272.525 | cyc/it= 475.986 ins/it= 272.525 | cyc/it= 475.986 ins/it= 272.525 |
+ras rand2 D=40                 cyc/it= 587.968 ins/it= 328.525 | cyc/it= 587.986 ins/it= 328.525 | cyc/it= 587.986 ins/it= 328.525 |
+ras rand2 D=48                 cyc/it= 715.968 ins/it= 392.525 | cyc/it= 715.986 ins/it= 392.525 | cyc/it= 715.986 ins/it= 392.525 |
+ras rand2 D=64                 cyc/it= 949.968 ins/it= 520.525 | cyc/it= 949.986 ins/it= 520.525 | cyc/it= 949.986 ins/it= 520.525 |
+
+===== RUN 4  label=btb  target=alpha  gem5_rc=0  wall=37s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+stride= 8 N=  64 R= 2048 ovh/call=3.01 | cyc/jump=1.001 | cyc/jump=1.001 | cyc/jump=1.000
+stride= 8 N=  80 R= 1638 ovh/call=3.01 | cyc/jump=2.163 | cyc/jump=2.163 | cyc/jump=2.163
+stride= 8 N=  96 R= 1365 ovh/call=3.00 | cyc/jump=2.928 | cyc/jump=2.928 | cyc/jump=2.928
+stride= 8 N= 112 R= 1170 ovh/call=3.00 | cyc/jump=3.474 | cyc/jump=3.474 | cyc/jump=3.474
+stride= 8 N= 128 R= 1024 ovh/call=3.00 | cyc/jump=3.883 | cyc/jump=3.883 | cyc/jump=3.883
+stride= 8 N= 144 R=  910 ovh/call=3.01 | cyc/jump=3.882 | cyc/jump=3.882 | cyc/jump=3.882
+stride= 8 N= 160 R=  819 ovh/call=3.00 | cyc/jump=3.882 | cyc/jump=3.882 | cyc/jump=3.881
+stride= 8 N= 176 R=  744 ovh/call=2.99 | cyc/jump=3.881 | cyc/jump=3.881 | cyc/jump=3.881
+stride= 8 N= 192 R=  682 ovh/call=2.99 | cyc/jump=3.881 | cyc/jump=3.880 | cyc/jump=3.880
+stride= 8 N= 224 R=  585 ovh/call=2.99 | cyc/jump=3.880 | cyc/jump=3.880 | cyc/jump=3.880
+stride= 8 N= 256 R=  512 ovh/call=2.99 | cyc/jump=3.879 | cyc/jump=3.879 | cyc/jump=3.879
+stride=16 N=  64 R= 2048 ovh/call=3.00 | cyc/jump=3.766 | cyc/jump=3.766 | cyc/jump=3.766
+stride=16 N=  96 R= 1365 ovh/call=3.00 | cyc/jump=3.761 | cyc/jump=3.761 | cyc/jump=3.761
+stride=16 N= 128 R= 1024 ovh/call=3.00 | cyc/jump=3.758 | cyc/jump=3.758 | cyc/jump=3.758
+stride=16 N= 160 R=  819 ovh/call=3.00 | cyc/jump=3.757 | cyc/jump=3.757 | cyc/jump=3.756
+stride=16 N= 192 R=  682 ovh/call=2.99 | cyc/jump=3.756 | cyc/jump=3.755 | cyc/jump=3.755
+stride=16 N= 256 R=  512 ovh/call=2.99 | cyc/jump=3.754 | cyc/jump=3.754 | cyc/jump=3.754
+stride=64 N=  32 R= 4096 ovh/call=3.00 | cyc/jump=3.000 | cyc/jump=3.000 | cyc/jump=3.000
+stride=64 N=  64 R= 2048 ovh/call=3.00 | cyc/jump=3.000 | cyc/jump=3.000 | cyc/jump=3.000
+stride=64 N=  96 R= 1365 ovh/call=3.00 | cyc/jump=3.000 | cyc/jump=3.000 | cyc/jump=3.000
+stride=64 N= 128 R= 1024 ovh/call=3.00 | cyc/jump=3.000 | cyc/jump=3.000 | cyc/jump=3.000
+stride=64 N= 192 R=  682 ovh/call=2.99 | cyc/jump=3.001 | cyc/jump=3.000 | cyc/jump=3.000
+stride=64 N= 256 R=  512 ovh/call=2.99 | cyc/jump=3.001 | cyc/jump=3.000 | cyc/jump=3.000
+
+runs=4
