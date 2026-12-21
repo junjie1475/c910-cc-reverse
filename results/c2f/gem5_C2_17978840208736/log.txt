@@ -1,0 +1,83 @@
+===== RUN 1  label=er4M_rep  target=alpha  gem5_rc=0  wall=146s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+cross-thread Evict+Reload, sweep 4096 KB
+| victim accessed                        n=23 min=30 p10=30 med=30 p90=30 max=30
+| victim idle                            n=29 min=30 p10=30 med=30 p90=30 max=30
+threshold 30: errors 23/52
+raw first 24 rounds: 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30
+after join: own L1 hit                   n=20 min=24 p10=24 med=24 p90=24 max=24
+after join: sweep then reload            n=20 min=30 p10=30 med=30 p90=30 max=30
+
+===== RUN 2  label=pp16_selfev  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+victim self-evicts own L1: 1
+cross-thread Prime+Probe W=16 stride=131072 victim offset +0x0 from congruent
+| victim accessed                        n=268 min=295 p10=737 med=887 p90=1111 max=1680
+| victim idle                            n=324 min=295 p10=737 med=849 p90=999 max=1688
+threshold 868: errors 276/592
+
+===== RUN 3  label=pp16_selfev_ctl  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+victim self-evicts own L1: 1
+cross-thread Prime+Probe W=16 stride=131072 victim offset +0x40 from congruent
+| victim accessed                        n=268 min=295 p10=295 med=295 p90=295 max=295
+| victim idle                            n=324 min=295 p10=295 med=295 p90=295 max=295
+threshold 295: errors 268/592
+
+===== RUN 4  label=pp15_selfev  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+victim self-evicts own L1: 1
+cross-thread Prime+Probe W=15 stride=131072 victim offset +0x0 from congruent
+| victim accessed                        n=268 min=278 p10=520 med=773 p90=942 max=1677
+| victim idle                            n=324 min=278 p10=278 med=638 p90=773 max=1353
+threshold 705: errors 179/592
+
+===== RUN 5  label=pp16_noselfev  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+victim self-evicts own L1: 0
+cross-thread Prime+Probe W=16 stride=131072 victim offset +0x0 from congruent
+| victim accessed                        n=268 min=295 p10=295 med=295 p90=295 max=295
+| victim idle                            n=324 min=295 p10=295 med=295 p90=295 max=295
+threshold 295: errors 268/592
+
+runs=5

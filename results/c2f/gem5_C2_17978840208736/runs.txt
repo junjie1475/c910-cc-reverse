@@ -1,0 +1,5 @@
+er4M_rep alpha v er 4194304 60
+pp16_selfev alpha v pp 16 131072 0 600 1
+pp16_selfev_ctl alpha v pp 16 131072 0x40 600 1
+pp15_selfev alpha v pp 15 131072 0 600 1
+pp16_noselfev alpha v pp 16 131072 0 600 0
