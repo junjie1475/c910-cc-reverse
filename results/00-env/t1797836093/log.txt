@@ -1,0 +1,199 @@
+
+===== uname =====
+Linux riscv-runner-38 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
+
+===== cpuinfo =====
+processor	: 0
+hart		: 0
+isa		: rv64imafdcsu
+mmu		: sv39
+cpu-freq	: 1.848Ghz
+cpu-icache	: 64KB
+cpu-dcache	: 64KB
+cpu-l2cache	: 1MB
+cpu-tlb		: 1024 4-ways
+cpu-cacheline	: 64Bytes
+
+processor	: 1
+hart		: 1
+isa		: rv64imafdcsu
+mmu		: sv39
+cpu-freq	: 1.848Ghz
+cpu-icache	: 64KB
+cpu-dcache	: 64KB
+cpu-l2cache	: 1MB
+cpu-tlb		: 1024 4-ways
+cpu-cacheline	: 64Bytes
+
+processor	: 2
+hart		: 2
+isa		: rv64imafdcsu
+mmu		: sv39
+cpu-freq	: 1.848Ghz
+cpu-icache	: 64KB
+cpu-dcache	: 64KB
+cpu-l2cache	: 1MB
+cpu-tlb		: 1024 4-ways
+cpu-cacheline	: 64Bytes
+
+processor	: 3
+hart		: 3
+isa		: rv64imafdcsu
+mmu		: sv39
+cpu-freq	: 1.848Ghz
+cpu-icache	: 64KB
+cpu-dcache	: 64KB
+cpu-l2cache	: 1MB
+cpu-tlb		: 1024 4-ways
+cpu-cacheline	: 64Bytes
+
+
+===== lscpu =====
+Architecture:        riscv64
+Byte Order:          Little Endian
+CPU(s):              4
+On-line CPU(s) list: 0-3
+
+===== dt-model =====
+Scaleway EM-RV1-C4M16S128-A
+
+===== dt-compat =====
+scaleway,em-rv1-c4m16s128-a
+thead,th1520
+
+===== dt-cpu0 =====
+compatible:  72 69 73 63 76 00
+riscv,isa:  72 76 36 34 69 6d 61 66 64 63 73 75 00
+d-cache-size: d-cache-sets: d-cache-block-size: i-cache-size: next-level-cache: rv64imafdcsu
+
+===== sysfs-cache =====
+
+===== meminfo =====
+MemTotal:       16100304 kB
+MemFree:         3857736 kB
+MemAvailable:   15398212 kB
+
+===== container =====
+uid=1001(runner) gid=1001(runner) groups=1001(runner),108(docker)
+0::/kubepods.slice/kubepods-besteffort.slice/kubepods-besteffort-pod2d6d8d91_2384_4437_b8da_5137a02739a9.slice/cri-containerd-0791dbef7ec821a811cd7b63e4fdb01e2acbadb87cd4962d36e522dc497fa20b.scope
+4
+pid 424's current affinity mask: f
+
+===== compilers =====
+gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+gcc-12: gcc-12 (Ubuntu 12.4.0-2ubuntu1~24.04.2) 12.4.0
+gcc-13: gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+gcc-14: gcc-14 (Ubuntu 14.2.0-4ubuntu2~24.04.2) 14.2.0
+
+===== perf-sysctl =====
+cat: /proc/sys/kernel/perf_user_access: No such file or directory
+2
+no perf binary
+
+===== dmesg-thead =====
+
+===== build =====
+CC=/usr/bin/gcc-12
+built
+
+===== probe (default sysctl) =====
+[instructions]
+  rdcycle                OK
+  rdtime                 OK
+  rdinstret              OK
+  fence_i                OK
+  fence_tso              OK
+  cbo_flush              TRAP (sig 4)
+  cbo_inval              TRAP (sig 4)
+  th_dcache_civa         OK
+  th_dcache_cva          OK
+  th_dcache_iva          TRAP (sig 4)
+  th_sync                OK
+  th_sync_i              OK
+[clock rates]
+  elapsed 1.136 s
+  rdcycle rate  1848.0 MHz
+  rdtime rate   3.000 MHz
+[pointer chase, cycles per load]
+       4 KiB      3.28
+       8 KiB      3.11
+      16 KiB      3.18
+      24 KiB      3.39
+      32 KiB     21.87
+      48 KiB     28.39
+      64 KiB     22.16
+      80 KiB     42.20
+      96 KiB     63.17
+     128 KiB     76.97
+     192 KiB     91.31
+     256 KiB    141.41
+     384 KiB    203.32
+     512 KiB    204.74
+     768 KiB    263.43
+    1024 KiB    263.95
+    1536 KiB    260.90
+    2048 KiB    260.99
+    4096 KiB    261.83
+    8192 KiB    285.75
+[flush+reload via th.dcache.civa] cycles  hit p10/p50/p90 = 49/49/50   flushed p10/p50/p90 = 259/265/326
+
+===== probe (perf_user_access=2) =====
+sysctl: cannot stat /proc/sys/kernel/perf_user_access: No such file or directory
+[instructions]
+  rdcycle                OK
+  rdtime                 OK
+  rdinstret              OK
+  fence_i                OK
+  fence_tso              OK
+  cbo_flush              TRAP (sig 4)
+  cbo_inval              TRAP (sig 4)
+  th_dcache_civa         OK
+  th_dcache_cva          OK
+  th_dcache_iva          TRAP (sig 4)
+  th_sync                OK
+  th_sync_i              OK
+[clock rates]
+  elapsed 1.156 s
+  rdcycle rate  1848.0 MHz
+  rdtime rate   3.000 MHz
+[pointer chase, cycles per load]
+       4 KiB      3.35
+       8 KiB      3.12
+      16 KiB      3.18
+      24 KiB      3.12
+      32 KiB     20.08
+      48 KiB     25.49
+      64 KiB     32.33
+      80 KiB     43.01
+      96 KiB     43.73
+     128 KiB     59.90
+     192 KiB     58.65
+     256 KiB     67.33
+     384 KiB     76.36
+     512 KiB    106.74
+     768 KiB    213.02
+    1024 KiB    250.76
+    1536 KiB    254.24
+    2048 KiB    254.62
+    4096 KiB    255.88
+    8192 KiB    281.88
+[flush+reload via th.dcache.civa] cycles  hit p10/p50/p90 = 49/49/49   flushed p10/p50/p90 = 259/261/305
+
+===== probe pinned to cpu0..3 =====
+-- cpu0
+      48 KiB     20.33
+      64 KiB     41.56
+      80 KiB     43.68
+-- cpu1
+      48 KiB     22.13
+      64 KiB     30.21
+      80 KiB     39.71
+-- cpu2
+      48 KiB     13.79
+      64 KiB     11.04
+      80 KiB     36.44
+-- cpu3
+      48 KiB     29.95
+      64 KiB     37.05
+      80 KiB     42.08
+exit=0
