@@ -1,0 +1,33 @@
+===== RUN 1  label=share  target=alpha  gem5_rc=0  wall=87s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+baseline own-L1 hit                            n=30 min=24 p10=24 med=24 p90=24 max=24
+flush, victim idle                             n=30 min=135 p10=135 med=135 p90=164 max=660
+flush, victim touch (X in victim L1)           n=30 min=40 p10=40 med=40 p90=40 max=40
+flush, victim touch+evict own L1               n=30 min=38 p10=40 med=40 p90=40 max=40
+flush, victim touch+sweep 4MB                  n=30 min=162 p10=162 med=162 p90=162 max=162
+victim touch, attacker load, reload (own L1)   n=30 min=24 p10=24 med=24 p90=24 max=24
+
+===== RUN 2  label=er  target=alpha  gem5_rc=0  wall=218s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+E+R: X never in victim; atk sweep 4MB; idle    n=15 min=40 p10=40 med=135 p90=135 max=135
+E+R: victim had X; atk sweep 4MB; idle         n=15 min=135 p10=135 med=135 p90=135 max=797
+E+R: victim had X then swept; atk sweep; idle  n=15 min=133 p10=133 med=133 p90=133 max=133
+E+R: same, victim touches                      n=15 min=40 p10=40 med=40 p90=40 max=40
+
+runs=2
