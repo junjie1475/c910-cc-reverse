@@ -1,0 +1,76 @@
+===== RUN 1  label=i_nohelper  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+helper -1 KB code | main code 8 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 0
+helper -1 KB code | main code 16 KB : 21.35 ns per KB of code (0.083 ns/instr) helper_iters 0
+helper -1 KB code | main code 24 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 0
+helper -1 KB code | main code 32 KB : 21.54 ns per KB of code (0.084 ns/instr) helper_iters 0
+helper -1 KB code | main code 48 KB : 120.32 ns per KB of code (0.470 ns/instr) helper_iters 0
+helper -1 KB code | main code 64 KB : 120.13 ns per KB of code (0.469 ns/instr) helper_iters 0
+helper -1 KB code | main code 96 KB : 120.16 ns per KB of code (0.469 ns/instr) helper_iters 0
+helper -1 KB code | main code 128 KB : 120.07 ns per KB of code (0.469 ns/instr) helper_iters 0
+
+===== RUN 2  label=i_idle  target=alpha  gem5_rc=0  wall=14s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+helper 0 KB code | main code 8 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 29
+helper 0 KB code | main code 16 KB : 21.35 ns per KB of code (0.083 ns/instr) helper_iters 30
+helper 0 KB code | main code 24 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 29
+helper 0 KB code | main code 32 KB : 21.53 ns per KB of code (0.084 ns/instr) helper_iters 29
+helper 0 KB code | main code 48 KB : 120.32 ns per KB of code (0.470 ns/instr) helper_iters 164
+helper 0 KB code | main code 64 KB : 120.13 ns per KB of code (0.469 ns/instr) helper_iters 164
+helper 0 KB code | main code 96 KB : 120.16 ns per KB of code (0.469 ns/instr) helper_iters 162
+helper 0 KB code | main code 128 KB : 120.07 ns per KB of code (0.469 ns/instr) helper_iters 164
+helper iters 924
+
+===== RUN 3  label=i_h16  target=alpha  gem5_rc=0  wall=25s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+helper 16 KB code | main code 8 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 257
+helper 16 KB code | main code 16 KB : 21.35 ns per KB of code (0.083 ns/instr) helper_iters 256
+helper 16 KB code | main code 24 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 256
+helper 16 KB code | main code 32 KB : 21.53 ns per KB of code (0.084 ns/instr) helper_iters 258
+helper 16 KB code | main code 48 KB : 120.32 ns per KB of code (0.470 ns/instr) helper_iters 1438
+helper 16 KB code | main code 64 KB : 120.13 ns per KB of code (0.469 ns/instr) helper_iters 1441
+helper 16 KB code | main code 96 KB : 120.16 ns per KB of code (0.469 ns/instr) helper_iters 1420
+helper 16 KB code | main code 128 KB : 120.07 ns per KB of code (0.469 ns/instr) helper_iters 1441
+helper iters 8115
+
+===== RUN 4  label=i_h256  target=alpha  gem5_rc=0  wall=14s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+helper 256 KB code | main code 8 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 3
+helper 256 KB code | main code 16 KB : 21.35 ns per KB of code (0.083 ns/instr) helper_iters 3
+helper 256 KB code | main code 24 KB : 21.37 ns per KB of code (0.083 ns/instr) helper_iters 3
+helper 256 KB code | main code 32 KB : 21.53 ns per KB of code (0.084 ns/instr) helper_iters 3
+helper 256 KB code | main code 48 KB : 120.32 ns per KB of code (0.470 ns/instr) helper_iters 16
+helper 256 KB code | main code 64 KB : 120.13 ns per KB of code (0.469 ns/instr) helper_iters 16
+helper 256 KB code | main code 96 KB : 120.16 ns per KB of code (0.469 ns/instr) helper_iters 16
+helper 256 KB code | main code 128 KB : 120.07 ns per KB of code (0.469 ns/instr) helper_iters 16
+helper iters 91
+
+runs=4

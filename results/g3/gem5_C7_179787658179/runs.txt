@@ -1,0 +1,4 @@
+i_nohelper alpha i -1
+i_idle alpha i 0
+i_h16 alpha i 16
+i_h256 alpha i 256
