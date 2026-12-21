@@ -1,0 +1,146 @@
+===== RUN 1  label=ras  target=alpha  gem5_rc=0  wall=32s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+=== pass 0
+E1 D=5 total=97.0 callphase=22.0 retphase=75.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15
+E1 D=6 total=113.0 callphase=23.0 retphase=90.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15
+E1 D=7 total=129.0 callphase=24.0 retphase=105.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15
+E1 D=8 total=145.0 callphase=25.0 retphase=120.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15
+E1 D=9 total=166.0 callphase=26.0 retphase=140.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20
+E1 D=10 total=189.3 callphase=27.0 retphase=162.3 | per-return cost, innermost(ret from f_D) first: 15 15 15 17 15 15 15 15 20 20
+E1 D=11 total=208.0 callphase=28.0 retphase=180.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20
+E1 D=12 total=229.0 callphase=29.0 retphase=200.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20
+P period= 1 D=  8 total=46.0 per-level=5.75
+P period= 2 D=  8 total=47.0 per-level=5.88
+P period= 4 D=  8 total=55.1 per-level=6.88
+P period= 7 D=  8 total=120.0 per-level=15.00
+P period= 8 D=  8 total=33.0 per-level=4.13
+P period= 9 D=  8 total=33.0 per-level=4.13
+P period=16 D=  8 total=33.0 per-level=4.13
+P period= 1 D= 16 total=62.0 per-level=3.88
+P period= 2 D= 16 total=63.0 per-level=3.94
+P period= 4 D= 16 total=63.0 per-level=3.94
+P period= 7 D= 16 total=222.0 per-level=13.88
+P period= 8 D= 16 total=64.0 per-level=4.00
+P period= 9 D= 16 total=228.0 per-level=14.25
+P period=16 D= 16 total=131.0 per-level=8.19
+P period= 1 D= 33 total=96.0 per-level=2.91
+P period= 2 D= 33 total=97.0 per-level=2.94
+P period= 4 D= 33 total=97.0 per-level=2.94
+P period= 7 D= 33 total=442.0 per-level=13.39
+P period= 8 D= 33 total=97.0 per-level=2.94
+P period= 9 D= 33 total=449.0 per-level=13.61
+P period=16 D= 33 total=273.0 per-level=8.27
+P period= 1 D= 64 total=158.0 per-level=2.47
+P period= 2 D= 64 total=159.0 per-level=2.48
+P period= 4 D= 64 total=159.0 per-level=2.48
+P period= 7 D= 64 total=749.0 per-level=11.70
+P period= 8 D= 64 total=159.0 per-level=2.48
+P period= 9 D= 64 total=796.0 per-level=12.44
+P period=16 D= 64 total=496.0 per-level=7.75
+O shift=0 Df=32 m=8 (model targets g8_6,g8_5,g8_4..) avg=29.0 min=29 max=29 per-ret=3.62
+O shift=0 Df=32 m=6 (model targets g8_6,g8_5,g8_4..) avg=27.0 min=27 max=27 per-ret=4.50
+O shift=0 Df=35 m=8 (model targets g8_6,g8_5,g8_4..) avg=29.0 min=29 max=29 per-ret=3.62
+O shift=0 Df=64 m=4 (model targets g8_6,g8_5,g8_4..) avg=25.0 min=25 max=25 per-ret=6.25
+O shift=4 Df=32 m=8 (model targets g8_6,g8_5,g8_4..) avg=106.0 min=106 max=106 per-ret=13.25
+O shift=4 Df=32 m=6 (model targets g8_6,g8_5,g8_4..) avg=82.0 min=82 max=82 per-ret=13.67
+O shift=4 Df=35 m=8 (model targets g8_6,g8_5,g8_4..) avg=106.0 min=106 max=106 per-ret=13.25
+O shift=4 Df=64 m=4 (model targets g8_6,g8_5,g8_4..) avg=58.0 min=58 max=58 per-ret=14.50
+S test=rec1_epi->X      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+=== pass 1
+E1 D=5 total=97.0 callphase=22.0 retphase=75.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15
+E1 D=6 total=113.0 callphase=23.0 retphase=90.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15
+E1 D=7 total=129.0 callphase=24.0 retphase=105.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15
+E1 D=8 total=145.0 callphase=25.0 retphase=120.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15
+E1 D=9 total=166.0 callphase=26.0 retphase=140.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20
+E1 D=10 total=189.3 callphase=27.0 retphase=162.3 | per-return cost, innermost(ret from f_D) first: 15 15 15 17 15 15 15 15 20 20
+E1 D=11 total=208.0 callphase=28.0 retphase=180.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20
+E1 D=12 total=229.0 callphase=29.0 retphase=200.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20
+P period= 1 D=  8 total=46.0 per-level=5.75
+P period= 2 D=  8 total=47.0 per-level=5.88
+P period= 4 D=  8 total=55.0 per-level=6.88
+P period= 7 D=  8 total=120.0 per-level=15.00
+P period= 8 D=  8 total=33.0 per-level=4.12
+P period= 9 D=  8 total=33.0 per-level=4.12
+P period=16 D=  8 total=33.0 per-level=4.12
+P period= 1 D= 16 total=62.0 per-level=3.88
+P period= 2 D= 16 total=63.0 per-level=3.94
+P period= 4 D= 16 total=63.0 per-level=3.94
+P period= 7 D= 16 total=222.0 per-level=13.88
+P period= 8 D= 16 total=64.0 per-level=4.00
+P period= 9 D= 16 total=228.0 per-level=14.25
+P period=16 D= 16 total=131.0 per-level=8.19
+P period= 1 D= 33 total=96.0 per-level=2.91
+P period= 2 D= 33 total=97.0 per-level=2.94
+P period= 4 D= 33 total=97.0 per-level=2.94
+P period= 7 D= 33 total=442.0 per-level=13.39
+P period= 8 D= 33 total=97.0 per-level=2.94
+P period= 9 D= 33 total=449.0 per-level=13.61
+P period=16 D= 33 total=273.0 per-level=8.27
+P period= 1 D= 64 total=158.0 per-level=2.47
+P period= 2 D= 64 total=159.0 per-level=2.48
+P period= 4 D= 64 total=159.0 per-level=2.48
+P period= 7 D= 64 total=749.0 per-level=11.70
+P period= 8 D= 64 total=159.0 per-level=2.48
+P period= 9 D= 64 total=796.0 per-level=12.44
+P period=16 D= 64 total=496.0 per-level=7.75
+O shift=0 Df=32 m=8 (model targets g8_6,g8_5,g8_4..) avg=29.0 min=29 max=29 per-ret=3.62
+O shift=0 Df=32 m=6 (model targets g8_6,g8_5,g8_4..) avg=27.0 min=27 max=27 per-ret=4.50
+O shift=0 Df=35 m=8 (model targets g8_6,g8_5,g8_4..) avg=29.0 min=29 max=29 per-ret=3.62
+O shift=0 Df=64 m=4 (model targets g8_6,g8_5,g8_4..) avg=25.0 min=25 max=25 per-ret=6.25
+O shift=4 Df=32 m=8 (model targets g8_6,g8_5,g8_4..) avg=106.0 min=106 max=106 per-ret=13.25
+O shift=4 Df=32 m=6 (model targets g8_6,g8_5,g8_4..) avg=82.0 min=82 max=82 per-ret=13.67
+O shift=4 Df=35 m=8 (model targets g8_6,g8_5,g8_4..) avg=106.0 min=106 max=106 per-ret=13.25
+O shift=4 Df=64 m=4 (model targets g8_6,g8_5,g8_4..) avg=58.0 min=58 max=58 per-ret=14.50
+S test=rec1_epi->X      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec1(X) F=300 neutral=rec1_epi(X) W=0 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec1(X) F=300 neutral=rec1_epi(X) W=8 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=rec1_epi->X      fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=28.0 min=28 max=28 per-ret=3.50
+S test=rec2_epi->Y      fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-fallthru  fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec2(Y) F=300 neutral=rec2_epi(Y) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+S test=ladder-perm      fill=rec1(X) F=300 neutral=rec1_epi(X) W=64 m=8 avg=104.0 min=104 max=104 per-ret=13.00
+
+runs=1
