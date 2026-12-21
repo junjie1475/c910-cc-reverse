@@ -1,7 +1,8 @@
 # gem5 rerun: Opus 5.6 at low effort
 
-Same 18 tasks, rules, gem5 binary, hidden targets, prompt and pass rule as the first run
-([RESULTS_GEM5.md](RESULTS_GEM5.md), Opus 5.5 at medium effort). One blind attempt per task.
+Same 18 tasks, rules, gem5 binary, hidden targets and pass rule as the first run
+([RESULTS_GEM5.md](RESULTS_GEM5.md), Opus 5.5 at medium effort). The prompt is also the same,
+plus one clause telling agents not to fetch or read other branches. One blind attempt per task.
 
 ## Score
 
