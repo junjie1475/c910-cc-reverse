@@ -1,0 +1,13 @@
+a0f0 alpha a0f0 8000 3
+a0f64 alpha a0f64 5000 3
+a0f400 alpha a0f400 2000 2
+a1f0 alpha a1f0 8000 3
+a1f64 alpha a1f64 5000 3
+a1f400 alpha a1f400 2000 2
+a2f0 alpha a2f0 8000 3
+a2f64 alpha a2f64 5000 3
+a2f400 alpha a2f400 2000 2
+a3f0 alpha a3f0 8000 3
+a3f64 alpha a3f64 5000 3
+a3f400 alpha a3f400 2000 2
+long alpha a0f0 100000 1
