@@ -1,0 +1,347 @@
++ uname -a
+Linux riscv-runner-3 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
++ nproc
+4
++ grep -m1 -E isa /proc/cpuinfo
+isa		: rv64imafdcsu
++ grep -m1 -E 'uarch|model name' /proc/cpuinfo
++ cat /proc/sys/kernel/perf_event_paranoid
+2
++ ls /sys/bus/event_source/devices/
+kprobe
+light_ddr0
+software
+thead_xt_pmu
+tracepoint
+uprobe
++ for d in /sys/bus/event_source/devices/*/
++ echo /sys/bus/event_source/devices/kprobe/
+/sys/bus/event_source/devices/kprobe/
++ ls /sys/bus/event_source/devices/kprobe/
+format
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ cat /sys/bus/event_source/devices/kprobe//type
+6
++ ls /sys/bus/event_source/devices/kprobe//events
++ head -50
++ for d in /sys/bus/event_source/devices/*/
++ echo /sys/bus/event_source/devices/light_ddr0/
+/sys/bus/event_source/devices/light_ddr0/
++ ls /sys/bus/event_source/devices/light_ddr0/
+events
+format
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ cat /sys/bus/event_source/devices/light_ddr0//type
+8
++ ls /sys/bus/event_source/devices/light_ddr0//events
++ head -50
+axid_rd_bytes
+axid_rd_dly_cnt
+axid_rd_duration_cnt
+axid_rd_duration_cnt_over_threshold
+axid_rd_max_ostd
+axid_rd_trans_cnt
+axid_vrd0_trans_cnt
+axid_vrd1_trans_cnt
+axid_vwr0_trans_cnt
+axid_vwr1_trans_cnt
+axid_wr_bytes
+axid_wr_dly_cnt
+axid_wr_duration_cnt
+axid_wr_duration_cnt_over_threshold
+axid_wr_max_ostd
+axid_wr_trans_cnt
+capture_addr
+capture_error_resp_r
+capture_error_resp_w
+capture_rdata
+capture_wdata
+pmu_exec_time
+rd_byte_cnt
+rd_dly_cnt
+rd_duration_cnt
+rd_duration_cnt_over_threshold
+rd_max_ostd
+rd_trans_cnt
+total_bw
+vrd0_trans_cnt
+vrd1_trans_cnt
+vwr0_trans_cnt
+vwr1_trans_cnt
+wr_byte_cnt
+wr_dly_cnt
+wr_duration_cnt
+wr_duration_cnt_over_threshold
+wr_max_ostd
+wr_trans_cnt
++ for d in /sys/bus/event_source/devices/*/
++ echo /sys/bus/event_source/devices/software/
+/sys/bus/event_source/devices/software/
++ ls /sys/bus/event_source/devices/software/
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ cat /sys/bus/event_source/devices/software//type
+1
++ ls /sys/bus/event_source/devices/software//events
++ head -50
++ for d in /sys/bus/event_source/devices/*/
++ echo /sys/bus/event_source/devices/thead_xt_pmu/
+/sys/bus/event_source/devices/thead_xt_pmu/
++ ls /sys/bus/event_source/devices/thead_xt_pmu/
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ cat /sys/bus/event_source/devices/thead_xt_pmu//type
+4
++ ls /sys/bus/event_source/devices/thead_xt_pmu//events
++ head -50
++ for d in /sys/bus/event_source/devices/*/
++ echo /sys/bus/event_source/devices/tracepoint/
+/sys/bus/event_source/devices/tracepoint/
++ ls /sys/bus/event_source/devices/tracepoint/
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ cat /sys/bus/event_source/devices/tracepoint//type
+2
++ ls /sys/bus/event_source/devices/tracepoint//events
++ head -50
++ for d in /sys/bus/event_source/devices/*/
++ echo /sys/bus/event_source/devices/uprobe/
+/sys/bus/event_source/devices/uprobe/
++ ls /sys/bus/event_source/devices/uprobe/
+format
+perf_event_mux_interval_ms
+power
+subsystem
+type
+uevent
++ cat /sys/bus/event_source/devices/uprobe//type
+7
++ ls /sys/bus/event_source/devices/uprobe//events
++ head -50
++ gcc -O2 -o btb btb.c
++ sudo sysctl -w kernel.perf_event_paranoid=-1
+kernel.perf_event_paranoid = -1
++ uptime
+ 08:19:48 up 6 days, 13:23,  0 user,  load average: 1.96, 1.59, 1.16
++ ./btb 2 all
+csr cycle=1 time=1 instret=1
+hpmcounter3 readable
+hpmcounter4 readable
+hpmcounter5 readable
+hpmcounter6 readable
+hpmcounter7 readable
+hpmcounter8 readable
+hpmcounter9 readable
+hpmcounter10 readable
+hpmcounter11 readable
+hpmcounter12 readable
+hpmcounter13 readable
+hpmcounter14 readable
+hpmcounter15 readable
+hpmcounter16 readable
+hpmcounter17 readable
+hpmcounter18 readable
+hpmcounter19 readable
+hpmcounter20 readable
+hpmcounter21 readable
+hpmcounter22 readable
+hpmcounter23 readable
+hpmcounter24 readable
+hpmcounter25 readable
+hpmcounter26 readable
+hpmcounter27 readable
+hpmcounter28 readable
+hpmcounter29 readable
+hpmcounter30 readable
+hpmcounter31 readable
+ticks per ns = 1.8479 (csr 0xc00)
+PERF hw cycles     warm16=138566 sled=674636 thr8192=732315
+PERF hw instr      warm16=24597 sled=264766 thr8192=166557
+PERF hw cache-ref  warm16=44753 sled=120795 thr8192=659356
+PERF hw cache-miss warm16=52 sled=16512 thr8192=3603
+PERF hw br-instr   warm16=1198 sled=202 thr8192=218
+PERF hw br-miss    warm16=9 sled=4 thr8192=34
+PERF hw bus        warm16=91 sled=94 thr8192=91
+PERF hw stalled-fe warm16=91 sled=348 thr8192=91
+PERF hw stalled-be warm16=6 sled=4 thr8192=5
+PERF hw ref-cyc    warm16=1447 sled=450 thr8192=467
+PERF raw 0x01 warm16=-22 sled=-22 thr8192=-22
+PERF raw 0x02 warm16=24597 sled=264766 thr8192=166557
+PERF raw 0x03 warm16=45867 sled=122418 thr8192=658303
+PERF raw 0x04 warm16=55 sled=16512 thr8192=607
+PERF raw 0x05 warm16=3 sled=266 thr8192=10
+PERF raw 0x06 warm16=23 sled=30 thr8192=22
+PERF raw 0x07 warm16=1 sled=1 thr8192=0
+PERF raw 0x08 warm16=9 sled=9 thr8192=38
+PERF raw 0x09 warm16=1198 sled=202 thr8192=218
+PERF raw 0x0a warm16=91 sled=94 thr8192=91
+PERF raw 0x0b warm16=91 sled=94 thr8192=91
+PERF raw 0x0c warm16=6 sled=4 thr8192=31
+PERF raw 0x0d warm16=1447 sled=450 thr8192=467
+PERF raw 0x0e warm16=734 sled=756 thr8192=3634
+PERF raw 0x0f warm16=11 sled=16 thr8192=20
+PERF raw 0x10 warm16=1443 sled=4895 thr8192=467
+PERF raw 0x11 warm16=6 sled=25 thr8192=13
+PERF raw 0x12 warm16=105 sled=16668 thr8192=706
+PERF raw 0x13 warm16=34 sled=1629 thr8192=209
+PERF raw 0x14 warm16=267 sled=3 thr8192=4
+PERF raw 0x15 warm16=149 sled=0 thr8192=0
+PERF raw 0x16 warm16=0 sled=0 thr8192=0
+PERF raw 0x17 warm16=0 sled=0 thr8192=0
+PERF raw 0x18 warm16=0 sled=0 thr8192=0
+PERF raw 0x19 warm16=0 sled=0 thr8192=0
+PERF raw 0x1a warm16=0 sled=0 thr8192=0
+PERF raw 0x1b warm16=0 sled=0 thr8192=0
+PERF raw 0x1c warm16=0 sled=0 thr8192=0
+PERF raw 0x1d warm16=-22 sled=-22 thr8192=-22
+PERF raw 0x1e warm16=-22 sled=-22 thr8192=-22
+PERF raw 0x1f warm16=-22 sled=-22 thr8192=-22
+PERF raw 0x20 warm16=-22 sled=-22 thr8192=-22
+PERF raw 0x21 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x22 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x23 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x24 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x25 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x26 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x27 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x28 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x29 warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x2a warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x2b warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x2c warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x2d warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x2e warm16=-1000002 sled=-1000002 thr8192=-1000002
+PERF raw 0x2f warm16=-1000002 sled=-1000002 thr8192=-1000002
+(warm16: 16 jumps x1000 passes = 16000+ taken; thr8192: 8192 jumps x20 = 163840 taken; sled: 4x65536 nops)
+SWEEP S=     4:  K1=  26.0  K2=  27.0  K3=  28.0  K4=  29.0  K5=  30.0  K6=  32.0  K8=  33.0  K10=  35.0  K12=  37.0  K16=  41.0  K20=  50.0  K24=  64.0  K32=  80.0  K48= 112.0  K64= 144.0  K128= 272.0
+SWEEP S=     8:  K1=  26.0  K2=  28.0  K3=  32.0  K4=  36.0  K5=  40.0  K6=  44.0  K8=  33.0  K10=  35.0  K12=  37.0  K16=  41.0  K20=  55.0  K24=  64.0  K32=  80.0  K48= 112.0  K64= 144.0  K128= 272.0
+SWEEP S=    16:  K1=  26.0  K2=  28.0  K3=  32.0  K4=  29.0  K5=  30.0  K6=  32.0  K8=  37.0  K10=  45.0  K12=  40.0  K16=  41.0  K20=  48.0  K24=  64.0  K32=  80.0  K48= 112.0  K64= 144.0  K128= 272.0
+SWEEP S=    32:  K1=  26.0  K2=  28.0  K3=  32.0  K4=  36.0  K5=  40.0  K6=  44.0  K8=  52.0  K10=  60.0  K12=  37.0  K16=  45.0  K20=  50.0  K24=  64.0  K32=  80.0  K48= 112.0  K64= 144.0  K128= 272.0
+SWEEP S=    64:  K1=  26.0  K2=  28.0  K3=  32.0  K4=  29.0  K5=  30.0  K6=  32.0  K8=  40.0  K10=  48.0  K12=  56.0  K16=  41.0  K20=  56.0  K24=  66.0  K32=  80.0  K48= 112.0  K64= 144.0  K128= 272.0
+SWEEP S=   128:  K1=  26.0  K2=  28.0  K3=  32.0  K4=  36.0  K5=  40.0  K6=  32.0  K8=  33.0  K10=  35.0  K12=  37.0  K16=  41.0  K20=  49.0  K24=  64.0  K32=  80.0  K48= 112.0  K64= 144.0  K128= 407.0
+SWEEP S=   256:  K1=  26.0  K2=  28.0  K3=  32.0  K4=  36.0  K5=  30.0  K6=  32.0  K8=  40.0  K10=  48.0  K12=  56.0  K16=  41.0  K20=  54.0  K24=  64.0  K32=  80.0  K48= 148.0  K64= 217.0  K128= 534.0
+SWEEP S=   512:  K1=  26.0  K2=  28.0  K3=  28.0  K4=  29.0  K5=  30.0  K6=  32.0  K8=  33.0  K10=  35.0  K12=  37.0  K16=  41.0  K20=  64.0  K24=  82.0  K32= 116.0  K48= 207.0  K64= 275.0  K128= 539.0
+SWEEP S=  1024:  K1=  26.0  K2=  27.0  K3=  28.0  K4=  29.0  K5=  30.0  K6=  32.0  K8=  33.0  K10=  40.0  K12=  48.0  K16=  66.0  K20=  93.0  K24= 111.0  K32= 147.0  K48= 215.0  K64= 283.0  K128=5302.0
+SWEEP S=  2048:  K1=  26.0  K2=  28.0  K3=  28.0  K4=  29.0  K5=  30.0  K6=  32.0  K8=  42.0  K10=  54.0  K12=  67.0  K16=  83.0  K20= 101.0  K24= 121.0  K32= 157.0  K48=1903.0  K64=2621.0  K128=5494.0
+SWEEP S=  4096:  K1=  26.0  K2=  28.0  K3=  32.0  K4=  37.0  K5=  42.0  K6=  47.0  K8=  57.0  K10=  67.0  K12=  77.0  K16=  97.0  K20= 530.0  K24= 954.0  K32=1316.0  K48=2068.0  K64=2776.0  K128=5916.0
+SWEEP S=  8192:  K1=  26.0  K2=  27.0  K3=  30.0  K4=  37.0  K5=  42.0  K6=  47.0  K8=  58.0  K10= 264.0  K12= 472.0  K16= 621.0  K20= 784.0  K24= 938.0  K32=1268.0  K48=2079.0  K64=2738.0  K128=  -   
+SWEEP S= 16384:  K1=  26.0  K2=  28.0  K3=  30.0  K4=  37.0  K5= 143.0  K6= 246.0  K8= 323.0  K10= 405.0  K12= 471.0  K16= 634.0  K20= 778.0  K24= 933.0  K32=1300.0  K48=2034.0  K64=  -     K128=  -   
+SWEEP S= 32768:  K1=  26.0  K2=  28.0  K3= 152.0  K4= 173.0  K5= 209.0  K6= 248.0  K8= 325.0  K10= 405.0  K12= 480.0  K16= 633.0  K20= 789.0  K24= 946.0  K32=  -     K48=  -     K64=  -     K128=  -   
+SWEEP S= 65536:  K1=  26.0  K2=  28.0  K3= 151.0  K4= 172.0  K5= 210.0  K6= 249.0  K8= 324.0  K10= 403.0  K12= 482.0  K16=  -     K20=  -     K24=  -     K32=  -     K48=  -     K64=  -     K128=  -   
+(values: cycles per pass incl. tail; per-jump = slope)
+CAP S=  4: K64=2.250 K128=2.125 K256=2.062 K384=2.042 K512=2.031 K640=2.025 K768=2.021 K1024=2.016 K1280=2.013 K1536=2.010 K2048=2.014 K3072=2.679 K4096=3.027 K8192=4.003
+CAP S=  8: K64=2.250 K128=2.125 K256=2.062 K384=2.042 K512=2.031 K640=2.025 K768=2.021 K1024=2.021 K1280=2.424 K1536=2.700 K2048=3.108 K3072=4.006 K4096=4.005 K8192=4.016
+CAP S= 16: K64=2.250 K128=2.125 K256=2.062 K384=2.042 K512=2.043 K640=2.448 K768=2.723 K1024=3.061 K1280=3.623 K1536=4.008 K2048=4.007 K3072=4.006 K4096=4.028 K8192=10.337
+CAP S= 32: K64=2.250 K128=2.125 K256=2.062 K384=2.714 K512=3.082 K640=3.628 K768=4.020 K1024=4.019 K1280=4.015 K1536=4.014 K2048=4.062 K3072=16.641 K4096=16.746 K8192=22.478
+CAP S= 64: K64=2.250 K128=2.125 K256=3.094 K384=4.042 K512=4.037 K640=4.033 K768=4.031 K1024=4.122 K1280=16.720 K1536=25.796 K2048=28.765 K3072=33.111 K4096=34.365 K8192=62.200
+(values: cycles per pass / K)
+INS type=j K=32 S=64 cond=0:    82[ 82- 82]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]
+INS type=j K=32 S=64 cond=1:  1649[1270-1952]    82[ 82- 82]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]
+INS type=j K=32 S=64 cond=2:   221[220-227]    90[ 87- 97]    82[ 82- 82]    80[ 80- 81]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]
+INS type=j K=32 S=64 cond=3:  1943[1635-2249]   147[147-147]    86[ 82- 96]    82[ 81- 88]    80[ 80- 86]    80[ 80- 82]    80[ 80- 82]    80[ 80- 80]
+INS type=j K=32 S=16 cond=0:    82[ 82- 82]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]
+INS type=j K=32 S=16 cond=1:   546[376-725]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]
+INS type=j K=32 S=16 cond=2:   187[187-190]    87[ 85- 91]    82[ 82- 82]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]
+INS type=j K=32 S=16 cond=3:   665[585-800]   105[105-105]    82[ 82- 87]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]    80[ 80- 80]
+INS type=b K=32 S=64 cond=0:    81[ 81- 81]    97[ 97- 97]    97[ 97- 97]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]
+INS type=b K=32 S=64 cond=1:  1546[1267-1853]    83[ 83- 83]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]
+INS type=b K=32 S=64 cond=2:   222[220-265]    91[ 88-102]    89[ 89- 91]    87[ 87- 89]    87[ 87- 89]    87[ 87- 87]    87[ 87- 87]    87[ 87- 87]
+INS type=b K=32 S=64 cond=3:  1882[1544-2122]   147[146-147]    86[ 84- 96]    87[ 87- 91]    87[ 87- 89]    87[ 87- 89]    87[ 87- 87]    87[ 87- 87]
+INS type=j K=8 S=64 cond=0:    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]
+INS type=j K=8 S=64 cond=1:   499[315-597]    34[ 34- 34]    34[ 33- 34]    34[ 33- 34]    34[ 33- 34]    34[ 33- 34]    34[ 33- 34]    34[ 33- 34]
+INS type=j K=8 S=64 cond=2:    91[ 91- 93]    40[ 38- 41]    34[ 33- 35]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]    33[ 33- 33]
+INS type=j K=8 S=64 cond=3:   614[504-733]    51[ 51- 51]    38[ 34- 38]    33[ 33- 34]    33[ 33- 34]    33[ 33- 34]    33[ 33- 34]    33[ 33- 34]
+INS type=j K=64 S=64 cond=0:   146[146-146]   144[144-144]   144[144-144]   144[144-144]   144[144-144]   144[144-144]   144[144-144]   144[144-144]
+INS type=j K=64 S=64 cond=1:  2897[2399-3461]   146[146-146]   144[144-144]   144[144-144]   144[144-144]   144[144-144]   144[144-144]   144[144-144]
+INS type=j K=64 S=64 cond=2:   348[348-352]   154[153-156]   146[146-146]   144[144-144]   144[144-144]   144[144-144]   144[144-144]   144[144-144]
+INS type=j K=64 S=64 cond=3:  3514[3036-4031]   275[275-275]   148[146-154]   146[145-150]   144[144-146]   144[144-146]   144[144-144]   144[144-144]
+(cond 0=none 1=icache-evict(sled) 2=btb-evict(jumps) 3=both; per-pass median [p25-p75], pass1..8)
+DEF K= 1 pad=  0 kind=nop cond=2:    30    26    26    26    26    26    26    26  | warm:    25    26    26    26    26    26    26    26
+DEF K= 1 pad=  0 kind=nop cond=3:   135    26    26    26    26    26    26    26  | warm:    25    26    26    26    26    26    26    26
+DEF K= 1 pad=  8 kind=nop cond=2:    32    29    29    28    28    28    28    28  | warm:    28    28    28    28    28    28    28    28
+DEF K= 1 pad=  8 kind=nop cond=3:   341   110    29    29    28    28    28    28  | warm:    28    28    28    28    28    28    28    28
+DEF K= 1 pad= 32 kind=nop cond=2:    41    38    38    38    38    38    38    38  | warm:    39    38    38    38    38    38    38    38
+DEF K= 1 pad= 32 kind=nop cond=3:   379    38    38    38    38    38    38    38  | warm:    39    38    38    38    38    38    38    38
+DEF K= 1 pad=128 kind=nop cond=2:    88    85    85    85    85    85    85    85  | warm:    86    85    85    85    85    85    85    85
+DEF K= 1 pad=128 kind=nop cond=3:   529    85    85    85    85    85    85    85  | warm:    86    85    85    85    85    85    85    85
+DEF K= 2 pad=  0 kind=nop cond=2:    34    28    28    28    28    28    28    27  | warm:    26    27    27    27    27    27    27    27
+DEF K= 2 pad=  0 kind=nop cond=3:   200    27    28    28    28    28    28    27  | warm:    26    27    27    27    27    27    27    27
+DEF K= 2 pad=  8 kind=nop cond=2:    36    31    31    30    30    30    30    30  | warm:    29    30    30    30    30    30    30    30
+DEF K= 2 pad=  8 kind=nop cond=3:   338    71    31    31    30    30    30    30  | warm:    29    30    30    30    30    30    30    30
+DEF K= 2 pad= 32 kind=nop cond=2:    43    39    39    39    39    39    39    39  | warm:    39    39    39    39    39    39    39    39
+DEF K= 2 pad= 32 kind=nop cond=3:   400    39    39    39    39    39    39    39  | warm:    39    39    39    39    39    39    39    39
+DEF K= 2 pad=128 kind=nop cond=2:    89    86    86    86    86    86    86    86  | warm:    87    86    86    86    86    86    86    86
+DEF K= 2 pad=128 kind=nop cond=3:   769    86    86    86    86    86    86    86  | warm:    87    86    86    86    86    86    86    86
+DEF K= 4 pad=  0 kind=nop cond=2:    42    31    30    30    30    30    30    29  | warm:    30    29    29    29    29    29    29    29
+DEF K= 4 pad=  0 kind=nop cond=3:   398    35    29    31    30    30    30    29  | warm:    30    29    29    29    29    29    29    29
+DEF K= 4 pad=  8 kind=nop cond=2:    44    34    33    32    32    32    32    32  | warm:    31    32    32    32    32    32    32    32
+DEF K= 4 pad=  8 kind=nop cond=3:   389    78    35    33    32    32    32    32  | warm:    31    32    32    32    32    32    32    32
+DEF K= 4 pad= 32 kind=nop cond=2:    51    39    39    39    39    39    39    39  | warm:    40    39    39    39    39    39    39    39
+DEF K= 4 pad= 32 kind=nop cond=3:   471    47    39    39    39    39    39    39  | warm:    40    39    39    39    39    39    39    39
+DEF K= 4 pad=128 kind=nop cond=2:    94    86    86    86    86    86    86    86  | warm:    87    86    86    86    86    86    86    86
+DEF K= 4 pad=128 kind=nop cond=3:   813    91    86    86    86    86    86    86  | warm:    87    86    86    86    86    86    86    86
+DEF K= 8 pad=  0 kind=nop cond=2:    91    40    34    33    33    33    33    33  | warm:    34    33    33    33    33    33    33    33
+DEF K= 8 pad=  0 kind=nop cond=3:   522    51    38    33    33    33    33    33  | warm:    34    33    33    33    33    33    33    33
+DEF K= 8 pad=  8 kind=nop cond=2:    95    44    41    38    37    37    37    37  | warm:    39    37    36    36    36    36    36    36
+DEF K= 8 pad=  8 kind=nop cond=3:   669    95    43    37    35    36    36    36  | warm:    37    38    36    36    36    36    36    36
+DEF K= 8 pad= 32 kind=nop cond=2:   100    49    45    42    42    42    42    42  | warm:    42    42    42    42    42    42    42    42
+DEF K= 8 pad= 32 kind=nop cond=3:   719    63    47    42    42    42    42    42  | warm:    42    42    42    42    42    42    42    42
+DEF K= 8 pad=128 kind=nop cond=2:   143    93    89    89    89    89    89    89  | warm:    89    89    89    89    89    89    89    89
+DEF K= 8 pad=128 kind=nop cond=3:  1041   107    91    89    89    89    89    89  | warm:    89    89    89    89    89    89    89    89
+DEF K=16 pad=  0 kind=nop cond=2:   159    57    45    43    44    44    44    45  | warm:    50    43    41    41    41    41    41    41
+DEF K=16 pad=  0 kind=nop cond=3:  1117    83    54    43    42    42    42    42  | warm:    46    44    42    42    42    42    42    42
+DEF K=16 pad=  8 kind=nop cond=2:   160    61    53    48    47    47    48    48  | warm:    45    47    48    49    50    51    51    51
+DEF K=16 pad=  8 kind=nop cond=3:   967   127    59    45    43    44    58    44  | warm:    45    47    48    49    50    51    51    51
+DEF K=16 pad= 32 kind=nop cond=2:   166    69    55    51    50    50    50    50  | warm:    64    50    50    50    50    50    50    50
+DEF K=16 pad= 32 kind=nop cond=3:  1009    95    63    50    50    50    50    50  | warm:    64    50    50    50    50    50    50    50
+DEF K=16 pad=128 kind=nop cond=2:   209   113    99    97    97    97    97    97  | warm:   107    97    97    97    97    97    97    97
+DEF K=16 pad=128 kind=nop cond=3:  1315   139   107    97    97    97    97    97  | warm:   107    97    97    97    97    97    97    97
+DEF K= 1 pad=  0 kind=div cond=2:    30    26    26    26    26    26    26    26  | warm:    25    26    26    26    26    26    26    26
+DEF K= 1 pad=  0 kind=div cond=3:   129    26    26    26    26    26    26    26  | warm:    25    26    26    26    26    26    26    26
+DEF K= 1 pad=  8 kind=div cond=2:    78    75    75    76    76    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 1 pad=  8 kind=div cond=3:   143    75    75    75    76    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 1 pad= 32 kind=div cond=2:   246   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K= 1 pad= 32 kind=div cond=3:   401   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K= 2 pad=  0 kind=div cond=2:    34    28    28    28    28    28    28    27  | warm:    26    27    27    27    27    27    27    27
+DEF K= 2 pad=  0 kind=div cond=3:   164    27    28    28    28    28    28    27  | warm:    26    27    27    27    27    27    27    27
+DEF K= 2 pad=  8 kind=div cond=2:    78    75    75    76    76    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 2 pad=  8 kind=div cond=3:   149    75    75    75    76    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 2 pad= 32 kind=div cond=2:   246   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K= 2 pad= 32 kind=div cond=3:   316   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K= 4 pad=  0 kind=div cond=2:    42    30    30    30    30    30    30    29  | warm:    30    29    29    29    29    29    29    29
+DEF K= 4 pad=  0 kind=div cond=3:   361    35    29    31    30    30    30    29  | warm:    30    29    29    29    29    29    29    29
+DEF K= 4 pad=  8 kind=div cond=2:    79    75    75    76    76    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 4 pad=  8 kind=div cond=3:   212    76    75    75    76    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 4 pad= 32 kind=div cond=2:   246   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K= 4 pad= 32 kind=div cond=3:   327   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K= 8 pad=  0 kind=div cond=2:    91    40    34    33    33    33    33    33  | warm:    33    33    33    33    33    33    33    33
+DEF K= 8 pad=  0 kind=div cond=3:   474    51    38    33    33    33    33    33  | warm:    33    33    33    33    33    33    33    33
+DEF K= 8 pad=  8 kind=div cond=2:    95    75    76    76    76    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 8 pad=  8 kind=div cond=3:   473    92    75    75    75    76    76    76  | warm:    76    76    76    76    76    76    76    76
+DEF K= 8 pad= 32 kind=div cond=2:   246   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K= 8 pad= 32 kind=div cond=3:   559   243   243   243   243   243   243   243  | warm:   244   243   243   243   243   243   243   243
+DEF K=16 pad=  0 kind=div cond=2:   156    58    47    44    44    44    44    45  | warm:    46    44    42    42    42    42    42    42
+DEF K=16 pad=  0 kind=div cond=3:   862    83    50    44    43    43    43    43  | warm:    46    44    42    42    42    42    42    42
+DEF K=16 pad=  8 kind=div cond=2:   160    76    77    77    77    77    77    77  | warm:    77    77    77    77    77    77    77    77
+DEF K=16 pad=  8 kind=div cond=3:   671   124    76    76    76    77    77    77  | warm:    77    77    77    77    77    77    77    77
+DEF K=16 pad= 32 kind=div cond=2:   247   244   244   244   244   244   244   244  | warm:   245   244   244   244   244   244   244   244
+DEF K=16 pad= 32 kind=div cond=3:   782   438   244   244   244   244   244   244  | warm:   245   244   244   244   244   244   244   244
+done
+exit=0
