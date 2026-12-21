@@ -1,0 +1,1631 @@
+##### CAL: inline, chunk sweep
+# rdcycle ok, delta for 100k loop = 1501530
+# CHUNK=0 steady misses/block PV1(complement)=29.62
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.29 random=24.24 (expect ~16) ; empty-read misses=10
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=2988 p10=2880 p90=3192 tmean=2982.6
+  run1 mismatch :n=1268 med=3090 p10=3044 p90=3289 tmean=3109.0
+  run1 idle     :n=1312 med=2870 p10=2807 p90=2987 tmean=2874.8
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=2988 mismatch=3090 idle=2870 DELTA(mis-match)=102 per-branch=3.19 | run3 med 2851/2902/2816 | run3dup med 2851/2902/2816
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=31.34 mismatch=41.64 idle=28.68 | run2 31.89/39.49/28.71 | run3 31.50/31.38/28.98 | z(miss1 mis>match)=44.1 z(cyc1 mis>match)=31.5 z(cyc1 idle>match)=-29.5
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=2988 mismatch=3090 idle=2870
+# rdcycle ok, delta for 100k loop = 1503388
+# CHUNK=0 steady misses/block PV1(complement)=27.06
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.48 random=24.41 (expect ~16) ; empty-read misses=7
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=2634 p10=2593 p90=2679 tmean=2634.9
+  run1 mismatch :n=1268 med=2927 p10=2904 p90=3013 tmean=2935.0
+  run1 idle     :n=1312 med=2643 p10=2602 p90=2688 tmean=2638.6
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=2634 mismatch=2927 idle=2643 DELTA(mis-match)=293 per-branch=9.16 | run3 med 2628/2626/2608 | run3dup med 2628/2626/2608
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=2.79 mismatch=37.29 idle=2.96 | run2 3.30/12.06/3.54 | run3 2.78/4.67/2.89 | z(miss1 mis>match)=44.5 z(cyc1 mis>match)=41.4 z(cyc1 idle>match)=2.1
+  byrv rv=0 med match=2634 mismatch=2927 idle=2643
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501409
+# CHUNK=0 steady misses/block PV1(complement)=26.71
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=14.56 random=23.62 (expect ~16) ; empty-read misses=9
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=2806 p10=2771 p90=2865 tmean=2805.5
+  run1 mismatch :n=1268 med=3073 p10=3022 p90=3143 tmean=3072.2
+  run1 idle     :n=1312 med=2925 p10=2751 p90=3074 tmean=2908.3
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=2806 mismatch=3073 idle=2925 DELTA(mis-match)=267 per-branch=8.34 | run3 med 2748/2787/2756 | run3dup med 2748/2787/2756
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=17.04 mismatch=38.48 idle=27.57 | run2 17.69/27.58/21.32 | run3 16.60/19.00/17.17 | z(miss1 mis>match)=44.1 z(cyc1 mis>match)=41.3 z(cyc1 idle>match)=17.2
+  byrv rv=0 med match=2779 mismatch=3054 idle=2895
+  byrv rv=1 med match=2824 mismatch=3084 idle=2954
+# rdcycle ok, delta for 100k loop = 1502582
+# CHUNK=16 steady misses/block PV1(complement)=26.69
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.25 random=20.73 (expect ~16) ; empty-read misses=10
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=3634 p10=3577 p90=3846 tmean=3650.5
+  run1 mismatch :n=1268 med=3995 p10=3945 p90=4200 tmean=4014.5
+  run1 idle     :n=1312 med=3714 p10=3661 p90=3902 tmean=3726.8
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=3634 mismatch=3995 idle=3714 DELTA(mis-match)=361 per-branch=11.28 | run3 med 3653/3676/3669 | run3dup med 3653/3676/3669
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=6.56 mismatch=35.42 idle=7.07 | run2 6.30/21.11/6.93 | run3 5.76/8.80/6.92 | z(miss1 mis>match)=44.4 z(cyc1 mis>match)=39.6 z(cyc1 idle>match)=26.0
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=3634 mismatch=3995 idle=3714
+# rdcycle ok, delta for 100k loop = 1536785
+# CHUNK=16 steady misses/block PV1(complement)=19.48
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.50 random=21.61 (expect ~16) ; empty-read misses=8
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=3647 p10=3591 p90=3876 tmean=3671.1
+  run1 mismatch :n=1268 med=3937 p10=3856 p90=4178 tmean=3961.4
+  run1 idle     :n=1312 med=3652 p10=3604 p90=3836 tmean=3667.8
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=3647 mismatch=3937 idle=3652 DELTA(mis-match)=290 per-branch=9.06 | run3 med 3634/3643/3633 | run3dup med 3634/3643/3633
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=3.13 mismatch=35.50 idle=2.71 | run2 4.56/5.21/3.47 | run3 2.86/3.82/2.20 | z(miss1 mis>match)=45.2 z(cyc1 mis>match)=37.8 z(cyc1 idle>match)=2.9
+  byrv rv=0 med match=3647 mismatch=3937 idle=3652
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1638308
+# CHUNK=16 steady misses/block PV1(complement)=22.84
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=14.77 random=22.05 (expect ~16) ; empty-read misses=6
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=3682 p10=3597 p90=3987 tmean=3716.6
+  run1 mismatch :n=1268 med=4038 p10=3941 p90=4369 tmean=4076.6
+  run1 idle     :n=1312 med=3943 p10=3644 p90=4227 tmean=3899.8
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=3682 mismatch=4038 idle=3943 DELTA(mis-match)=356 per-branch=11.12 | run3 med 3674/3771/3734 | run3dup med 3674/3771/3734
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=5.10 mismatch=35.54 idle=20.29 | run2 6.65/23.10/14.38 | run3 5.10/13.08/9.25 | z(miss1 mis>match)=44.2 z(cyc1 mis>match)=37.7 z(cyc1 idle>match)=21.2
+  byrv rv=0 med match=3680 mismatch=4066 idle=3945
+  byrv rv=1 med match=3682 mismatch=4017 idle=3942
+# rdcycle ok, delta for 100k loop = 1613844
+# CHUNK=32 steady misses/block PV1(complement)=35.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.17 random=22.48 (expect ~16) ; empty-read misses=9
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=5591 p10=5396 p90=6031 tmean=5618.2
+  run1 mismatch :n=1268 med=5597 p10=5413 p90=6045 tmean=5611.9
+  run1 idle     :n=1312 med=5491 p10=5363 p90=5868 tmean=5523.0
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=5591 mismatch=5597 idle=5491 DELTA(mis-match)=6 per-branch=0.19 | run3 med 5406/5399/5364 | run3dup med 5406/5399/5364
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=33.92 mismatch=35.71 idle=34.29 | run2 34.12/35.14/34.00 | run3 34.13/34.22/33.87 | z(miss1 mis>match)=25.2 z(cyc1 mis>match)=0.2 z(cyc1 idle>match)=-11.3
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=5591 mismatch=5597 idle=5491
+# rdcycle ok, delta for 100k loop = 1503641
+# CHUNK=32 steady misses/block PV1(complement)=34.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.05 random=21.37 (expect ~16) ; empty-read misses=10
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=5350 p10=5162 p90=5788 tmean=5367.4
+  run1 mismatch :n=1268 med=5364 p10=5177 p90=5816 tmean=5386.4
+  run1 idle     :n=1312 med=5274 p10=5135 p90=5651 tmean=5303.9
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=5350 mismatch=5364 idle=5274 DELTA(mis-match)=14 per-branch=0.44 | run3 med 5052/5058/5073 | run3dup med 5052/5058/5073
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=2.25 mismatch=7.01 idle=2.21 | run2 2.37/3.35/2.12 | run3 2.25/3.29/2.55 | z(miss1 mis>match)=45.9 z(cyc1 mis>match)=2.3 z(cyc1 idle>match)=-7.6
+  byrv rv=0 med match=5350 mismatch=5364 idle=5274
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1502699
+# CHUNK=32 steady misses/block PV1(complement)=24.95
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.36 random=21.45 (expect ~16) ; empty-read misses=7
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=5387 p10=5163 p90=5870 tmean=5424.7
+  run1 mismatch :n=1268 med=5415 p10=5191 p90=5972 tmean=5459.0
+  run1 idle     :n=1312 med=5345 p10=5141 p90=5766 tmean=5372.2
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=5387 mismatch=5415 idle=5345 DELTA(mis-match)=28 per-branch=0.88 | run3 med 5287/5313/5291 | run3dup med 5287/5313/5291
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=18.93 mismatch=20.78 idle=20.35 | run2 18.75/19.84/19.02 | run3 19.10/19.40/18.93 | z(miss1 mis>match)=15.3 z(cyc1 mis>match)=3.4 z(cyc1 idle>match)=-5.0
+  byrv rv=0 med match=5326 mismatch=5360 idle=5254
+  byrv rv=1 med match=5464 mismatch=5482 idle=5408
+# rdcycle ok, delta for 100k loop = 1502794
+# CHUNK=64 steady misses/block PV1(complement)=39.81
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.15 random=25.43 (expect ~16) ; empty-read misses=11
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=13831 p10=12485 p90=16761 tmean=14021.2
+  run1 mismatch :n=1268 med=13915 p10=12413 p90=16647 tmean=14054.5
+  run1 idle     :n=1312 med=13429 p10=12139 p90=16272 tmean=13541.7
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=13831 mismatch=13915 idle=13429 DELTA(mis-match)=84 per-branch=2.62 | run3 med 12611/12607/12615 | run3dup med 12611/12607/12615
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=38.88 mismatch=38.96 idle=39.62 | run2 39.27/39.11/39.04 | run3 38.84/38.78/39.71 | z(miss1 mis>match)=6.7 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-8.4
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=13831 mismatch=13915 idle=13429
+# rdcycle ok, delta for 100k loop = 1502514
+# CHUNK=64 steady misses/block PV1(complement)=40.75
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.41 random=25.25 (expect ~16) ; empty-read misses=6
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=12670 p10=11402 p90=16535 tmean=13059.0
+  run1 mismatch :n=1268 med=12776 p10=11412 p90=17029 tmean=13128.1
+  run1 idle     :n=1312 med=12300 p10=11347 p90=15626 tmean=12636.8
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=12670 mismatch=12776 idle=12300 DELTA(mis-match)=106 per-branch=3.31 | run3 med 11358/11426/11369 | run3dup med 11358/11426/11369
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.75 mismatch=7.13 idle=5.78 | run2 6.29/7.18/6.50 | run3 5.61/6.94/5.87 | z(miss1 mis>match)=36.9 z(cyc1 mis>match)=0.9 z(cyc1 idle>match)=-5.2
+  byrv rv=0 med match=12670 mismatch=12776 idle=12300
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1502878
+# CHUNK=64 steady misses/block PV1(complement)=30.07
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=20.13 random=24.71 (expect ~16) ; empty-read misses=4
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=13601 p10=12262 p90=16750 tmean=13847.5
+  run1 mismatch :n=1268 med=13731 p10=12336 p90=17280 tmean=14031.8
+  run1 idle     :n=1312 med=13249 p10=12057 p90=16004 tmean=13430.2
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=13601 mismatch=13731 idle=13249 DELTA(mis-match)=130 per-branch=4.06 | run3 med 12351/12382/12390 | run3dup med 12351/12382/12390
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=21.66 mismatch=21.86 idle=21.61 | run2 21.05/20.76/20.76 | run3 21.46/21.71/21.64 | z(miss1 mis>match)=3.7 z(cyc1 mis>match)=2.3 z(cyc1 idle>match)=-6.5
+  byrv rv=0 med match=13497 mismatch=13564 idle=13091
+  byrv rv=1 med match=13639 mismatch=13898 idle=13371
+# rdcycle ok, delta for 100k loop = 1554778
+# CHUNK=128 steady misses/block PV1(complement)=40.24
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=9.04 random=26.13 (expect ~16) ; empty-read misses=6
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=50857 p10=43336 p90=70237 tmean=52447.0
+  run1 mismatch :n=1268 med=50125 p10=43036 p90=68098 tmean=51574.4
+  run1 idle     :n=1312 med=49860 p10=42964 p90=70482 tmean=51938.2
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=50857 mismatch=50125 idle=49860 DELTA(mis-match)=-732 per-branch=-22.88 | run3 med 49371/48726/48812 | run3dup med 49371/48726/48812
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=35.84 mismatch=36.05 idle=36.18 | run2 36.75/37.10/36.64 | run3 34.94/34.95/35.08 | z(miss1 mis>match)=2.1 z(cyc1 mis>match)=-1.8 z(cyc1 idle>match)=-1.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=50857 mismatch=50125 idle=49860
+# rdcycle ok, delta for 100k loop = 1501976
+# CHUNK=128 steady misses/block PV1(complement)=41.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.53 random=23.70 (expect ~16) ; empty-read misses=11
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=49884 p10=42948 p90=65015 tmean=51001.3
+  run1 mismatch :n=1268 med=49948 p10=42734 p90=67648 tmean=51339.3
+  run1 idle     :n=1312 med=49777 p10=43026 p90=65317 tmean=50605.4
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=49884 mismatch=49948 idle=49777 DELTA(mis-match)=64 per-branch=2.00 | run3 med 48810/48611/49041 | run3dup med 48810/48611/49041
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.73 mismatch=7.12 idle=5.47 | run2 5.95/6.07/6.11 | run3 4.72/6.35/5.37 | z(miss1 mis>match)=32.4 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-0.9
+  byrv rv=0 med match=49884 mismatch=49948 idle=49777
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1503709
+# CHUNK=128 steady misses/block PV1(complement)=27.70
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=21.39 random=25.17 (expect ~16) ; empty-read misses=7
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=7 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1320 med=52880 p10=46369 p90=70242 tmean=54147.6
+  run1 mismatch :n=1268 med=53519 p10=46233 p90=71645 tmean=54635.6
+  run1 idle     :n=1312 med=52324 p10=45863 p90=67527 tmean=53343.1
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=52880 mismatch=53519 idle=52324 DELTA(mis-match)=639 per-branch=19.97 | run3 med 51256/51573/51541 | run3dup med 51256/51573/51541
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=21.93 mismatch=22.16 idle=22.33 | run2 20.66/21.58/21.39 | run3 20.24/20.60/20.62 | z(miss1 mis>match)=1.8 z(cyc1 mis>match)=1.5 z(cyc1 idle>match)=-2.2
+  byrv rv=0 med match=52501 mismatch=53579 idle=51986
+  byrv rv=1 med match=53612 mismatch=53399 idle=52527
+##### MAIN seed=55 CHUNK=32 VFIX=1 PAT=1
+# rdcycle ok, delta for 100k loop = 1504505
+# CHUNK=32 steady misses/block PV1(complement)=36.54
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.20 random=21.25 (expect ~16) ; empty-read misses=11
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=5727 p10=5516 p90=6248 tmean=5758.3
+  run1 mismatch :n=1302 med=5774 p10=5560 p90=6244 tmean=5793.6
+  run1 idle     :n=1315 med=5668 p10=5501 p90=6131 tmean=5696.2
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=5727 mismatch=5774 idle=5668 DELTA(mis-match)=47 per-branch=1.47 | run3 med 5406/5448/5392 | run3dup med 5406/5448/5392
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=32.97 mismatch=35.89 idle=33.30 | run2 32.42/34.92/32.07 | run3 31.43/33.66/31.88 | z(miss1 mis>match)=32.6 z(cyc1 mis>match)=4.9 z(cyc1 idle>match)=-5.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=5727 mismatch=5774 idle=5668
+# rdcycle ok, delta for 100k loop = 1558256
+# CHUNK=32 steady misses/block PV1(complement)=37.44
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=6.75 random=22.00 (expect ~16) ; empty-read misses=7
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=10829 p10=9619 p90=13814 tmean=11031.8
+  run1 mismatch :n=1302 med=10885 p10=9727 p90=13652 tmean=11058.0
+  run1 idle     :n=1315 med=12755 p10=11247 p90=16725 tmean=13043.5
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=10829 mismatch=10885 idle=12755 DELTA(mis-match)=56 per-branch=1.75 | run3 med 5716/5745/5708 | run3dup med 5716/5745/5708
+  STAT mode=thread pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=40.73 mismatch=38.88 idle=39.68 | run2 36.63/37.71/38.29 | run3 35.11/36.87/36.18 | z(miss1 mis>match)=-22.2 z(cyc1 mis>match)=1.0 z(cyc1 idle>match)=27.5
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=10829 mismatch=10885 idle=12755
+# rdcycle ok, delta for 100k loop = 1610373
+# CHUNK=32 steady misses/block PV1(complement)=34.30
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.18 random=23.59 (expect ~16) ; empty-read misses=9
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=10855 p10=9373 p90=13731 tmean=11011.3
+  run1 mismatch :n=1302 med=10668 p10=9340 p90=13554 tmean=10881.1
+  run1 idle     :n=1315 med=12695 p10=11058 p90=17206 tmean=12989.2
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=10855 mismatch=10668 idle=12695 DELTA(mis-match)=-187 per-branch=-5.84 | run3 med 5468/5463/5503 | run3dup med 5468/5463/5503
+  STAT mode=fork_shared pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=40.15 mismatch=37.01 idle=41.86 | run2 39.23/39.85/40.76 | run3 36.39/38.34/39.04 | z(miss1 mis>match)=-29.8 z(cyc1 mis>match)=-2.0 z(cyc1 idle>match)=24.8
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=10855 mismatch=10668 idle=12695
+# rdcycle ok, delta for 100k loop = 1503763
+# CHUNK=32 steady misses/block PV1(complement)=33.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.55 random=23.96 (expect ~16) ; empty-read misses=11
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=19308 p10=16257 p90=26290 tmean=19832.5
+  run1 mismatch :n=1302 med=19139 p10=16110 p90=26255 tmean=19669.7
+  run1 idle     :n=1315 med=12446 p10=10911 p90=15696 tmean=12604.5
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=19308 mismatch=19139 idle=12446 DELTA(mis-match)=-169 per-branch=-5.28 | run3 med 5446/5494/5489 | run3dup med 5446/5494/5489
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=42.51 mismatch=39.55 idle=42.46 | run2 38.93/41.32/41.57 | run3 34.88/38.52/37.66 | z(miss1 mis>match)=-24.3 z(cyc1 mis>match)=-1.3 z(cyc1 idle>match)=-39.7
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=19308 mismatch=19139 idle=12446
+# rdcycle ok, delta for 100k loop = 2187939
+# CHUNK=32 steady misses/block PV1(complement)=33.41
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.18 random=20.59 (expect ~16) ; empty-read misses=6
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=16709 p10=13734 p90=24864 tmean=17508.0
+  run1 mismatch :n=1302 med=16661 p10=13694 p90=25748 tmean=17597.8
+  run1 idle     :n=1315 med=11541 p10=9918 p90=15370 tmean=11736.1
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=16709 mismatch=16661 idle=11541 DELTA(mis-match)=-48 per-branch=-1.50 | run3 med 5462/5498/5420 | run3dup med 5462/5498/5420
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=41.85 mismatch=39.09 idle=41.91 | run2 39.58/40.79/41.94 | run3 35.90/39.21/39.51 | z(miss1 mis>match)=-26.1 z(cyc1 mis>match)=0.0 z(cyc1 idle>match)=-37.1
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=16709 mismatch=16661 idle=11541
+# rdcycle ok, delta for 100k loop = 1503203
+# CHUNK=32 steady misses/block PV1(complement)=38.82
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.43 random=20.19 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=13400 p10=11765 p90=17830 tmean=13734.9
+  run1 mismatch :n=1302 med=13323 p10=11766 p90=18256 tmean=13731.3
+  run1 idle     :n=1315 med=13080 p10=11556 p90=17034 tmean=13396.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=13400 mismatch=13323 idle=13080 DELTA(mis-match)=-77 per-branch=-2.41 | run3 med 5479/5479/5478 | run3dup med 5479/5479/5478
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=40.90 mismatch=40.68 idle=41.13 | run2 37.94/37.93/38.72 | run3 36.01/35.77/36.05 | z(miss1 mis>match)=-1.8 z(cyc1 mis>match)=-0.3 z(cyc1 idle>match)=-4.2
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=13400 mismatch=13323 idle=13080
+# rdcycle ok, delta for 100k loop = 1501532
+# CHUNK=32 steady misses/block PV1(complement)=38.62
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.80 random=20.95 (expect ~16) ; empty-read misses=10
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=13496 p10=11805 p90=18343 tmean=13830.1
+  run1 mismatch :n=1302 med=13486 p10=11793 p90=18789 tmean=13872.7
+  run1 idle     :n=1315 med=13185 p10=11539 p90=17936 tmean=13606.5
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=13496 mismatch=13486 idle=13185 DELTA(mis-match)=-10 per-branch=-0.31 | run3 med 5439/5438/5440 | run3dup med 5439/5438/5440
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=40.83 mismatch=41.76 idle=41.61 | run2 38.64/38.21/39.06 | run3 36.06/36.29/36.52 | z(miss1 mis>match)=1.5 z(cyc1 mis>match)=0.1 z(cyc1 idle>match)=-3.2
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=13496 mismatch=13486 idle=13185
+# rdcycle ok, delta for 100k loop = 1502655
+# CHUNK=32 steady misses/block PV1(complement)=35.51
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.27 random=20.55 (expect ~16) ; empty-read misses=11
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x20 seed=55 vfn=0x20100000 tfn=0x20100020
+  run1 match    :n=1283 med=16567 p10=13594 p90=24580 tmean=17428.9
+  run1 mismatch :n=1302 med=16460 p10=13553 p90=24678 tmean=17317.2
+  run1 idle     :n=1315 med=11195 p10=9847 p90=15164 tmean=11510.8
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x20 cput=2 | run1 med match=16567 mismatch=16460 idle=11195 DELTA(mis-match)=-107 per-branch=-3.34 | run3 med 5611/5588/5497 | run3dup med 5611/5588/5497
+  STAT mode=fork_sep pat=1 vfix=1 off=0x20 cput=2 K=8 | MISS run1 mean match=42.45 mismatch=36.89 idle=37.49 | run2 38.82/37.92/37.81 | run3 36.50/36.53/36.49 | z(miss1 mis>match)=-43.6 z(cyc1 mis>match)=-0.6 z(cyc1 idle>match)=-37.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=16567 mismatch=16460 idle=11195
+# rdcycle ok, delta for 100k loop = 1240525
+# CHUNK=32 steady misses/block PV1(complement)=36.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.25 random=22.34 (expect ~16) ; empty-read misses=7
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=55 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1283 med=15376 p10=13569 p90=20887 tmean=15724.6
+  run1 mismatch :n=1302 med=15431 p10=13502 p90=21137 tmean=15849.1
+  run1 idle     :n=1315 med=10786 p10=9908 p90=14090 tmean=11285.5
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=15376 mismatch=15431 idle=10786 DELTA(mis-match)=55 per-branch=1.72 | run3 med 5528/5527/5459 | run3dup med 5528/5527/5459
+  STAT mode=fork_sep pat=1 vfix=1 off=0x1000 cput=2 K=8 | MISS run1 mean match=40.20 mismatch=37.83 idle=37.56 | run2 39.00/39.19/37.62 | run3 35.80/35.64/35.72 | z(miss1 mis>match)=-27.6 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-38.0
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=15376 mismatch=15431 idle=10786
+# rdcycle ok, delta for 100k loop = 1501558
+# CHUNK=32 steady misses/block PV1(complement)=35.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.24 random=20.84 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=55 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1283 med=15860 p10=13716 p90=23519 tmean=16346.2
+  run1 mismatch :n=1302 med=15752 p10=13687 p90=23449 tmean=16300.4
+  run1 idle     :n=1315 med=10873 p10=9815 p90=14557 tmean=11309.8
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=15860 mismatch=15752 idle=10873 DELTA(mis-match)=-108 per-branch=-3.38 | run3 med 5472/5505/5392 | run3dup med 5472/5505/5392
+  STAT mode=fork_sep pat=1 vfix=1 off=0x10000 cput=2 K=8 | MISS run1 mean match=41.87 mismatch=38.74 idle=41.59 | run2 41.15/41.09/40.42 | run3 37.44/40.51/38.80 | z(miss1 mis>match)=-21.9 z(cyc1 mis>match)=-0.5 z(cyc1 idle>match)=-38.0
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=15860 mismatch=15752 idle=10873
+# rdcycle ok, delta for 100k loop = 1501521
+# CHUNK=32 steady misses/block PV1(complement)=36.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.20 random=22.55 (expect ~16) ; empty-read misses=12
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=55 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1283 med=15410 p10=13488 p90=19510 tmean=15476.5
+  run1 mismatch :n=1302 med=14940 p10=13311 p90=19175 tmean=15272.8
+  run1 idle     :n=1315 med=10375 p10=9631 p90=13369 tmean=10868.2
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=15410 mismatch=14940 idle=10375 DELTA(mis-match)=-470 per-branch=-14.69 | run3 med 5460/5489/5466 | run3dup med 5460/5489/5466
+  STAT mode=fork_sep pat=1 vfix=1 off=0x100000 cput=2 K=8 | MISS run1 mean match=43.55 mismatch=38.91 idle=41.54 | run2 38.95/41.20/40.63 | run3 36.45/39.36/38.78 | z(miss1 mis>match)=-34.3 z(cyc1 mis>match)=-3.0 z(cyc1 idle>match)=-39.2
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=15410 mismatch=14940 idle=10375
+##### MAIN seed=55 CHUNK=32 VFIX=0 PAT=1
+# rdcycle ok, delta for 100k loop = 1500708
+# CHUNK=32 steady misses/block PV1(complement)=35.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.17 random=21.91 (expect ~16) ; empty-read misses=13
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=5423 p10=5333 p90=6028 tmean=5480.9
+  run1 mismatch :n=1302 med=5438 p10=5343 p90=6039 tmean=5502.3
+  run1 idle     :n=1315 med=5351 p10=5271 p90=5715 tmean=5389.6
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=5423 mismatch=5438 idle=5351 DELTA(mis-match)=15 per-branch=0.47 | run3 med 5072/5035/5063 | run3dup med 5072/5035/5063
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=2.56 mismatch=6.36 idle=2.26 | run2 2.25/2.66/2.16 | run3 2.24/3.66/2.13 | z(miss1 mis>match)=45.5 z(cyc1 mis>match)=2.9 z(cyc1 idle>match)=-15.4
+  byrv rv=0 med match=5423 mismatch=5438 idle=5351
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1502441
+# CHUNK=32 steady misses/block PV1(complement)=34.00
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=4.50 random=21.59 (expect ~16) ; empty-read misses=10
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=9003 p10=8304 p90=11746 tmean=9389.8
+  run1 mismatch :n=1302 med=9061 p10=8372 p90=11891 tmean=9457.8
+  run1 idle     :n=1315 med=10737 p10=9812 p90=14188 tmean=11247.2
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=9003 mismatch=9061 idle=10737 DELTA(mis-match)=58 per-branch=1.81 | run3 med 5187/5186/5166 | run3dup med 5187/5186/5166
+  STAT mode=thread pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=3.84 mismatch=9.70 idle=4.21 | run2 4.96/6.07/4.51 | run3 4.46/5.80/3.77 | z(miss1 mis>match)=43.4 z(cyc1 mis>match)=2.3 z(cyc1 idle>match)=27.2
+  byrv rv=0 med match=9003 mismatch=9061 idle=10737
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1641207
+# CHUNK=32 steady misses/block PV1(complement)=35.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.56 random=22.48 (expect ~16) ; empty-read misses=12
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=8811 p10=7937 p90=11468 tmean=9114.8
+  run1 mismatch :n=1302 med=9027 p10=8066 p90=11490 tmean=9321.6
+  run1 idle     :n=1315 med=10255 p10=9177 p90=13765 tmean=10650.1
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=8811 mismatch=9027 idle=10255 DELTA(mis-match)=216 per-branch=6.75 | run3 med 5082/5081/5108 | run3dup med 5082/5081/5108
+  STAT mode=fork_shared pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=3.07 mismatch=9.44 idle=2.78 | run2 3.95/4.91/3.73 | run3 2.54/3.71/2.57 | z(miss1 mis>match)=44.1 z(cyc1 mis>match)=4.5 z(cyc1 idle>match)=25.2
+  byrv rv=0 med match=8811 mismatch=9027 idle=10255
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501446
+# CHUNK=32 steady misses/block PV1(complement)=36.29
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.21 random=20.88 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=14824 p10=12630 p90=20525 tmean=15103.1
+  run1 mismatch :n=1302 med=14903 p10=12749 p90=21141 tmean=15313.2
+  run1 idle     :n=1315 med=10023 p10=9071 p90=13347 tmean=10456.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=14824 mismatch=14903 idle=10023 DELTA(mis-match)=79 per-branch=2.47 | run3 med 5144/5143/5064 | run3dup med 5144/5143/5064
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=4.60 mismatch=10.39 idle=2.73 | run2 3.61/4.42/3.49 | run3 3.23/4.56/2.30 | z(miss1 mis>match)=42.9 z(cyc1 mis>match)=1.6 z(cyc1 idle>match)=-38.1
+  byrv rv=0 med match=14824 mismatch=14903 idle=10023
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1500781
+# CHUNK=32 steady misses/block PV1(complement)=35.04
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.17 random=22.77 (expect ~16) ; empty-read misses=8
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=15965 p10=12804 p90=27555 tmean=17922.5
+  run1 mismatch :n=1302 med=16075 p10=12863 p90=28538 tmean=18172.8
+  run1 idle     :n=1315 med=11763 p10=9236 p90=16907 tmean=11928.8
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=15965 mismatch=16075 idle=11763 DELTA(mis-match)=110 per-branch=3.44 | run3 med 5057/5082/5098 | run3dup med 5057/5082/5098
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.12 mismatch=12.72 idle=3.75 | run2 3.89/4.15/3.24 | run3 2.79/4.51/2.36 | z(miss1 mis>match)=43.0 z(cyc1 mis>match)=1.2 z(cyc1 idle>match)=-29.9
+  byrv rv=0 med match=15965 mismatch=16075 idle=11763
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1530428
+# CHUNK=32 steady misses/block PV1(complement)=35.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.44 random=20.79 (expect ~16) ; empty-read misses=7
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=15224 p10=12869 p90=22002 tmean=15735.6
+  run1 mismatch :n=1302 med=15288 p10=13029 p90=22769 tmean=15848.8
+  run1 idle     :n=1315 med=14452 p10=12387 p90=19297 tmean=14804.2
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=15224 mismatch=15288 idle=14452 DELTA(mis-match)=64 per-branch=2.00 | run3 med 5190/5189/5175 | run3dup med 5190/5189/5175
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=6.42 mismatch=6.59 idle=4.53 | run2 4.52/4.37/3.85 | run3 2.84/2.39/2.62 | z(miss1 mis>match)=-0.6 z(cyc1 mis>match)=1.3 z(cyc1 idle>match)=-8.1
+  byrv rv=0 med match=15224 mismatch=15288 idle=14452
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1596062
+# CHUNK=32 steady misses/block PV1(complement)=37.99
+# perf fds miss=7 br=8 errno-ish; branches/block=3647 (expect ~1057) ; misses/block fixed=2.27 random=20.88 (expect ~16) ; empty-read misses=11
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=14633 p10=11598 p90=22539 tmean=15173.0
+  run1 mismatch :n=1302 med=14460 p10=11508 p90=22479 tmean=15047.6
+  run1 idle     :n=1315 med=13775 p10=11343 p90=19200 tmean=14039.4
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=14633 mismatch=14460 idle=13775 DELTA(mis-match)=-173 per-branch=-5.41 | run3 med 5094/5094/5087 | run3dup med 5094/5094/5087
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=8.20 mismatch=6.94 idle=6.47 | run2 5.32/4.94/4.80 | run3 3.19/3.76/3.33 | z(miss1 mis>match)=-2.0 z(cyc1 mis>match)=-0.9 z(cyc1 idle>match)=-7.6
+  byrv rv=0 med match=14633 mismatch=14460 idle=13775
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501931
+# CHUNK=32 steady misses/block PV1(complement)=37.53
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=10.76 random=29.24 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x20 seed=55 vfn=0x20100000 tfn=0x20100020
+  run1 match    :n=1283 med=14467 p10=12639 p90=18434 tmean=14596.2
+  run1 mismatch :n=1302 med=14464 p10=12826 p90=19090 tmean=14753.5
+  run1 idle     :n=1315 med=10035 p10=9203 p90=12900 tmean=10503.7
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x20 cput=2 | run1 med match=14467 mismatch=14464 idle=10035 DELTA(mis-match)=-3 per-branch=-0.09 | run3 med 5093/5090/5057 | run3dup med 5093/5090/5057
+  STAT mode=fork_sep pat=1 vfix=0 off=0x20 cput=2 K=8 | MISS run1 mean match=6.45 mismatch=16.64 idle=4.86 | run2 4.49/5.29/4.60 | run3 3.08/4.15/2.88 | z(miss1 mis>match)=42.4 z(cyc1 mis>match)=2.1 z(cyc1 idle>match)=-38.0
+  byrv rv=0 med match=14467 mismatch=14464 idle=10035
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501336
+# CHUNK=32 steady misses/block PV1(complement)=36.71
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.22 random=21.14 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=55 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1283 med=14992 p10=13202 p90=21782 tmean=15442.9
+  run1 mismatch :n=1302 med=14936 p10=13216 p90=21260 tmean=15308.7
+  run1 idle     :n=1315 med=10306 p10=9353 p90=14463 tmean=10861.9
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=14992 mismatch=14936 idle=10306 DELTA(mis-match)=-56 per-branch=-1.75 | run3 med 5253/5240/5054 | run3dup med 5253/5240/5054
+  STAT mode=fork_sep pat=1 vfix=0 off=0x1000 cput=2 K=8 | MISS run1 mean match=7.24 mismatch=13.95 idle=3.81 | run2 5.06/6.04/3.88 | run3 3.90/5.53/2.80 | z(miss1 mis>match)=41.9 z(cyc1 mis>match)=-0.7 z(cyc1 idle>match)=-36.5
+  byrv rv=0 med match=14992 mismatch=14936 idle=10306
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501399
+# CHUNK=32 steady misses/block PV1(complement)=39.98
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.21 random=23.80 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=55 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1283 med=14798 p10=12959 p90=21548 tmean=15300.9
+  run1 mismatch :n=1302 med=15001 p10=13041 p90=22289 tmean=15547.5
+  run1 idle     :n=1315 med=10121 p10=9165 p90=13485 tmean=10596.4
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=14798 mismatch=15001 idle=10121 DELTA(mis-match)=203 per-branch=6.34 | run3 med 5118/5120/5049 | run3dup med 5118/5120/5049
+  STAT mode=fork_sep pat=1 vfix=0 off=0x10000 cput=2 K=8 | MISS run1 mean match=4.30 mismatch=11.83 idle=3.26 | run2 3.64/3.99/2.94 | run3 2.78/4.48/2.17 | z(miss1 mis>match)=44.0 z(cyc1 mis>match)=2.0 z(cyc1 idle>match)=-38.1
+  byrv rv=0 med match=14798 mismatch=15001 idle=10121
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501299
+# CHUNK=32 steady misses/block PV1(complement)=37.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.20 random=23.19 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=55 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1283 med=16226 p10=13061 p90=24218 tmean=17037.9
+  run1 mismatch :n=1302 med=16464 p10=13134 p90=24626 tmean=17169.8
+  run1 idle     :n=1315 med=11137 p10=9172 p90=14615 tmean=11171.6
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=16226 mismatch=16464 idle=11137 DELTA(mis-match)=238 per-branch=7.44 | run3 med 5161/5165/5106 | run3dup med 5161/5165/5106
+  STAT mode=fork_sep pat=1 vfix=0 off=0x100000 cput=2 K=8 | MISS run1 mean match=4.60 mismatch=14.16 idle=2.75 | run2 4.04/4.74/3.02 | run3 3.04/3.63/2.46 | z(miss1 mis>match)=43.8 z(cyc1 mis>match)=0.8 z(cyc1 idle>match)=-36.9
+  byrv rv=0 med match=16226 mismatch=16464 idle=11137
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+##### MAIN seed=55 CHUNK=32 PAT=0
+# rdcycle ok, delta for 100k loop = 1501012
+# CHUNK=32 steady misses/block PV1(complement)=25.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.38 random=19.96 (expect ~16) ; empty-read misses=10
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=5349 p10=5153 p90=5758 tmean=5372.1
+  run1 mismatch :n=1302 med=5342 p10=5164 p90=5733 tmean=5370.3
+  run1 idle     :n=1315 med=5338 p10=5168 p90=5649 tmean=5351.1
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=5349 mismatch=5342 idle=5338 DELTA(mis-match)=-7 per-branch=-0.22 | run3 med 5256/5265/5240 | run3dup med 5256/5265/5240
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=18.71 mismatch=18.93 idle=19.61 | run2 19.40/19.12/19.17 | run3 19.14/19.31/19.24 | z(miss1 mis>match)=1.6 z(cyc1 mis>match)=0.3 z(cyc1 idle>match)=-1.2
+  byrv rv=0 med match=5244 mismatch=5252 idle=5247
+  byrv rv=1 med match=5399 mismatch=5393 idle=5383
+# rdcycle ok, delta for 100k loop = 1501287
+# CHUNK=32 steady misses/block PV1(complement)=21.00
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=18.80 random=20.49 (expect ~16) ; empty-read misses=8
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=9235 p10=8558 p90=11994 tmean=9598.3
+  run1 mismatch :n=1302 med=9327 p10=8585 p90=12128 tmean=9715.8
+  run1 idle     :n=1315 med=11014 p10=10004 p90=14118 tmean=11430.7
+  SUMMARY mode=thread H=32 pat=0 off=0x0 cput=2 | run1 med match=9235 mismatch=9327 idle=11014 DELTA(mis-match)=92 per-branch=2.88 | run3 med 5381/5395/5367 | run3dup med 5381/5395/5367
+  STAT mode=thread pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=22.49 mismatch=23.72 idle=21.59 | run2 20.41/20.93/20.35 | run3 20.53/20.98/20.27 | z(miss1 mis>match)=5.5 z(cyc1 mis>match)=2.2 z(cyc1 idle>match)=28.2
+  byrv rv=0 med match=9149 mismatch=9224 idle=10661
+  byrv rv=1 med match=9333 mismatch=9452 idle=11221
+# rdcycle ok, delta for 100k loop = 1500907
+# CHUNK=32 steady misses/block PV1(complement)=26.34
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.54 random=19.00 (expect ~16) ; empty-read misses=11
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=10122 p10=8798 p90=12676 tmean=10271.4
+  run1 mismatch :n=1302 med=10200 p10=8743 p90=12635 tmean=10316.1
+  run1 idle     :n=1315 med=11569 p10=9666 p90=14995 tmean=11689.1
+  SUMMARY mode=fork_shared H=32 pat=0 off=0x0 cput=2 | run1 med match=10122 mismatch=10200 idle=11569 DELTA(mis-match)=78 per-branch=2.44 | run3 med 5338/5347/5311 | run3dup med 5338/5347/5311
+  STAT mode=fork_shared pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=20.99 mismatch=22.01 idle=21.63 | run2 20.48/20.25/20.33 | run3 19.77/19.74/19.83 | z(miss1 mis>match)=9.0 z(cyc1 mis>match)=0.7 z(cyc1 idle>match)=20.0
+  byrv rv=0 med match=10040 mismatch=10091 idle=11468
+  byrv rv=1 med match=10199 mismatch=10266 idle=11701
+# rdcycle ok, delta for 100k loop = 1523122
+# CHUNK=32 steady misses/block PV1(complement)=24.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.90 random=21.82 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=14687 p10=12856 p90=20354 tmean=15001.1
+  run1 mismatch :n=1302 med=14644 p10=12791 p90=20418 tmean=15004.3
+  run1 idle     :n=1315 med=10170 p10=9439 p90=13825 tmean=10719.0
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=2 | run1 med match=14687 mismatch=14644 idle=10170 DELTA(mis-match)=-43 per-branch=-1.34 | run3 med 5291/5295/5257 | run3dup med 5291/5295/5257
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=22.89 mismatch=23.94 idle=21.76 | run2 21.99/21.76/21.43 | run3 20.93/20.95/20.77 | z(miss1 mis>match)=6.4 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=-37.2
+  byrv rv=0 med match=14427 mismatch=14334 idle=10048
+  byrv rv=1 med match=15023 mismatch=15095 idle=10308
+# rdcycle ok, delta for 100k loop = 1685838
+# CHUNK=32 steady misses/block PV1(complement)=23.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.43 random=22.16 (expect ~16) ; empty-read misses=9
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=15059 p10=13057 p90=20819 tmean=15394.7
+  run1 mismatch :n=1302 med=15011 p10=13096 p90=20150 tmean=15280.5
+  run1 idle     :n=1315 med=10318 p10=9387 p90=14042 tmean=10779.3
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=2 | run1 med match=15059 mismatch=15011 idle=10318 DELTA(mis-match)=-48 per-branch=-1.50 | run3 med 5366/5372/5351 | run3dup med 5366/5372/5351
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=22.98 mismatch=22.51 idle=20.37 | run2 21.41/21.54/20.74 | run3 20.53/20.35/19.97 | z(miss1 mis>match)=2.2 z(cyc1 mis>match)=-0.7 z(cyc1 idle>match)=-37.6
+  byrv rv=0 med match=15099 mismatch=15003 idle=10295
+  byrv rv=1 med match=14955 mismatch=15031 idle=10372
+# rdcycle ok, delta for 100k loop = 1505293
+# CHUNK=32 steady misses/block PV1(complement)=26.28
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.43 random=20.70 (expect ~16) ; empty-read misses=12
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=13875 p10=11415 p90=20324 tmean=14414.4
+  run1 mismatch :n=1302 med=13930 p10=11386 p90=20951 tmean=14539.4
+  run1 idle     :n=1315 med=12903 p10=11068 p90=17028 tmean=13147.0
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=3 | run1 med match=13875 mismatch=13930 idle=12903 DELTA(mis-match)=55 per-branch=1.72 | run3 med 5374/5383/5375 | run3dup med 5374/5383/5375
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=24.67 mismatch=25.26 idle=23.04 | run2 22.46/21.81/21.17 | run3 20.84/21.09/20.35 | z(miss1 mis>match)=0.2 z(cyc1 mis>match)=0.5 z(cyc1 idle>match)=-10.1
+  byrv rv=0 med match=13728 mismatch=13936 idle=12811
+  byrv rv=1 med match=13975 mismatch=13930 idle=12969
+# rdcycle ok, delta for 100k loop = 1501173
+# CHUNK=32 steady misses/block PV1(complement)=23.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=14.37 random=22.32 (expect ~16) ; empty-read misses=12
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=13602 p10=11784 p90=18553 tmean=13906.2
+  run1 mismatch :n=1302 med=13586 p10=11737 p90=17590 tmean=13794.2
+  run1 idle     :n=1315 med=12927 p10=11444 p90=16618 tmean=13183.4
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=3 | run1 med match=13602 mismatch=13586 idle=12927 DELTA(mis-match)=-16 per-branch=-0.50 | run3 med 5261/5258/5262 | run3dup med 5261/5258/5262
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=24.08 mismatch=23.87 idle=23.85 | run2 21.68/21.10/21.74 | run3 20.22/20.01/19.77 | z(miss1 mis>match)=-0.4 z(cyc1 mis>match)=-0.6 z(cyc1 idle>match)=-8.3
+  byrv rv=0 med match=13579 mismatch=13493 idle=12823
+  byrv rv=1 med match=13658 mismatch=13707 idle=13032
+# rdcycle ok, delta for 100k loop = 1722438
+# CHUNK=32 steady misses/block PV1(complement)=23.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.38 random=22.52 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x20 seed=55 vfn=0x20100000 tfn=0x20100020
+  run1 match    :n=1283 med=14789 p10=12876 p90=20423 tmean=15119.6
+  run1 mismatch :n=1302 med=14873 p10=12912 p90=20875 tmean=15167.3
+  run1 idle     :n=1315 med=10302 p10=9418 p90=14187 tmean=10809.9
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x20 cput=2 | run1 med match=14789 mismatch=14873 idle=10302 DELTA(mis-match)=84 per-branch=2.62 | run3 med 5300/5305/5233 | run3dup med 5300/5305/5233
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x20 cput=2 K=8 | MISS run1 mean match=25.40 mismatch=25.56 idle=23.86 | run2 23.21/22.75/21.39 | run3 21.62/21.14/20.27 | z(miss1 mis>match)=-1.6 z(cyc1 mis>match)=0.5 z(cyc1 idle>match)=-36.7
+  byrv rv=0 med match=14635 mismatch=14820 idle=10221
+  byrv rv=1 med match=14856 mismatch=14907 idle=10347
+# rdcycle ok, delta for 100k loop = 1500698
+# CHUNK=32 steady misses/block PV1(complement)=23.04
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=14.37 random=21.77 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x1000 seed=55 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1283 med=16141 p10=13461 p90=24518 tmean=16928.6
+  run1 mismatch :n=1302 med=16263 p10=13316 p90=24488 tmean=16907.2
+  run1 idle     :n=1315 med=10999 p10=9599 p90=15048 tmean=11367.9
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x1000 cput=2 | run1 med match=16141 mismatch=16263 idle=10999 DELTA(mis-match)=122 per-branch=3.81 | run3 med 5416/5419/5307 | run3dup med 5416/5419/5307
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x1000 cput=2 K=8 | MISS run1 mean match=22.48 mismatch=22.26 idle=21.27 | run2 21.33/21.29/21.28 | run3 19.99/20.52/20.12 | z(miss1 mis>match)=0.5 z(cyc1 mis>match)=-0.0 z(cyc1 idle>match)=-36.8
+  byrv rv=0 med match=16107 mismatch=16185 idle=10762
+  byrv rv=1 med match=16207 mismatch=16282 idle=11237
+# rdcycle ok, delta for 100k loop = 1501615
+# CHUNK=32 steady misses/block PV1(complement)=25.95
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.39 random=21.20 (expect ~16) ; empty-read misses=4
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x10000 seed=55 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1283 med=15421 p10=13322 p90=22552 tmean=15889.5
+  run1 mismatch :n=1302 med=15345 p10=13239 p90=22424 tmean=15790.3
+  run1 idle     :n=1315 med=10329 p10=9334 p90=14406 tmean=10886.2
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x10000 cput=2 | run1 med match=15421 mismatch=15345 idle=10329 DELTA(mis-match)=-76 per-branch=-2.38 | run3 med 5362/5371/5343 | run3dup med 5362/5371/5343
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x10000 cput=2 K=8 | MISS run1 mean match=21.24 mismatch=22.18 idle=21.06 | run2 21.20/21.04/21.11 | run3 20.31/20.03/20.20 | z(miss1 mis>match)=3.4 z(cyc1 mis>match)=-0.4 z(cyc1 idle>match)=-37.1
+  byrv rv=0 med match=15200 mismatch=15237 idle=10160
+  byrv rv=1 med match=15585 mismatch=15528 idle=10459
+# rdcycle ok, delta for 100k loop = 1501164
+# CHUNK=32 steady misses/block PV1(complement)=25.47
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.75 random=20.24 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x100000 seed=55 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1283 med=15144 p10=13226 p90=22715 tmean=15722.7
+  run1 mismatch :n=1302 med=15262 p10=13278 p90=21805 tmean=15691.0
+  run1 idle     :n=1315 med=10545 p10=9426 p90=14342 tmean=10980.3
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x100000 cput=2 | run1 med match=15144 mismatch=15262 idle=10545 DELTA(mis-match)=118 per-branch=3.69 | run3 med 5387/5389/5309 | run3dup med 5387/5389/5309
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x100000 cput=2 K=8 | MISS run1 mean match=21.89 mismatch=22.59 idle=20.71 | run2 20.88/20.71/20.67 | run3 20.49/20.88/20.10 | z(miss1 mis>match)=2.9 z(cyc1 mis>match)=0.3 z(cyc1 idle>match)=-37.0
+  byrv rv=0 med match=14960 mismatch=15110 idle=10471
+  byrv rv=1 med match=15292 mismatch=15374 idle=10579
+##### MAIN seed=55 CHUNK=64 VFIX=1 PAT=1
+# rdcycle ok, delta for 100k loop = 1502308
+# CHUNK=64 steady misses/block PV1(complement)=41.58
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=8.40 random=26.34 (expect ~16) ; empty-read misses=5
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=12194 p10=11641 p90=14917 tmean=12609.2
+  run1 mismatch :n=1302 med=12105 p10=11619 p90=14823 tmean=12493.5
+  run1 idle     :n=1315 med=12160 p10=11786 p90=14921 tmean=12523.3
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=12194 mismatch=12105 idle=12160 DELTA(mis-match)=-89 per-branch=-2.78 | run3 med 11798/11756/11757 | run3dup med 11798/11756/11757
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=40.76 mismatch=41.72 idle=42.99 | run2 41.33/41.24/40.82 | run3 40.85/41.17/40.08 | z(miss1 mis>match)=24.2 z(cyc1 mis>match)=-2.4 z(cyc1 idle>match)=1.7
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=12194 mismatch=12105 idle=12160
+# rdcycle ok, delta for 100k loop = 1833577
+# CHUNK=64 steady misses/block PV1(complement)=39.44
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=4.25 random=23.01 (expect ~16) ; empty-read misses=12
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=23900 p10=21275 p90=34911 tmean=24775.1
+  run1 mismatch :n=1302 med=23868 p10=21342 p90=34812 tmean=24566.8
+  run1 idle     :n=1315 med=25790 p10=22981 p90=36776 tmean=26630.9
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=23900 mismatch=23868 idle=25790 DELTA(mis-match)=-32 per-branch=-1.00 | run3 med 12075/12073/12120 | run3dup med 12075/12073/12120
+  STAT mode=thread pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=42.98 mismatch=43.97 idle=43.06 | run2 39.87/40.21/39.77 | run3 41.15/41.09/41.11 | z(miss1 mis>match)=11.8 z(cyc1 mis>match)=-0.7 z(cyc1 idle>match)=14.3
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=23900 mismatch=23868 idle=25790
+# rdcycle ok, delta for 100k loop = 1910325
+# CHUNK=64 steady misses/block PV1(complement)=41.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=9.33 random=30.32 (expect ~16) ; empty-read misses=15
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=24635 p10=21122 p90=38050 tmean=26126.8
+  run1 mismatch :n=1302 med=24234 p10=21226 p90=38117 tmean=25957.3
+  run1 idle     :n=1315 med=26359 p10=22899 p90=42400 tmean=28279.7
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=24635 mismatch=24234 idle=26359 DELTA(mis-match)=-401 per-branch=-12.53 | run3 med 12070/12173/12111 | run3dup med 12070/12173/12111
+  STAT mode=fork_shared pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=38.29 mismatch=38.86 idle=40.18 | run2 39.53/39.37/38.91 | run3 38.74/38.39/38.72 | z(miss1 mis>match)=3.4 z(cyc1 mis>match)=-0.8 z(cyc1 idle>match)=10.9
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=24635 mismatch=24234 idle=26359
+# rdcycle ok, delta for 100k loop = 1501809
+# CHUNK=64 steady misses/block PV1(complement)=42.00
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.83 random=25.36 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=31842 p10=28801 p90=45020 tmean=32787.8
+  run1 mismatch :n=1302 med=31873 p10=28750 p90=44082 tmean=32711.4
+  run1 idle     :n=1315 med=25474 p10=22718 p90=33291 tmean=25909.8
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=31842 mismatch=31873 idle=25474 DELTA(mis-match)=31 per-branch=0.97 | run3 med 11827/11853/11786 | run3dup med 11827/11853/11786
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=39.61 mismatch=39.49 idle=40.19 | run2 41.84/40.92/39.44 | run3 40.63/40.03/39.27 | z(miss1 mis>match)=-3.5 z(cyc1 mis>match)=-0.4 z(cyc1 idle>match)=-33.9
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=31842 mismatch=31873 idle=25474
+# rdcycle ok, delta for 100k loop = 1501383
+# CHUNK=64 steady misses/block PV1(complement)=40.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.16 random=26.16 (expect ~16) ; empty-read misses=7
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=31855 p10=28786 p90=46797 tmean=32780.3
+  run1 mismatch :n=1302 med=31547 p10=28566 p90=44554 tmean=32497.6
+  run1 idle     :n=1315 med=25684 p10=22713 p90=32741 tmean=26093.7
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=31855 mismatch=31547 idle=25684 DELTA(mis-match)=-308 per-branch=-9.62 | run3 med 11880/11849/11824 | run3dup med 11880/11849/11824
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=40.28 mismatch=40.00 idle=41.14 | run2 41.11/40.95/40.45 | run3 39.28/39.18/39.08 | z(miss1 mis>match)=3.1 z(cyc1 mis>match)=-1.5 z(cyc1 idle>match)=-33.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=31855 mismatch=31547 idle=25684
+# rdcycle ok, delta for 100k loop = 1500326
+# CHUNK=64 steady misses/block PV1(complement)=37.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=8.39 random=25.04 (expect ~16) ; empty-read misses=5
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=28962 p10=25880 p90=42581 tmean=30045.6
+  run1 mismatch :n=1302 med=28824 p10=25690 p90=43906 tmean=30161.0
+  run1 idle     :n=1315 med=27963 p10=25201 p90=36416 tmean=28391.2
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=28962 mismatch=28824 idle=27963 DELTA(mis-match)=-138 per-branch=-4.31 | run3 med 11948/11940/11978 | run3dup med 11948/11940/11978
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=45.13 mismatch=45.69 idle=45.19 | run2 41.93/41.91/41.64 | run3 41.12/41.34/41.24 | z(miss1 mis>match)=0.5 z(cyc1 mis>match)=-0.3 z(cyc1 idle>match)=-8.4
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=28962 mismatch=28824 idle=27963
+# rdcycle ok, delta for 100k loop = 1500885
+# CHUNK=64 steady misses/block PV1(complement)=37.09
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.00 random=24.34 (expect ~16) ; empty-read misses=8
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=32240 p10=26981 p90=50983 tmean=34816.8
+  run1 mismatch :n=1302 med=31700 p10=27001 p90=50516 tmean=34408.3
+  run1 idle     :n=1315 med=29570 p10=25828 p90=43670 tmean=31128.2
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=32240 mismatch=31700 idle=29570 DELTA(mis-match)=-540 per-branch=-16.88 | run3 med 12130/12088/12104 | run3dup med 12130/12088/12104
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=46.98 mismatch=45.51 idle=45.73 | run2 42.88/42.42/42.30 | run3 41.49/41.55/41.81 | z(miss1 mis>match)=-3.3 z(cyc1 mis>match)=-0.9 z(cyc1 idle>match)=-11.1
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=32240 mismatch=31700 idle=29570
+# rdcycle ok, delta for 100k loop = 1560655
+# CHUNK=64 steady misses/block PV1(complement)=39.05
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.51 random=25.27 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x40 seed=55 vfn=0x20100000 tfn=0x20100040
+  run1 match    :n=1283 med=32416 p10=29217 p90=49782 tmean=33965.0
+  run1 mismatch :n=1302 med=32211 p10=29055 p90=49118 tmean=33682.6
+  run1 idle     :n=1315 med=25448 p10=22964 p90=34028 tmean=25938.4
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x40 cput=2 | run1 med match=32416 mismatch=32211 idle=25448 DELTA(mis-match)=-205 per-branch=-6.41 | run3 med 11879/11885/11864 | run3dup med 11879/11885/11864
+  STAT mode=fork_sep pat=1 vfix=1 off=0x40 cput=2 K=8 | MISS run1 mean match=37.62 mismatch=38.62 idle=38.79 | run2 39.38/38.56/37.88 | run3 38.11/37.67/37.10 | z(miss1 mis>match)=17.8 z(cyc1 mis>match)=-1.0 z(cyc1 idle>match)=-34.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=32416 mismatch=32211 idle=25448
+# rdcycle ok, delta for 100k loop = 1500977
+# CHUNK=64 steady misses/block PV1(complement)=38.05
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.11 random=24.19 (expect ~16) ; empty-read misses=13
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=55 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1283 med=32415 p10=28906 p90=50926 tmean=34453.1
+  run1 mismatch :n=1302 med=32360 p10=29079 p90=54500 tmean=35017.0
+  run1 idle     :n=1315 med=25280 p10=22676 p90=35952 tmean=26010.7
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=32415 mismatch=32360 idle=25280 DELTA(mis-match)=-55 per-branch=-1.72 | run3 med 12606/12673/11809 | run3dup med 12606/12673/11809
+  STAT mode=fork_sep pat=1 vfix=1 off=0x1000 cput=2 K=8 | MISS run1 mean match=37.93 mismatch=38.32 idle=38.68 | run2 38.39/38.39/37.81 | run3 37.53/38.07/37.49 | z(miss1 mis>match)=7.8 z(cyc1 mis>match)=0.8 z(cyc1 idle>match)=-32.9
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=32415 mismatch=32360 idle=25280
+# rdcycle ok, delta for 100k loop = 1501426
+# CHUNK=64 steady misses/block PV1(complement)=38.81
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.17 random=22.85 (expect ~16) ; empty-read misses=6
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=55 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1283 med=31639 p10=28770 p90=44675 tmean=32609.5
+  run1 mismatch :n=1302 med=32031 p10=28844 p90=42418 tmean=32840.2
+  run1 idle     :n=1315 med=25194 p10=22725 p90=31775 tmean=25495.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=31639 mismatch=32031 idle=25194 DELTA(mis-match)=392 per-branch=12.25 | run3 med 11830/11814/11803 | run3dup med 11830/11814/11803
+  STAT mode=fork_sep pat=1 vfix=1 off=0x10000 cput=2 K=8 | MISS run1 mean match=38.35 mismatch=38.97 idle=38.31 | run2 38.75/38.69/37.46 | run3 38.66/37.99/36.47 | z(miss1 mis>match)=5.6 z(cyc1 mis>match)=1.7 z(cyc1 idle>match)=-35.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=31639 mismatch=32031 idle=25194
+# rdcycle ok, delta for 100k loop = 1501796
+# CHUNK=64 steady misses/block PV1(complement)=41.73
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.11 random=27.00 (expect ~16) ; empty-read misses=4
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=55 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1283 med=33257 p10=29266 p90=55537 tmean=36110.4
+  run1 mismatch :n=1302 med=32965 p10=29254 p90=53826 tmean=35381.2
+  run1 idle     :n=1315 med=25447 p10=22813 p90=36844 tmean=26583.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=33257 mismatch=32965 idle=25447 DELTA(mis-match)=-292 per-branch=-9.12 | run3 med 11799/11830/11822 | run3dup med 11799/11830/11822
+  STAT mode=fork_sep pat=1 vfix=1 off=0x100000 cput=2 K=8 | MISS run1 mean match=40.50 mismatch=40.76 idle=41.13 | run2 41.99/41.99/40.61 | run3 40.55/40.77/40.70 | z(miss1 mis>match)=7.4 z(cyc1 mis>match)=-1.3 z(cyc1 idle>match)=-31.9
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=33257 mismatch=32965 idle=25447
+##### MAIN seed=55 CHUNK=64 VFIX=0 PAT=1
+# rdcycle ok, delta for 100k loop = 1503713
+# CHUNK=64 steady misses/block PV1(complement)=40.23
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.17 random=25.80 (expect ~16) ; empty-read misses=12
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=12637 p10=11261 p90=16382 tmean=12907.2
+  run1 mismatch :n=1302 med=12509 p10=11246 p90=15996 tmean=12831.0
+  run1 idle     :n=1315 med=12260 p10=11447 p90=15372 tmean=12588.7
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=12637 mismatch=12509 idle=12260 DELTA(mis-match)=-128 per-branch=-4.00 | run3 med 11639/11593/11558 | run3dup med 11639/11593/11558
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=6.08 mismatch=7.23 idle=5.86 | run2 6.82/7.03/5.93 | run3 6.36/6.66/6.03 | z(miss1 mis>match)=27.5 z(cyc1 mis>match)=-0.9 z(cyc1 idle>match)=-1.5
+  byrv rv=0 med match=12637 mismatch=12509 idle=12260
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501144
+# CHUNK=64 steady misses/block PV1(complement)=38.62
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=4.26 random=22.20 (expect ~16) ; empty-read misses=8
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=22882 p10=20635 p90=28952 tmean=23136.0
+  run1 mismatch :n=1302 med=22978 p10=20599 p90=28546 tmean=23187.3
+  run1 idle     :n=1315 med=24518 p10=21974 p90=31098 tmean=24740.6
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=22882 mismatch=22978 idle=24518 DELTA(mis-match)=96 per-branch=3.00 | run3 med 11255/11269/11287 | run3dup med 11255/11269/11287
+  STAT mode=thread pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=8.79 mismatch=9.94 idle=7.98 | run2 5.90/6.87/5.41 | run3 6.39/6.79/6.45 | z(miss1 mis>match)=29.3 z(cyc1 mis>match)=0.7 z(cyc1 idle>match)=15.7
+  byrv rv=0 med match=22882 mismatch=22978 idle=24518
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501903
+# CHUNK=64 steady misses/block PV1(complement)=42.67
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.17 random=26.82 (expect ~16) ; empty-read misses=7
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=22363 p10=20018 p90=27615 tmean=22572.0
+  run1 mismatch :n=1302 med=22375 p10=20062 p90=27574 tmean=22524.6
+  run1 idle     :n=1315 med=23955 p10=21537 p90=29385 tmean=24154.0
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=22363 mismatch=22375 idle=23955 DELTA(mis-match)=12 per-branch=0.38 | run3 med 11183/11186/11170 | run3dup med 11183/11186/11170
+  STAT mode=fork_shared pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.69 mismatch=7.69 idle=5.48 | run2 6.30/7.05/6.24 | run3 5.35/5.86/5.77 | z(miss1 mis>match)=44.0 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=16.2
+  byrv rv=0 med match=22363 mismatch=22375 idle=23955
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1543040
+# CHUNK=64 steady misses/block PV1(complement)=38.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.29 random=23.75 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=31722 p10=28393 p90=46624 tmean=32874.9
+  run1 mismatch :n=1302 med=31654 p10=28429 p90=47396 tmean=33129.5
+  run1 idle     :n=1315 med=24599 p10=21992 p90=32922 tmean=25094.4
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=31722 mismatch=31654 idle=24599 DELTA(mis-match)=-68 per-branch=-2.12 | run3 med 11212/11210/11217 | run3dup med 11212/11210/11217
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=4.59 mismatch=6.87 idle=4.62 | run2 5.18/6.31/5.14 | run3 4.01/5.27/3.82 | z(miss1 mis>match)=43.0 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-34.4
+  byrv rv=0 med match=31722 mismatch=31654 idle=24599
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1500834
+# CHUNK=64 steady misses/block PV1(complement)=38.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.15 random=25.46 (expect ~16) ; empty-read misses=13
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=30944 p10=28079 p90=50607 tmean=32655.7
+  run1 mismatch :n=1302 med=31043 p10=28188 p90=47929 tmean=32481.3
+  run1 idle     :n=1315 med=24564 p10=21933 p90=36059 tmean=25254.1
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=30944 mismatch=31043 idle=24564 DELTA(mis-match)=99 per-branch=3.09 | run3 med 11246/11250/11229 | run3dup med 11246/11250/11229
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=6.55 mismatch=8.40 idle=6.63 | run2 5.96/6.98/6.24 | run3 6.10/6.71/6.11 | z(miss1 mis>match)=37.7 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-32.3
+  byrv rv=0 med match=30944 mismatch=31043 idle=24564
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501538
+# CHUNK=64 steady misses/block PV1(complement)=39.05
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.12 random=22.73 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=29094 p10=26132 p90=41779 tmean=30410.3
+  run1 mismatch :n=1302 med=28943 p10=26222 p90=41507 tmean=30383.2
+  run1 idle     :n=1315 med=27308 p10=24845 p90=35250 tmean=27755.4
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=29094 mismatch=28943 idle=27308 DELTA(mis-match)=-151 per-branch=-4.72 | run3 med 11247/11287/11231 | run3dup med 11247/11287/11231
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=7.32 mismatch=7.21 idle=6.37 | run2 6.02/6.09/6.10 | run3 4.99/4.82/4.54 | z(miss1 mis>match)=-0.7 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=-15.1
+  byrv rv=0 med match=29094 mismatch=28943 idle=27308
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1550333
+# CHUNK=64 steady misses/block PV1(complement)=38.38
+# perf fds miss=7 br=8 errno-ish; branches/block=2392 (expect ~1057) ; misses/block fixed=7.73 random=23.68 (expect ~16) ; empty-read misses=12
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=28909 p10=25977 p90=39602 tmean=29952.3
+  run1 mismatch :n=1302 med=28792 p10=25905 p90=39809 tmean=29766.4
+  run1 idle     :n=1315 med=27069 p10=24621 p90=33129 tmean=27373.0
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=28909 mismatch=28792 idle=27069 DELTA(mis-match)=-117 per-branch=-3.66 | run3 med 11296/11275/11275 | run3dup med 11296/11275/11275
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=5.34 mismatch=5.88 idle=6.66 | run2 4.44/4.62/4.71 | run3 4.16/4.47/4.19 | z(miss1 mis>match)=-0.6 z(cyc1 mis>match)=-1.1 z(cyc1 idle>match)=-16.3
+  byrv rv=0 med match=28909 mismatch=28792 idle=27069
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501083
+# CHUNK=64 steady misses/block PV1(complement)=40.67
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.12 random=22.44 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x40 seed=55 vfn=0x20100000 tfn=0x20100040
+  run1 match    :n=1283 med=30927 p10=28047 p90=42118 tmean=31806.2
+  run1 mismatch :n=1302 med=31201 p10=28128 p90=43289 tmean=32273.5
+  run1 idle     :n=1315 med=24335 p10=22014 p90=29470 tmean=24597.9
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x40 cput=2 | run1 med match=30927 mismatch=31201 idle=24335 DELTA(mis-match)=274 per-branch=8.56 | run3 med 11170/11181/11177 | run3dup med 11170/11181/11177
+  STAT mode=fork_sep pat=1 vfix=0 off=0x40 cput=2 K=8 | MISS run1 mean match=4.28 mismatch=6.70 idle=4.27 | run2 4.83/5.47/3.40 | run3 3.92/5.08/4.03 | z(miss1 mis>match)=45.1 z(cyc1 mis>match)=1.5 z(cyc1 idle>match)=-37.3
+  byrv rv=0 med match=30927 mismatch=31201 idle=24335
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1503221
+# CHUNK=64 steady misses/block PV1(complement)=41.06
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.11 random=23.45 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=55 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1283 med=31811 p10=28197 p90=49589 tmean=33425.8
+  run1 mismatch :n=1302 med=32083 p10=28358 p90=51273 tmean=34035.0
+  run1 idle     :n=1315 med=24452 p10=21826 p90=32429 tmean=24992.1
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=31811 mismatch=32083 idle=24452 DELTA(mis-match)=272 per-branch=8.50 | run3 med 12246/12219/11261 | run3dup med 12246/12219/11261
+  STAT mode=fork_sep pat=1 vfix=0 off=0x1000 cput=2 K=8 | MISS run1 mean match=5.36 mismatch=8.18 idle=5.17 | run2 4.49/5.39/4.45 | run3 4.77/5.31/4.79 | z(miss1 mis>match)=39.2 z(cyc1 mis>match)=1.5 z(cyc1 idle>match)=-34.5
+  byrv rv=0 med match=31811 mismatch=32083 idle=24452
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501730
+# CHUNK=64 steady misses/block PV1(complement)=42.20
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.17 random=24.95 (expect ~16) ; empty-read misses=11
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=55 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1283 med=31843 p10=28512 p90=51934 tmean=34207.9
+  run1 mismatch :n=1302 med=31681 p10=28390 p90=50376 tmean=33587.4
+  run1 idle     :n=1315 med=25114 p10=22398 p90=34192 tmean=25738.9
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=31843 mismatch=31681 idle=25114 DELTA(mis-match)=-162 per-branch=-5.06 | run3 med 11229/11231/11248 | run3dup med 11229/11231/11248
+  STAT mode=fork_sep pat=1 vfix=0 off=0x10000 cput=2 K=8 | MISS run1 mean match=5.15 mismatch=7.23 idle=4.88 | run2 4.89/5.21/4.08 | run3 4.52/5.26/4.28 | z(miss1 mis>match)=39.6 z(cyc1 mis>match)=-1.7 z(cyc1 idle>match)=-33.4
+  byrv rv=0 med match=31843 mismatch=31681 idle=25114
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501178
+# CHUNK=64 steady misses/block PV1(complement)=41.80
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.26 random=25.43 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=55 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1283 med=33459 p10=28713 p90=57779 tmean=36634.0
+  run1 mismatch :n=1302 med=34167 p10=29127 p90=61012 tmean=38015.6
+  run1 idle     :n=1315 med=25031 p10=22132 p90=37567 tmean=26275.0
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=33459 mismatch=34167 idle=25031 DELTA(mis-match)=708 per-branch=22.12 | run3 med 11288/11335/11333 | run3dup med 11288/11335/11333
+  STAT mode=fork_sep pat=1 vfix=0 off=0x100000 cput=2 K=8 | MISS run1 mean match=5.87 mismatch=8.64 idle=5.89 | run2 5.07/5.97/4.72 | run3 5.07/6.98/4.99 | z(miss1 mis>match)=39.8 z(cyc1 mis>match)=2.9 z(cyc1 idle>match)=-31.5
+  byrv rv=0 med match=33459 mismatch=34167 idle=25031
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+##### MAIN seed=55 CHUNK=64 PAT=0
+# rdcycle ok, delta for 100k loop = 1501036
+# CHUNK=64 steady misses/block PV1(complement)=28.88
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.88 random=24.65 (expect ~16) ; empty-read misses=10
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=12385 p10=11690 p90=15367 tmean=12893.8
+  run1 mismatch :n=1302 med=12435 p10=11733 p90=15274 tmean=12904.9
+  run1 idle     :n=1315 med=12111 p10=11650 p90=14759 tmean=12492.5
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=12385 mismatch=12435 idle=12111 DELTA(mis-match)=50 per-branch=1.56 | run3 med 11409/11417/11417 | run3dup med 11409/11417/11417
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=22.03 mismatch=22.26 idle=21.98 | run2 20.17/20.49/20.62 | run3 21.81/21.87/21.81 | z(miss1 mis>match)=2.4 z(cyc1 mis>match)=0.8 z(cyc1 idle>match)=-6.8
+  byrv rv=0 med match=12247 mismatch=12341 idle=11930
+  byrv rv=1 med match=12535 mismatch=12536 idle=12191
+# rdcycle ok, delta for 100k loop = 1502635
+# CHUNK=64 steady misses/block PV1(complement)=26.18
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=15.30 random=20.48 (expect ~16) ; empty-read misses=8
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=23503 p10=21021 p90=30650 tmean=23860.2
+  run1 mismatch :n=1302 med=23315 p10=20952 p90=31174 tmean=23721.0
+  run1 idle     :n=1315 med=25113 p10=22547 p90=33702 tmean=25538.8
+  SUMMARY mode=thread H=32 pat=0 off=0x0 cput=2 | run1 med match=23503 mismatch=23315 idle=25113 DELTA(mis-match)=-188 per-branch=-5.88 | run3 med 11772/11789/11908 | run3dup med 11772/11789/11908
+  STAT mode=thread pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=26.74 mismatch=26.95 idle=27.07 | run2 23.55/24.02/23.18 | run3 23.95/24.74/24.38 | z(miss1 mis>match)=0.7 z(cyc1 mis>match)=-1.8 z(cyc1 idle>match)=15.3
+  byrv rv=0 med match=23453 mismatch=23317 idle=24894
+  byrv rv=1 med match=23532 mismatch=23315 idle=25287
+# rdcycle ok, delta for 100k loop = 1502344
+# CHUNK=64 steady misses/block PV1(complement)=30.45
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=19.17 random=24.68 (expect ~16) ; empty-read misses=11
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=23065 p10=20697 p90=31088 tmean=23547.6
+  run1 mismatch :n=1302 med=23335 p10=20749 p90=32326 tmean=23903.1
+  run1 idle     :n=1315 med=24888 p10=22345 p90=34710 tmean=25504.4
+  SUMMARY mode=fork_shared H=32 pat=0 off=0x0 cput=2 | run1 med match=23065 mismatch=23335 idle=24888 DELTA(mis-match)=270 per-branch=8.44 | run3 med 11467/11506/11521 | run3dup med 11467/11506/11521
+  STAT mode=fork_shared pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=24.96 mismatch=24.86 idle=25.60 | run2 23.99/24.17/23.97 | run3 23.93/24.14/24.25 | z(miss1 mis>match)=1.9 z(cyc1 mis>match)=2.6 z(cyc1 idle>match)=16.4
+  byrv rv=0 med match=22846 mismatch=23283 idle=24755
+  byrv rv=1 med match=23323 mismatch=23365 idle=25027
+# rdcycle ok, delta for 100k loop = 1608323
+# CHUNK=64 steady misses/block PV1(complement)=30.11
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.20 random=24.43 (expect ~16) ; empty-read misses=7
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=31668 p10=28747 p90=43395 tmean=32558.6
+  run1 mismatch :n=1302 med=31941 p10=28721 p90=45419 tmean=33072.7
+  run1 idle     :n=1315 med=24558 p10=22241 p90=29477 tmean=24819.6
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=2 | run1 med match=31668 mismatch=31941 idle=24558 DELTA(mis-match)=273 per-branch=8.53 | run3 med 11597/11624/11606 | run3dup med 11597/11624/11606
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=23.78 mismatch=24.85 idle=24.66 | run2 24.23/24.05/23.30 | run3 23.76/23.52/22.99 | z(miss1 mis>match)=2.0 z(cyc1 mis>match)=1.9 z(cyc1 idle>match)=-37.9
+  byrv rv=0 med match=31535 mismatch=31885 idle=24348
+  byrv rv=1 med match=31779 mismatch=32023 idle=24766
+# rdcycle ok, delta for 100k loop = 1501690
+# CHUNK=64 steady misses/block PV1(complement)=29.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=18.97 random=26.19 (expect ~16) ; empty-read misses=9
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=31473 p10=28549 p90=43489 tmean=32405.3
+  run1 mismatch :n=1302 med=31546 p10=28485 p90=45635 tmean=32806.7
+  run1 idle     :n=1315 med=24838 p10=22475 p90=30148 tmean=25055.3
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=2 | run1 med match=31473 mismatch=31546 idle=24838 DELTA(mis-match)=73 per-branch=2.28 | run3 med 11522/11552/11517 | run3dup med 11522/11552/11517
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=23.93 mismatch=24.40 idle=25.30 | run2 23.65/23.78/23.81 | run3 23.23/23.51/23.51 | z(miss1 mis>match)=2.1 z(cyc1 mis>match)=0.8 z(cyc1 idle>match)=-36.6
+  byrv rv=0 med match=31377 mismatch=31246 idle=24704
+  byrv rv=1 med match=31562 mismatch=31816 idle=24951
+# rdcycle ok, delta for 100k loop = 1236711
+# CHUNK=64 steady misses/block PV1(complement)=27.91
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.14 random=25.55 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=29721 p10=26543 p90=39888 tmean=30499.3
+  run1 mismatch :n=1302 med=29714 p10=26602 p90=40790 tmean=30837.5
+  run1 idle     :n=1315 med=28042 p10=25542 p90=34587 tmean=28475.5
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=3 | run1 med match=29721 mismatch=29714 idle=28042 DELTA(mis-match)=-7 per-branch=-0.22 | run3 med 11614/11649/11639 | run3dup med 11614/11649/11639
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=25.63 mismatch=26.49 idle=26.24 | run2 22.16/22.50/22.54 | run3 22.50/22.78/22.75 | z(miss1 mis>match)=-0.2 z(cyc1 mis>match)=1.3 z(cyc1 idle>match)=-12.6
+  byrv rv=0 med match=29542 mismatch=29471 idle=27823
+  byrv rv=1 med match=29885 mismatch=30066 idle=28200
+# rdcycle ok, delta for 100k loop = 1787900
+# CHUNK=64 steady misses/block PV1(complement)=28.29
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.21 random=25.59 (expect ~16) ; empty-read misses=5
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=55 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1283 med=30316 p10=26627 p90=50323 tmean=32687.4
+  run1 mismatch :n=1302 med=30262 p10=26484 p90=50379 tmean=32463.6
+  run1 idle     :n=1315 med=28419 p10=25529 p90=42366 tmean=29758.8
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=3 | run1 med match=30316 mismatch=30262 idle=28419 DELTA(mis-match)=-54 per-branch=-1.69 | run3 med 11810/11786/11815 | run3dup med 11810/11786/11815
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=28.90 mismatch=29.12 idle=29.57 | run2 24.72/25.72/25.84 | run3 24.74/26.08/26.08 | z(miss1 mis>match)=1.2 z(cyc1 mis>match)=-0.7 z(cyc1 idle>match)=-11.3
+  byrv rv=0 med match=29911 mismatch=29655 idle=28182
+  byrv rv=1 med match=30709 mismatch=30739 idle=28610
+# rdcycle ok, delta for 100k loop = 1659319
+# CHUNK=64 steady misses/block PV1(complement)=28.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.21 random=24.68 (expect ~16) ; empty-read misses=17
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x40 seed=55 vfn=0x20100000 tfn=0x20100040
+  run1 match    :n=1283 med=31892 p10=29006 p90=45632 tmean=32916.5
+  run1 mismatch :n=1302 med=31790 p10=28986 p90=43970 tmean=32723.9
+  run1 idle     :n=1315 med=25185 p10=22745 p90=31951 tmean=25531.7
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x40 cput=2 | run1 med match=31892 mismatch=31790 idle=25185 DELTA(mis-match)=-102 per-branch=-3.19 | run3 med 11675/11646/11658 | run3dup med 11675/11646/11658
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x40 cput=2 K=8 | MISS run1 mean match=24.63 mismatch=23.70 idle=26.30 | run2 23.63/23.61/23.26 | run3 23.25/23.05/22.57 | z(miss1 mis>match)=-1.9 z(cyc1 mis>match)=-1.0 z(cyc1 idle>match)=-35.6
+  byrv rv=0 med match=31666 mismatch=31709 idle=24932
+  byrv rv=1 med match=32178 mismatch=31812 idle=25393
+# rdcycle ok, delta for 100k loop = 1501263
+# CHUNK=64 steady misses/block PV1(complement)=29.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=18.21 random=27.84 (expect ~16) ; empty-read misses=22
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x1000 seed=55 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1283 med=31575 p10=28704 p90=46167 tmean=32983.0
+  run1 mismatch :n=1302 med=31910 p10=28688 p90=47992 tmean=33449.5
+  run1 idle     :n=1315 med=25395 p10=22699 p90=32597 tmean=25817.2
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x1000 cput=2 | run1 med match=31575 mismatch=31910 idle=25395 DELTA(mis-match)=335 per-branch=10.47 | run3 med 12551/12570/11658 | run3dup med 12551/12570/11658
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x1000 cput=2 K=8 | MISS run1 mean match=24.83 mismatch=25.56 idle=26.14 | run2 23.30/24.30/23.36 | run3 23.25/23.59/24.31 | z(miss1 mis>match)=-0.1 z(cyc1 mis>match)=1.6 z(cyc1 idle>match)=-34.1
+  byrv rv=0 med match=31253 mismatch=31683 idle=25199
+  byrv rv=1 med match=31799 mismatch=32127 idle=25475
+# rdcycle ok, delta for 100k loop = 1501057
+# CHUNK=64 steady misses/block PV1(complement)=29.62
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=19.16 random=25.09 (expect ~16) ; empty-read misses=16
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x10000 seed=55 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1283 med=33172 p10=29018 p90=56093 tmean=36321.2
+  run1 mismatch :n=1302 med=33364 p10=29148 p90=57047 tmean=36360.4
+  run1 idle     :n=1315 med=25523 p10=22619 p90=37933 tmean=26888.5
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x10000 cput=2 | run1 med match=33172 mismatch=33364 idle=25523 DELTA(mis-match)=192 per-branch=6.00 | run3 med 11663/11640/11663 | run3dup med 11663/11640/11663
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x10000 cput=2 K=8 | MISS run1 mean match=24.72 mismatch=25.94 idle=26.09 | run2 23.70/24.36/24.26 | run3 23.82/24.29/24.34 | z(miss1 mis>match)=2.2 z(cyc1 mis>match)=0.3 z(cyc1 idle>match)=-30.5
+  byrv rv=0 med match=33046 mismatch=33149 idle=25295
+  byrv rv=1 med match=33416 mismatch=33613 idle=25802
+# rdcycle ok, delta for 100k loop = 1501620
+# CHUNK=64 steady misses/block PV1(complement)=32.16
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=20.23 random=27.23 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x100000 seed=55 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1283 med=32336 p10=29159 p90=47659 tmean=33804.1
+  run1 mismatch :n=1302 med=32590 p10=29233 p90=49266 tmean=34269.7
+  run1 idle     :n=1315 med=25049 p10=22545 p90=33961 tmean=25480.8
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x100000 cput=2 | run1 med match=32336 mismatch=32590 idle=25049 DELTA(mis-match)=254 per-branch=7.94 | run3 med 11540/11566/11550 | run3dup med 11540/11566/11550
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x100000 cput=2 K=8 | MISS run1 mean match=23.53 mismatch=23.76 idle=25.36 | run2 23.21/22.98/23.00 | run3 23.06/23.12/22.96 | z(miss1 mis>match)=1.5 z(cyc1 mis>match)=1.6 z(cyc1 idle>match)=-34.6
+  byrv rv=0 med match=32175 mismatch=32680 idle=24788
+  byrv rv=1 med match=32582 mismatch=32532 idle=25257
+##### MAIN seed=66 CHUNK=32 VFIX=1 PAT=1
+# rdcycle ok, delta for 100k loop = 1501202
+# CHUNK=32 steady misses/block PV1(complement)=36.32
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.19 random=20.41 (expect ~16) ; empty-read misses=7
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=5423 p10=5341 p90=5755 tmean=5444.6
+  run1 mismatch :n=1293 med=5403 p10=5364 p90=5665 tmean=5431.7
+  run1 idle     :n=1313 med=5360 p10=5293 p90=5572 tmean=5369.4
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=5423 mismatch=5403 idle=5360 DELTA(mis-match)=-20 per-branch=-0.62 | run3 med 5388/5397/5354 | run3dup med 5388/5397/5354
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=35.22 mismatch=35.31 idle=34.93 | run2 35.11/35.49/34.99 | run3 34.90/34.61/35.45 | z(miss1 mis>match)=-8.4 z(cyc1 mis>match)=-4.0 z(cyc1 idle>match)=-21.0
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=5423 mismatch=5403 idle=5360
+# rdcycle ok, delta for 100k loop = 1609887
+# CHUNK=32 steady misses/block PV1(complement)=34.91
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=5.30 random=24.27 (expect ~16) ; empty-read misses=9
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=9653 p10=8814 p90=12841 tmean=10080.6
+  run1 mismatch :n=1293 med=9617 p10=8872 p90=12821 tmean=10035.2
+  run1 idle     :n=1313 med=11199 p10=10356 p90=15202 tmean=11684.2
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=9653 mismatch=9617 idle=11199 DELTA(mis-match)=-36 per-branch=-1.12 | run3 med 5483/5541/5518 | run3dup med 5483/5541/5518
+  STAT mode=thread pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=41.34 mismatch=38.96 idle=41.42 | run2 34.35/37.63/38.15 | run3 32.62/36.72/37.62 | z(miss1 mis>match)=-24.0 z(cyc1 mis>match)=0.3 z(cyc1 idle>match)=24.5
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=9653 mismatch=9617 idle=11199
+# rdcycle ok, delta for 100k loop = 1501785
+# CHUNK=32 steady misses/block PV1(complement)=35.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.25 random=20.66 (expect ~16) ; empty-read misses=4
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=9302 p10=8579 p90=11969 tmean=9612.0
+  run1 mismatch :n=1293 med=9289 p10=8628 p90=12066 tmean=9701.5
+  run1 idle     :n=1313 med=10667 p10=9760 p90=14011 tmean=11115.1
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=9302 mismatch=9289 idle=10667 DELTA(mis-match)=-13 per-branch=-0.41 | run3 med 5450/5482/5468 | run3dup med 5450/5482/5468
+  STAT mode=fork_shared pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=39.78 mismatch=36.43 idle=41.24 | run2 39.11/39.38/39.33 | run3 35.72/38.36/37.91 | z(miss1 mis>match)=-26.4 z(cyc1 mis>match)=1.4 z(cyc1 idle>match)=25.8
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=9302 mismatch=9289 idle=10667
+# rdcycle ok, delta for 100k loop = 1629196
+# CHUNK=32 steady misses/block PV1(complement)=37.00
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.22 random=25.73 (expect ~16) ; empty-read misses=6
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=15368 p10=13325 p90=23372 tmean=16120.2
+  run1 mismatch :n=1293 med=15194 p10=13246 p90=23863 tmean=16113.3
+  run1 idle     :n=1313 med=10657 p10=9735 p90=14654 tmean=11214.1
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=15368 mismatch=15194 idle=10657 DELTA(mis-match)=-174 per-branch=-5.44 | run3 med 5470/5499/5499 | run3dup med 5470/5499/5499
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=43.81 mismatch=38.82 idle=40.36 | run2 42.10/40.77/41.39 | run3 37.62/40.20/38.81 | z(miss1 mis>match)=-39.8 z(cyc1 mis>match)=-1.0 z(cyc1 idle>match)=-36.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=15368 mismatch=15194 idle=10657
+# rdcycle ok, delta for 100k loop = 1501215
+# CHUNK=32 steady misses/block PV1(complement)=36.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.64 random=20.11 (expect ~16) ; empty-read misses=16
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=14794 p10=13336 p90=20003 tmean=15180.0
+  run1 mismatch :n=1293 med=14708 p10=13351 p90=19110 tmean=15078.0
+  run1 idle     :n=1313 med=10483 p10=9830 p90=13257 tmean=10871.4
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=14794 mismatch=14708 idle=10483 DELTA(mis-match)=-86 per-branch=-2.69 | run3 med 5462/5500/5441 | run3dup med 5462/5500/5441
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=42.28 mismatch=39.76 idle=40.40 | run2 41.01/41.60/41.42 | run3 37.15/39.92/39.10 | z(miss1 mis>match)=-24.9 z(cyc1 mis>match)=-0.9 z(cyc1 idle>match)=-39.4
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=14794 mismatch=14708 idle=10483
+# rdcycle ok, delta for 100k loop = 1501029
+# CHUNK=32 steady misses/block PV1(complement)=39.25
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.16 random=20.19 (expect ~16) ; empty-read misses=18
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=13479 p10=11884 p90=17294 tmean=13725.1
+  run1 mismatch :n=1293 med=13301 p10=11764 p90=17804 tmean=13633.8
+  run1 idle     :n=1313 med=13072 p10=11643 p90=16732 tmean=13361.9
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=13479 mismatch=13301 idle=13072 DELTA(mis-match)=-178 per-branch=-5.56 | run3 med 5477/5473/5467 | run3dup med 5477/5473/5467
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=41.37 mismatch=40.77 idle=40.63 | run2 38.59/37.95/38.75 | run3 38.08/37.34/36.67 | z(miss1 mis>match)=-0.1 z(cyc1 mis>match)=-1.5 z(cyc1 idle>match)=-5.0
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=13479 mismatch=13301 idle=13072
+# rdcycle ok, delta for 100k loop = 1501657
+# CHUNK=32 steady misses/block PV1(complement)=36.38
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.19 random=20.41 (expect ~16) ; empty-read misses=24
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=13292 p10=11770 p90=17401 tmean=13607.3
+  run1 mismatch :n=1293 med=13268 p10=11861 p90=17554 tmean=13632.6
+  run1 idle     :n=1313 med=12930 p10=11565 p90=15716 tmean=13167.3
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=13292 mismatch=13268 idle=12930 DELTA(mis-match)=-24 per-branch=-0.75 | run3 med 5427/5426/5421 | run3dup med 5427/5426/5421
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=41.87 mismatch=41.39 idle=40.50 | run2 38.21/38.58/38.54 | run3 36.81/36.19/36.44 | z(miss1 mis>match)=1.3 z(cyc1 mis>match)=0.5 z(cyc1 idle>match)=-5.7
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=13292 mismatch=13268 idle=12930
+# rdcycle ok, delta for 100k loop = 1505125
+# CHUNK=32 steady misses/block PV1(complement)=37.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.25 random=20.93 (expect ~16) ; empty-read misses=13
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x20 seed=66 vfn=0x20100000 tfn=0x20100020
+  run1 match    :n=1294 med=17080 p10=14748 p90=25107 tmean=17969.6
+  run1 mismatch :n=1293 med=17162 p10=14697 p90=24880 tmean=17952.9
+  run1 idle     :n=1313 med=11240 p10=10165 p90=15957 tmean=11662.0
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x20 cput=2 | run1 med match=17080 mismatch=17162 idle=11240 DELTA(mis-match)=82 per-branch=2.56 | run3 med 5593/5571/5451 | run3dup med 5593/5571/5451
+  STAT mode=fork_sep pat=1 vfix=1 off=0x20 cput=2 K=8 | MISS run1 mean match=42.51 mismatch=36.93 idle=37.23 | run2 39.10/38.80/38.41 | run3 36.65/36.91/36.98 | z(miss1 mis>match)=-43.3 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=-38.0
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=17080 mismatch=17162 idle=11240
+# rdcycle ok, delta for 100k loop = 1622892
+# CHUNK=32 steady misses/block PV1(complement)=35.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.21 random=23.74 (expect ~16) ; empty-read misses=16
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=66 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1294 med=16110 p10=13795 p90=22356 tmean=16553.5
+  run1 mismatch :n=1293 med=16119 p10=13759 p90=23040 tmean=16671.0
+  run1 idle     :n=1313 med=11483 p10=10042 p90=15564 tmean=11758.1
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=16110 mismatch=16119 idle=11483 DELTA(mis-match)=9 per-branch=0.28 | run3 med 5590/5590/5429 | run3dup med 5590/5590/5429
+  STAT mode=fork_sep pat=1 vfix=1 off=0x1000 cput=2 K=8 | MISS run1 mean match=40.19 mismatch=36.96 idle=37.76 | run2 37.44/37.53/38.33 | run3 35.68/36.14/37.12 | z(miss1 mis>match)=-31.3 z(cyc1 mis>match)=0.5 z(cyc1 idle>match)=-36.4
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=16110 mismatch=16119 idle=11483
+# rdcycle ok, delta for 100k loop = 1501955
+# CHUNK=32 steady misses/block PV1(complement)=33.62
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.23 random=24.05 (expect ~16) ; empty-read misses=13
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=66 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1294 med=15452 p10=13576 p90=20859 tmean=15722.4
+  run1 mismatch :n=1293 med=15387 p10=13497 p90=20502 tmean=15696.9
+  run1 idle     :n=1313 med=10483 p10=9662 p90=13673 tmean=10941.5
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=15452 mismatch=15387 idle=10483 DELTA(mis-match)=-65 per-branch=-2.03 | run3 med 5442/5447/5397 | run3dup med 5442/5447/5397
+  STAT mode=fork_sep pat=1 vfix=1 off=0x10000 cput=2 K=8 | MISS run1 mean match=42.17 mismatch=37.68 idle=40.91 | run2 40.63/41.37/40.67 | run3 36.53/38.47/37.10 | z(miss1 mis>match)=-34.0 z(cyc1 mis>match)=-0.3 z(cyc1 idle>match)=-38.8
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=15452 mismatch=15387 idle=10483
+# rdcycle ok, delta for 100k loop = 1501816
+# CHUNK=32 steady misses/block PV1(complement)=38.77
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.19 random=20.26 (expect ~16) ; empty-read misses=15
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=66 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1294 med=16045 p10=13636 p90=24380 tmean=16844.3
+  run1 mismatch :n=1293 med=16069 p10=13661 p90=24883 tmean=16904.0
+  run1 idle     :n=1313 med=10834 p10=9698 p90=15272 tmean=11367.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=16045 mismatch=16069 idle=10834 DELTA(mis-match)=24 per-branch=0.75 | run3 med 5560/5579/5506 | run3dup med 5560/5579/5506
+  STAT mode=fork_sep pat=1 vfix=1 off=0x100000 cput=2 K=8 | MISS run1 mean match=40.76 mismatch=38.88 idle=41.04 | run2 43.44/41.46/40.80 | run3 39.22/40.18/39.13 | z(miss1 mis>match)=-15.4 z(cyc1 mis>match)=0.5 z(cyc1 idle>match)=-36.6
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=16045 mismatch=16069 idle=10834
+##### MAIN seed=66 CHUNK=32 VFIX=0 PAT=1
+# rdcycle ok, delta for 100k loop = 1501508
+# CHUNK=32 steady misses/block PV1(complement)=37.28
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.25 random=21.16 (expect ~16) ; empty-read misses=6
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=5197 p10=5120 p90=5839 tmean=5270.2
+  run1 mismatch :n=1293 med=5305 p10=5184 p90=6022 tmean=5366.8
+  run1 idle     :n=1313 med=5177 p10=5075 p90=5594 tmean=5210.7
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=5197 mismatch=5305 idle=5177 DELTA(mis-match)=108 per-branch=3.38 | run3 med 5126/5118/5103 | run3dup med 5126/5118/5103
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=2.44 mismatch=7.73 idle=2.96 | run2 2.30/2.87/2.44 | run3 2.54/3.55/2.11 | z(miss1 mis>match)=44.9 z(cyc1 mis>match)=15.6 z(cyc1 idle>match)=-8.3
+  byrv rv=0 med match=5197 mismatch=5305 idle=5177
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501191
+# CHUNK=32 steady misses/block PV1(complement)=33.68
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=5.30 random=21.50 (expect ~16) ; empty-read misses=5
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=9659 p10=8477 p90=12750 tmean=9938.7
+  run1 mismatch :n=1293 med=9779 p10=8589 p90=12804 tmean=10034.6
+  run1 idle     :n=1313 med=11215 p10=9803 p90=15068 tmean=11537.9
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=9659 mismatch=9779 idle=11215 DELTA(mis-match)=120 per-branch=3.75 | run3 med 5272/5286/5179 | run3dup med 5272/5286/5179
+  STAT mode=thread pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=4.64 mismatch=11.37 idle=5.17 | run2 5.27/6.47/5.22 | run3 4.93/5.16/5.09 | z(miss1 mis>match)=43.3 z(cyc1 mis>match)=2.0 z(cyc1 idle>match)=22.2
+  byrv rv=0 med match=9659 mismatch=9779 idle=11215
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1708602
+# CHUNK=32 steady misses/block PV1(complement)=34.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.23 random=22.52 (expect ~16) ; empty-read misses=6
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=8808 p10=7975 p90=11621 tmean=9207.4
+  run1 mismatch :n=1293 med=8844 p10=8037 p90=11592 tmean=9220.8
+  run1 idle     :n=1313 med=9949 p10=9059 p90=13462 tmean=10456.2
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=8808 mismatch=8844 idle=9949 DELTA(mis-match)=36 per-branch=1.12 | run3 med 5043/5050/5029 | run3dup med 5043/5050/5029
+  STAT mode=fork_shared pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=3.25 mismatch=9.77 idle=3.66 | run2 3.75/4.40/2.92 | run3 2.46/3.78/2.15 | z(miss1 mis>match)=43.9 z(cyc1 mis>match)=1.0 z(cyc1 idle>match)=21.3
+  byrv rv=0 med match=8808 mismatch=8844 idle=9949
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1606420
+# CHUNK=32 steady misses/block PV1(complement)=34.05
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.18 random=20.57 (expect ~16) ; empty-read misses=5
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=14766 p10=12741 p90=21642 tmean=15220.7
+  run1 mismatch :n=1293 med=14802 p10=12781 p90=22244 tmean=15244.9
+  run1 idle     :n=1313 med=10395 p10=9121 p90=14458 tmean=10797.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=14766 mismatch=14802 idle=10395 DELTA(mis-match)=36 per-branch=1.12 | run3 med 5071/5078/5044 | run3dup med 5071/5078/5044
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.52 mismatch=10.75 idle=3.22 | run2 3.52/4.96/3.04 | run3 3.05/4.51/2.23 | z(miss1 mis>match)=43.3 z(cyc1 mis>match)=0.1 z(cyc1 idle>match)=-36.0
+  byrv rv=0 med match=14766 mismatch=14802 idle=10395
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1610406
+# CHUNK=32 steady misses/block PV1(complement)=35.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.21 random=23.38 (expect ~16) ; empty-read misses=7
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=14455 p10=12685 p90=20534 tmean=14769.2
+  run1 mismatch :n=1293 med=14603 p10=12798 p90=20759 tmean=14940.5
+  run1 idle     :n=1313 med=10070 p10=9178 p90=13668 tmean=10604.7
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=14455 mismatch=14603 idle=10070 DELTA(mis-match)=148 per-branch=4.62 | run3 med 5061/5054/5047 | run3dup med 5061/5054/5047
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=4.71 mismatch=12.32 idle=3.03 | run2 3.77/4.89/3.42 | run3 3.05/3.75/2.10 | z(miss1 mis>match)=43.9 z(cyc1 mis>match)=1.7 z(cyc1 idle>match)=-37.1
+  byrv rv=0 med match=14455 mismatch=14603 idle=10070
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501680
+# CHUNK=32 steady misses/block PV1(complement)=35.91
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.14 random=25.29 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=12838 p10=11167 p90=17186 tmean=13158.0
+  run1 mismatch :n=1293 med=12893 p10=11191 p90=17550 tmean=13200.9
+  run1 idle     :n=1313 med=12497 p10=11027 p90=16340 tmean=12784.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=12838 mismatch=12893 idle=12497 DELTA(mis-match)=55 per-branch=1.72 | run3 med 5087/5084/5087 | run3dup med 5087/5084/5087
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=6.55 mismatch=6.04 idle=6.77 | run2 5.30/5.96/4.79 | run3 3.93/4.11/2.87 | z(miss1 mis>match)=-0.0 z(cyc1 mis>match)=0.3 z(cyc1 idle>match)=-4.4
+  byrv rv=0 med match=12838 mismatch=12893 idle=12497
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1502164
+# CHUNK=32 steady misses/block PV1(complement)=37.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.21 random=22.23 (expect ~16) ; empty-read misses=9
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=12322 p10=10968 p90=15095 tmean=12579.4
+  run1 mismatch :n=1293 med=12364 p10=10980 p90=15482 tmean=12623.1
+  run1 idle     :n=1313 med=12086 p10=10898 p90=14950 tmean=12399.6
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=12322 mismatch=12364 idle=12086 DELTA(mis-match)=42 per-branch=1.31 | run3 med 5051/5047/5044 | run3dup med 5051/5047/5044
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=5.50 mismatch=5.36 idle=6.17 | run2 5.28/5.18/3.97 | run3 3.95/3.75/3.51 | z(miss1 mis>match)=-0.8 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-3.0
+  byrv rv=0 med match=12322 mismatch=12364 idle=12086
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501469
+# CHUNK=32 steady misses/block PV1(complement)=39.90
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.62 random=21.36 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x20 seed=66 vfn=0x20100000 tfn=0x20100020
+  run1 match    :n=1294 med=14757 p10=12668 p90=21037 tmean=15145.6
+  run1 mismatch :n=1293 med=14711 p10=12723 p90=21392 tmean=15128.3
+  run1 idle     :n=1313 med=9953 p10=9098 p90=13712 tmean=10524.8
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x20 cput=2 | run1 med match=14757 mismatch=14711 idle=9953 DELTA(mis-match)=-46 per-branch=-1.44 | run3 med 5092/5100/5041 | run3dup med 5092/5100/5041
+  STAT mode=fork_sep pat=1 vfix=0 off=0x20 cput=2 K=8 | MISS run1 mean match=5.45 mismatch=14.50 idle=3.80 | run2 3.84/4.81/4.11 | run3 3.33/3.87/2.99 | z(miss1 mis>match)=42.9 z(cyc1 mis>match)=0.5 z(cyc1 idle>match)=-37.1
+  byrv rv=0 med match=14757 mismatch=14711 idle=9953
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1713273
+# CHUNK=32 steady misses/block PV1(complement)=36.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.09 random=22.19 (expect ~16) ; empty-read misses=11
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=66 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1294 med=14906 p10=12981 p90=21120 tmean=15351.8
+  run1 mismatch :n=1293 med=15113 p10=13148 p90=21040 tmean=15442.8
+  run1 idle     :n=1313 med=10267 p10=9345 p90=13653 tmean=10753.7
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=14906 mismatch=15113 idle=10267 DELTA(mis-match)=207 per-branch=6.47 | run3 med 5195/5198/5091 | run3dup med 5195/5198/5091
+  STAT mode=fork_sep pat=1 vfix=0 off=0x1000 cput=2 K=8 | MISS run1 mean match=4.04 mismatch=14.01 idle=2.94 | run2 3.65/5.22/3.07 | run3 3.04/4.32/2.19 | z(miss1 mis>match)=44.1 z(cyc1 mis>match)=2.0 z(cyc1 idle>match)=-38.0
+  byrv rv=0 med match=14906 mismatch=15113 idle=10267
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501646
+# CHUNK=32 steady misses/block PV1(complement)=34.99
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.20 random=23.36 (expect ~16) ; empty-read misses=14
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=66 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1294 med=14280 p10=12745 p90=19580 tmean=14749.5
+  run1 mismatch :n=1293 med=14493 p10=12907 p90=19041 tmean=14804.4
+  run1 idle     :n=1313 med=9986 p10=9230 p90=12932 tmean=10435.8
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=14280 mismatch=14493 idle=9986 DELTA(mis-match)=213 per-branch=6.66 | run3 med 5166/5177/5146 | run3dup med 5166/5177/5146
+  STAT mode=fork_sep pat=1 vfix=0 off=0x10000 cput=2 K=8 | MISS run1 mean match=4.47 mismatch=10.61 idle=3.26 | run2 4.03/4.94/3.49 | run3 3.14/4.93/2.47 | z(miss1 mis>match)=43.3 z(cyc1 mis>match)=1.8 z(cyc1 idle>match)=-38.6
+  byrv rv=0 med match=14280 mismatch=14493 idle=9986
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1621372
+# CHUNK=32 steady misses/block PV1(complement)=36.00
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=2.17 random=23.03 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=66 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1294 med=15448 p10=13178 p90=24445 tmean=16261.2
+  run1 mismatch :n=1293 med=15533 p10=13269 p90=24799 tmean=16459.1
+  run1 idle     :n=1313 med=10285 p10=9248 p90=14928 tmean=10865.6
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=15448 mismatch=15533 idle=10285 DELTA(mis-match)=85 per-branch=2.66 | run3 med 5093/5087/5080 | run3dup med 5093/5087/5080
+  STAT mode=fork_sep pat=1 vfix=0 off=0x100000 cput=2 K=8 | MISS run1 mean match=3.72 mismatch=10.99 idle=2.81 | run2 4.41/4.73/3.45 | run3 2.74/4.13/2.48 | z(miss1 mis>match)=42.8 z(cyc1 mis>match)=1.4 z(cyc1 idle>match)=-36.2
+  byrv rv=0 med match=15448 mismatch=15533 idle=10285
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+##### MAIN seed=66 CHUNK=32 PAT=0
+# rdcycle ok, delta for 100k loop = 1501051
+# CHUNK=32 steady misses/block PV1(complement)=23.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.45 random=20.00 (expect ~16) ; empty-read misses=11
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=5403 p10=5250 p90=5668 tmean=5393.8
+  run1 mismatch :n=1293 med=5388 p10=5247 p90=5667 tmean=5385.9
+  run1 idle     :n=1313 med=5395 p10=5257 p90=5578 tmean=5386.5
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=5403 mismatch=5388 idle=5395 DELTA(mis-match)=-15 per-branch=-0.47 | run3 med 5269/5261/5257 | run3dup med 5269/5261/5257
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=19.19 mismatch=19.71 idle=19.08 | run2 19.35/18.90/19.53 | run3 19.48/19.01/18.80 | z(miss1 mis>match)=0.4 z(cyc1 mis>match)=-1.6 z(cyc1 idle>match)=0.0
+  byrv rv=0 med match=5281 mismatch=5289 idle=5299
+  byrv rv=1 med match=5433 mismatch=5423 idle=5446
+# rdcycle ok, delta for 100k loop = 1501394
+# CHUNK=32 steady misses/block PV1(complement)=22.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=19.68 random=23.91 (expect ~16) ; empty-read misses=24
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=9479 p10=8655 p90=12497 tmean=9905.2
+  run1 mismatch :n=1293 med=9402 p10=8646 p90=12677 tmean=9841.6
+  run1 idle     :n=1313 med=10999 p10=10020 p90=14898 tmean=11539.7
+  SUMMARY mode=thread H=32 pat=0 off=0x0 cput=2 | run1 med match=9479 mismatch=9402 idle=10999 DELTA(mis-match)=-77 per-branch=-2.41 | run3 med 5391/5395/5342 | run3dup med 5391/5395/5342
+  STAT mode=thread pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=22.79 mismatch=23.93 idle=21.54 | run2 20.71/20.75/20.81 | run3 20.57/20.39/19.81 | z(miss1 mis>match)=6.5 z(cyc1 mis>match)=-0.8 z(cyc1 idle>match)=24.3
+  byrv rv=0 med match=9413 mismatch=9358 idle=10885
+  byrv rv=1 med match=9551 mismatch=9487 idle=11121
+# rdcycle ok, delta for 100k loop = 1501532
+# CHUNK=32 steady misses/block PV1(complement)=23.01
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.42 random=19.50 (expect ~16) ; empty-read misses=12
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=8949 p10=8201 p90=11529 tmean=9349.8
+  run1 mismatch :n=1293 med=8912 p10=8188 p90=11684 tmean=9321.0
+  run1 idle     :n=1313 med=10328 p10=9374 p90=13438 tmean=10797.2
+  SUMMARY mode=fork_shared H=32 pat=0 off=0x0 cput=2 | run1 med match=8949 mismatch=8912 idle=10328 DELTA(mis-match)=-37 per-branch=-1.16 | run3 med 5322/5317/5305 | run3dup med 5322/5317/5305
+  STAT mode=fork_shared pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=20.01 mismatch=20.85 idle=19.85 | run2 21.18/20.39/20.09 | run3 20.51/19.82/19.67 | z(miss1 mis>match)=5.0 z(cyc1 mis>match)=-1.0 z(cyc1 idle>match)=24.6
+  byrv rv=0 med match=8875 mismatch=8833 idle=10153
+  byrv rv=1 med match=9037 mismatch=8947 idle=10579
+# rdcycle ok, delta for 100k loop = 1687872
+# CHUNK=32 steady misses/block PV1(complement)=24.79
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.41 random=22.54 (expect ~16) ; empty-read misses=14
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=15076 p10=12870 p90=23534 tmean=15714.3
+  run1 mismatch :n=1293 med=15139 p10=12879 p90=22855 tmean=15752.3
+  run1 idle     :n=1313 med=10410 p10=9444 p90=14864 tmean=11063.2
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=2 | run1 med match=15076 mismatch=15139 idle=10410 DELTA(mis-match)=63 per-branch=1.97 | run3 med 5286/5287/5259 | run3dup med 5286/5287/5259
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=21.63 mismatch=22.43 idle=20.84 | run2 21.30/20.61/20.56 | run3 20.36/19.73/19.77 | z(miss1 mis>match)=1.9 z(cyc1 mis>match)=0.7 z(cyc1 idle>match)=-34.9
+  byrv rv=0 med match=14946 mismatch=15181 idle=10237
+  byrv rv=1 med match=15240 mismatch=15130 idle=10575
+# rdcycle ok, delta for 100k loop = 1692200
+# CHUNK=32 steady misses/block PV1(complement)=23.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.41 random=22.01 (expect ~16) ; empty-read misses=12
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=14552 p10=12984 p90=19875 tmean=14946.0
+  run1 mismatch :n=1293 med=14621 p10=12903 p90=19182 tmean=14884.4
+  run1 idle     :n=1313 med=10178 p10=9374 p90=13340 tmean=10664.0
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=2 | run1 med match=14552 mismatch=14621 idle=10178 DELTA(mis-match)=69 per-branch=2.16 | run3 med 5338/5337/5328 | run3dup med 5338/5337/5328
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=22.94 mismatch=23.53 idle=20.69 | run2 21.94/21.56/20.22 | run3 20.19/19.67/19.05 | z(miss1 mis>match)=1.8 z(cyc1 mis>match)=-0.6 z(cyc1 idle>match)=-38.3
+  byrv rv=0 med match=14547 mismatch=14459 idle=10071
+  byrv rv=1 med match=14568 mismatch=14636 idle=10261
+# rdcycle ok, delta for 100k loop = 1501358
+# CHUNK=32 steady misses/block PV1(complement)=23.04
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.11 random=19.55 (expect ~16) ; empty-read misses=11
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=15435 p10=11895 p90=22891 tmean=15872.4
+  run1 mismatch :n=1293 med=15412 p10=11894 p90=23510 tmean=15954.3
+  run1 idle     :n=1313 med=14588 p10=11531 p90=20360 tmean=14833.0
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=3 | run1 med match=15435 mismatch=15412 idle=14588 DELTA(mis-match)=-23 per-branch=-0.72 | run3 med 5306/5297/5289 | run3dup med 5306/5297/5289
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=26.57 mismatch=25.78 idle=25.38 | run2 23.17/23.22/21.39 | run3 21.43/21.12/19.85 | z(miss1 mis>match)=-2.1 z(cyc1 mis>match)=0.5 z(cyc1 idle>match)=-6.4
+  byrv rv=0 med match=15413 mismatch=15327 idle=14348
+  byrv rv=1 med match=15485 mismatch=15586 idle=14885
+# rdcycle ok, delta for 100k loop = 1501064
+# CHUNK=32 steady misses/block PV1(complement)=24.05
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.18 random=20.64 (expect ~16) ; empty-read misses=5
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=13135 p10=11519 p90=17690 tmean=13497.2
+  run1 mismatch :n=1293 med=13195 p10=11550 p90=18020 tmean=13537.4
+  run1 idle     :n=1313 med=12752 p10=11316 p90=16902 tmean=13152.0
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=3 | run1 med match=13135 mismatch=13195 idle=12752 DELTA(mis-match)=60 per-branch=1.88 | run3 med 5329/5311/5314 | run3dup med 5329/5311/5314
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=21.27 mismatch=21.58 idle=21.68 | run2 20.75/19.90/19.65 | run3 19.17/18.96/18.92 | z(miss1 mis>match)=-1.9 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-4.4
+  byrv rv=0 med match=12965 mismatch=13061 idle=12681
+  byrv rv=1 med match=13315 mismatch=13372 idle=12857
+# rdcycle ok, delta for 100k loop = 1501741
+# CHUNK=32 steady misses/block PV1(complement)=23.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.83 random=20.15 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x20 seed=66 vfn=0x20100000 tfn=0x20100020
+  run1 match    :n=1294 med=14982 p10=13118 p90=19030 tmean=15206.0
+  run1 mismatch :n=1293 med=14861 p10=13135 p90=19393 tmean=15190.1
+  run1 idle     :n=1313 med=10387 p10=9524 p90=13172 tmean=10785.1
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x20 cput=2 | run1 med match=14982 mismatch=14861 idle=10387 DELTA(mis-match)=-121 per-branch=-3.78 | run3 med 5350/5341/5331 | run3dup med 5350/5341/5331
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x20 cput=2 K=8 | MISS run1 mean match=23.18 mismatch=22.47 idle=21.47 | run2 22.30/22.04/20.85 | run3 20.73/20.55/19.35 | z(miss1 mis>match)=-2.5 z(cyc1 mis>match)=-0.2 z(cyc1 idle>match)=-39.1
+  byrv rv=0 med match=14729 mismatch=14780 idle=10415
+  byrv rv=1 med match=15264 mismatch=14977 idle=10383
+# rdcycle ok, delta for 100k loop = 1501680
+# CHUNK=32 steady misses/block PV1(complement)=23.11
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.18 random=19.61 (expect ~16) ; empty-read misses=6
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x1000 seed=66 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1294 med=15308 p10=13409 p90=21918 tmean=15743.5
+  run1 mismatch :n=1293 med=15104 p10=13344 p90=22479 tmean=15663.9
+  run1 idle     :n=1313 med=10703 p10=9774 p90=14347 tmean=11192.0
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x1000 cput=2 | run1 med match=15308 mismatch=15104 idle=10703 DELTA(mis-match)=-204 per-branch=-6.38 | run3 med 5375/5373/5317 | run3dup med 5375/5373/5317
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x1000 cput=2 K=8 | MISS run1 mean match=22.83 mismatch=22.03 idle=20.22 | run2 20.74/20.86/19.50 | run3 19.84/19.74/19.23 | z(miss1 mis>match)=-2.7 z(cyc1 mis>match)=-1.4 z(cyc1 idle>match)=-37.5
+  byrv rv=0 med match=15345 mismatch=14994 idle=10664
+  byrv rv=1 med match=15271 mismatch=15257 idle=10769
+# rdcycle ok, delta for 100k loop = 1643611
+# CHUNK=32 steady misses/block PV1(complement)=23.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=14.39 random=22.88 (expect ~16) ; empty-read misses=16
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x10000 seed=66 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1294 med=14844 p10=13340 p90=19791 tmean=15262.3
+  run1 mismatch :n=1293 med=15081 p10=13415 p90=19984 tmean=15404.1
+  run1 idle     :n=1313 med=10285 p10=9422 p90=13193 tmean=10715.7
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x10000 cput=2 | run1 med match=14844 mismatch=15081 idle=10285 DELTA(mis-match)=237 per-branch=7.41 | run3 med 5391/5384/5309 | run3dup med 5391/5384/5309
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x10000 cput=2 K=8 | MISS run1 mean match=22.32 mismatch=22.64 idle=20.25 | run2 21.81/21.18/20.63 | run3 20.72/19.79/19.57 | z(miss1 mis>match)=2.5 z(cyc1 mis>match)=1.5 z(cyc1 idle>match)=-39.1
+  byrv rv=0 med match=14789 mismatch=15146 idle=10182
+  byrv rv=1 med match=14908 mismatch=14996 idle=10369
+# rdcycle ok, delta for 100k loop = 1502251
+# CHUNK=32 steady misses/block PV1(complement)=25.23
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=14.39 random=19.86 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x100000 seed=66 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1294 med=15549 p10=13439 p90=22145 tmean=15926.7
+  run1 mismatch :n=1293 med=15473 p10=13440 p90=21974 tmean=15931.1
+  run1 idle     :n=1313 med=10760 p10=9620 p90=14862 tmean=11198.7
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x100000 cput=2 | run1 med match=15549 mismatch=15473 idle=10760 DELTA(mis-match)=-76 per-branch=-2.38 | run3 med 5370/5358/5327 | run3dup med 5370/5358/5327
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x100000 cput=2 K=8 | MISS run1 mean match=22.80 mismatch=23.01 idle=21.07 | run2 22.64/21.60/21.06 | run3 21.05/20.08/19.57 | z(miss1 mis>match)=0.5 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=-36.8
+  byrv rv=0 med match=15386 mismatch=15386 idle=10695
+  byrv rv=1 med match=15695 mismatch=15585 idle=10873
+##### MAIN seed=66 CHUNK=64 VFIX=1 PAT=1
+# rdcycle ok, delta for 100k loop = 1618838
+# CHUNK=64 steady misses/block PV1(complement)=42.36
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=7.86 random=25.77 (expect ~16) ; empty-read misses=11
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=12448 p10=11899 p90=15179 tmean=12869.8
+  run1 mismatch :n=1293 med=12510 p10=11932 p90=15345 tmean=12962.4
+  run1 idle     :n=1313 med=12675 p10=12250 p90=15255 tmean=13057.5
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=12448 mismatch=12510 idle=12675 DELTA(mis-match)=62 per-branch=1.94 | run3 med 11734/11738/11684 | run3dup med 11734/11738/11684
+  STAT mode=inline pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=40.59 mismatch=40.93 idle=41.87 | run2 41.05/41.12/40.55 | run3 40.18/40.49/40.82 | z(miss1 mis>match)=12.9 z(cyc1 mis>match)=1.5 z(cyc1 idle>match)=9.7
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=12448 mismatch=12510 idle=12675
+# rdcycle ok, delta for 100k loop = 1604894
+# CHUNK=64 steady misses/block PV1(complement)=38.88
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=6.54 random=21.93 (expect ~16) ; empty-read misses=12
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=23793 p10=21185 p90=31510 tmean=24186.5
+  run1 mismatch :n=1293 med=23829 p10=21236 p90=33492 tmean=24408.4
+  run1 idle     :n=1313 med=25408 p10=22808 p90=35432 tmean=26018.6
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=23793 mismatch=23829 idle=25408 DELTA(mis-match)=36 per-branch=1.12 | run3 med 12161/12179/12224 | run3dup med 12161/12179/12224
+  STAT mode=thread pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=42.28 mismatch=43.10 idle=42.19 | run2 39.38/39.43/38.95 | run3 40.79/39.97/40.11 | z(miss1 mis>match)=5.3 z(cyc1 mis>match)=1.1 z(cyc1 idle>match)=15.5
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=23793 mismatch=23829 idle=25408
+# rdcycle ok, delta for 100k loop = 1605122
+# CHUNK=64 steady misses/block PV1(complement)=40.24
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.32 random=23.07 (expect ~16) ; empty-read misses=16
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=23278 p10=20947 p90=28254 tmean=23430.6
+  run1 mismatch :n=1293 med=23204 p10=20826 p90=28188 tmean=23322.4
+  run1 idle     :n=1313 med=25213 p10=22652 p90=32181 tmean=25561.1
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=23278 mismatch=23204 idle=25213 DELTA(mis-match)=-74 per-branch=-2.31 | run3 med 11794/11798/11844 | run3dup med 11794/11798/11844
+  STAT mode=fork_shared pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=38.93 mismatch=38.98 idle=39.54 | run2 39.85/39.45/39.27 | run3 38.78/39.02/38.69 | z(miss1 mis>match)=10.0 z(cyc1 mis>match)=-1.3 z(cyc1 idle>match)=19.3
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=23278 mismatch=23204 idle=25213
+# rdcycle ok, delta for 100k loop = 1614749
+# CHUNK=64 steady misses/block PV1(complement)=41.45
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.94 random=25.14 (expect ~16) ; empty-read misses=7
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=32599 p10=29517 p90=45373 tmean=33729.9
+  run1 mismatch :n=1293 med=32496 p10=29409 p90=46698 tmean=33810.6
+  run1 idle     :n=1313 med=25069 p10=22703 p90=32167 tmean=25437.6
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=32599 mismatch=32496 idle=25069 DELTA(mis-match)=-103 per-branch=-3.22 | run3 med 12041/12021/12011 | run3dup med 12041/12021/12011
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=40.24 mismatch=40.24 idle=41.00 | run2 41.64/41.46/40.96 | run3 40.71/40.55/40.00 | z(miss1 mis>match)=-5.6 z(cyc1 mis>match)=-0.9 z(cyc1 idle>match)=-36.2
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=32599 mismatch=32496 idle=25069
+# rdcycle ok, delta for 100k loop = 1501334
+# CHUNK=64 steady misses/block PV1(complement)=39.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.17 random=27.96 (expect ~16) ; empty-read misses=8
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=34265 p10=29721 p90=62840 tmean=38295.6
+  run1 mismatch :n=1293 med=34885 p10=29817 p90=62730 tmean=38698.6
+  run1 idle     :n=1313 med=26116 p10=23051 p90=41572 tmean=27932.3
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=34265 mismatch=34885 idle=26116 DELTA(mis-match)=620 per-branch=19.38 | run3 med 12072/12082/12031 | run3dup med 12072/12082/12031
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=2 K=8 | MISS run1 mean match=40.71 mismatch=40.63 idle=40.50 | run2 41.13/40.82/39.96 | run3 39.91/39.94/39.69 | z(miss1 mis>match)=2.7 z(cyc1 mis>match)=1.2 z(cyc1 idle>match)=-28.9
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=34265 mismatch=34885 idle=26116
+# rdcycle ok, delta for 100k loop = 1502969
+# CHUNK=64 steady misses/block PV1(complement)=40.66
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=10.72 random=25.25 (expect ~16) ; empty-read misses=12
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=43875 p10=28217 p90=62450 tmean=43614.2
+  run1 mismatch :n=1293 med=42991 p10=28193 p90=61140 tmean=43214.0
+  run1 idle     :n=1313 med=38303 p10=26844 p90=53961 tmean=38475.6
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=43875 mismatch=42991 idle=38303 DELTA(mis-match)=-884 per-branch=-27.62 | run3 med 12688/12713/12772 | run3dup med 12688/12713/12772
+  STAT mode=fork_sep pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=42.80 mismatch=41.94 idle=42.80 | run2 38.88/39.74/40.71 | run3 39.17/39.15/39.13 | z(miss1 mis>match)=-0.1 z(cyc1 mis>match)=-0.8 z(cyc1 idle>match)=-9.9
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=43875 mismatch=42991 idle=38303
+# rdcycle ok, delta for 100k loop = 1501324
+# CHUNK=64 steady misses/block PV1(complement)=38.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.80 random=24.07 (expect ~16) ; empty-read misses=10
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=30529 p10=26921 p90=43302 tmean=31550.5
+  run1 mismatch :n=1293 med=30266 p10=26925 p90=43664 tmean=31376.8
+  run1 idle     :n=1313 med=28496 p10=25839 p90=36910 tmean=29015.8
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=30529 mismatch=30266 idle=28496 DELTA(mis-match)=-263 per-branch=-8.22 | run3 med 11894/11914/11897 | run3dup med 11894/11914/11897
+  STAT mode=exec pat=1 vfix=1 off=0x0 cput=3 K=8 | MISS run1 mean match=44.50 mismatch=45.49 idle=44.07 | run2 41.00/41.18/40.57 | run3 41.47/41.05/42.09 | z(miss1 mis>match)=-0.0 z(cyc1 mis>match)=-0.9 z(cyc1 idle>match)=-13.8
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=30529 mismatch=30266 idle=28496
+# rdcycle ok, delta for 100k loop = 1501644
+# CHUNK=64 steady misses/block PV1(complement)=39.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=8.05 random=24.42 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x40 seed=66 vfn=0x20100000 tfn=0x20100040
+  run1 match    :n=1294 med=32228 p10=29045 p90=48113 tmean=33505.5
+  run1 mismatch :n=1293 med=32276 p10=29011 p90=49096 tmean=33759.3
+  run1 idle     :n=1313 med=25092 p10=22406 p90=32878 tmean=25608.1
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x40 cput=2 | run1 med match=32228 mismatch=32276 idle=25092 DELTA(mis-match)=48 per-branch=1.50 | run3 med 11722/11788/11759 | run3dup med 11722/11788/11759
+  STAT mode=fork_sep pat=1 vfix=1 off=0x40 cput=2 K=8 | MISS run1 mean match=39.18 mismatch=39.25 idle=39.25 | run2 40.12/39.41/39.04 | run3 38.23/38.45/38.54 | z(miss1 mis>match)=-3.4 z(cyc1 mis>match)=0.3 z(cyc1 idle>match)=-34.7
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=32228 mismatch=32276 idle=25092
+# rdcycle ok, delta for 100k loop = 1501589
+# CHUNK=64 steady misses/block PV1(complement)=39.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.80 random=24.94 (expect ~16) ; empty-read misses=15
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=66 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1294 med=31884 p10=28821 p90=50822 tmean=33523.4
+  run1 mismatch :n=1293 med=32040 p10=28977 p90=50188 tmean=33560.7
+  run1 idle     :n=1313 med=25210 p10=22593 p90=35007 tmean=25720.3
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=31884 mismatch=32040 idle=25210 DELTA(mis-match)=156 per-branch=4.88 | run3 med 12717/12836/11849 | run3dup med 12717/12836/11849
+  STAT mode=fork_sep pat=1 vfix=1 off=0x1000 cput=2 K=8 | MISS run1 mean match=38.35 mismatch=38.06 idle=38.60 | run2 37.69/37.77/37.70 | run3 37.34/37.28/37.40 | z(miss1 mis>match)=1.3 z(cyc1 mis>match)=0.7 z(cyc1 idle>match)=-33.7
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=31884 mismatch=32040 idle=25210
+# rdcycle ok, delta for 100k loop = 1500745
+# CHUNK=64 steady misses/block PV1(complement)=39.03
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.24 random=27.66 (expect ~16) ; empty-read misses=15
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=66 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1294 med=32282 p10=29092 p90=48646 tmean=34142.1
+  run1 mismatch :n=1293 med=32182 p10=29125 p90=49355 tmean=33907.6
+  run1 idle     :n=1313 med=25330 p10=22744 p90=33491 tmean=25882.6
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=32282 mismatch=32182 idle=25330 DELTA(mis-match)=-100 per-branch=-3.12 | run3 med 11845/11859/11820 | run3dup med 11845/11859/11820
+  STAT mode=fork_sep pat=1 vfix=1 off=0x10000 cput=2 K=8 | MISS run1 mean match=40.33 mismatch=41.44 idle=40.43 | run2 40.78/41.25/40.44 | run3 40.18/40.16/39.07 | z(miss1 mis>match)=11.1 z(cyc1 mis>match)=-0.9 z(cyc1 idle>match)=-34.5
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=32282 mismatch=32182 idle=25330
+# rdcycle ok, delta for 100k loop = 1500939
+# CHUNK=64 steady misses/block PV1(complement)=41.37
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.62 random=26.12 (expect ~16) ; empty-read misses=12
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=66 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1294 med=32507 p10=29189 p90=50309 tmean=34092.9
+  run1 mismatch :n=1293 med=32433 p10=29256 p90=50953 tmean=34219.8
+  run1 idle     :n=1313 med=25104 p10=22663 p90=33682 tmean=25668.7
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=32507 mismatch=32433 idle=25104 DELTA(mis-match)=-74 per-branch=-2.31 | run3 med 11935/11950/11931 | run3dup med 11935/11950/11931
+  STAT mode=fork_sep pat=1 vfix=1 off=0x100000 cput=2 K=8 | MISS run1 mean match=40.28 mismatch=39.23 idle=38.77 | run2 40.64/40.71/39.97 | run3 39.29/39.11/38.70 | z(miss1 mis>match)=-14.5 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=-34.8
+  byrv rv=0 med match=-1 mismatch=-1 idle=-1
+  byrv rv=1 med match=32507 mismatch=32433 idle=25104
+##### MAIN seed=66 CHUNK=64 VFIX=0 PAT=1
+# rdcycle ok, delta for 100k loop = 1625668
+# CHUNK=64 steady misses/block PV1(complement)=41.80
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=9.37 random=26.76 (expect ~16) ; empty-read misses=11
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=11926 p10=11332 p90=14593 tmean=12387.4
+  run1 mismatch :n=1293 med=12005 p10=11399 p90=14657 tmean=12455.8
+  run1 idle     :n=1313 med=11950 p10=11481 p90=14617 tmean=12300.3
+  SUMMARY mode=inline H=32 pat=1 off=0x0 cput=2 | run1 med match=11926 mismatch=12005 idle=11950 DELTA(mis-match)=79 per-branch=2.47 | run3 med 11131/11174/11144 | run3dup med 11131/11174/11144
+  STAT mode=inline pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.12 mismatch=7.05 idle=6.48 | run2 4.74/5.88/4.57 | run3 5.54/5.88/5.41 | z(miss1 mis>match)=40.1 z(cyc1 mis>match)=2.1 z(cyc1 idle>match)=2.3
+  byrv rv=0 med match=11926 mismatch=12005 idle=11950
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1504218
+# CHUNK=64 steady misses/block PV1(complement)=40.08
+# perf fds miss=7 br=8 errno-ish; branches/block=1256 (expect ~1057) ; misses/block fixed=5.25 random=24.32 (expect ~16) ; empty-read misses=10
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=23388 p10=20777 p90=35081 tmean=24207.6
+  run1 mismatch :n=1293 med=23365 p10=20864 p90=35818 tmean=24230.3
+  run1 idle     :n=1313 med=24985 p10=22301 p90=38344 tmean=25942.3
+  SUMMARY mode=thread H=32 pat=1 off=0x0 cput=2 | run1 med match=23388 mismatch=23365 idle=24985 DELTA(mis-match)=-23 per-branch=-0.72 | run3 med 11395/11415/11436 | run3dup med 11395/11415/11436
+  STAT mode=thread pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=8.87 mismatch=10.35 idle=8.69 | run2 6.50/8.23/6.41 | run3 7.60/7.62/7.68 | z(miss1 mis>match)=34.3 z(cyc1 mis>match)=-0.2 z(cyc1 idle>match)=13.6
+  byrv rv=0 med match=23388 mismatch=23365 idle=24985
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1540646
+# CHUNK=64 steady misses/block PV1(complement)=39.05
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.38 random=28.84 (expect ~16) ; empty-read misses=16
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=22575 p10=20300 p90=26679 tmean=22663.7
+  run1 mismatch :n=1293 med=22547 p10=20333 p90=27044 tmean=22698.3
+  run1 idle     :n=1313 med=24354 p10=21999 p90=30545 tmean=24576.9
+  SUMMARY mode=fork_shared H=32 pat=1 off=0x0 cput=2 | run1 med match=22575 mismatch=22547 idle=24354 DELTA(mis-match)=-28 per-branch=-0.88 | run3 med 11232/11250/11221 | run3dup med 11232/11250/11221
+  STAT mode=fork_shared pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.70 mismatch=8.03 idle=6.08 | run2 5.68/6.49/5.26 | run3 5.75/7.14/4.87 | z(miss1 mis>match)=37.8 z(cyc1 mis>match)=0.3 z(cyc1 idle>match)=19.6
+  byrv rv=0 med match=22575 mismatch=22547 idle=24354
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 2268114
+# CHUNK=64 steady misses/block PV1(complement)=40.04
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.17 random=28.39 (expect ~16) ; empty-read misses=13
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=32855 p10=28817 p90=55650 tmean=35697.2
+  run1 mismatch :n=1293 med=32931 p10=29001 p90=56302 tmean=35429.0
+  run1 idle     :n=1313 med=24911 p10=22189 p90=36351 tmean=25824.1
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=2 | run1 med match=32855 mismatch=32931 idle=24911 DELTA(mis-match)=76 per-branch=2.38 | run3 med 11290/11319/11291 | run3dup med 11290/11319/11291
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.55 mismatch=8.10 idle=5.23 | run2 5.25/5.97/4.89 | run3 5.02/5.27/4.55 | z(miss1 mis>match)=40.8 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=-32.6
+  byrv rv=0 med match=32855 mismatch=32931 idle=24911
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501092
+# CHUNK=64 steady misses/block PV1(complement)=37.02
+# perf fds miss=7 br=8 errno-ish; branches/block=2740 (expect ~1057) ; misses/block fixed=5.14 random=23.06 (expect ~16) ; empty-read misses=7
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=31603 p10=28345 p90=45694 tmean=32764.0
+  run1 mismatch :n=1293 med=31498 p10=28504 p90=45183 tmean=32569.5
+  run1 idle     :n=1313 med=24752 p10=22204 p90=31243 tmean=25057.3
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=2 | run1 med match=31603 mismatch=31498 idle=24752 DELTA(mis-match)=-105 per-branch=-3.28 | run3 med 11319/11326/11310 | run3dup med 11319/11326/11310
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=2 K=8 | MISS run1 mean match=5.03 mismatch=7.48 idle=5.16 | run2 4.39/5.87/5.07 | run3 4.62/5.70/4.51 | z(miss1 mis>match)=39.6 z(cyc1 mis>match)=-0.2 z(cyc1 idle>match)=-35.8
+  byrv rv=0 med match=31603 mismatch=31498 idle=24752
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 2264436
+# CHUNK=64 steady misses/block PV1(complement)=39.11
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.16 random=24.39 (expect ~16) ; empty-read misses=4
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=28787 p10=25902 p90=41972 tmean=29932.5
+  run1 mismatch :n=1293 med=28924 p10=25662 p90=43321 tmean=30386.8
+  run1 idle     :n=1313 med=27283 p10=24679 p90=36350 tmean=27893.1
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x0 cput=3 | run1 med match=28787 mismatch=28924 idle=27283 DELTA(mis-match)=137 per-branch=4.28 | run3 med 11229/11222/11234 | run3dup med 11229/11222/11234
+  STAT mode=fork_sep pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=6.25 mismatch=6.46 idle=7.26 | run2 5.17/4.93/5.62 | run3 4.37/5.03/4.91 | z(miss1 mis>match)=0.2 z(cyc1 mis>match)=1.0 z(cyc1 idle>match)=-12.7
+  byrv rv=0 med match=28787 mismatch=28924 idle=27283
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501781
+# CHUNK=64 steady misses/block PV1(complement)=38.35
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.13 random=24.66 (expect ~16) ; empty-read misses=8
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=1 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=29077 p10=25659 p90=46495 tmean=30780.6
+  run1 mismatch :n=1293 med=29052 p10=25571 p90=45103 tmean=30330.6
+  run1 idle     :n=1313 med=27300 p10=24509 p90=38308 tmean=28058.1
+  SUMMARY mode=exec H=32 pat=1 off=0x0 cput=3 | run1 med match=29077 mismatch=29052 idle=27300 DELTA(mis-match)=-25 per-branch=-0.78 | run3 med 11261/11242/11231 | run3dup med 11261/11242/11231
+  STAT mode=exec pat=1 vfix=0 off=0x0 cput=3 K=8 | MISS run1 mean match=8.53 mismatch=7.75 idle=7.94 | run2 6.36/7.44/6.83 | run3 5.77/5.75/5.78 | z(miss1 mis>match)=-0.5 z(cyc1 mis>match)=-1.0 z(cyc1 idle>match)=-12.6
+  byrv rv=0 med match=29077 mismatch=29052 idle=27300
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1635921
+# CHUNK=64 steady misses/block PV1(complement)=40.77
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=3.22 random=22.32 (expect ~16) ; empty-read misses=7
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x40 seed=66 vfn=0x20100000 tfn=0x20100040
+  run1 match    :n=1294 med=31548 p10=28294 p90=42733 tmean=32553.9
+  run1 mismatch :n=1293 med=31401 p10=28262 p90=43882 tmean=32403.9
+  run1 idle     :n=1313 med=24601 p10=22228 p90=30709 tmean=24957.2
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x40 cput=2 | run1 med match=31548 mismatch=31401 idle=24601 DELTA(mis-match)=-147 per-branch=-4.59 | run3 med 11154/11133/11127 | run3dup med 11154/11133/11127
+  STAT mode=fork_sep pat=1 vfix=0 off=0x40 cput=2 K=8 | MISS run1 mean match=4.59 mismatch=6.81 idle=4.05 | run2 5.31/5.75/4.76 | run3 4.16/4.80/4.05 | z(miss1 mis>match)=42.6 z(cyc1 mis>match)=-1.1 z(cyc1 idle>match)=-36.4
+  byrv rv=0 med match=31548 mismatch=31401 idle=24601
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501297
+# CHUNK=64 steady misses/block PV1(complement)=37.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=6.02 random=24.41 (expect ~16) ; empty-read misses=10
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x1000 seed=66 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1294 med=32244 p10=28800 p90=51970 tmean=34004.3
+  run1 mismatch :n=1293 med=32337 p10=28661 p90=49622 tmean=33811.1
+  run1 idle     :n=1313 med=24740 p10=22093 p90=34705 tmean=25267.5
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x1000 cput=2 | run1 med match=32244 mismatch=32337 idle=24740 DELTA(mis-match)=93 per-branch=2.91 | run3 med 12169/12177/11194 | run3dup med 12169/12177/11194
+  STAT mode=fork_sep pat=1 vfix=0 off=0x1000 cput=2 K=8 | MISS run1 mean match=5.04 mismatch=8.33 idle=5.01 | run2 5.80/7.53/5.28 | run3 4.66/5.94/4.26 | z(miss1 mis>match)=37.5 z(cyc1 mis>match)=0.0 z(cyc1 idle>match)=-34.1
+  byrv rv=0 med match=32244 mismatch=32337 idle=24740
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501395
+# CHUNK=64 steady misses/block PV1(complement)=43.86
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=5.21 random=23.95 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x10000 seed=66 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1294 med=31638 p10=28381 p90=48136 tmean=33178.4
+  run1 mismatch :n=1293 med=31771 p10=28446 p90=49006 tmean=33542.9
+  run1 idle     :n=1313 med=24774 p10=22184 p90=34725 tmean=25384.0
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x10000 cput=2 | run1 med match=31638 mismatch=31771 idle=24774 DELTA(mis-match)=133 per-branch=4.16 | run3 med 11222/11269/11223 | run3dup med 11222/11269/11223
+  STAT mode=fork_sep pat=1 vfix=0 off=0x10000 cput=2 K=8 | MISS run1 mean match=5.09 mismatch=7.86 idle=5.14 | run2 5.16/6.04/5.49 | run3 4.95/5.30/5.11 | z(miss1 mis>match)=39.4 z(cyc1 mis>match)=1.1 z(cyc1 idle>match)=-33.3
+  byrv rv=0 med match=31638 mismatch=31771 idle=24774
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+# rdcycle ok, delta for 100k loop = 1501319
+# CHUNK=64 steady misses/block PV1(complement)=38.45
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=4.14 random=26.10 (expect ~16) ; empty-read misses=11
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=1 off=0x100000 seed=66 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1294 med=31440 p10=28559 p90=47564 tmean=32873.9
+  run1 mismatch :n=1293 med=31498 p10=28559 p90=48064 tmean=33052.0
+  run1 idle     :n=1313 med=24578 p10=22235 p90=32145 tmean=25015.4
+  SUMMARY mode=fork_sep H=32 pat=1 off=0x100000 cput=2 | run1 med match=31440 mismatch=31498 idle=24578 DELTA(mis-match)=58 per-branch=1.81 | run3 med 11311/11297/11298 | run3dup med 11311/11297/11298
+  STAT mode=fork_sep pat=1 vfix=0 off=0x100000 cput=2 K=8 | MISS run1 mean match=5.11 mismatch=6.69 idle=4.73 | run2 5.17/5.76/4.70 | run3 4.10/4.79/4.53 | z(miss1 mis>match)=39.5 z(cyc1 mis>match)=0.6 z(cyc1 idle>match)=-35.3
+  byrv rv=0 med match=31440 mismatch=31498 idle=24578
+  byrv rv=1 med match=-1 mismatch=-1 idle=-1
+##### MAIN seed=66 CHUNK=64 PAT=0
+# rdcycle ok, delta for 100k loop = 1500789
+# CHUNK=64 steady misses/block PV1(complement)=27.90
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.16 random=27.47 (expect ~16) ; empty-read misses=17
+CFG mode=inline N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=12602 p10=11700 p90=16396 tmean=13139.6
+  run1 mismatch :n=1293 med=12772 p10=11734 p90=16689 tmean=13299.4
+  run1 idle     :n=1313 med=12346 p10=11628 p90=15642 tmean=12787.9
+  SUMMARY mode=inline H=32 pat=0 off=0x0 cput=2 | run1 med match=12602 mismatch=12772 idle=12346 DELTA(mis-match)=170 per-branch=5.31 | run3 med 11573/11573/11611 | run3dup med 11573/11573/11611
+  STAT mode=inline pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=22.79 mismatch=22.51 idle=23.07 | run2 22.32/21.89/21.42 | run3 22.83/22.50/22.15 | z(miss1 mis>match)=-1.1 z(cyc1 mis>match)=2.0 z(cyc1 idle>match)=-4.9
+  byrv rv=0 med match=12376 mismatch=12663 idle=12134
+  byrv rv=1 med match=12786 mismatch=12891 idle=12473
+# rdcycle ok, delta for 100k loop = 1502052
+# CHUNK=64 steady misses/block PV1(complement)=30.14
+# perf fds miss=7 br=8 errno-ish; branches/block=2475 (expect ~1057) ; misses/block fixed=18.07 random=22.25 (expect ~16) ; empty-read misses=15
+CFG mode=thread N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=23802 p10=21035 p90=32815 tmean=24613.6
+  run1 mismatch :n=1293 med=23759 p10=21087 p90=33287 tmean=24543.9
+  run1 idle     :n=1313 med=25644 p10=22655 p90=37140 tmean=26690.5
+  SUMMARY mode=thread H=32 pat=0 off=0x0 cput=2 | run1 med match=23802 mismatch=23759 idle=25644 DELTA(mis-match)=-43 per-branch=-1.34 | run3 med 11758/11715/11726 | run3dup med 11758/11715/11726
+  STAT mode=thread pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=25.71 mismatch=25.93 idle=25.71 | run2 22.71/22.32/21.42 | run3 23.90/23.65/22.58 | z(miss1 mis>match)=1.0 z(cyc1 mis>match)=-0.3 z(cyc1 idle>match)=14.1
+  byrv rv=0 med match=23565 mismatch=23638 idle=25463
+  byrv rv=1 med match=24076 mismatch=23830 idle=25901
+# rdcycle ok, delta for 100k loop = 1501718
+# CHUNK=64 steady misses/block PV1(complement)=26.53
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=18.41 random=24.75 (expect ~16) ; empty-read misses=11
+CFG mode=fork_shared N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=25665 p10=20753 p90=38967 tmean=26965.1
+  run1 mismatch :n=1293 med=26073 p10=20739 p90=38935 tmean=27167.3
+  run1 idle     :n=1313 med=28126 p10=22629 p90=42607 tmean=29766.4
+  SUMMARY mode=fork_shared H=32 pat=0 off=0x0 cput=2 | run1 med match=25665 mismatch=26073 idle=28126 DELTA(mis-match)=408 per-branch=12.75 | run3 med 12086/12028/12047 | run3dup med 12086/12028/12047
+  STAT mode=fork_shared pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=23.46 mismatch=22.99 idle=24.93 | run2 23.67/22.90/22.82 | run3 23.12/22.96/22.52 | z(miss1 mis>match)=-1.1 z(cyc1 mis>match)=1.0 z(cyc1 idle>match)=10.5
+  byrv rv=0 med match=25334 mismatch=25699 idle=28107
+  byrv rv=1 med match=26095 mismatch=26642 idle=28229
+# rdcycle ok, delta for 100k loop = 1501042
+# CHUNK=64 steady misses/block PV1(complement)=31.50
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=20.13 random=26.64 (expect ~16) ; empty-read misses=12
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=32466 p10=28639 p90=57987 tmean=36047.3
+  run1 mismatch :n=1293 med=32579 p10=28737 p90=59999 tmean=36335.5
+  run1 idle     :n=1313 med=25581 p10=22470 p90=38593 tmean=27069.0
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=2 | run1 med match=32466 mismatch=32579 idle=25581 DELTA(mis-match)=113 per-branch=3.53 | run3 med 11739/11723/11669 | run3dup med 11739/11723/11669
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=23.17 mismatch=23.33 idle=24.25 | run2 23.91/21.96/21.96 | run3 22.51/22.25/21.93 | z(miss1 mis>match)=-0.1 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-28.8
+  byrv rv=0 med match=32544 mismatch=32719 idle=25199
+  byrv rv=1 med match=32443 mismatch=32399 idle=25764
+# rdcycle ok, delta for 100k loop = 1501247
+# CHUNK=64 steady misses/block PV1(complement)=27.91
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.29 random=25.21 (expect ~16) ; empty-read misses=9
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=31659 p10=28558 p90=48168 tmean=33064.4
+  run1 mismatch :n=1293 med=31829 p10=28484 p90=48752 tmean=33046.4
+  run1 idle     :n=1313 med=25168 p10=22275 p90=32745 tmean=25584.9
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=2 | run1 med match=31659 mismatch=31829 idle=25168 DELTA(mis-match)=170 per-branch=5.31 | run3 med 11458/11455/11416 | run3dup med 11458/11455/11416
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=2 K=8 | MISS run1 mean match=23.02 mismatch=22.42 idle=23.64 | run2 23.04/22.16/22.48 | run3 22.74/22.01/22.05 | z(miss1 mis>match)=-2.3 z(cyc1 mis>match)=0.4 z(cyc1 idle>match)=-34.2
+  byrv rv=0 med match=31523 mismatch=31754 idle=25046
+  byrv rv=1 med match=31742 mismatch=31875 idle=25287
+# rdcycle ok, delta for 100k loop = 1973949
+# CHUNK=64 steady misses/block PV1(complement)=30.91
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=18.30 random=23.82 (expect ~16) ; empty-read misses=9
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=29412 p10=26403 p90=45306 tmean=30993.9
+  run1 mismatch :n=1293 med=29247 p10=26312 p90=44163 tmean=30553.4
+  run1 idle     :n=1313 med=28104 p10=25321 p90=39453 tmean=28825.6
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x0 cput=3 | run1 med match=29412 mismatch=29247 idle=28104 DELTA(mis-match)=-165 per-branch=-5.16 | run3 med 11570/11540/11523 | run3dup med 11570/11540/11523
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=27.52 mismatch=27.36 idle=28.04 | run2 23.98/24.03/23.76 | run3 25.66/24.87/24.45 | z(miss1 mis>match)=-1.3 z(cyc1 mis>match)=-1.4 z(cyc1 idle>match)=-10.6
+  byrv rv=0 med match=29412 mismatch=29028 idle=27928
+  byrv rv=1 med match=29425 mismatch=29536 idle=28261
+# rdcycle ok, delta for 100k loop = 1594970
+# CHUNK=64 steady misses/block PV1(complement)=30.02
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.22 random=27.62 (expect ~16) ; empty-read misses=10
+CFG mode=exec N=32 H=32 K=8 R=4000 cpuv=2 cput=3 pat=0 off=0x0 seed=66 vfn=0x20100000 tfn=0x20100000
+  run1 match    :n=1294 med=29649 p10=26161 p90=43910 tmean=30805.9
+  run1 mismatch :n=1293 med=29829 p10=26197 p90=44937 tmean=31141.2
+  run1 idle     :n=1313 med=28027 p10=24952 p90=37670 tmean=28594.7
+  SUMMARY mode=exec H=32 pat=0 off=0x0 cput=3 | run1 med match=29649 mismatch=29829 idle=28027 DELTA(mis-match)=180 per-branch=5.62 | run3 med 11635/11640/11609 | run3dup med 11635/11640/11609
+  STAT mode=exec pat=0 vfix=-1 off=0x0 cput=3 K=8 | MISS run1 mean match=29.47 mismatch=30.33 idle=27.27 | run2 24.46/24.73/24.12 | run3 25.31/25.05/25.22 | z(miss1 mis>match)=-1.8 z(cyc1 mis>match)=1.2 z(cyc1 idle>match)=-11.4
+  byrv rv=0 med match=29341 mismatch=29432 idle=27724
+  byrv rv=1 med match=29858 mismatch=30466 idle=28281
+# rdcycle ok, delta for 100k loop = 1667509
+# CHUNK=64 steady misses/block PV1(complement)=28.04
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=15.23 random=23.75 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x40 seed=66 vfn=0x20100000 tfn=0x20100040
+  run1 match    :n=1294 med=32179 p10=28853 p90=45477 tmean=33393.8
+  run1 mismatch :n=1293 med=32070 p10=28782 p90=43317 tmean=33063.5
+  run1 idle     :n=1313 med=24981 p10=22533 p90=32281 tmean=25287.6
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x40 cput=2 | run1 med match=32179 mismatch=32070 idle=24981 DELTA(mis-match)=-109 per-branch=-3.41 | run3 med 11610/11580/11570 | run3dup med 11610/11580/11570
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x40 cput=2 K=8 | MISS run1 mean match=23.86 mismatch=22.94 idle=24.93 | run2 24.37/23.64/22.90 | run3 22.54/22.55/22.82 | z(miss1 mis>match)=-3.4 z(cyc1 mis>match)=-1.0 z(cyc1 idle>match)=-35.6
+  byrv rv=0 med match=32118 mismatch=31897 idle=24793
+  byrv rv=1 med match=32293 mismatch=32275 idle=25204
+# rdcycle ok, delta for 100k loop = 1501635
+# CHUNK=64 steady misses/block PV1(complement)=28.73
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.22 random=24.50 (expect ~16) ; empty-read misses=8
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x1000 seed=66 vfn=0x20100000 tfn=0x20101000
+  run1 match    :n=1294 med=32613 p10=28975 p90=51747 tmean=34574.7
+  run1 mismatch :n=1293 med=32370 p10=29083 p90=48763 tmean=34140.1
+  run1 idle     :n=1313 med=24939 p10=22342 p90=33504 tmean=25528.4
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x1000 cput=2 | run1 med match=32613 mismatch=32370 idle=24939 DELTA(mis-match)=-243 per-branch=-7.59 | run3 med 12428/12395/11602 | run3dup med 12428/12395/11602
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x1000 cput=2 K=8 | MISS run1 mean match=22.52 mismatch=22.17 idle=23.24 | run2 22.67/22.08/22.40 | run3 22.10/22.14/21.42 | z(miss1 mis>match)=-2.4 z(cyc1 mis>match)=-1.1 z(cyc1 idle>match)=-34.7
+  byrv rv=0 med match=32475 mismatch=32207 idle=24869
+  byrv rv=1 med match=32744 mismatch=32531 idle=25010
+# rdcycle ok, delta for 100k loop = 1501544
+# CHUNK=64 steady misses/block PV1(complement)=28.05
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=17.22 random=24.98 (expect ~16) ; empty-read misses=5
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x10000 seed=66 vfn=0x20100000 tfn=0x20110000
+  run1 match    :n=1294 med=31447 p10=28770 p90=44480 tmean=32558.8
+  run1 mismatch :n=1293 med=31218 p10=28314 p90=43091 tmean=32394.6
+  run1 idle     :n=1313 med=24375 p10=21953 p90=31247 tmean=24749.6
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x10000 cput=2 | run1 med match=31447 mismatch=31218 idle=24375 DELTA(mis-match)=-229 per-branch=-7.16 | run3 med 11390/11394/11428 | run3dup med 11390/11394/11428
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x10000 cput=2 K=8 | MISS run1 mean match=24.38 mismatch=23.77 idle=24.88 | run2 23.80/23.21/22.77 | run3 23.65/23.40/22.54 | z(miss1 mis>match)=-1.6 z(cyc1 mis>match)=-2.1 z(cyc1 idle>match)=-36.1
+  byrv rv=0 med match=31421 mismatch=30966 idle=24359
+  byrv rv=1 med match=31481 mismatch=31620 idle=24398
+# rdcycle ok, delta for 100k loop = 1500738
+# CHUNK=64 steady misses/block PV1(complement)=28.04
+# perf fds miss=7 br=8 errno-ish; branches/block=1238 (expect ~1057) ; misses/block fixed=16.23 random=25.42 (expect ~16) ; empty-read misses=7
+CFG mode=fork_sep N=32 H=32 K=8 R=4000 cpuv=2 cput=2 pat=0 off=0x100000 seed=66 vfn=0x20100000 tfn=0x20200000
+  run1 match    :n=1294 med=32737 p10=28814 p90=58383 tmean=36441.6
+  run1 mismatch :n=1293 med=32770 p10=28887 p90=57959 tmean=36408.9
+  run1 idle     :n=1313 med=25421 p10=22361 p90=37635 tmean=26706.4
+  SUMMARY mode=fork_sep H=32 pat=0 off=0x100000 cput=2 | run1 med match=32737 mismatch=32770 idle=25421 DELTA(mis-match)=33 per-branch=1.03 | run3 med 11727/11678/11729 | run3dup med 11727/11678/11729
+  STAT mode=fork_sep pat=0 vfix=-1 off=0x100000 cput=2 K=8 | MISS run1 mean match=24.14 mismatch=23.45 idle=24.70 | run2 23.55/23.08/23.36 | run3 23.50/22.89/22.88 | z(miss1 mis>match)=-1.5 z(cyc1 mis>match)=-0.1 z(cyc1 idle>match)=-30.3
+  byrv rv=0 med match=32650 mismatch=32716 idle=25441
+  byrv rv=1 med match=32841 mismatch=32847 idle=25383
+exit=0
