@@ -1,0 +1,4 @@
+wait0 alpha bp_long 0
+wait1 alpha bp_long 1
+intf_rand alpha bp_short 2
+intf_bias alpha bp_short 3
