@@ -1,0 +1,195 @@
+===== RUN 1  label=base  target=alpha  gem5_rc=0  wall=44s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+m0       rep0 n=100000 cyc/it=6.001 ins/it=10.000 ns/it=3.000
+m0       rep1 n=100000 cyc/it=6.001 ins/it=10.000 ns/it=3.001
+m0       rep2 n=100000 cyc/it=6.001 ins/it=10.000 ns/it=3.000
+m1       rep0 n=100000 cyc/it=12.179 ins/it=12.500 ns/it=6.090
+m1       rep1 n=100000 cyc/it=12.169 ins/it=12.498 ns/it=6.084
+m1       rep2 n=100000 cyc/it=12.170 ins/it=12.501 ns/it=6.085
+m2       rep0 n=100000 cyc/it=17.053 ins/it=15.003 ns/it=8.526
+m2       rep1 n=100000 cyc/it=17.033 ins/it=15.002 ns/it=8.516
+m2       rep2 n=100000 cyc/it=17.075 ins/it=15.001 ns/it=8.537
+m3       rep0 n=100000 cyc/it=16.012 ins/it=13.001 ns/it=8.006
+m3       rep1 n=100000 cyc/it=16.010 ins/it=12.996 ns/it=8.005
+m3       rep2 n=100000 cyc/it=15.991 ins/it=13.001 ns/it=7.995
+m4       rep0 n=100000 cyc/it=16.242 ins/it=14.000 ns/it=8.121
+m4       rep1 n=100000 cyc/it=16.298 ins/it=14.000 ns/it=8.149
+m4       rep2 n=100000 cyc/it=16.303 ins/it=14.000 ns/it=8.152
+m5       rep0 n=100000 cyc/it=11.753 ins/it=12.500 ns/it=5.877
+m5       rep1 n=100000 cyc/it=11.733 ins/it=12.502 ns/it=5.866
+m5       rep2 n=100000 cyc/it=11.740 ins/it=12.501 ns/it=5.870
+sink 10822137990323085544
+
+===== RUN 2  label=base_n20k  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+m3       rep0 n=20000 cyc/it=15.966 ins/it=12.997 ns/it=7.983
+m3       rep1 n=20000 cyc/it=16.065 ins/it=13.001 ns/it=8.032
+m3       rep2 n=20000 cyc/it=15.934 ins/it=13.006 ns/it=7.967
+m2       rep0 n=20000 cyc/it=17.018 ins/it=15.009 ns/it=8.509
+m2       rep1 n=20000 cyc/it=17.033 ins/it=15.002 ns/it=8.516
+m2       rep2 n=20000 cyc/it=17.099 ins/it=15.001 ns/it=8.549
+m1       rep0 n=20000 cyc/it=12.193 ins/it=12.498 ns/it=6.096
+m1       rep1 n=20000 cyc/it=12.164 ins/it=12.499 ns/it=6.082
+m1       rep2 n=20000 cyc/it=12.225 ins/it=12.503 ns/it=6.112
+m0       rep0 n=20000 cyc/it=6.004 ins/it=10.002 ns/it=3.002
+m0       rep1 n=20000 cyc/it=6.005 ins/it=10.002 ns/it=3.002
+m0       rep2 n=20000 cyc/it=6.004 ins/it=10.002 ns/it=3.002
+sink 7030017819205382740
+
+===== RUN 3  label=pat  target=alpha  gem5_rc=0  wall=28s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pconst   rep0 n=100000 cyc/it=2.001 ins/it=5.000 ns/it=1.000
+pconst   rep1 n=100000 cyc/it=2.001 ins/it=5.000 ns/it=1.000
+pconst   rep2 n=100000 cyc/it=2.001 ins/it=5.000 ns/it=1.000
+prnd     rep0 n=100000 cyc/it=12.227 ins/it=12.496 ns/it=6.114
+prnd     rep1 n=100000 cyc/it=12.277 ins/it=12.504 ns/it=6.138
+prnd     rep2 n=100000 cyc/it=12.256 ins/it=12.499 ns/it=6.128
+p2       rep0 n=100000 cyc/it=8.501 ins/it=6.500 ns/it=4.250
+p2       rep1 n=100000 cyc/it=8.501 ins/it=6.500 ns/it=4.250
+p2       rep2 n=100000 cyc/it=8.501 ins/it=6.500 ns/it=4.250
+p4       rep0 n=100000 cyc/it=5.501 ins/it=7.750 ns/it=2.750
+p4       rep1 n=100000 cyc/it=5.501 ins/it=7.750 ns/it=2.750
+p4       rep2 n=100000 cyc/it=5.501 ins/it=7.750 ns/it=2.750
+p8       rep0 n=100000 cyc/it=7.501 ins/it=7.625 ns/it=3.750
+p8       rep1 n=100000 cyc/it=7.501 ins/it=7.625 ns/it=3.750
+p8       rep2 n=100000 cyc/it=7.501 ins/it=7.625 ns/it=3.750
+p16      rep0 n=100000 cyc/it=7.626 ins/it=7.563 ns/it=3.813
+p16      rep1 n=100000 cyc/it=7.626 ins/it=7.563 ns/it=3.813
+p16      rep2 n=100000 cyc/it=7.626 ins/it=7.563 ns/it=3.813
+p32      rep0 n=100000 cyc/it=10.938 ins/it=7.532 ns/it=5.469
+p32      rep1 n=100000 cyc/it=10.938 ins/it=7.532 ns/it=5.469
+p32      rep2 n=100000 cyc/it=10.938 ins/it=7.532 ns/it=5.469
+p64      rep0 n=100000 cyc/it=8.251 ins/it=6.516 ns/it=4.126
+p64      rep1 n=100000 cyc/it=8.251 ins/it=6.516 ns/it=4.125
+p64      rep2 n=100000 cyc/it=8.251 ins/it=6.516 ns/it=4.125
+sink 2911733595471073175
+
+===== RUN 4  label=tsmall  target=alpha  gem5_rc=0  wall=36s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+t2_3     rep0 n=50000 cyc/it=15.428 ins/it=14.999 ns/it=7.714
+t2_3     rep1 n=50000 cyc/it=15.528 ins/it=14.998 ns/it=7.764
+t2_3     rep2 n=50000 cyc/it=15.605 ins/it=15.002 ns/it=7.803
+t4_3     rep0 n=50000 cyc/it=15.457 ins/it=17.000 ns/it=7.729
+t4_3     rep1 n=50000 cyc/it=15.545 ins/it=16.991 ns/it=7.772
+t4_3     rep2 n=50000 cyc/it=15.540 ins/it=16.999 ns/it=7.770
+t8_3     rep0 n=50000 cyc/it=16.855 ins/it=21.003 ns/it=8.427
+t8_3     rep1 n=50000 cyc/it=16.985 ins/it=21.005 ns/it=8.493
+t8_3     rep2 n=50000 cyc/it=16.980 ins/it=21.004 ns/it=8.490
+t16_3    rep0 n=50000 cyc/it=18.332 ins/it=29.001 ns/it=9.166
+t16_3    rep1 n=50000 cyc/it=18.264 ins/it=29.005 ns/it=9.132
+t16_3    rep2 n=50000 cyc/it=18.210 ins/it=29.002 ns/it=9.105
+t2_2     rep0 n=50000 cyc/it=16.359 ins/it=16.999 ns/it=8.180
+t2_2     rep1 n=50000 cyc/it=16.388 ins/it=16.998 ns/it=8.194
+t2_2     rep2 n=50000 cyc/it=16.341 ins/it=16.999 ns/it=8.170
+t8_2     rep0 n=50000 cyc/it=17.695 ins/it=23.002 ns/it=8.847
+t8_2     rep1 n=50000 cyc/it=17.734 ins/it=23.006 ns/it=8.867
+t8_2     rep2 n=50000 cyc/it=17.814 ins/it=23.002 ns/it=8.907
+t8_0     rep0 n=50000 cyc/it=6.002 ins/it=18.001 ns/it=3.001
+t8_0     rep1 n=50000 cyc/it=6.002 ins/it=18.001 ns/it=3.001
+t8_0     rep2 n=50000 cyc/it=6.002 ins/it=18.001 ns/it=3.001
+sink 17969324528692950578
+
+===== RUN 5  label=tbig  target=alpha  gem5_rc=0  wall=78s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+t32_3    rep0 n=50000 cyc/it=19.279 ins/it=45.002 ns/it=9.639
+t32_3    rep1 n=50000 cyc/it=19.250 ins/it=45.002 ns/it=9.625
+t32_3    rep2 n=50000 cyc/it=19.230 ins/it=45.003 ns/it=9.615
+t64_3    rep0 n=50000 cyc/it=26.795 ins/it=76.998 ns/it=13.397
+t64_3    rep1 n=50000 cyc/it=26.775 ins/it=77.007 ns/it=13.387
+t64_3    rep2 n=50000 cyc/it=26.746 ins/it=77.005 ns/it=13.373
+t128_3   rep0 n=50000 cyc/it=35.942 ins/it=141.001 ns/it=17.971
+t128_3   rep1 n=50000 cyc/it=36.029 ins/it=141.000 ns/it=18.014
+t128_3   rep2 n=50000 cyc/it=35.825 ins/it=141.004 ns/it=17.912
+t32_2    rep0 n=50000 cyc/it=20.884 ins/it=47.000 ns/it=10.442
+t32_2    rep1 n=50000 cyc/it=20.825 ins/it=47.000 ns/it=10.412
+t32_2    rep2 n=50000 cyc/it=20.931 ins/it=47.005 ns/it=10.466
+t128_2   rep0 n=50000 cyc/it=35.925 ins/it=143.006 ns/it=17.962
+t128_2   rep1 n=50000 cyc/it=35.946 ins/it=142.996 ns/it=17.973
+t128_2   rep2 n=50000 cyc/it=35.938 ins/it=143.001 ns/it=17.969
+t32_0    rep0 n=50000 cyc/it=7.002 ins/it=42.001 ns/it=3.501
+t32_0    rep1 n=50000 cyc/it=7.002 ins/it=42.001 ns/it=3.501
+t32_0    rep2 n=50000 cyc/it=7.002 ins/it=42.001 ns/it=3.501
+t128_0   rep0 n=50000 cyc/it=26.002 ins/it=138.001 ns/it=13.001
+t128_0   rep1 n=50000 cyc/it=26.002 ins/it=138.001 ns/it=13.001
+t128_0   rep2 n=50000 cyc/it=26.002 ins/it=138.001 ns/it=13.001
+sink 17335302832855141216
+
+===== RUN 6  label=nsmall  target=alpha  gem5_rc=0  wall=38s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+n2_3     rep0 n=50000 cyc/it=15.512 ins/it=15.003 ns/it=7.756
+n2_3     rep1 n=50000 cyc/it=15.496 ins/it=14.999 ns/it=7.748
+n2_3     rep2 n=50000 cyc/it=15.521 ins/it=15.012 ns/it=7.760
+n4_3     rep0 n=50000 cyc/it=16.458 ins/it=16.990 ns/it=8.229
+n4_3     rep1 n=50000 cyc/it=16.555 ins/it=17.000 ns/it=8.277
+n4_3     rep2 n=50000 cyc/it=16.571 ins/it=17.004 ns/it=8.285
+n8_3     rep0 n=50000 cyc/it=16.575 ins/it=21.003 ns/it=8.288
+n8_3     rep1 n=50000 cyc/it=16.572 ins/it=21.011 ns/it=8.286
+n8_3     rep2 n=50000 cyc/it=16.602 ins/it=21.002 ns/it=8.301
+n16_3    rep0 n=50000 cyc/it=17.305 ins/it=29.007 ns/it=8.652
+n16_3    rep1 n=50000 cyc/it=17.038 ins/it=29.009 ns/it=8.519
+n16_3    rep2 n=50000 cyc/it=17.146 ins/it=29.002 ns/it=8.573
+n2_2     rep0 n=50000 cyc/it=16.954 ins/it=17.003 ns/it=8.477
+n2_2     rep1 n=50000 cyc/it=16.930 ins/it=16.997 ns/it=8.465
+n2_2     rep2 n=50000 cyc/it=16.996 ins/it=17.005 ns/it=8.498
+n8_2     rep0 n=50000 cyc/it=17.360 ins/it=23.002 ns/it=8.680
+n8_2     rep1 n=50000 cyc/it=17.344 ins/it=23.003 ns/it=8.672
+n8_2     rep2 n=50000 cyc/it=17.410 ins/it=22.998 ns/it=8.705
+n8_0     rep0 n=50000 cyc/it=6.002 ins/it=18.001 ns/it=3.001
+n8_0     rep1 n=50000 cyc/it=6.002 ins/it=18.001 ns/it=3.001
+n8_0     rep2 n=50000 cyc/it=6.002 ins/it=18.001 ns/it=3.001
+sink 8123555237845289717
+
+===== RUN 7  label=nbig  target=alpha  gem5_rc=0  wall=65s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+n32_3    rep0 n=50000 cyc/it=19.688 ins/it=45.001 ns/it=9.844
+n32_3    rep1 n=50000 cyc/it=19.703 ins/it=45.009 ns/it=9.852
+n32_3    rep2 n=50000 cyc/it=19.748 ins/it=44.994 ns/it=9.874
+n64_3    rep0 n=50000 cyc/it=24.865 ins/it=77.004 ns/it=12.433
+n64_3    rep1 n=50000 cyc/it=24.907 ins/it=77.003 ns/it=12.454
+n64_3    rep2 n=50000 cyc/it=24.911 ins/it=76.999 ns/it=12.456
+n128_3   rep0 n=50000 cyc/it=38.591 ins/it=140.993 ns/it=19.295
+n128_3   rep1 n=50000 cyc/it=38.497 ins/it=141.006 ns/it=19.248
+n128_3   rep2 n=50000 cyc/it=38.437 ins/it=141.008 ns/it=19.219
+n32_2    rep0 n=50000 cyc/it=20.682 ins/it=47.003 ns/it=10.341
+n32_2    rep1 n=50000 cyc/it=20.610 ins/it=47.003 ns/it=10.305
+n32_2    rep2 n=50000 cyc/it=20.674 ins/it=47.000 ns/it=10.337
+n128_2   rep0 n=50000 cyc/it=38.820 ins/it=142.996 ns/it=19.410
+n128_2   rep1 n=50000 cyc/it=38.755 ins/it=142.997 ns/it=19.378
+n128_2   rep2 n=50000 cyc/it=38.807 ins/it=143.004 ns/it=19.403
+n32_0    rep0 n=50000 cyc/it=10.002 ins/it=42.001 ns/it=5.001
+n32_0    rep1 n=50000 cyc/it=10.002 ins/it=42.001 ns/it=5.001
+n32_0    rep2 n=50000 cyc/it=10.002 ins/it=42.001 ns/it=5.001
+n128_0   rep0 n=50000 cyc/it=23.002 ins/it=138.001 ns/it=11.501
+n128_0   rep1 n=50000 cyc/it=23.003 ins/it=138.001 ns/it=11.501
+n128_0   rep2 n=50000 cyc/it=23.002 ins/it=138.001 ns/it=11.501
+sink 7499469880129945356
+
+runs=7

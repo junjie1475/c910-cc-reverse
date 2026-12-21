@@ -1,0 +1,7 @@
+base     alpha bp 100000 3 m0 m1 m2 m3 m4 m5
+base_n20k alpha bp 20000 3 m3 m2 m1 m0
+pat      alpha bp 100000 3 pconst prnd p2 p4 p8 p16 p32 p64
+tsmall   alpha bp 50000 3 t2_3 t4_3 t8_3 t16_3 t2_2 t8_2 t8_0
+tbig     alpha bp 50000 3 t32_3 t64_3 t128_3 t32_2 t128_2 t32_0 t128_0
+nsmall   alpha bp 50000 3 n2_3 n4_3 n8_3 n16_3 n2_2 n8_2 n8_0
+nbig     alpha bp 50000 3 n32_3 n64_3 n128_3 n32_2 n128_2 n32_0 n128_0
