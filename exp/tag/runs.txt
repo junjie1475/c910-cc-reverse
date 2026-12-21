@@ -1,0 +1,6 @@
+tagbits alpha tag 1
+tagrandom alpha tag 2
+unresolved alpha tag 3
+lowidx alpha tag 4
+job2_repro alpha ins 1 0
+job2_noj alpha ins 1 1

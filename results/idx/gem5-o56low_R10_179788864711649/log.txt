@@ -1,0 +1,283 @@
+===== RUN 1  label=evict  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11600 A 0x4000000000000000
+EV  beq_taken        set0: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+EV  beq_taken        set1: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+EV  beq_taken        set2: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+EV  beq_taken        set3: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+EV  beq_taken        set4: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+EV  beq_taken        set5: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+EV  beq_taken        set6: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+EV  beq_taken        set7: 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 (restored-miss 0)
+CTL beq_taken        set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL beq_taken        set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL beq_taken        set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL beq_taken        set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL beq_taken        set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL beq_taken        set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL beq_taken        set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL beq_taken        set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  beq_nottaken     set0: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  beq_nottaken     set1: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  beq_nottaken     set2: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  beq_nottaken     set3: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  beq_nottaken     set4: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  beq_nottaken     set5: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  beq_nottaken     set6: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  beq_nottaken     set7: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set0: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set1: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set2: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set3: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set4: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set5: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set6: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL beq_nottaken     set7: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  j                set0: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  j                set1: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  j                set2: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  j                set3: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  j                set4: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  j                set5: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  j                set6: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  j                set7: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+CTL j                set0: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL j                set1: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL j                set2: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL j                set3: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL j                set4: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL j                set5: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL j                set6: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL j                set7: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jal_t0           set0: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  jal_t0           set1: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  jal_t0           set2: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  jal_t0           set3: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  jal_t0           set4: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  jal_t0           set5: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  jal_t0           set6: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+EV  jal_t0           set7: 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 (restored-miss 12)
+CTL jal_t0           set0: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jal_t0           set1: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jal_t0           set2: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jal_t0           set3: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jal_t0           set4: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jal_t0           set5: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jal_t0           set6: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jal_t0           set7: 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jr_a3            set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jr_a3            set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t1_a3       set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t1_a3       set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_ra_a3       set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_ra_a3       set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  jalr_t0_a3       set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set0: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set1: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set2: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set3: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set4: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set5: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set6: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+CTL jalr_t0_a3       set7: 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 (restored-miss 0)
+EV  nop              set0: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  nop              set1: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  nop              set2: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  nop              set3: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  nop              set4: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  nop              set5: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  nop              set6: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  nop              set7: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set0: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set1: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set2: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set3: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set4: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set5: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set6: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+CTL nop              set7: 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 (restored-miss 0)
+EV  ret_RASok        set0: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASok        set1: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASok        set2: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASok        set3: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASok        set4: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASok        set5: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASok        set6: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASok        set7: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set0: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set1: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set2: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set3: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set4: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set5: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set6: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASok        set7: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set0: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set1: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set2: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set3: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set4: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set5: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set6: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  ret_RASbad       set7: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set0: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set1: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set2: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set3: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set4: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set5: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set6: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+CTL ret_RASbad       set7: 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 (restored-miss 0)
+EV  jr_a3_alt_target set0: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+EV  jr_a3_alt_target set1: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+EV  jr_a3_alt_target set2: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+EV  jr_a3_alt_target set3: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+EV  jr_a3_alt_target set4: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+EV  jr_a3_alt_target set5: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+EV  jr_a3_alt_target set6: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+EV  jr_a3_alt_target set7: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set0: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set1: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set2: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set3: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set4: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set5: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set6: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+CTL jr_a3_alt_target set7: 21/12 17/12 21/12 17/12 12/12 21/12 17/12 21/12 17/12 21/12 13/12 17/12 (restored-miss 0)
+
+===== RUN 2  label=index  target=alpha  gem5_rc=0  wall=20s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11600 A 0x4000000000000000
+BASE P=0x4000000000100098
+ d9:0[noise],6e d10:0[noise],6e d11:0,14,15[noise],6e d12:0 d13:0 d14:0 d15:0 d16:0 d17:0 d18:0 d19:0 d20:0 d21:0 d22:0 d23:0 d24:0 d25:none d26:none d27:none d28:none d29:none d30:none d31:none d32:none d33:none d34:none d35:none d36:none d37:none d38:none d39:none d40:none d41:none d42:none d43:none d44:none d45:none d46:none d47:none d48:none d49:none d50:none d51:none d52:none d53:none d54:none d55:none d56:none d57:none d58:none d59:none d60:none d61:none d62:none
+BASE P=0x123456898
+ d9:0[noise],6e d10:0[noise],6e d11:0 d12:0 d13:0 d14:0 d15:0 d16:0 d17:0 d18:0 d19:0 d20:0 d21:0 d22:0 d23:0 d24:0 d25:none d26:none d27:none d28:none d29:none d30:none d31:none d32:none d33:none d34:none d35:none d36:none d37:none d38:none d39:none d40:none d41:none d42:none d43:none d44:none d45:none d46:none d47:none d48:none d49:none d50:none d51:none d52:none d53:none d54:none d55:none d56:none d57:none d58:none d59:none d60:none d61:none d62:none
+BASE P=0x2a5a5a898
+ d9:0[noise],6e d10:0[noise],6e d11:0 d12:0 d13:0 d14:0 d15:0 d16:0 d17:0 d18:0 d19:0 d20:0 d21:0 d22:0 d23:0 d24:0 d25:none d26:none d27:none d28:none d29:none d30:none d31:none d32:none d33:none d34:none d35:none d36:none d37:none d38:none d39:none d40:none d41:none d42:none d43:none d44:none d45:none d46:none d47:none d48:none d49:none d50:none d51:none d52:none d53:none d54:none d55:none d56:none d57:none d58:none d59:none d60:none d61:none d62:none
+
+===== RUN 3  label=reuse  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11600 A 0x4000000000000000
+REUSE iters=1 d=0 kept: 14 14 14 X-evicted: 22 22 22
+REUSE iters=1 d=1 kept: 14 14 14 X-evicted: 22 22 22
+REUSE iters=1 d=2 kept: 14 14 14 X-evicted: 22 22 22
+REUSE iters=1 d=3 kept: 14 14 14 X-evicted: 22 22 22
+REUSE iters=1 d=4 kept: 14 14 14 X-evicted: 22 22 22
+REUSE iters=1 d=5 kept: 14 14 14 X-evicted: 22 22 22
+REUSE iters=1 d=6 kept: 15 15 15 X-evicted: 23 23 23
+REUSE iters=1 d=7 kept: 15 15 15 X-evicted: 23 23 23
+REUSE iters=1 d=8 kept: 15 15 15 X-evicted: 23 23 23
+REUSE iters=2 d=0 kept: 25 25 25 X-evicted: 33 33 33
+REUSE iters=2 d=1 kept: 25 25 25 X-evicted: 33 33 33
+REUSE iters=2 d=2 kept: 25 25 25 X-evicted: 33 33 33
+REUSE iters=2 d=3 kept: 20 20 20 X-evicted: 27 27 27
+REUSE iters=2 d=4 kept: 30 30 30 X-evicted: 37 37 37
+REUSE iters=2 d=5 kept: 20 20 20 X-evicted: 27 27 27
+REUSE iters=2 d=6 kept: 22 22 22 X-evicted: 29 29 29
+REUSE iters=2 d=7 kept: 22 22 22 X-evicted: 30 30 30
+REUSE iters=2 d=8 kept: 28 28 28 X-evicted: 35 35 35
+REUSE iters=3 d=0 kept: 20 20 20 X-evicted: 29 29 29
+REUSE iters=3 d=1 kept: 20 20 20 X-evicted: 29 29 29
+REUSE iters=3 d=2 kept: 20 20 20 X-evicted: 29 29 29
+REUSE iters=3 d=3 kept: 21 21 21 X-evicted: 29 29 29
+REUSE iters=3 d=4 kept: 23 23 23 X-evicted: 29 29 29
+REUSE iters=3 d=5 kept: 22 22 22 X-evicted: 29 29 29
+REUSE iters=3 d=6 kept: 24 24 24 X-evicted: 31 31 31
+REUSE iters=3 d=7 kept: 25 25 25 X-evicted: 33 33 33
+REUSE iters=3 d=8 kept: 25 25 25 X-evicted: 33 33 33
+REUSE iters=4 d=0 kept: 22 22 22 X-evicted: 31 31 31
+REUSE iters=4 d=1 kept: 22 22 22 X-evicted: 31 31 31
+REUSE iters=4 d=2 kept: 22 22 22 X-evicted: 31 31 31
+REUSE iters=4 d=3 kept: 23 23 23 X-evicted: 31 31 31
+REUSE iters=4 d=4 kept: 24 24 24 X-evicted: 31 31 31
+REUSE iters=4 d=5 kept: 24 24 24 X-evicted: 31 31 31
+REUSE iters=4 d=6 kept: 25 25 25 X-evicted: 33 33 33
+REUSE iters=4 d=7 kept: 26 26 26 X-evicted: 36 36 36
+REUSE iters=4 d=8 kept: 27 27 27 X-evicted: 36 36 36
+
+===== RUN 4  label=retarget  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11600 A 0x4000000000000000
+RETARGET beq set0: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27
+  rewrite-same-target control: 27 27 27 27 | 27 27 27 27 | 27 27 27 27 |
+RETARGET beq set1: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 35 27 27 27 27 |B 35 27 27 27 27 |A 35 27 27 27 27 |B 35 27 27 27 27 |A 35 27 27 27 27 |B 35 27 27 27 27
+  rewrite-same-target control: 35 27 27 27 | 35 26 27 27 | 35 26 27 27 |
+RETARGET beq set2: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27
+  rewrite-same-target control: 27 27 27 27 | 27 27 27 27 | 27 27 27 27 |
+RETARGET beq set3: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27
+  rewrite-same-target control: 27 27 27 27 | 27 27 27 27 | 27 27 27 27 |
+RETARGET j set0: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27
+  rewrite-same-target control: 27 27 27 27 | 27 27 27 27 | 27 27 27 27 |
+RETARGET j set1: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 29 27 27 27 27 |B 28 27 27 27 27 |A 29 27 27 27 27 |B 28 27 27 27 27 |A 29 27 27 27 27 |B 28 27 27 27 27
+  rewrite-same-target control: 28 26 27 27 | 28 26 27 27 | 28 26 27 27 |
+RETARGET j set2: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27
+  rewrite-same-target control: 27 27 27 27 | 27 27 27 27 | 27 27 27 27 |
+RETARGET j set3: |A 27 27 27 27 27 |B 27 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27 |A 29 27 27 27 27 |B 29 27 27 27 27
+  rewrite-same-target control: 27 27 27 27 | 27 27 27 27 | 27 27 27 27 |
+
+runs=4
