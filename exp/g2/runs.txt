@@ -1,0 +1,20 @@
+fineL2 alpha m list 1 1536 1792 1920 2048 2112 2176 2304 2560 2816 3072
+fineL1 alpha m list 1 40 48 56 60 64 68 72 80 96
+pair_h0 alpha m pair 0 256 512 1024
+pair_h512 alpha m pair 512 256 512 1024
+pair_h768 alpha m pair 768 256 512 1024
+pair_h896 alpha m pair 896 256 512 1024
+pair_h1024 alpha m pair 1024 256 512 1024
+pair_h1152 alpha m pair 1152 256 512 1024
+pair_h1280 alpha m pair 1280 256 512 1024
+pair_h1536 alpha m pair 1536 256 512 1024
+pair_h1792 alpha m pair 1792 256 512 1024
+pair_h2048 alpha m pair 2048 256 512 1024
+pair_h8192 alpha m pair 8192 256 512 1024
+mix_1024_0 alpha m mix 1024 0
+mix_1024_768 alpha m mix 1024 768
+mix_1024_960 alpha m mix 1024 960
+mix_1024_1152 alpha m mix 1024 1152
+mix_1024_1536 alpha m mix 1024 1536
+mix_512_1280 alpha m mix 512 1280
+mix_512_1664 alpha m mix 512 1664

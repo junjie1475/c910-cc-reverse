@@ -1,0 +1,236 @@
+===== RUN 1  label=probe  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+nproc_onln 2 conf 8
+getaffinity r=0 cnt=2
+clock_gettime delta 200047 ns
+rdtime delta 2000
+rdinstret delta 500006
+rdcycle delta 400086 ; ns 200041 ; ratio cyc/ns 2.0000
+
+===== RUN 2  label=thr1  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+single spin 450028 ns
+K=1 created=1 total(main+K spins) 456891 ns  
+
+===== RUN 3  label=thr2  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+single spin 450028 ns
+create 1 failed: 11 Resource temporarily unavailable
+K=2 created=1 total(main+K spins) 460337 ns  
+
+===== RUN 4  label=thr3  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+single spin 450028 ns
+create 1 failed: 11 Resource temporarily unavailable
+K=3 created=1 total(main+K spins) 460337 ns  
+
+===== RUN 5  label=thr4  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+single spin 450028 ns
+create 1 failed: 11 Resource temporarily unavailable
+K=4 created=1 total(main+K spins) 460337 ns  
+
+===== RUN 6  label=thr7  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+single spin 450028 ns
+create 1 failed: 11 Resource temporarily unavailable
+K=7 created=1 total(main+K spins) 460337 ns  
+
+===== RUN 7  label=thr8  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+single spin 450028 ns
+create 1 failed: 11 Resource temporarily unavailable
+K=8 created=1 total(main+K spins) 460337 ns  
+
+===== RUN 8  label=thr15  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+single spin 450027 ns
+create 1 failed: 11 Resource temporarily unavailable
+K=15 created=1 total(main+K spins) 460291 ns  
+
+===== RUN 9  label=sweep_cyc  target=alpha  gem5_rc=0  wall=205s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+size 4 KB lat 3.00
+size 8 KB lat 3.00
+size 16 KB lat 3.00
+size 24 KB lat 3.00
+size 32 KB lat 3.00
+size 48 KB lat 3.00
+size 64 KB lat 7.42
+size 96 KB lat 17.00
+size 128 KB lat 17.00
+size 192 KB lat 17.00
+size 256 KB lat 17.00
+size 384 KB lat 17.00
+size 512 KB lat 17.00
+size 768 KB lat 17.00
+size 1024 KB lat 17.00
+size 1536 KB lat 17.00
+size 2048 KB lat 17.02
+size 3072 KB lat 163.74
+size 4096 KB lat 164.41
+size 6144 KB lat 165.35
+size 8192 KB lat 165.77
+size 12288 KB lat 166.17
+size 16384 KB lat 166.40
+
+===== RUN 10  label=sweep_ns  target=alpha  gem5_rc=0  wall=205s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+size 4 KB lat 1.50
+size 8 KB lat 1.50
+size 16 KB lat 1.50
+size 24 KB lat 1.50
+size 32 KB lat 1.50
+size 48 KB lat 1.50
+size 64 KB lat 3.71
+size 96 KB lat 8.50
+size 128 KB lat 8.50
+size 192 KB lat 8.50
+size 256 KB lat 8.50
+size 384 KB lat 8.50
+size 512 KB lat 8.50
+size 768 KB lat 8.50
+size 1024 KB lat 8.50
+size 1536 KB lat 8.50
+size 2048 KB lat 8.54
+size 3072 KB lat 81.88
+size 4096 KB lat 82.21
+size 6144 KB lat 82.67
+size 8192 KB lat 82.89
+size 12288 KB lat 83.08
+size 16384 KB lat 83.20
+
+===== RUN 11  label=inter_idle  target=alpha  gem5_rc=0  wall=92s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+helper 0 KB  size 16 KB lat 1.50
+helper 0 KB  size 64 KB lat 1.50
+helper 0 KB  size 256 KB lat 8.50
+helper 0 KB  size 512 KB lat 8.50
+helper 0 KB  size 1024 KB lat 8.50
+helper 0 KB  size 2048 KB lat 8.55
+helper 0 KB  size 4096 KB lat 82.27
+helper iters 85929
+
+===== RUN 12  label=inter_l1  target=alpha  gem5_rc=0  wall=89s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+helper 16 KB  size 16 KB lat 1.50
+helper 16 KB  size 64 KB lat 1.50
+helper 16 KB  size 256 KB lat 8.50
+helper 16 KB  size 512 KB lat 8.50
+helper 16 KB  size 1024 KB lat 8.50
+helper 16 KB  size 2048 KB lat 8.54
+helper 16 KB  size 4096 KB lat 82.26
+helper iters 85930
+
+===== RUN 13  label=inter_8m  target=alpha  gem5_rc=0  wall=114s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+helper 8192 KB  size 16 KB lat 1.50
+helper 8192 KB  size 64 KB lat 1.50
+helper 8192 KB  size 256 KB lat 8.52
+helper 8192 KB  size 512 KB lat 8.52
+helper 8192 KB  size 1024 KB lat 8.52
+helper 8192 KB  size 2048 KB lat 85.50
+helper 8192 KB  size 4096 KB lat 85.77
+helper iters 2049
+
+runs=13
