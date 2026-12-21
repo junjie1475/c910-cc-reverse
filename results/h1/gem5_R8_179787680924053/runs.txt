@@ -1,0 +1,6 @@
+timer gamma hist timer
+nt_short gamma hist NT 500 2000 0 128
+nt_long gamma hist NT 300 1500 129 2048
+t_short gamma hist T 500 2000 0 128
+t_long gamma hist T 300 1500 129 2048
+j_short gamma hist J 500 2000 0 128
