@@ -1,0 +1,6 @@
+timer alpha pf timer
+lat alpha pf lat c 1
+pat1 alpha pf pat c 2
+pat2 alpha pf pat c 3
+pair alpha pf pair c 4
+patg alpha pf pat g 5 64 -64 4096
