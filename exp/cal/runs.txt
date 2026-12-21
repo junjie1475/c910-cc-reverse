@@ -1,0 +1,5 @@
+cal alpha cal cal
+stride_beq24 alpha cal stride 24 0
+stride_beq8 alpha cal stride 8 0
+stride_j40 alpha cal stride 40 1
+stride_nop alpha cal stride 24 4
