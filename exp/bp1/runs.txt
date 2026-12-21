@@ -1,0 +1,11 @@
+timer alpha bp timer 1
+cond_s1 alpha bp cond 1
+cond_s2 alpha bp cond 2
+ind_s1 alpha bp ind 1
+ind_s2 alpha bp ind 2
+ras_s1 alpha bp ras 1
+ras_s2 alpha bp ras 2
+rec_s1 alpha bp rec 1
+rec_s2 alpha bp rec 2
+chain_s1 alpha bp chain 1
+chain_s2 alpha bp chain 2
