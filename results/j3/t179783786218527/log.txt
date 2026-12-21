@@ -1,0 +1,114 @@
+ 07:26:10 up 6 days, 10:24,  0 user,  load average: 3.79, 3.98, 2.72
+pool 32768 pages, pagemap failures 0, phys-contiguous successors 24059, vcol==pcol 62
+pcol histogram: 1060 1063 1048 1048 1026 1029 1027 1031 967 967 972 966 995 993 993 994 1030 1029 1008 1012 1043 1041 1048 1044 1054 1046 1039 1045 1039 1039 1036 1036
+# L1D alias test: one physical page mapped at R+j*4K; pa(R)=1a38ff000 pa(R+4K)=0
+D_alias j= 0 (VA delta      0) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.18 cyc/iter, mismatches 0
+D_alias j= 1 (VA delta   4096) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.17 cyc/iter, mismatches 0
+D_alias j= 2 (VA delta   8192) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.20 cyc/iter, mismatches 0
+D_alias j= 3 (VA delta  12288) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.81 cyc/iter, mismatches 0
+D_alias j= 4 (VA delta  16384) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.19 cyc/iter, mismatches 0
+D_alias j= 7 (VA delta  28672) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.18 cyc/iter, mismatches 0
+D_alias j= 8 (VA delta  32768) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.15 cyc/iter, mismatches 0
+D_alias j=16 (VA delta  65536) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.17 cyc/iter, mismatches 0
+D_alias j=32 (VA delta 131072) chase v1+0<->v2+8:    3.00 cyc/access ; st v1/ld v2:   6.17 cyc/iter, mismatches 0
+D_alias 4-way rotation j=0,1,2,3:    3.00 cyc/access
+D_alias control rotation j=0,32,0,32:    3.00 cyc/access
+# L1D k-sweep, same in-page offset 0x200; A: PA bits12-16 equal, VA distinct; B: VA equal, PA distinct; C: both equal; D: both distinct. cyc/access
+D_k   k     A       B       C       D
+D_k   1    3.00    3.00    3.00    3.00
+D_k   2    3.00    3.00   -1.00   -1.00
+D_k   3   -1.00   -1.00   -1.00   -1.00
+D_k   4   -1.00   -1.00   -1.00   -1.00
+D_k   5   -1.00   -1.00   -1.00   -1.00
+D_k   6   -1.00   -1.00   -1.00   -1.00
+D_k   7   -1.00   -1.00   -1.00   -1.00
+D_k   8   -1.00   -1.00   -1.00   -1.00
+D_k   9   -1.00   -1.00   -1.00   -1.00
+D_k  10   -1.00   -1.00   -1.00   -1.00
+D_k  11   -1.00   -1.00   -1.00   -1.00
+D_k  12   -1.00   -1.00   -1.00   -1.00
+D_k  13   -1.00   -1.00   -1.00   -1.00
+D_k  14   -1.00   -1.00   -1.00   -1.00
+D_k  15   -1.00   -1.00   -1.00   -1.00
+D_k  16   -1.00   -1.00   -1.00   -1.00
+# L1D replacement sequences (lines in one set, VA&PA congruent pages); cyc/access, 3 independent page sets
+repl: no pages
+# L1I k-sweep, same in-page offset 0x100; A: PA bits12-16 equal, VA distinct; B: VA equal, PA distinct; C: both equal; D: both distinct. cyc/access
+I_k   k     A       B       C       D
+I_k   1   -1.00   -1.00   -1.00   -1.00
+I_k   2   -1.00   -1.00   -1.00   -1.00
+I_k   3   -1.00   -1.00   -1.00   -1.00
+I_k   4   -1.00   -1.00   -1.00   -1.00
+I_k   5   -1.00   -1.00   -1.00   -1.00
+I_k   6   -1.00   -1.00   -1.00   -1.00
+I_k   7   -1.00   -1.00   -1.00   -1.00
+I_k   8   -1.00   -1.00   -1.00   -1.00
+I_k   9   -1.00   -1.00   -1.00   -1.00
+I_k  10   -1.00   -1.00   -1.00   -1.00
+I_k  11   -1.00   -1.00   -1.00   -1.00
+I_k  12   -1.00   -1.00   -1.00   -1.00
+I_k  13   -1.00   -1.00   -1.00   -1.00
+I_k  14   -1.00   -1.00   -1.00   -1.00
+I_k  15   -1.00   -1.00   -1.00   -1.00
+I_k  16   -1.00   -1.00   -1.00   -1.00
+# L1I way-size test: k=3/4 lines, matched domain bits[12,m) equal, rest distinct; cyc/access
+I_way dom=PA m=12 (match bits 12..11) k3   11.74 k4   11.57
+I_way dom=PA m=13 (match bits 12..12) k3   -1.00 k4   -1.00
+I_way dom=PA m=14 (match bits 12..13) k3   11.70 k4   11.57
+I_way dom=PA m=15 (match bits 12..14) k3   11.70 k4   11.57
+I_way dom=PA m=16 (match bits 12..15) k3   11.70 k4   -1.00
+I_way dom=PA m=17 (match bits 12..16) k3   11.70 k4   11.53
+I_way dom=VA m=12 (match bits 12..11) k3   11.96 k4   11.76
+I_way dom=VA m=13 (match bits 12..12) k3   12.04 k4   11.94
+I_way dom=VA m=14 (match bits 12..13) k3   11.96 k4   11.82
+I_way dom=VA m=15 (match bits 12..14) k3   45.46 k4   46.29
+I_way dom=VA m=16 (match bits 12..15) k3   45.27 k4   -1.00
+I_way dom=VA m=17 (match bits 12..16) k3   45.94 k4   46.27
+lineconf: no pages
+# L1I replacement sequences (lines in one set, VA&PA congruent pages); cyc/access, 3 independent page sets
+repl: no pages
+# L1I alias test: loop alternates fetch between R+0 and R+j*4K+12 (same physical line)
+I_alias j= 0 (VA delta      0):   22.49 cyc/iter (4 instr, 2 line fetches)
+I_alias j= 1 (VA delta   4096):   22.56 cyc/iter (4 instr, 2 line fetches)
+I_alias j= 2 (VA delta   8192):   22.29 cyc/iter (4 instr, 2 line fetches)
+I_alias j= 3 (VA delta  12288):   22.35 cyc/iter (4 instr, 2 line fetches)
+I_alias j= 4 (VA delta  16384):   22.33 cyc/iter (4 instr, 2 line fetches)
+I_alias j= 7 (VA delta  28672):   22.48 cyc/iter (4 instr, 2 line fetches)
+I_alias j= 8 (VA delta  32768):   22.34 cyc/iter (4 instr, 2 line fetches)
+I_alias j=16 (VA delta  65536):   22.31 cyc/iter (4 instr, 2 line fetches)
+I_alias j=32 (VA delta 131072):   22.42 cyc/iter (4 instr, 2 line fetches)
+# repeat
+# L1I k-sweep, same in-page offset 0x100; A: PA bits12-16 equal, VA distinct; B: VA equal, PA distinct; C: both equal; D: both distinct. cyc/access
+I_k   k     A       B       C       D
+I_k   1   -1.00   -1.00   -1.00   -1.00
+I_k   2   -1.00   -1.00   -1.00   -1.00
+I_k   3   -1.00   -1.00   -1.00   -1.00
+I_k   4   -1.00   -1.00   -1.00   -1.00
+I_k   5   -1.00   -1.00   -1.00   -1.00
+I_k   6   -1.00   -1.00   -1.00   -1.00
+I_k   7   -1.00   -1.00   -1.00   -1.00
+I_k   8   -1.00   -1.00   -1.00   -1.00
+I_k   9   -1.00   -1.00   -1.00   -1.00
+I_k  10   -1.00   -1.00   -1.00   -1.00
+I_k  11   -1.00   -1.00   -1.00   -1.00
+I_k  12   -1.00   -1.00   -1.00   -1.00
+I_k  13   -1.00   -1.00   -1.00   -1.00
+I_k  14   -1.00   -1.00   -1.00   -1.00
+I_k  15   -1.00   -1.00   -1.00   -1.00
+I_k  16   -1.00   -1.00   -1.00   -1.00
+# L1I replacement sequences (lines in one set, VA&PA congruent pages); cyc/access, 3 independent page sets
+repl: no pages
+# L1D way-size test: k=3/4 lines, matched domain bits[12,m) equal, rest distinct; cyc/access
+D_way dom=PA m=12 (match bits 12..11) k3    3.00 k4    3.00
+D_way dom=PA m=13 (match bits 12..12) k3   -1.00 k4   -1.00
+D_way dom=PA m=14 (match bits 12..13) k3    3.00 k4    3.00
+D_way dom=PA m=15 (match bits 12..14) k3   50.35 k4   53.77
+D_way dom=PA m=16 (match bits 12..15) k3   53.58 k4   -1.00
+D_way dom=PA m=17 (match bits 12..16) k3   53.65 k4   51.38
+D_way dom=VA m=12 (match bits 12..11) k3    3.00 k4    3.00
+D_way dom=VA m=13 (match bits 12..12) k3    3.00 k4    3.00
+D_way dom=VA m=14 (match bits 12..13) k3    3.00 k4    3.00
+D_way dom=VA m=15 (match bits 12..14) k3    3.00 k4    3.04
+D_way dom=VA m=16 (match bits 12..15) k3    3.00 k4   -1.00
+D_way dom=VA m=17 (match bits 12..16) k3    3.04 k4    3.00
+exit=0
