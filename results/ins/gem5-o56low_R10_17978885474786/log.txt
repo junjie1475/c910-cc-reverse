@@ -1,0 +1,123 @@
+===== RUN 1  label=evict  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+EV beq_taken     sameset :  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12
+EV beq_taken     diffset :  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)17,12
+EV beq_nottaken  sameset :  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)17,12
+EV beq_nottaken  diffset :  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)17,12
+EV j             sameset :  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12
+EV j             diffset :  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)12,12  12(12)17,12
+EV jal_t0        sameset :  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12
+EV jal_t0        diffset :  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12
+EV jr_a3         sameset :  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12
+EV jr_a3         diffset :  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)17,12
+EV jalr_t0_a3    sameset :  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)17,12
+EV jalr_t0_a3    diffset :  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)12,12  12(17)17,12
+EV nop           sameset :  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)17,12
+EV nop           diffset :  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)17,12
+EV ret_RASok     sameset :  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)17,12
+EV ret_RASok     diffset :  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)17,12
+EV ret_RASbad    sameset :  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)17,12
+EV ret_RASbad    diffset :  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)12,12  12(0)17,12
+REP beq_taken    : 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17
+REP beq_taken    : 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17
+REP beq_nottaken : 13/12 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17
+REP beq_nottaken : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP j            : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP j            : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jal_t0       : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jal_t0       : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jr_a3        : 17/17 17/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jr_a3        : 17/17 17/17 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP jalr_t0_a3   : 17/12 17/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jalr_t0_a3   : 17/12 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP nop          : 13/12 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17 13/17
+REP nop          : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP ret_RASok    : 0/12 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17
+REP ret_RASok    : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+REP ret_RASbad   : 0/12 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17 0/17
+REP ret_RASbad   : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+WARMREP beq_taken     P after 2,4,8,16 execs: 17 17 17 17
+WARMREP beq_nottaken  P after 2,4,8,16 execs: 17 17 17 17
+WARMREP j             P after 2,4,8,16 execs: 17 17 17 17
+WARMREP jal_t0        P after 2,4,8,16 execs: 17 17 17 17
+WARMREP jr_a3         P after 2,4,8,16 execs: 17 12 12 12
+WARMREP jalr_t0_a3    P after 2,4,8,16 execs: 12 12 12 12
+WARMREP nop           P after 2,4,8,16 execs: 12 12 12 12
+WARMREP ret_RASok     P after 2,4,8,16 execs: 12 12 12 12
+WARMREP ret_RASbad    P after 2,4,8,16 execs: 12 12 12 12
+
+===== RUN 2  label=wrongpath  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WP beq_taken                  wrongpath : 12>17 12>17 12>17 12>17 12>17 12>17  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WP beq_taken                  rightpath : 12>17 12>17 12>17 14>17 12>17 14>17  | Q in other set: 12>12 12>12 12>12 12>12 14>12 12>12
+WP beq_taken_cond_unresolved  wrongpath : 12>12 12>12 12>12 12>12 12>12 12>12  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WP beq_taken_cond_unresolved  rightpath : 12>12 12>12 12>12 12>12 12>12 12>12  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WP beq_nottaken               wrongpath : 12>12 12>12 12>12 12>12 12>12 12>12  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WP beq_nottaken               rightpath : 12>12 12>12 12>12 12>12 12>12 12>12  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WP j                          wrongpath : 12>17 12>17 12>17 12>17 12>17 12>17  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WP j                          rightpath : 12>17 12>17 14>17 12>17 12>17 14>17  | Q in other set: 12>12 14>12 14>12 12>12 14>12 14>12
+WP jr                         wrongpath : 14>12 12>12 12>12 12>12 12>12 12>12  | Q in other set: 12>12 12>12 14>12 12>12 12>12 12>12
+WP jr                         rightpath : 12>12 12>12 12>12 12>12 12>12 14>12  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WP nop                        wrongpath : 12>12 12>12 12>12 12>12 12>12 12>12  | Q in other set: 12>12 14>12 12>12 12>12 12>12 12>12
+WP nop                        rightpath : 12>12 12>12 12>12 12>12 12>12 14>12  | Q in other set: 12>12 12>12 12>12 12>12 12>12 12>12
+WPSWEEP beq_taken chain=div: 0:12 1:17 2:17 3:17 4:17 5:17 6:17 7:17 8:17
+WPSWEEP beq_taken chain=addi: 0:12 1:17 2:17 3:17 4:17 5:17 6:17 7:17 8:17 9:17 10:17 11:17 12:17 13:17 14:17 15:17 16:17 17:17 18:17 19:17 20:17 21:17 22:17 23:17 24:17 25:17 26:17 27:17 28:17 29:17 30:17 31:17 32:17 33:17 34:17 35:17 36:17 37:17 38:17 39:17 40:17
+WPSWEEP j chain=div: 0:17 1:17 2:17 3:17 4:17 5:17 6:17 7:17 8:17
+WPSWEEP j chain=addi: 0:17 1:17 2:17 3:17 4:17 5:17 6:17 7:17 8:17 9:17 10:17 11:17 12:17 13:17 14:17 15:17 16:17 17:17 18:17 19:17 20:17 21:17 22:17 23:17 24:17 25:17 26:17 27:17 28:17 29:17 30:17 31:17 32:17 33:17 34:17 35:17 36:17 37:17 38:17 39:17 40:17
+WPSWEEP nop chain=div: 0:12 1:12 2:12 3:12 4:12 5:12 6:12 7:12 8:12
+WPSWEEP nop chain=addi: 0:12 1:12 2:12 3:12 4:12 5:12 6:12 7:12 8:12 9:12 10:12 11:12 12:12 13:12 14:12 15:12 16:12 17:12 18:12 19:12 20:12 21:12 22:12 23:12 24:12 25:12 26:12 27:12 28:12 29:12 30:12 31:12 32:12 33:12 34:12 35:12 36:12 37:12 38:12 39:12 40:12
+INFLIGHT Q_wrongpath=nop P_inflight=0: 12>12 12>12 12>12 12>12 12>12 12>12
+INFLIGHT Q_wrongpath=nop P_inflight=1: 12>12 12>12 12>12 12>12 12>12 12>12
+INFLIGHT Q_wrongpath=beq_taken P_inflight=0: 12>17 12>17 12>17 12>17 12>17 12>17
+INFLIGHT Q_wrongpath=beq_taken P_inflight=1: 12>17 12>17 12>17 12>17 12>17 12>17
+
+===== RUN 3  label=bits  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+BITEV base0: b6:12 b7:12 b8:12 b9:17 b10:17 b11:17 b12:17 b13:17 b14:17 b15:17 b16:17 b17:17 b18:17 b19:17 b20:17 b21:17 b22:17 b23:17 b24:17 b25:12
+LOWOFF base0 (Q=P+0x8000+delta): -16:17(q12) -14:17(q12) -12:17(q12) -10:17(q17) -8:17(q12) -6:17(q17) -4:17(q12) -2:17(q12) 0:17(q17) 2:17(q13) 4:17(q13) 6:17(q13) 8:17(q13) 10:17(q13) 12:17(q13) 14:17(q13) 16:17(q13)
+BITEV base1: b6:12 b7:12 b8:12 b9:17 b10:17 b11:17 b12:17 b13:17 b14:17 b15:17 b16:17 b17:17 b18:17 b19:17 b20:17 b21:17 b22:17 b23:17 b24:17 b25:12
+LOWOFF base1 (Q=P+0x8000+delta): -16:12(q12) -14:12(q12) -12:12(q12) -10:12(q12) -8:12(q12) -6:12(q12) -4:12(q12) -2:12(q12) 0:17(q17) 2:12(q13) 4:12(q13) 6:12(q13) 8:12(q13) 10:12(q13) 12:12(q13) 14:12(q13) 16:12(q13)
+BITEV base2: b6:12 b7:12 b8:12 b9:17 b10:17 b11:17 b12:17 b13:17 b14:17 b15:17 b16:17 b17:17 b18:17 b19:17 b20:17 b21:17 b22:17 b23:17 b24:17 b25:12
+LOWOFF base2 (Q=P+0x8000+delta): -16:12(q12) -14:12(q12) -12:12(q12) -10:12(q12) -8:12(q12) -6:12(q12) -4:12(q12) -2:12(q12) 0:17(q17) 2:12(q13) 4:12(q13) 6:12(q13) 8:12(q13) 10:12(q13) 12:12(q13) 14:12(q13) 16:12(q13)
+RANDOM pred=conflict iff PC[8:2] equal: conflict&evicted 104 conflict&kept 0 noconf&evicted 0 noconf&kept 196
+
+===== RUN 4  label=tags  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+TAGBEQ base0: b6:Q=12,12,P=12 b7:Q=12,12,P=12 b8:Q=12,12,P=12 b9:Q=17,12,P=17 b10:Q=17,12,P=17 b11:Q=17,12,P=17
+LOWTAG base0: -8:12,12 -6:12,12 -4:12,12 -2:12,12 0:12,12 2:13,13 4:13,13 6:13,13 8:13,13
+RETARGET base0: same-rewrite:12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4:
+NTKEEP base0: afterNT1: 12 12 12 12 12 afterNT2: 17 12 12 12 12 afterNT3: 17 17 12 12 12 afterNT4: 17 17 12 12 12
+TAGBEQ base1: b6:Q=12,12,P=12 b7:Q=12,12,P=12 b8:Q=12,12,P=12 b9:Q=17,12,P=17 b10:Q=17,12,P=17 b11:Q=17,12,P=17
+LOWTAG base1: -8:12,12 -6:12,12 -4:17,12 -2:12,12 0:12,12 2:13,13 4:13,13 6:13,13 8:13,13
+RETARGET base1: same-rewrite:12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4:
+NTKEEP base1: afterNT1: 12 12 12 12 12 afterNT2: 17 12 12 12 12 afterNT3: 17 17 12 12 12 afterNT4: 17 17 12 12 12
+TAGBEQ base2: b6:Q=12,12,P=12 b7:Q=12,12,P=12 b8:Q=12,12,P=12 b9:Q=17,12,P=17 b10:Q=17,12,P=17 b11:Q=17,12,P=17
+LOWTAG base2: -8:12,12 -6:12,12 -4:12,12 -2:12,12 0:12,12 2:13,13 4:13,13 6:13,13 8:13,13
+RETARGET base2: same-rewrite:12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4: 16 13 13 13 |T: 12 12 12 12 |T-4:
+NTKEEP base2: afterNT1: 12 12 12 12 12 afterNT2: 17 12 12 12 12 afterNT3: 17 17 12 12 12 afterNT4: 17 17 12 12 12
+JX j first: 45 27 27 27 27 27 27 27 27 27 | after alias beq: 29,27 29,27 29,27 29,27 | after nonalias beq: 27,27 27,27 27,27 27,27
+JXTAG j: b9:29,27 b10:29,27 b11:29,27 b12:29,27 b13:29,27 b14:29,27 b15:29,27 b16:29,27 b17:29,27 b18:29,27 b19:29,27 b20:29,27
+JX j first: 45 29 29 29 29 29 29 29 29 29 | after alias beq: 29,27 29,27 29,27 29,27 | after nonalias beq: 29,27 29,27 29,27 29,27
+JXTAG j: b9:29,27 b10:29,27 b11:29,27 b12:29,27 b13:29,27 b14:29,27 b15:29,27 b16:29,27 b17:29,27 b18:29,27 b19:29,27 b20:29,27
+JX jr first: 53 35 27 27 27 27 27 27 27 27 | after alias beq: 35,35 27,27 27,27 27,27 | after nonalias beq: 35,27 27,27 27,27 27,27
+JXTAG jr: b9:35,35 b10:35,35 b11:35,27 b12:35,35 b13:35,35 b14:35,35 b15:35,35 b16:35,35 b17:27,27 b18:27,27 b19:35,35 b20:27,27 b21:27,27 b22:27,27 b23:27,27 b24:27,27 b25:27,27
+JX jr first: 53 35 27 27 27 27 27 27 27 27 | after alias beq: 35,35 27,27 27,27 27,27 | after nonalias beq: 35,27 27,27 27,27 27,27
+JXTAG jr: b9:35,35 b10:35,35 b11:35,27 b12:35,35 b13:35,35 b14:35,35 b15:35,35 b16:35,35 b17:27,27 b18:27,27 b19:35,35 b20:27,27 b21:27,27 b22:27,27 b23:27,27 b24:27,27 b25:27,27
+
+runs=4

@@ -1,0 +1,4 @@
+evict alpha idx 1
+index alpha idx 2
+reuse alpha idx 3
+retarget alpha idx 4
