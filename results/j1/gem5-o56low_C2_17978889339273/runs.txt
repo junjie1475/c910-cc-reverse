@@ -1,0 +1,32 @@
+timer alpha t timer
+chase alpha t chase
+evset alpha t evset
+threads alpha t threads 8
+op_nop alpha t op nop
+op_cbo.flush alpha t op cbo.flush
+op_cbo.clean alpha t op cbo.clean
+op_cbo.inval alpha t op cbo.inval
+op_cbo.zero alpha t op cbo.zero
+op_prefetch.r alpha t op prefetch.r
+op_prefetch.w alpha t op prefetch.w
+op_prefetch.i alpha t op prefetch.i
+op_fence.i alpha t op fence.i
+op_th.dcache.civa alpha t op th.dcache.civa
+op_th.dcache.ciall alpha t op th.dcache.ciall
+op_th.dcache.cva alpha t op th.dcache.cva
+op_th.dcache.iva alpha t op th.dcache.iva
+op_cflush.d.l1.rs1 alpha t op cflush.d.l1.rs1
+op_cflush.d.l1.x0 alpha t op cflush.d.l1.x0
+op_cdiscard.d.l1 alpha t op cdiscard.d.l1
+op_sfence.vma alpha t op sfence.vma
+op_sys_flush_icache alpha t op sys_flush_icache
+op_msync_inval alpha t op msync_inval
+op_madvise_dontneed alpha t op madvise_dontneed
+op_sys_hwprobe alpha t op sys_hwprobe
+op_fence.tso alpha t op fence.tso
+op_pause alpha t op pause
+op_ntl.all+ld alpha t op ntl.all+ld
+ro_flush_rodata alpha t ro 1 rodata
+ro_flush_text alpha t ro 1 text
+ro_flush_null alpha t ro 1 null
+ro_flush_unmapped alpha t ro 1 unmapped
