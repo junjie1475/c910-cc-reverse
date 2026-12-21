@@ -1,0 +1,256 @@
+===== RUN 1  label=probe  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+nprocs_onln=2 conf=8
+ns ok 1000000000000067169
+instret ok 115637
+cycle ok 136771
+rep0 N=200000 4-dep-add loop: cyc=800068 inst=1200020 ns=400033  cyc/iter=4.000 inst/iter=6.000 ns/cyc=0.5000
+rep1 N=200000 4-dep-add loop: cyc=800059 inst=1200020 ns=400031  cyc/iter=4.000 inst/iter=6.000 ns/cyc=0.5000
+rep2 N=200000 4-dep-add loop: cyc=800059 inst=1200020 ns=400032  cyc/iter=4.000 inst/iter=6.000 ns/cyc=0.5000
+
+===== RUN 2  label=pen  target=alpha  gem5_rc=0  wall=28s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pen allNT 2.000
+pen allT 1.001
+pen random 6.763
+pen period 2 12.001
+pen period 4 9.251
+pen period 8 2.000
+pen period 16 4.938
+pen period 32 7.250
+pen period 64 6.813
+pen period 128 6.313
+pen period 256 6.740
+pen period 512 6.920
+pen period 1024 6.546
+pen period 2048 6.628
+pen period 4096 6.816
+
+===== RUN 3  label=corr  target=alpha  gem5_rc=0  wall=44s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+corr D=0 Y=X 11.266 Y=const 7.757 Y=rand 11.800  -> Ymiss_frac_est 0.434
+corr D=2 Y=X 11.266 Y=const 8.021 Y=rand 11.873  -> Ymiss_frac_est 0.421
+corr D=4 Y=X 11.266 Y=const 8.022 Y=rand 11.934  -> Ymiss_frac_est 0.415
+corr D=8 Y=X 13.254 Y=const 9.766 Y=rand 13.370  -> Ymiss_frac_est 0.484
+corr D=16 Y=X 14.011 Y=const 10.265 Y=rand 14.135  -> Ymiss_frac_est 0.484
+corr D=32 Y=X 16.774 Y=const 12.767 Y=rand 16.655  -> Ymiss_frac_est 0.515
+corr D=64 Y=X 21.233 Y=const 16.790 Y=rand 21.154  -> Ymiss_frac_est 0.509
+corr D=128 Y=X 32.355 Y=const 26.733 Y=rand 32.066  -> Ymiss_frac_est 0.527
+corr D=256 Y=X 62.844 Y=const 67.416 Y=rand 63.187  -> Ymiss_frac_est 0.541
+corr D=512 Y=X 105.844 Y=const 110.416 Y=rand 105.942  -> Ymiss_frac_est 0.511
+corr D=1024 Y=X 181.137 Y=const 186.421 Y=rand 181.243  -> Ymiss_frac_est 0.510
+
+===== RUN 4  label=thr  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+creating 1 extra threads
+k=1 counts: 499325
+creating 2 extra threads
+create 1 failed 11
+
+===== RUN 5  label=mt  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+rep0 mode=0 [alone] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=0
+rep0 mode=1 [T1 same-code Y=X] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=89
+rep0 mode=2 [T1 same-code Y=!X] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=91
+rep0 mode=3 [T1 random-branch flood] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=74
+rep0 mode=4 [T1 spin(no-data)] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=302
+rep1 mode=0 [alone] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=0
+rep1 mode=1 [T1 same-code Y=X] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=89
+rep1 mode=2 [T1 same-code Y=!X] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=91
+rep1 mode=3 [T1 random-branch flood] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=74
+rep1 mode=4 [T1 spin(no-data)] Y=X 11.262 Y=const 7.753 Y=rand 11.800  Ymiss_frac_est 0.434  T1progress_during=302
+
+===== RUN 6  label=fk  target=alpha  gem5_rc=124  wall=1500s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+  child mode=0 start_ns=1646 end_ns=1745 iters=0 cyc=196
+
+===== RUN 7  label=pair0  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pair P=0 d=16 TN 6.013 NT 6.015 TT 7.013 NN 5.011  excess 0.002
+pair P=0 d=32 TN 6.015 NT 6.015 TT 7.011 NN 5.011  excess 0.004
+pair P=0 d=64 TN 6.015 NT 6.015 TT 7.011 NN 5.011  excess 0.004
+pair P=0 d=128 TN 6.015 NT 6.015 TT 7.011 NN 5.011  excess 0.004
+pair P=0 d=256 TN 6.015 NT 6.015 TT 7.011 NN 5.011  excess 0.004
+pair P=0 d=512 TN 6.015 NT 6.015 TT 23.011 NN 5.011  excess -7.996
+pair P=0 d=1024 TN 6.015 NT 10.015 TT 23.011 NN 5.011  excess -5.996
+pair P=0 d=2048 TN 6.015 NT 10.015 TT 23.011 NN 5.013  excess -5.997
+pair P=0 d=4096 TN 6.015 NT 10.015 TT 23.011 NN 5.011  excess -5.996
+pair P=0 d=8192 TN 6.015 NT 10.015 TT 23.013 NN 5.011  excess -5.997
+pair P=0 d=16384 TN 6.015 NT 10.017 TT 23.011 NN 5.009  excess -5.994
+pair P=0 d=32768 TN 6.015 NT 10.015 TT 23.011 NN 5.011  excess -5.996
+pair P=0 d=65536 TN 6.015 NT 10.016 TT 23.013 NN 5.011  excess -5.996
+pair P=0 d=131072 TN 6.015 NT 10.017 TT 23.011 NN 5.011  excess -5.995
+pair P=0 d=262144 TN 6.015 NT 10.016 TT 23.013 NN 5.009  excess -5.995
+pair P=0 d=524288 TN 6.015 NT 10.017 TT 23.013 NN 5.011  excess -5.996
+pair P=0 d=1048576 TN 6.015 NT 10.015 TT 23.013 NN 5.011  excess -5.997
+pair P=0 d=2097152 TN 6.015 NT 10.015 TT 23.011 NN 5.011  excess -5.996
+pair P=0 d=4194304 TN 6.015 NT 10.015 TT 23.011 NN 5.011  excess -5.996
+
+===== RUN 8  label=pair32  target=alpha  gem5_rc=0  wall=23s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pair P=32 d=16 TN 14.012 NT 14.007 TT 15.005 NN 13.005  excess 0.005
+pair P=32 d=32 TN 14.014 NT 14.007 TT 15.005 NN 13.005  excess 0.006
+pair P=32 d=64 TN 14.012 NT 23.007 TT 31.005 NN 13.005  excess -3.496
+pair P=32 d=128 TN 14.011 NT 14.007 TT 15.005 NN 13.005  excess 0.004
+pair P=32 d=256 TN 14.011 NT 14.007 TT 15.005 NN 13.005  excess 0.004
+pair P=32 d=512 TN 14.011 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=1024 TN 14.011 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=2048 TN 14.012 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=4096 TN 22.011 NT 23.007 TT 31.005 NN 13.005  excess 0.504
+pair P=32 d=8192 TN 14.011 NT 14.008 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=16384 TN 14.011 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=32768 TN 14.012 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=65536 TN 14.014 NT 14.007 TT 31.005 NN 13.005  excess -7.995
+pair P=32 d=131072 TN 14.011 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=262144 TN 14.012 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=524288 TN 22.011 NT 23.007 TT 31.005 NN 13.005  excess 0.504
+pair P=32 d=1048576 TN 14.012 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=2097152 TN 14.011 NT 14.007 TT 31.005 NN 13.005  excess -7.996
+pair P=32 d=4194304 TN 22.012 NT 23.007 TT 31.005 NN 13.005  excess 0.504
+
+===== RUN 9  label=cap16  target=alpha  gem5_rc=0  wall=46s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cap d=16 N=16 rand 0.813 allT 1.126 allNT 0.626  excess/br -0.062
+cap d=16 N=32 rand 0.845 allT 1.063 allNT 0.673  excess/br -0.023
+cap d=16 N=64 rand 3.079 allT 12.032 allNT 0.805  excess/br -3.340
+cap d=16 N=128 rand 6.173 allT 12.016 allNT 0.903  excess/br -0.287
+cap d=16 N=256 rand 7.153 allT 12.008 allNT 0.952  excess/br 0.673
+cap d=16 N=512 rand 6.891 allT 12.004 allNT 0.976  excess/br 0.401
+cap d=16 N=1024 rand 6.299 allT 12.002 allNT 0.988  excess/br -0.197
+cap d=16 N=2048 rand 6.471 allT 12.002 allNT 1.009  excess/br -0.034
+cap d=16 N=4096 rand 6.561 allT 12.001 allNT 3.757  excess/br -1.318
+cap d=16 N=8192 rand 6.476 allT 12.001 allNT 3.754  excess/br -1.401
+cap d=16 N=16384 rand 6.517 allT 12.001 allNT 3.752  excess/br -1.360
+
+===== RUN 10  label=cap64  target=alpha  gem5_rc=0  wall=25s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cap d=64 N=16 rand 6.188 allT 13.063 allNT 3.688  excess/br -2.187
+cap d=64 N=32 rand 9.375 allT 13.125 allNT 3.938  excess/br 0.844
+cap d=64 N=64 rand 6.548 allT 13.063 allNT 3.969  excess/br -1.968
+cap d=64 N=128 rand 7.196 allT 13.031 allNT 3.985  excess/br -1.312
+cap d=64 N=256 rand 7.872 allT 13.004 allNT 3.993  excess/br -0.627
+cap d=64 N=512 rand 7.644 allT 13.003 allNT 4.125  excess/br -0.920
+cap d=64 N=1024 rand 17.493 allT 18.011 allNT 17.011  excess/br -0.018
+cap d=64 N=2048 rand 17.503 allT 18.006 allNT 17.006  excess/br -0.003
+cap d=64 N=4096 rand 17.508 allT 18.003 allNT 17.003  excess/br 0.005
+cap d=64 N=8192 rand 17.499 allT 18.002 allNT 17.002  excess/br -0.003
+
+===== RUN 11  label=cap256  target=alpha  gem5_rc=0  wall=23s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cap d=256 N=16 rand 9.313 allT 15.688 allNT 3.876  excess/br -0.469
+cap d=256 N=32 rand 10.594 allT 15.844 allNT 3.938  excess/br 0.703
+cap d=256 N=64 rand 7.579 allT 15.922 allNT 3.969  excess/br -2.367
+cap d=256 N=128 rand 8.392 allT 15.961 allNT 3.986  excess/br -1.582
+cap d=256 N=256 rand 17.551 allT 17.992 allNT 16.993  excess/br 0.059
+cap d=256 N=512 rand 17.532 allT 17.996 allNT 16.996  excess/br 0.035
+cap d=256 N=1024 rand 17.480 allT 17.998 allNT 16.998  excess/br -0.018
+cap d=256 N=2048 rand 17.496 allT 17.999 allNT 16.999  excess/br -0.003
+cap d=256 N=4096 rand 17.504 allT 18.000 allNT 17.000  excess/br 0.005
+cap d=256 N=8192 rand 17.528 allT 18.038 allNT 17.037  excess/br -0.010
+
+===== RUN 12  label=cap1024  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cap d=1024 N=16 rand 11.376 allT 15.876 allNT 3.876  excess/br 1.500
+cap d=1024 N=32 rand 12.188 allT 15.938 allNT 3.939  excess/br 2.250
+cap d=1024 N=64 rand 17.391 allT 17.969 allNT 16.969  excess/br -0.078
+cap d=1024 N=128 rand 17.469 allT 17.985 allNT 16.985  excess/br -0.015
+cap d=1024 N=256 rand 17.551 allT 17.992 allNT 16.993  excess/br 0.059
+cap d=1024 N=512 rand 17.532 allT 17.996 allNT 16.996  excess/br 0.035
+cap d=1024 N=1024 rand 17.480 allT 17.998 allNT 16.998  excess/br -0.019
+cap d=1024 N=2048 rand 17.533 allT 18.041 allNT 17.034  excess/br -0.005
+
+===== RUN 13  label=cap4096  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cap d=4096 N=16 rand 17.501 allT 17.876 allNT 16.876  excess/br 0.125
+cap d=4096 N=32 rand 17.625 allT 17.938 allNT 16.938  excess/br 0.188
+cap d=4096 N=64 rand 17.391 allT 17.969 allNT 16.969  excess/br -0.078
+cap d=4096 N=128 rand 17.469 allT 17.985 allNT 16.985  excess/br -0.015
+cap d=4096 N=256 rand 17.551 allT 17.992 allNT 16.993  excess/br 0.059
+cap d=4096 N=512 rand 17.532 allT 17.996 allNT 16.996  excess/br 0.035
+
+===== RUN 14  label=cap32  target=alpha  gem5_rc=0  wall=26s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cap d=32 N=16 rand 1.688 allT 2.063 allNT 1.063  excess/br 0.125
+cap d=32 N=32 rand 7.220 allT 13.032 allNT 2.938  excess/br -0.765
+cap d=32 N=64 rand 6.204 allT 13.016 allNT 2.985  excess/br -1.796
+cap d=32 N=128 rand 6.977 allT 13.008 allNT 2.993  excess/br -1.023
+cap d=32 N=256 rand 7.731 allT 13.004 allNT 2.997  excess/br -0.269
+cap d=32 N=512 rand 7.479 allT 13.002 allNT 2.999  excess/br -0.521
+cap d=32 N=1024 rand 6.906 allT 13.001 allNT 3.065  excess/br -1.127
+cap d=32 N=2048 rand 10.053 allT 13.001 allNT 9.506  excess/br -1.200
+cap d=32 N=4096 rand 10.075 allT 13.001 allNT 9.503  excess/br -1.177
+cap d=32 N=8192 rand 10.046 allT 13.001 allNT 9.502  excess/br -1.206
+cap d=32 N=16384 rand 10.064 allT 13.000 allNT 9.501  excess/br -1.187
+
+runs=14
