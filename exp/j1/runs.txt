@@ -1,0 +1,14 @@
+probe alpha probe
+pen alpha bp pen 0
+corr alpha bp corr 0
+thr alpha thr 8
+mt alpha mt 0
+fk alpha fk
+pair0 alpha bp pair 0 0
+pair32 alpha bp pair 0 32
+cap16 alpha bp cap 0 16
+cap64 alpha bp cap 0 64
+cap256 alpha bp cap 0 256
+cap1024 alpha bp cap 0 1024
+cap4096 alpha bp cap 0 4096
+cap32 alpha bp cap 0 32
