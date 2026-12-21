@@ -1,0 +1,6 @@
+idx_touch1 alpha main idx 1 touch 0
+idx_touch2 alpha main idx 2 touch 0
+idx_fixed1 alpha main idx 3 fixed 0
+idx_seqctl alpha main idx 4 touch 1
+replI_1 alpha main repl 1 1 400
+replI_2 alpha main repl 2 1 400
