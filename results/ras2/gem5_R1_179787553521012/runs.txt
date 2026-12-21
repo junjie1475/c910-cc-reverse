@@ -1,0 +1,4 @@
+a_ring alpha ras ring
+b_ring beta ras ring
+a_alt alpha ras alt
+b_alt beta ras alt

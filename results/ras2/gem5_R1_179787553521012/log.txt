@@ -1,0 +1,259 @@
+===== RUN 1  label=a_ring  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+# ring: min cycles x100 per call-chain; D=n+1; excess over P=1 at same n (cycles), excess/(cycle per mispredict~11)
+ring n=20 D=21 period=1 cyc100=6236 excess=0.0
+ring n=20 D=21 period=2 cyc100=6334 excess=1.0
+ring n=20 D=21 period=3 cyc100=22840 excess=166.0
+ring n=20 D=21 period=4 cyc100=6334 excess=1.0
+ring n=20 D=21 period=5 cyc100=26448 excess=202.1
+ring n=20 D=21 period=6 cyc100=23642 excess=174.1
+ring n=20 D=21 period=7 cyc100=26164 excess=199.3
+ring n=20 D=21 period=8 cyc100=6336 excess=1.0
+ring n=20 D=21 period=9 cyc100=27252 excess=210.2
+ring n=20 D=21 period=10 cyc100=27250 excess=210.1
+ring n=20 D=21 period=11 cyc100=19636 excess=134.0
+ring n=20 D=21 period=12 cyc100=19636 excess=134.0
+ring n=20 D=21 period=13 cyc100=19636 excess=134.0
+ring n=20 D=21 period=14 cyc100=26854 excess=206.2
+ring n=20 D=21 period=15 cyc100=26452 excess=202.2
+ring n=20 D=21 period=16 cyc100=15236 excess=90.0
+ring n=20 D=21 period=17 cyc100=27826 excess=215.9
+ring n=20 D=21 period=18 cyc100=20840 excess=146.0
+ring n=20 D=21 period=19 cyc100=22826 excess=165.9
+ring n=20 D=21 period=20 cyc100=22032 excess=158.0
+ring n=20 D=21 period=21 cyc100=21128 excess=148.9
+ring n=20 D=21 period=22 cyc100=21128 excess=148.9
+ring n=20 D=21 period=23 cyc100=21128 excess=148.9
+ring n=20 D=21 period=24 cyc100=21128 excess=148.9
+ring n=47 D=48 period=1 cyc100=11636 excess=0.0
+ring n=47 D=48 period=2 cyc100=11734 excess=1.0
+ring n=47 D=48 period=3 cyc100=44902 excess=332.7
+ring n=47 D=48 period=4 cyc100=11636 excess=0.0
+ring n=47 D=48 period=5 cyc100=52342 excess=407.1
+ring n=47 D=48 period=6 cyc100=46310 excess=346.7
+ring n=47 D=48 period=7 cyc100=61098 excess=494.6
+ring n=47 D=48 period=8 cyc100=11638 excess=0.0
+ring n=47 D=48 period=9 cyc100=62348 excess=507.1
+ring n=47 D=48 period=10 cyc100=53150 excess=415.1
+ring n=47 D=48 period=11 cyc100=61942 excess=503.1
+ring n=47 D=48 period=12 cyc100=46902 excess=352.7
+ring n=47 D=48 period=13 cyc100=61552 excess=499.2
+ring n=47 D=48 period=14 cyc100=61888 excess=502.5
+ring n=47 D=48 period=15 cyc100=61152 excess=495.2
+ring n=47 D=48 period=16 cyc100=38102 excess=264.7
+ring n=47 D=48 period=17 cyc100=60520 excess=488.8
+ring n=47 D=48 period=18 cyc100=63626 excess=519.9
+ring n=47 D=48 period=19 cyc100=65526 excess=538.9
+ring n=47 D=48 period=20 cyc100=58326 excess=466.9
+ring n=47 D=48 period=21 cyc100=68326 excess=566.9
+ring n=47 D=48 period=22 cyc100=63034 excess=514.0
+ring n=47 D=48 period=23 cyc100=63636 excess=520.0
+ring n=47 D=48 period=24 cyc100=55628 excess=439.9
+ring n=48 D=49 period=1 cyc100=11836 excess=0.0
+ring n=48 D=49 period=2 cyc100=11934 excess=1.0
+ring n=48 D=49 period=3 cyc100=44932 excess=331.0
+ring n=48 D=49 period=4 cyc100=11934 excess=1.0
+ring n=48 D=49 period=5 cyc100=53740 excess=419.0
+ring n=48 D=49 period=6 cyc100=46724 excess=348.9
+ring n=48 D=49 period=7 cyc100=62474 excess=506.4
+ring n=48 D=49 period=8 cyc100=11936 excess=1.0
+ring n=48 D=49 period=9 cyc100=63644 excess=518.1
+ring n=48 D=49 period=10 cyc100=54548 excess=427.1
+ring n=48 D=49 period=11 cyc100=63242 excess=514.1
+ring n=48 D=49 period=12 cyc100=46932 excess=351.0
+ring n=48 D=49 period=13 cyc100=62850 excess=510.1
+ring n=48 D=49 period=14 cyc100=63164 excess=513.3
+ring n=48 D=49 period=15 cyc100=62452 excess=506.2
+ring n=48 D=49 period=16 cyc100=38036 excess=262.0
+ring n=48 D=49 period=17 cyc100=61820 excess=499.8
+ring n=48 D=49 period=18 cyc100=64120 excess=522.8
+ring n=48 D=49 period=19 cyc100=66826 excess=549.9
+ring n=48 D=49 period=20 cyc100=59526 excess=476.9
+ring n=48 D=49 period=21 cyc100=69626 excess=577.9
+ring n=48 D=49 period=22 cyc100=64326 excess=524.9
+ring n=48 D=49 period=23 cyc100=64936 excess=531.0
+ring n=48 D=49 period=24 cyc100=56030 excess=441.9
+
+===== RUN 2  label=b_ring  target=beta  gem5_rc=0  wall=9s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+# ring: min cycles x100 per call-chain; D=n+1; excess over P=1 at same n (cycles), excess/(cycle per mispredict~11)
+ring n=20 D=21 period=1 cyc100=6236 excess=0.0
+ring n=20 D=21 period=2 cyc100=6334 excess=1.0
+ring n=20 D=21 period=3 cyc100=18080 excess=118.4
+ring n=20 D=21 period=4 cyc100=6334 excess=1.0
+ring n=20 D=21 period=5 cyc100=18480 excess=122.4
+ring n=20 D=21 period=6 cyc100=18186 excess=119.5
+ring n=20 D=21 period=7 cyc100=17680 excess=114.4
+ring n=20 D=21 period=8 cyc100=6336 excess=1.0
+ring n=20 D=21 period=9 cyc100=18480 excess=122.4
+ring n=20 D=21 period=10 cyc100=18486 excess=122.5
+ring n=20 D=21 period=11 cyc100=10836 excess=46.0
+ring n=20 D=21 period=12 cyc100=10836 excess=46.0
+ring n=20 D=21 period=13 cyc100=10836 excess=46.0
+ring n=20 D=21 period=14 cyc100=18492 excess=122.6
+ring n=20 D=21 period=15 cyc100=18492 excess=122.6
+ring n=20 D=21 period=16 cyc100=6436 excess=2.0
+ring n=20 D=21 period=17 cyc100=19026 excess=127.9
+ring n=20 D=21 period=18 cyc100=12040 excess=58.0
+ring n=20 D=21 period=19 cyc100=14026 excess=77.9
+ring n=20 D=21 period=20 cyc100=13232 excess=70.0
+ring n=20 D=21 period=21 cyc100=12328 excess=60.9
+ring n=20 D=21 period=22 cyc100=12328 excess=60.9
+ring n=20 D=21 period=23 cyc100=12328 excess=60.9
+ring n=20 D=21 period=24 cyc100=12328 excess=60.9
+ring n=47 D=48 period=1 cyc100=11636 excess=0.0
+ring n=47 D=48 period=2 cyc100=11734 excess=1.0
+ring n=47 D=48 period=3 cyc100=45234 excess=336.0
+ring n=47 D=48 period=4 cyc100=11636 excess=0.0
+ring n=47 D=48 period=5 cyc100=53038 excess=414.0
+ring n=47 D=48 period=6 cyc100=46134 excess=345.0
+ring n=47 D=48 period=7 cyc100=52846 excess=412.1
+ring n=47 D=48 period=8 cyc100=11638 excess=0.0
+ring n=47 D=48 period=9 cyc100=53642 excess=420.1
+ring n=47 D=48 period=10 cyc100=53044 excess=414.1
+ring n=47 D=48 period=11 cyc100=52872 excess=412.4
+ring n=47 D=48 period=12 cyc100=46134 excess=345.0
+ring n=47 D=48 period=13 cyc100=52058 excess=404.2
+ring n=47 D=48 period=14 cyc100=53644 excess=420.1
+ring n=47 D=48 period=15 cyc100=53646 excess=420.1
+ring n=47 D=48 period=16 cyc100=11736 excess=1.0
+ring n=47 D=48 period=17 cyc100=51720 excess=400.8
+ring n=47 D=48 period=18 cyc100=54826 excess=431.9
+ring n=47 D=48 period=19 cyc100=56426 excess=447.9
+ring n=47 D=48 period=20 cyc100=57626 excess=459.9
+ring n=47 D=48 period=21 cyc100=59526 excess=478.9
+ring n=47 D=48 period=22 cyc100=53834 excess=422.0
+ring n=47 D=48 period=23 cyc100=54136 excess=425.0
+ring n=47 D=48 period=24 cyc100=55028 excess=433.9
+ring n=48 D=49 period=1 cyc100=11836 excess=0.0
+ring n=48 D=49 period=2 cyc100=11934 excess=1.0
+ring n=48 D=49 period=3 cyc100=45532 excess=337.0
+ring n=48 D=49 period=4 cyc100=11934 excess=1.0
+ring n=48 D=49 period=5 cyc100=54336 excess=425.0
+ring n=48 D=49 period=6 cyc100=46432 excess=346.0
+ring n=48 D=49 period=7 cyc100=54144 excess=423.1
+ring n=48 D=49 period=8 cyc100=11936 excess=1.0
+ring n=48 D=49 period=9 cyc100=54940 excess=431.0
+ring n=48 D=49 period=10 cyc100=54346 excess=425.1
+ring n=48 D=49 period=11 cyc100=54056 excess=422.2
+ring n=48 D=49 period=12 cyc100=46334 excess=345.0
+ring n=48 D=49 period=13 cyc100=53258 excess=414.2
+ring n=48 D=49 period=14 cyc100=54942 excess=431.1
+ring n=48 D=49 period=15 cyc100=54864 excess=430.3
+ring n=48 D=49 period=16 cyc100=11936 excess=1.0
+ring n=48 D=49 period=17 cyc100=53020 excess=411.8
+ring n=48 D=49 period=18 cyc100=55320 excess=434.8
+ring n=48 D=49 period=19 cyc100=57626 excess=457.9
+ring n=48 D=49 period=20 cyc100=58826 excess=469.9
+ring n=48 D=49 period=21 cyc100=60826 excess=489.9
+ring n=48 D=49 period=22 cyc100=55126 excess=432.9
+ring n=48 D=49 period=23 cyc100=55436 excess=436.0
+ring n=48 D=49 period=24 cyc100=55230 excess=433.9
+
+===== RUN 3  label=a_alt  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+# alt layout sweep: n D cyc100 delta
+alt 0 1 416 +0
+alt 1 2 616 +200
+alt 2 3 1904 +1288
+alt 3 4 2100 +196
+alt 4 5 2300 +200
+alt 5 6 2498 +198
+alt 6 7 2698 +200
+alt 7 8 2898 +200
+alt 8 9 4200 +1302
+alt 9 10 6098 +1898
+alt 10 11 7702 +1604
+alt 11 12 9602 +1900
+alt 12 13 11502 +1900
+alt 13 14 13402 +1900
+alt 14 15 15302 +1900
+alt 15 16 17202 +1900
+alt 16 17 22102 +4900
+alt 17 18 23702 +1600
+alt 18 19 25302 +1600
+alt 19 20 26902 +1600
+alt 20 21 25502 -1400
+alt 21 22 30102 +4600
+alt 22 23 31702 +1600
+alt 23 24 33302 +1600
+alt 24 25 34902 +1600
+alt 25 26 36502 +1600
+alt 26 27 38102 +1600
+alt 27 28 39702 +1600
+alt 28 29 41302 +1600
+alt 29 30 42902 +1600
+alt 30 31 44502 +1600
+alt 31 32 46102 +1600
+alt 32 33 47702 +1600
+alt 33 34 49302 +1600
+alt 34 35 50902 +1600
+alt 35 36 52502 +1600
+alt 36 37 54102 +1600
+alt 37 38 55702 +1600
+alt 38 39 57302 +1600
+alt 39 40 58902 +1600
+alt 40 41 60502 +1600
+
+===== RUN 4  label=b_alt  target=beta  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+# alt layout sweep: n D cyc100 delta
+alt 0 1 416 +0
+alt 1 2 616 +200
+alt 2 3 1904 +1288
+alt 3 4 2100 +196
+alt 4 5 2300 +200
+alt 5 6 2498 +198
+alt 6 7 2698 +200
+alt 7 8 2898 +200
+alt 8 9 3102 +204
+alt 9 10 3902 +800
+alt 10 11 4406 +504
+alt 11 12 5206 +800
+alt 12 13 6006 +800
+alt 13 14 6806 +800
+alt 14 15 7606 +800
+alt 15 16 8406 +800
+alt 16 17 13302 +4896
+alt 17 18 14902 +1600
+alt 18 19 16502 +1600
+alt 19 20 18102 +1600
+alt 20 21 16702 -1400
+alt 21 22 21302 +4600
+alt 22 23 22902 +1600
+alt 23 24 24502 +1600
+alt 24 25 26102 +1600
+alt 25 26 27702 +1600
+alt 26 27 29302 +1600
+alt 27 28 30902 +1600
+alt 28 29 32502 +1600
+alt 29 30 34102 +1600
+alt 30 31 35702 +1600
+alt 31 32 37302 +1600
+alt 32 33 38902 +1600
+alt 33 34 40502 +1600
+alt 34 35 42102 +1600
+alt 35 36 43702 +1600
+alt 36 37 45302 +1600
+alt 37 38 46902 +1600
+alt 38 39 48502 +1600
+alt 39 40 50102 +1600
+alt 40 41 51702 +1600
+
+runs=4
