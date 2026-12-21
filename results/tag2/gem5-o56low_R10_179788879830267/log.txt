@@ -1,0 +1,156 @@
+===== RUN 1  label=single0  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11000 A 0x4000000000000000
+BASE P=0x2a5a5a498 trained 27 27
+d9 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d10 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d11 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d12 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d13 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d14 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d15 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d16 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d17 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d18 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d19 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d20 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d21 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d22 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d23 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d24 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d25 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d26 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d27 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d28 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d29 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d30 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d31 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d32 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d33 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d34 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d35 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d36 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d37 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d38 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d39 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d40 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d41 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d42 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d43 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d44 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d45 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+
+===== RUN 2  label=random0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11000 A 0x4000000000000000
+BASE P=0x2a5a5a498 trained 27 27
+HIST [8:1] differ                 Q=nop    : 27cyc x150
+HIST [8:1] differ                 Q=beq+8  : 27cyc x150
+HIST [8:1] differ                 Q=beq+16 : 27cyc x150
+HIST [8:1] same,[24:9] differ     Q=nop    : 27cyc x150
+HIST [8:1] same,[24:9] differ     Q=beq+8  : 35cyc x150
+HIST [8:1] same,[24:9] differ     Q=beq+16 : 35cyc x150
+HIST [24:1] same,[36:25] differ   Q=nop    : 27cyc x150
+HIST [24:1] same,[36:25] differ   Q=beq+8  : 29cyc x150
+HIST [24:1] same,[36:25] differ   Q=beq+16 : 29cyc x150
+
+===== RUN 3  label=single1  target=alpha  gem5_rc=134  wall=3s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x5000010000000000 at pc (0x123457848=>0x12345784a).(0=>1): immediate = 0
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb4e18109f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb4e18109f814]
+----- program output
+
+===== RUN 4  label=random1  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11000 A 0x4000000000000000
+BASE P=0x123457498 trained 27 27
+HIST [8:1] differ                 Q=nop    : 27cyc x150
+HIST [8:1] differ                 Q=beq+8  : 27cyc x150
+HIST [8:1] differ                 Q=beq+16 : 27cyc x150
+HIST [8:1] same,[24:9] differ     Q=nop    : 27cyc x150
+HIST [8:1] same,[24:9] differ     Q=beq+8  : 35cyc x150
+HIST [8:1] same,[24:9] differ     Q=beq+16 : 35cyc x150
+HIST [24:1] same,[36:25] differ   Q=nop    : 27cyc x150
+HIST [24:1] same,[36:25] differ   Q=beq+8  : 29cyc x150
+HIST [24:1] same,[36:25] differ   Q=beq+16 : 29cyc x150
+
+===== RUN 5  label=single2  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11000 A 0x4000000000000000
+BASE P=0x1f0f00498 trained 27 27
+d9 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d10 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d11 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d12 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d13 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d14 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d15 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d16 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d17 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d18 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d19 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d20 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d21 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d22 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d23 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d24 pre 27 | nopQ 27,27 | beqQ+8 35,26 | beqQ+16 35,26
+d25 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d26 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d27 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d28 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d29 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d30 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d31 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d32 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d33 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d34 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d35 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d36 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d37 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d38 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d39 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d40 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d41 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d42 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d43 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d44 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+d45 pre 27 | nopQ 27,27 | beqQ+8 29,26 | beqQ+16 29,26
+
+===== RUN 6  label=random2  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11000 A 0x4000000000000000
+BASE P=0x1f0f00498 trained 27 27
+HIST [8:1] differ                 Q=nop    : 27cyc x150
+HIST [8:1] differ                 Q=beq+8  : 27cyc x150
+HIST [8:1] differ                 Q=beq+16 : 27cyc x150
+HIST [8:1] same,[24:9] differ     Q=nop    : 27cyc x150
+HIST [8:1] same,[24:9] differ     Q=beq+8  : 35cyc x150
+HIST [8:1] same,[24:9] differ     Q=beq+16 : 35cyc x150
+HIST [24:1] same,[36:25] differ   Q=nop    : 27cyc x150
+HIST [24:1] same,[36:25] differ   Q=beq+8  : 29cyc x150
+HIST [24:1] same,[36:25] differ   Q=beq+16 : 29cyc x150
+
+runs=6
