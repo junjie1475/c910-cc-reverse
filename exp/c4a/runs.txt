@@ -1,0 +1,4 @@
+info alpha smt info
+rdtime alpha smt rdtime
+alive alpha smt alive 16
+m2ilp alpha smt matrix 2 ilp 20000
