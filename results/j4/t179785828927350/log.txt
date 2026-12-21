@@ -1,0 +1,221 @@
+2
+kernel.perf_event_paranoid = -1
+# timer: rdcycle
+
+## E0 validation: f=[bne a0,x0,+8; nop; ret]; 20000 calls; per call: cycles, branch-misses, branches (user-mode perf)
+# perf fds: miss=3 br=4
+E0 const1         rep0 cyc/call=  20.11 miss/call= 0.0059 br/call=  3.018
+E0 const1         rep1 cyc/call=  19.56 miss/call= 0.0014 br/call=  3.018
+E0 const1         rep2 cyc/call=  19.50 miss/call= 0.0003 br/call=  3.018
+E0 const0         rep0 cyc/call=  19.57 miss/call= 0.0011 br/call=  4.018
+E0 const0         rep1 cyc/call=  19.51 miss/call= 0.0006 br/call=  4.018
+E0 const0         rep2 cyc/call=  19.48 miss/call= 0.0003 br/call=  4.018
+E0 rand_arr       rep0 cyc/call=  24.47 miss/call= 0.5015 br/call=  5.018
+E0 rand_arr       rep1 cyc/call=  24.53 miss/call= 0.4994 br/call=  5.018
+E0 rand_arr       rep2 cyc/call=  24.54 miss/call= 0.4988 br/call=  5.018
+E0 alt            rep0 cyc/call=  25.97 miss/call= 0.0013 br/call=  6.018
+E0 alt            rep1 cyc/call=  25.98 miss/call= 0.0006 br/call=  6.018
+E0 alt            rep2 cyc/call=  25.94 miss/call= 0.0003 br/call=  6.018
+E0 period4(1100)  rep0 cyc/call=  20.96 miss/call= 0.0015 br/call=  6.018
+E0 period4(1100)  rep1 cyc/call=  27.66 miss/call= 0.0204 br/call=  6.092
+E0 period4(1100)  rep2 cyc/call=  21.00 miss/call= 0.0005 br/call=  6.018
+
+## E1 washout sweep: block = N units of (H fillers + test branch); all N tests in a call take the same random d
+# fillers: R = beq t1,x0 (t1=0, taken), Q = bne t1,x0 (not taken), T = beq x0,x0 (taken, trivially decidable)
+# cols: ft H N | miss/call const1 const0 rand | (rand-const)/N | cyc/call rand
+E1 Q    0 16 |   0.010   0.004   0.627 |  0.039 |      46.7
+E1 Q    1 16 |   0.013   1.001   0.521 |  0.001 |      62.6
+E1 Q    2 16 |   1.008   1.002   0.740 | -0.017 |     522.9
+E1 Q    4 16 |   0.011   1.002   1.429 |  0.058 |     129.2
+E1 Q    6 16 |   0.007   1.002   0.512 |  0.000 |     144.3
+E1 Q    8 16 |   0.007   1.000   0.513 |  0.001 |     179.6
+E1 Q   10 16 |   0.006   1.000   0.615 |  0.007 |     263.7
+E1 Q   12 16 |   0.005   1.002   0.509 |  0.000 |     239.4
+E1 Q   16 16 |   0.003   1.002   1.448 |  0.059 |     311.9
+E1 Q   20 16 |   3.005   1.002   1.226 | -0.049 |     381.9
+E1 Q   24 16 |  12.204   1.000   9.165 |  0.160 |     493.2
+E1 Q   28 16 |  14.110   1.000   9.252 |  0.106 |     557.6
+E1 Q   32 16 |  16.578   1.004   8.921 |  0.008 |     621.6
+E1 Q   40 16 |  14.514   1.002   8.848 |  0.068 |     746.3
+E1 Q   48 16 |  16.023   3.003  10.419 |  0.057 |     887.9
+E1 Q   56 16 |  15.704   3.030  10.095 |  0.046 |    1012.8
+E1 Q   64 16 |  18.694   3.001   9.759 | -0.068 |    1257.9
+E1 Q   80 16 |  17.203   3.002   9.961 | -0.009 |    1399.8
+E1 Q   96 16 |  15.514   3.001  10.297 |  0.065 |    1716.8
+E1 Q  128 16 |  22.631   3.001  10.472 | -0.147 |    2195.6
+E1 Q  192 16 |  19.433   3.026  10.090 | -0.071 |    3230.5
+E1 Q  256 16 |  22.476   3.016  10.708 | -0.127 |    4239.8
+E1 Q  384 16 |  16.618   1.034   9.730 |  0.057 |    6377.1
+E1 Q  512 16 |  16.864   1.040   9.974 |  0.064 |    8894.5
+E1 Q  768 16 |  17.286   3.960  13.610 |  0.187 |   46526.2
+E1 Q 1024 16 |  18.244   1.660  10.994 |  0.065 |   62317.5
+E1 R    0 16 |   0.013   0.004   0.537 |  0.033 |      46.2
+E1 R    1 16 |   1.008   0.006   0.616 |  0.007 |     160.3
+E1 R    2 16 |   0.073   0.010   0.513 |  0.029 |     111.2
+E1 R    4 16 |   0.009   0.071   1.553 |  0.095 |     201.2
+E1 R    6 16 |   0.017   0.015   0.898 |  0.055 |     480.2
+E1 R    8 16 |   0.245   0.007   0.511 |  0.024 |     301.6
+E1 R   10 16 |   0.400   0.017   0.512 |  0.019 |     365.9
+E1 R   12 16 |   1.119   1.007   0.520 | -0.034 |     430.0
+E1 R   16 16 |   1.085   1.115   0.511 | -0.037 |     558.6
+E1 R   20 16 |   1.063   5.003   3.071 |  0.002 |     705.1
+E1 R   24 16 |   0.140  17.003  10.450 |  0.117 |     894.3
+E1 R   28 16 |   1.054  16.166  10.749 |  0.134 |    1021.9
+E1 R   32 16 |   1.052  17.067  13.791 |  0.296 |    1170.1
+E1 R   40 16 |   1.054  16.004  10.924 |  0.150 |    1418.1
+E1 R   48 16 |   1.103  14.007  11.354 |  0.237 |    1693.8
+E1 R   56 16 |   1.004  16.407  11.388 |  0.168 |    1932.0
+E1 R   64 16 |   1.040  17.041  11.299 |  0.141 |    2212.5
+E1 R   80 16 |   1.044  22.087  11.709 |  0.009 |    3297.1
+E1 R   96 16 |   1.041  24.814  10.437 | -0.156 |    4973.8
+E1 R  128 16 |   1.117  21.302  11.268 |  0.004 |    6658.8
+E1 R  192 16 |   1.496  16.349  10.223 |  0.081 |   12600.6
+E1 R  256 16 |   1.184  15.556   8.928 |  0.035 |   16660.4
+E1 R  384 16 |   1.264  20.032  10.490 | -0.010 |   25200.7
+E1 R  512 16 |   2.172  17.264  10.310 |  0.037 |   36740.3
+E1 R  768 16 |   2.690  20.572  11.866 |  0.015 |   90265.6
+E1 R 1024 16 |   4.046  21.094  11.150 | -0.089 |  126054.5
+E1 T    0 16 |   0.013   0.019   0.635 |  0.039 |      56.1
+E1 T    1 16 |   0.007   0.009   0.776 |  0.048 |      80.3
+E1 T    2 16 |   1.004   0.008   0.868 |  0.023 |     195.0
+E1 T    4 16 |   1.015   2.017   1.466 | -0.003 |     193.6
+E1 T    6 16 |   1.070   0.009   0.511 | -0.002 |     237.9
+E1 T    8 16 |   0.757   0.028   0.510 |  0.007 |     302.0
+E1 T   10 16 |   0.105   0.025   0.818 |  0.047 |     494.0
+E1 T   12 16 |   1.048   1.006   0.520 | -0.032 |     429.6
+E1 T   16 16 |   1.045   1.062   0.510 | -0.034 |     557.9
+E1 T   20 16 |   1.040   5.002   3.244 |  0.014 |     731.9
+E1 T   24 16 |   0.055  17.005  10.447 |  0.120 |     890.5
+E1 T   28 16 |   1.095  18.004  10.662 |  0.070 |    1019.5
+E1 T   32 16 |   1.093  17.020  14.072 |  0.314 |    1330.0
+E1 T   40 16 |   1.119  14.899  11.023 |  0.188 |    1450.2
+E1 T   48 16 |   1.006  18.054  11.317 |  0.112 |    1668.9
+E1 T   56 16 |   1.028  17.008  11.844 |  0.177 |    2072.7
+E1 T   64 16 |   1.153  17.277  11.373 |  0.135 |    2330.3
+E1 T   80 16 |   1.065  18.877  11.676 |  0.107 |    3471.9
+E1 T   96 16 |   1.093  21.035  11.970 |  0.057 |    4638.3
+E1 T  128 16 |   1.190  20.294  11.121 |  0.024 |    7213.2
+E1 T  192 16 |   1.185  15.697   9.786 |  0.084 |   12901.5
+E1 T  256 16 |   1.320  18.124   8.616 | -0.069 |   16822.5
+E1 T  384 16 |   1.320  17.864  10.868 |  0.080 |   27056.4
+E1 T  512 16 |   1.372  16.836   9.926 |  0.051 |   38298.0
+E1 T  768 16 |   3.638  23.330  10.238 | -0.203 |   88501.1
+E1 T 1024 16 |   4.162  20.280  10.918 | -0.081 |  126378.0
+# WARNING: Q fillers never washed out history; using H=1024
+# washout Hmin(Q)=-1 -> E2..E4 use Q fillers H=1024, N=8
+
+## E5 capacity: M consecutive branches, each with a fixed (per-branch random) direction, block called repeatedly; misses per branch
+E5 taken%=50 M=    64 miss/branch=0.0002 br/call=65.1 cyc/branch=2.05
+E5 taken%=50 M=   256 miss/branch=0.0002 br/call=257.3 cyc/branch=1.77
+E5 taken%=50 M=  1024 miss/branch=0.0013 br/call=1026.1 cyc/branch=1.84
+E5 taken%=50 M=  2048 miss/branch=0.0069 br/call=2051.3 cyc/branch=2.26
+E5 taken%=50 M=  4096 miss/branch=0.0256 br/call=4099.8 cyc/branch=2.74
+E5 taken%=50 M=  8192 miss/branch=0.0549 br/call=8202.7 cyc/branch=3.51
+E5 taken%=50 M= 16384 miss/branch=0.1041 br/call=16403.3 cyc/branch=7.36
+E5 taken%=50 M= 32768 miss/branch=0.2184 br/call=32808.3 cyc/branch=9.18
+E5 taken%=50 M= 65536 miss/branch=0.3275 br/call=66068.7 cyc/branch=13.39
+E5 taken%=12.5 M=    64 miss/branch=0.0004 br/call=65.1 cyc/branch=1.91
+E5 taken%=12.5 M=   256 miss/branch=0.0158 br/call=257.3 cyc/branch=1.60
+E5 taken%=12.5 M=  1024 miss/branch=0.0312 br/call=1026.1 cyc/branch=1.76
+E5 taken%=12.5 M=  2048 miss/branch=0.0427 br/call=2051.7 cyc/branch=1.93
+E5 taken%=12.5 M=  4096 miss/branch=0.0691 br/call=4100.2 cyc/branch=2.07
+E5 taken%=12.5 M=  8192 miss/branch=0.0918 br/call=8201.9 cyc/branch=2.29
+E5 taken%=12.5 M= 16384 miss/branch=0.1142 br/call=16418.5 cyc/branch=6.51
+E5 taken%=12.5 M= 32768 miss/branch=0.1269 br/call=32847.8 cyc/branch=7.62
+E5 taken%=12.5 M= 65536 miss/branch=0.1339 br/call=65712.5 cyc/branch=10.01
+
+## E4 alias stride (inline: fillers+test shifted by S). loop{A(1);B(db)}: misses/iter same(db=1) vs opp(db=0)
+E4 H=1024 S=        0 same=0.0830 opp=1.4389 (self-alternation positive control)
+E4 H=1024 S=    16384 same=0.1827 opp=1.0412 delta=0.8585
+E4 H=1024 S=    32768 same=0.0341 opp=1.0556 delta=1.0215
+E4 H=1024 S=    65536 same=0.0417 opp=1.0517 delta=1.0100
+E4 H=1024 S=   131072 same=0.0814 opp=1.0500 delta=0.9687
+E4 H=1024 S=   262144 same=0.0557 opp=1.0473 delta=0.9916
+E4 H=1024 S=   524288 same=0.0522 opp=1.0321 delta=0.9799
+E4 H=1024 S=  1048576 same=0.0254 opp=1.0541 delta=1.0288
+E4 H=1024 S=  2097152 same=0.0474 opp=1.0402 delta=0.9929
+E4 H=1024 S=  4194304 same=0.0640 opp=1.0360 delta=0.9721
+E4 H=1024 S=  8388608 same=0.0493 opp=1.0187 delta=0.9694
+E4 H=1024 S= 16777216 same=0.1920 opp=1.0736 delta=0.8817
+E4 H=1024 S= 33554432 same=0.0597 opp=1.2380 delta=1.1784
+E4 H=1024 S= 67108864 same=0.0881 opp=1.0582 delta=0.9702
+
+## E2 same-core cross-context: trainer runs block R=4 times, then victim runs block(V) once (counted: victim user-mode misses)
+E2 H=1024 N=8 inproc    V=1 trainer=idle       miss/trial mean=  14.61 median= 13 | cyc median= 14886
+E2 H=1024 N=8 inproc    V=1 trainer=same       miss/trial mean=  14.10 median= 14 | cyc median= 14055
+E2 H=1024 N=8 inproc    V=1 trainer=opp        miss/trial mean=  13.90 median= 13 | cyc median= 14076
+E2 H=1024 N=8 inproc    V=1 trainer=oppOtherVA miss/trial mean=  12.94 median= 11 | cyc median= 29977
+E2 H=1024 N=8 inproc    V=0 trainer=idle       miss/trial mean=   7.73 median=  6 | cyc median= 14494
+E2 H=1024 N=8 inproc    V=0 trainer=same       miss/trial mean=   6.64 median=  6 | cyc median= 14396
+E2 H=1024 N=8 inproc    V=0 trainer=opp        miss/trial mean=   7.16 median=  7 | cyc median= 14382
+E2 H=1024 N=8 inproc    V=0 trainer=oppOtherVA miss/trial mean=   6.32 median=  5 | cyc median= 29881
+E2 H=1024 N=8 thread    V=1 trainer=idle       miss/trial mean=  20.33 median= 19 | cyc median= 24280
+E2 H=1024 N=8 thread    V=1 trainer=same       miss/trial mean=  18.55 median= 17 | cyc median= 28648
+E2 H=1024 N=8 thread    V=1 trainer=opp        miss/trial mean=  17.57 median= 17 | cyc median= 23638
+E2 H=1024 N=8 thread    V=1 trainer=oppOtherVA miss/trial mean=  19.97 median= 18 | cyc median= 46430
+E2 H=1024 N=8 thread    V=0 trainer=idle       miss/trial mean=  10.93 median=  8 | cyc median= 34626
+E2 H=1024 N=8 thread    V=0 trainer=same       miss/trial mean=  11.30 median= 10 | cyc median= 39551
+E2 H=1024 N=8 thread    V=0 trainer=opp        miss/trial mean=  10.68 median=  8 | cyc median= 32951
+E2 H=1024 N=8 thread    V=0 trainer=oppOtherVA miss/trial mean=  11.52 median= 10 | cyc median= 36644
+E2 H=1024 N=8 fork      V=1 trainer=idle       miss/trial mean=  17.07 median= 16 | cyc median= 33278
+E2 H=1024 N=8 fork      V=1 trainer=same       miss/trial mean=  15.16 median= 14 | cyc median= 33306
+E2 H=1024 N=8 fork      V=1 trainer=opp        miss/trial mean=  15.77 median= 15 | cyc median= 34932
+E2 H=1024 N=8 fork      V=1 trainer=oppOtherVA miss/trial mean=  15.18 median= 14 | cyc median= 51586
+E2 H=1024 N=8 fork      V=0 trainer=idle       miss/trial mean=   8.74 median=  7 | cyc median= 35411
+E2 H=1024 N=8 fork      V=0 trainer=same       miss/trial mean=   7.58 median=  6 | cyc median= 33530
+E2 H=1024 N=8 fork      V=0 trainer=opp        miss/trial mean=   8.62 median=  7 | cyc median= 33281
+E2 H=1024 N=8 fork      V=0 trainer=oppOtherVA miss/trial mean=   7.89 median=  6 | cyc median= 53073
+E2 H=1024 N=8 forkNewPA V=1 trainer=idle       miss/trial mean=  17.09 median= 15 | cyc median= 34085
+E2 H=1024 N=8 forkNewPA V=1 trainer=same       miss/trial mean=  16.61 median= 14 | cyc median= 56635
+E2 H=1024 N=8 forkNewPA V=1 trainer=opp        miss/trial mean=  17.42 median= 15 | cyc median= 34889
+E2 H=1024 N=8 forkNewPA V=1 trainer=oppOtherVA miss/trial mean=  16.68 median= 16 | cyc median= 30067
+E2 H=1024 N=8 forkNewPA V=0 trainer=idle       miss/trial mean=   9.18 median=  8 | cyc median= 24414
+E2 H=1024 N=8 forkNewPA V=0 trainer=same       miss/trial mean=   9.35 median=  8 | cyc median= 29993
+E2 H=1024 N=8 forkNewPA V=0 trainer=opp        miss/trial mean=   9.48 median=  9 | cyc median= 30029
+E2 H=1024 N=8 forkNewPA V=0 trainer=oppOtherVA miss/trial mean=   8.68 median=  8 | cyc median= 29942
+
+## E3 cross-core: victim on core0; aggressor on core1 (thread), cores1-3 (threads) or core1 (separate process); victim misses/call
+# no-aggressor controls: F const1 miss=10.009  F random miss=5.131 (N=8) | G const1 miss=2.002  G random miss=0.511
+E3 victim=F_const1 via=thr_c1   aggressor=none        : miss/call=9.1993 cyc/call=8774.6
+E3 victim=F_const1 via=thr_c1   aggressor=F const1 : miss/call=9.4819 cyc/call=8723.5
+E3 victim=F_const1 via=thr_c1   aggressor=F const0 : miss/call=10.8681 cyc/call=8788.8
+E3 victim=F_const1 via=thr_c1   aggressor=F random : miss/call=10.3941 cyc/call=8736.8
+E3 victim=F_const1 via=thr_c1   aggressor=G const1 : miss/call=10.5844 cyc/call=8795.3
+E3 victim=F_const1 via=thr_c1   aggressor=G const0 : miss/call=9.4007 cyc/call=8861.8
+E3 victim=F_const1 via=thr_c1   aggressor=G random : miss/call=9.7989 cyc/call=8701.6
+E3 victim=F_const1 via=thr_c123 aggressor=none        : miss/call=9.3870 cyc/call=8957.3
+E3 victim=F_const1 via=thr_c123 aggressor=F const1 : miss/call=8.3893 cyc/call=8732.8
+E3 victim=F_const1 via=thr_c123 aggressor=F const0 : miss/call=10.8867 cyc/call=8792.1
+E3 victim=F_const1 via=thr_c123 aggressor=F random : miss/call=11.2978 cyc/call=15602.9
+E3 victim=F_const1 via=thr_c123 aggressor=G const1 : miss/call=9.7996 cyc/call=12473.7
+E3 victim=F_const1 via=thr_c123 aggressor=G const0 : miss/call=10.9337 cyc/call=14605.2
+E3 victim=F_const1 via=thr_c123 aggressor=G random : miss/call=10.6981 cyc/call=9174.9
+E3 victim=F_const1 via=proc_c1  aggressor=none        : miss/call=9.9793 cyc/call=9077.9
+E3 victim=F_const1 via=proc_c1  aggressor=F const1 : miss/call=9.3141 cyc/call=9225.6
+E3 victim=F_const1 via=proc_c1  aggressor=F const0 : miss/call=10.1948 cyc/call=9147.6
+E3 victim=F_const1 via=proc_c1  aggressor=F random : miss/call=9.3407 cyc/call=8714.8
+E3 victim=F_const1 via=proc_c1  aggressor=G const1 : miss/call=9.1833 cyc/call=8698.9
+E3 victim=F_const1 via=proc_c1  aggressor=G const0 : miss/call=11.6670 cyc/call=8755.6
+E3 victim=F_const1 via=proc_c1  aggressor=G random : miss/call=9.1504 cyc/call=8672.2
+E3 victim=G_random via=thr_c1   aggressor=none        : miss/call=0.5133 cyc/call=104.2
+E3 victim=G_random via=thr_c1   aggressor=F const1 : miss/call=0.5099 cyc/call=104.7
+E3 victim=G_random via=thr_c1   aggressor=F const0 : miss/call=0.5109 cyc/call=105.6
+E3 victim=G_random via=thr_c1   aggressor=F random : miss/call=0.5284 cyc/call=112.0
+E3 victim=G_random via=thr_c1   aggressor=G const1 : miss/call=0.5110 cyc/call=104.3
+E3 victim=G_random via=thr_c1   aggressor=G const0 : miss/call=0.5110 cyc/call=104.5
+E3 victim=G_random via=thr_c1   aggressor=G random : miss/call=0.5111 cyc/call=104.3
+E3 victim=G_random via=thr_c123 aggressor=none        : miss/call=0.5112 cyc/call=105.6
+E3 victim=G_random via=thr_c123 aggressor=F const1 : miss/call=0.5130 cyc/call=104.5
+E3 victim=G_random via=thr_c123 aggressor=F const0 : miss/call=0.5140 cyc/call=104.6
+E3 victim=G_random via=thr_c123 aggressor=F random : miss/call=0.5100 cyc/call=104.4
+E3 victim=G_random via=thr_c123 aggressor=G const1 : miss/call=0.5275 cyc/call=128.9
+E3 victim=G_random via=thr_c123 aggressor=G const0 : miss/call=0.5123 cyc/call=104.5
+E3 victim=G_random via=thr_c123 aggressor=G random : miss/call=0.5465 cyc/call=110.5
+E3 victim=G_random via=proc_c1  aggressor=none        : miss/call=0.5209 cyc/call=108.0
+E3 victim=G_random via=proc_c1  aggressor=F const1 : miss/call=0.5170 cyc/call=105.3
+E3 victim=G_random via=proc_c1  aggressor=F const0 : miss/call=0.5410 cyc/call=111.7
+E3 victim=G_random via=proc_c1  aggressor=F random : miss/call=0.5139 cyc/call=104.2
+E3 victim=G_random via=proc_c1  aggressor=G const1 : miss/call=0.5113 cyc/call=104.5
+E3 victim=G_random via=proc_c1  aggressor=G const0 : miss/call=0.5121 cyc/call=104.3
+E3 victim=G_random via=proc_c1  aggressor=G random : miss/call=0.5326 cyc/call=108.4
+exit=0
