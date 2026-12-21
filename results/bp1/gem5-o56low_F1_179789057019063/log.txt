@@ -1,0 +1,371 @@
+===== RUN 1  label=timer  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+100000 dep adds: cycles 100121 instret 102010 rdtime 501 ns 50140
+100000 dep adds: cycles 100017 instret 102010 rdtime 500 ns 50073
+100000 dep adds: cycles 100017 instret 102010 rdtime 500 ns 50072
+
+===== RUN 2  label=cond_s1  target=alpha  gem5_rc=0  wall=24s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cond_slow        c0    m=2  a2=0   cyc/it: [first 3.03] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+cond_slow        c1    m=2  a2=0   cyc/it: [first 3.03] 3.01 3.02 3.02 3.02 3.02  inst/it 12.00
+cond_slow        p2    m=2  a2=0   cyc/it: [first 16.02] 16.01 16.01 16.01 16.01 16.01  inst/it 12.50
+cond_slow        p3    m=2  a2=0   cyc/it: [first 11.35] 11.34 11.34 11.34 11.34 11.34  inst/it 12.67
+cond_slow        q8    m=2  a2=0   cyc/it: [first 12.52] 12.51 12.51 12.51 12.51 12.51  inst/it 12.75
+cond_slow        q16   m=2  a2=0   cyc/it: [first 16.37] 16.39 16.37 16.37 16.37 16.37  inst/it 12.50
+cond_slow        q32   m=2  a2=0   cyc/it: [first 23.16] 23.20 23.16 23.16 23.16 23.16  inst/it 12.50
+cond_slow        q64   m=2  a2=0   cyc/it: [first 16.53] 16.51 16.51 16.51 16.51 16.51  inst/it 12.43
+cond_slow        b64   m=2  a2=0   cyc/it: [first 3.85] 3.83 3.83 3.83 3.83 3.83  inst/it 12.50
+cond_slow        e     m=2  a2=0   cyc/it: [first 5.03] 4.96 4.83 4.91 4.82 4.90  inst/it 12.07
+cond_slow        r     m=2  a2=0   cyc/it: [first 16.29] 16.47 16.51 16.37 16.15 16.36  inst/it 12.50
+cond_slow        c0    m=2  a2=0   cyc/it: [first 3.02] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+cond_slow        c1    m=2  a2=0   cyc/it: [first 3.03] 3.01 3.02 3.02 3.02 3.02  inst/it 12.00
+cond_fast        c0    m=2  a2=0   cyc/it: [first 1.04] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+cond_fast        c1    m=2  a2=0   cyc/it: [first 2.01] 2.00 2.00 2.00 2.00 2.00  inst/it 6.00
+cond_fast        p2    m=2  a2=0   cyc/it: [first 7.01] 7.01 7.01 7.01 7.01 7.01  inst/it 6.50
+cond_fast        p3    m=2  a2=0   cyc/it: [first 4.68] 4.67 4.67 4.67 4.67 4.67  inst/it 6.67
+cond_fast        q8    m=2  a2=0   cyc/it: [first 9.26] 9.26 9.26 9.26 9.26 9.26  inst/it 6.50
+cond_fast        q16   m=2  a2=0   cyc/it: [first 8.82] 8.82 8.82 8.82 8.82 8.82  inst/it 6.50
+cond_fast        q32   m=2  a2=0   cyc/it: [first 5.85] 5.85 5.85 5.85 5.85 5.85  inst/it 6.44
+cond_fast        q64   m=2  a2=0   cyc/it: [first 7.63] 7.63 7.63 7.63 7.63 7.63  inst/it 6.47
+cond_fast        b64   m=2  a2=0   cyc/it: [first 1.83] 1.84 1.84 1.84 1.84 1.84  inst/it 6.50
+cond_fast        e     m=2  a2=0   cyc/it: [first 2.55] 2.65 2.69 2.74 2.69 2.75  inst/it 6.07
+cond_fast        r     m=2  a2=0   cyc/it: [first 6.71] 6.91 6.80 6.72 6.67 6.73  inst/it 6.49
+cond_fast        c0    m=2  a2=0   cyc/it: [first 1.01] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+cond_fast        c1    m=2  a2=0   cyc/it: [first 2.01] 2.00 2.00 2.00 2.00 2.00  inst/it 6.00
+nobranch_slow    c0    m=2  a2=0   cyc/it: [first 3.05] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+nobranch_fast    c0    m=2  a2=0   cyc/it: [first 1.05] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+nobranch_slow    c1    m=2  a2=0   cyc/it: [first 3.02] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+nobranch_fast    c1    m=2  a2=0   cyc/it: [first 1.02] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+nobranch_slow    r     m=2  a2=0   cyc/it: [first 3.02] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+nobranch_fast    r     m=2  a2=0   cyc/it: [first 1.02] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+
+===== RUN 3  label=cond_s2  target=alpha  gem5_rc=0  wall=23s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cond_slow        c0    m=2  a2=0   cyc/it: [first 3.03] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+cond_slow        c1    m=2  a2=0   cyc/it: [first 3.03] 3.01 3.02 3.02 3.02 3.02  inst/it 12.00
+cond_slow        p2    m=2  a2=0   cyc/it: [first 16.02] 16.01 16.01 16.01 16.01 16.01  inst/it 12.50
+cond_slow        p3    m=2  a2=0   cyc/it: [first 11.35] 11.34 11.34 11.34 11.34 11.34  inst/it 12.67
+cond_slow        q8    m=2  a2=0   cyc/it: [first 6.28] 6.26 6.27 6.26 6.26 6.26  inst/it 12.88
+cond_slow        q16   m=2  a2=0   cyc/it: [first 18.38] 18.38 18.38 18.38 18.38 18.38  inst/it 12.38
+cond_slow        q32   m=2  a2=0   cyc/it: [first 14.55] 14.54 14.54 14.54 14.54 14.54  inst/it 12.54
+cond_slow        q64   m=2  a2=0   cyc/it: [first 16.48] 16.47 16.47 16.47 16.47 16.47  inst/it 12.43
+cond_slow        b64   m=2  a2=0   cyc/it: [first 3.85] 3.83 3.83 3.83 3.83 3.83  inst/it 12.50
+cond_slow        e     m=2  a2=0   cyc/it: [first 4.96] 4.95 4.84 4.83 4.86 4.88  inst/it 12.07
+cond_slow        r     m=2  a2=0   cyc/it: [first 16.71] 16.26 16.30 16.21 16.68 16.31  inst/it 12.52
+cond_slow        c0    m=2  a2=0   cyc/it: [first 3.02] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+cond_slow        c1    m=2  a2=0   cyc/it: [first 3.03] 3.01 3.02 3.02 3.02 3.02  inst/it 12.00
+cond_fast        c0    m=2  a2=0   cyc/it: [first 1.04] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+cond_fast        c1    m=2  a2=0   cyc/it: [first 2.01] 2.00 2.00 2.00 2.00 2.00  inst/it 6.00
+cond_fast        p2    m=2  a2=0   cyc/it: [first 7.01] 7.01 7.01 7.01 7.01 7.01  inst/it 6.50
+cond_fast        p3    m=2  a2=0   cyc/it: [first 4.68] 4.67 4.67 4.67 4.67 4.67  inst/it 6.67
+cond_fast        q8    m=2  a2=0   cyc/it: [first 4.51] 4.51 4.52 4.51 4.51 4.51  inst/it 6.25
+cond_fast        q16   m=2  a2=0   cyc/it: [first 7.32] 7.32 7.32 7.32 7.32 7.32  inst/it 6.57
+cond_fast        q32   m=2  a2=0   cyc/it: [first 8.22] 8.23 8.23 8.23 8.23 8.23  inst/it 6.44
+cond_fast        q64   m=2  a2=0   cyc/it: [first 7.72] 7.73 7.73 7.73 7.73 7.73  inst/it 6.49
+cond_fast        b64   m=2  a2=0   cyc/it: [first 1.83] 1.84 1.84 1.84 1.84 1.84  inst/it 6.50
+cond_fast        e     m=2  a2=0   cyc/it: [first 2.62] 2.66 2.69 2.69 2.69 2.68  inst/it 6.07
+cond_fast        r     m=2  a2=0   cyc/it: [first 6.68] 6.77 6.69 6.69 6.66 6.69  inst/it 6.51
+cond_fast        c0    m=2  a2=0   cyc/it: [first 1.01] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+cond_fast        c1    m=2  a2=0   cyc/it: [first 2.01] 2.00 2.00 2.00 2.00 2.00  inst/it 6.00
+nobranch_slow    c0    m=2  a2=0   cyc/it: [first 3.05] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+nobranch_fast    c0    m=2  a2=0   cyc/it: [first 1.05] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+nobranch_slow    c1    m=2  a2=0   cyc/it: [first 3.02] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+nobranch_fast    c1    m=2  a2=0   cyc/it: [first 1.02] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+nobranch_slow    r     m=2  a2=0   cyc/it: [first 3.02] 3.01 3.01 3.01 3.01 3.01  inst/it 13.00
+nobranch_fast    r     m=2  a2=0   cyc/it: [first 1.02] 1.01 1.01 1.01 1.01 1.01  inst/it 7.00
+
+===== RUN 4  label=ind_s1  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+indirect         c0    m=16 a2=0   cyc/it: [first 4.12] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         c5    m=16 a2=0   cyc/it: [first 4.04] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         b256  m=16 a2=0   cyc/it: [first 4.46] 4.31 4.31 4.31 4.31 4.31  inst/it 14.00
+indirect         b64   m=16 a2=0   cyc/it: [first 5.23] 5.22 5.22 5.22 5.22 5.22  inst/it 14.00
+indirect         p2    m=16 a2=0   cyc/it: [first 4.05] 4.01 4.02 4.02 4.01 4.01  inst/it 14.00
+indirect         p4    m=16 a2=0   cyc/it: [first 4.05] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         p8    m=16 a2=0   cyc/it: [first 4.06] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         p16   m=16 a2=0   cyc/it: [first 4.10] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         q8    m=16 a2=0   cyc/it: [first 4.09] 4.03 4.03 4.01 4.01 4.01  inst/it 14.00
+indirect         q16   m=16 a2=0   cyc/it: [first 4.15] 4.04 4.05 4.02 4.02 4.02  inst/it 14.00
+indirect         q32   m=16 a2=0   cyc/it: [first 9.76] 9.56 9.56 9.55 9.55 9.55  inst/it 14.00
+indirect         r     m=2  a2=0   cyc/it: [first 18.33] 18.41 18.68 18.55 18.74 18.65  inst/it 14.00
+indirect         r     m=4  a2=0   cyc/it: [first 25.92] 26.03 25.90 25.27 25.73 25.68  inst/it 14.00
+indirect         r     m=16 a2=0   cyc/it: [first 32.03] 31.85 31.85 31.97 32.13 31.99  inst/it 14.00
+direct_ctl       c0    m=16 a2=0   cyc/it: [first 4.10] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+direct_ctl       p4    m=16 a2=0   cyc/it: [first 4.02] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+direct_ctl       r     m=16 a2=0   cyc/it: [first 4.02] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+
+===== RUN 5  label=ind_s2  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+indirect         c0    m=16 a2=0   cyc/it: [first 4.12] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         c5    m=16 a2=0   cyc/it: [first 4.04] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         b256  m=16 a2=0   cyc/it: [first 4.46] 4.31 4.31 4.31 4.31 4.31  inst/it 14.00
+indirect         b64   m=16 a2=0   cyc/it: [first 5.23] 5.22 5.22 5.22 5.22 5.22  inst/it 14.00
+indirect         p2    m=16 a2=0   cyc/it: [first 4.05] 4.01 4.02 4.02 4.01 4.01  inst/it 14.00
+indirect         p4    m=16 a2=0   cyc/it: [first 4.05] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         p8    m=16 a2=0   cyc/it: [first 4.06] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         p16   m=16 a2=0   cyc/it: [first 4.10] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+indirect         q8    m=16 a2=0   cyc/it: [first 4.09] 4.03 4.03 4.01 4.01 4.01  inst/it 14.00
+indirect         q16   m=16 a2=0   cyc/it: [first 7.82] 7.70 7.70 7.68 7.68 7.68  inst/it 14.00
+indirect         q32   m=16 a2=0   cyc/it: [first 7.96] 7.75 7.74 7.73 7.73 7.73  inst/it 14.00
+indirect         r     m=2  a2=0   cyc/it: [first 18.60] 18.70 18.44 18.43 18.30 18.52  inst/it 14.00
+indirect         r     m=4  a2=0   cyc/it: [first 25.58] 25.79 25.43 25.81 25.84 25.72  inst/it 14.00
+indirect         r     m=16 a2=0   cyc/it: [first 32.02] 31.86 31.94 31.86 32.02 31.90  inst/it 14.00
+direct_ctl       c0    m=16 a2=0   cyc/it: [first 4.10] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+direct_ctl       p4    m=16 a2=0   cyc/it: [first 4.02] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+direct_ctl       r     m=16 a2=0   cyc/it: [first 4.02] 4.01 4.01 4.01 4.01 4.01  inst/it 14.00
+
+===== RUN 6  label=ras_s1  target=alpha  gem5_rc=0  wall=18s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+ret_match        c3    m=16 a2=0   cyc/it: [first 6.11] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+jr_nohint        c3    m=16 a2=0   cyc/it: [first 6.06] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_mismatch     c3    m=16 a2=0   cyc/it: [first 32.05] 32.01 32.01 32.01 32.01 32.01  inst/it 17.01
+jr_nohint_const  c3    m=16 a2=0   cyc/it: [first 6.16] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_match        p2    m=16 a2=0   cyc/it: [first 6.04] 6.01 6.02 6.02 6.02 6.02  inst/it 17.01
+jr_nohint        p2    m=16 a2=0   cyc/it: [first 6.04] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_mismatch     p2    m=16 a2=0   cyc/it: [first 32.02] 32.01 32.01 32.01 32.01 32.01  inst/it 17.01
+jr_nohint_const  p2    m=16 a2=0   cyc/it: [first 6.04] 6.01 6.02 6.01 6.01 6.01  inst/it 17.01
+ret_match        p16   m=16 a2=0   cyc/it: [first 6.10] 6.01 6.02 6.02 6.02 6.02  inst/it 17.01
+jr_nohint        p16   m=16 a2=0   cyc/it: [first 6.17] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_mismatch     p16   m=16 a2=0   cyc/it: [first 31.83] 31.82 31.82 31.82 31.82 31.82  inst/it 17.01
+jr_nohint_const  p16   m=16 a2=0   cyc/it: [first 6.17] 6.01 6.02 6.03 6.02 6.03  inst/it 17.01
+ret_match        r     m=16 a2=0   cyc/it: [first 18.21] 18.25 18.11 18.07 18.04 18.22  inst/it 17.01
+jr_nohint        r     m=16 a2=0   cyc/it: [first 20.47] 18.14 18.13 18.19 18.15 18.22  inst/it 17.01
+ret_mismatch     r     m=16 a2=0   cyc/it: [first 32.04] 32.04 32.05 32.05 32.06 32.05  inst/it 17.01
+jr_nohint_const  r     m=16 a2=0   cyc/it: [first 19.92] 18.12 18.20 18.14 18.19 18.10  inst/it 17.01
+
+===== RUN 7  label=ras_s2  target=alpha  gem5_rc=0  wall=18s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+ret_match        c3    m=16 a2=0   cyc/it: [first 6.11] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+jr_nohint        c3    m=16 a2=0   cyc/it: [first 6.06] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_mismatch     c3    m=16 a2=0   cyc/it: [first 32.05] 32.01 32.01 32.01 32.01 32.01  inst/it 17.01
+jr_nohint_const  c3    m=16 a2=0   cyc/it: [first 6.16] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_match        p2    m=16 a2=0   cyc/it: [first 6.04] 6.01 6.02 6.02 6.02 6.02  inst/it 17.01
+jr_nohint        p2    m=16 a2=0   cyc/it: [first 6.04] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_mismatch     p2    m=16 a2=0   cyc/it: [first 32.02] 32.01 32.01 32.01 32.01 32.01  inst/it 17.01
+jr_nohint_const  p2    m=16 a2=0   cyc/it: [first 6.04] 6.01 6.02 6.01 6.01 6.01  inst/it 17.01
+ret_match        p16   m=16 a2=0   cyc/it: [first 6.10] 6.01 6.02 6.02 6.02 6.02  inst/it 17.01
+jr_nohint        p16   m=16 a2=0   cyc/it: [first 6.17] 6.01 6.01 6.01 6.01 6.01  inst/it 17.01
+ret_mismatch     p16   m=16 a2=0   cyc/it: [first 31.83] 31.82 31.82 31.82 31.82 31.82  inst/it 17.01
+jr_nohint_const  p16   m=16 a2=0   cyc/it: [first 6.17] 6.01 6.02 6.03 6.02 6.03  inst/it 17.01
+ret_match        r     m=16 a2=0   cyc/it: [first 18.05] 18.05 18.17 18.14 18.13 18.12  inst/it 17.01
+jr_nohint        r     m=16 a2=0   cyc/it: [first 20.32] 18.14 18.22 18.29 18.21 18.16  inst/it 17.01
+ret_mismatch     r     m=16 a2=0   cyc/it: [first 32.03] 32.05 32.03 32.05 32.06 32.05  inst/it 17.01
+jr_nohint_const  r     m=16 a2=0   cyc/it: [first 19.84] 18.15 18.14 18.19 18.16 18.21  inst/it 17.01
+
+===== RUN 8  label=rec_s1  target=alpha  gem5_rc=0  wall=76s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rec_ret          r     m=2  a2=1   cyc/it: [first 5.07] 5.01 5.02 5.02 5.02 5.02  inst/it 17.00
+rec_jr_nohint    r     m=2  a2=1   cyc/it: [first 5.09] 5.01 5.02 5.02 5.02 5.02  inst/it 17.00
+rec_ret          r     m=2  a2=2   cyc/it: [first 11.81] 11.80 11.74 11.88 11.75 11.66  inst/it 17.50
+rec_jr_nohint    r     m=2  a2=2   cyc/it: [first 12.38] 11.86 11.77 11.76 11.65 11.75  inst/it 17.50
+rec_ret          r     m=2  a2=4   cyc/it: [first 20.11] 19.81 19.35 20.09 19.15 19.54  inst/it 17.75
+rec_jr_nohint    r     m=2  a2=4   cyc/it: [first 16.04] 15.77 16.12 16.21 16.12 15.77  inst/it 17.75
+rec_ret          r     m=2  a2=6   cyc/it: [first 20.72] 21.29 21.17 21.38 21.05 20.74  inst/it 17.84
+rec_jr_nohint    r     m=2  a2=6   cyc/it: [first 20.71] 20.68 21.17 21.29 21.22 21.29  inst/it 17.84
+rec_ret          r     m=2  a2=8   cyc/it: [first 21.21] 21.09 20.89 20.87 21.26 21.48  inst/it 17.88
+rec_jr_nohint    r     m=2  a2=8   cyc/it: [first 23.56] 23.20 23.21 23.25 23.52 23.29  inst/it 17.88
+rec_ret          r     m=2  a2=10  cyc/it: [first 21.85] 21.63 21.64 21.32 21.64 21.51  inst/it 17.90
+rec_jr_nohint    r     m=2  a2=10  cyc/it: [first 24.21] 23.66 23.64 24.08 23.88 23.91  inst/it 17.90
+rec_ret          r     m=2  a2=12  cyc/it: [first 21.90] 21.74 21.94 21.84 21.69 21.92  inst/it 17.92
+rec_jr_nohint    r     m=2  a2=12  cyc/it: [first 23.83] 23.96 24.04 23.89 23.55 23.43  inst/it 17.92
+rec_ret          r     m=2  a2=14  cyc/it: [first 21.91] 22.19 22.08 21.65 21.95 22.19  inst/it 17.93
+rec_jr_nohint    r     m=2  a2=14  cyc/it: [first 23.61] 23.85 24.17 23.93 23.88 23.66  inst/it 17.93
+rec_ret          r     m=2  a2=15  cyc/it: [first 22.40] 22.25 21.91 22.48 22.08 22.20  inst/it 17.94
+rec_jr_nohint    r     m=2  a2=15  cyc/it: [first 23.95] 24.06 23.93 24.15 23.43 23.95  inst/it 17.94
+rec_ret          r     m=2  a2=16  cyc/it: [first 21.97] 22.46 21.91 22.48 22.00 22.17  inst/it 17.94
+rec_jr_nohint    r     m=2  a2=16  cyc/it: [first 23.79] 23.87 24.13 23.55 23.96 23.66  inst/it 17.94
+rec_ret          r     m=2  a2=17  cyc/it: [first 22.34] 22.46 22.37 22.37 22.65 21.78  inst/it 17.95
+rec_jr_nohint    r     m=2  a2=17  cyc/it: [first 23.91] 24.01 23.44 23.95 23.57 23.91  inst/it 17.95
+rec_ret          r     m=2  a2=18  cyc/it: [first 22.70] 22.17 22.27 22.15 22.51 22.48  inst/it 17.95
+rec_jr_nohint    r     m=2  a2=18  cyc/it: [first 23.77] 23.85 23.70 24.22 23.80 23.79  inst/it 17.95
+rec_ret          r     m=2  a2=20  cyc/it: [first 22.36] 22.49 22.59 22.44 22.76 22.76  inst/it 17.95
+rec_jr_nohint    r     m=2  a2=20  cyc/it: [first 23.66] 23.33 23.27 24.20 23.91 23.52  inst/it 17.95
+rec_ret          r     m=2  a2=24  cyc/it: [first 22.44] 22.76 22.61 22.72 22.32 22.59  inst/it 17.96
+rec_jr_nohint    r     m=2  a2=24  cyc/it: [first 24.00] 23.79 23.78 23.19 23.86 24.05  inst/it 17.96
+rec_ret          r     m=2  a2=32  cyc/it: [first 22.41] 22.41 22.63 23.03 23.09 22.72  inst/it 17.97
+rec_jr_nohint    r     m=2  a2=32  cyc/it: [first 23.57] 23.75 23.60 23.62 23.70 23.57  inst/it 17.97
+rec_ret          r     m=2  a2=33  cyc/it: [first 22.77] 22.54 22.75 22.89 22.97 23.10  inst/it 17.97
+rec_jr_nohint    r     m=2  a2=33  cyc/it: [first 23.58] 23.79 23.50 23.66 23.39 23.89  inst/it 17.97
+rec_ret          r     m=2  a2=34  cyc/it: [first 22.73] 22.68 23.50 23.07 22.74 22.81  inst/it 17.97
+rec_jr_nohint    r     m=2  a2=34  cyc/it: [first 23.67] 23.65 23.45 23.86 23.78 23.67  inst/it 17.97
+rec_ret          r     m=2  a2=40  cyc/it: [first 22.50] 22.93 22.57 23.07 22.90 22.48  inst/it 17.98
+rec_jr_nohint    r     m=2  a2=40  cyc/it: [first 23.78] 23.58 24.04 23.99 23.29 23.94  inst/it 17.98
+rec_ret          r     m=2  a2=48  cyc/it: [first 23.00] 23.01 22.95 23.15 22.92 22.76  inst/it 17.98
+rec_jr_nohint    r     m=2  a2=48  cyc/it: [first 23.56] 23.75 23.21 23.78 23.38 23.34  inst/it 17.98
+rec_ret          r     m=2  a2=64  cyc/it: [first 23.15] 23.36 23.07 23.08 22.96 23.02  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=64  cyc/it: [first 23.36] 24.09 23.44 23.27 23.89 23.13  inst/it 17.99
+rec_ret          r     m=2  a2=66  cyc/it: [first 23.16] 22.71 22.47 23.02 22.77 23.20  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=66  cyc/it: [first 23.64] 23.42 23.67 23.15 23.90 23.54  inst/it 17.99
+rec_ret          r     m=2  a2=72  cyc/it: [first 23.45] 23.21 23.23 23.00 23.12 23.40  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=72  cyc/it: [first 23.05] 23.25 23.28 23.56 23.63 23.48  inst/it 17.99
+rec_ret          r     m=2  a2=96  cyc/it: [first 22.87] 23.27 23.46 22.99 22.80 23.16  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=96  cyc/it: [first 23.27] 23.32 23.58 23.63 23.24 23.39  inst/it 17.99
+
+===== RUN 9  label=rec_s2  target=alpha  gem5_rc=0  wall=76s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rec_ret          r     m=2  a2=1   cyc/it: [first 5.07] 5.01 5.02 5.02 5.02 5.02  inst/it 17.00
+rec_jr_nohint    r     m=2  a2=1   cyc/it: [first 5.09] 5.01 5.02 5.02 5.02 5.02  inst/it 17.00
+rec_ret          r     m=2  a2=2   cyc/it: [first 11.87] 11.62 11.76 11.80 11.83 11.79  inst/it 17.50
+rec_jr_nohint    r     m=2  a2=2   cyc/it: [first 12.29] 11.78 11.79 11.71 11.68 11.68  inst/it 17.50
+rec_ret          r     m=2  a2=4   cyc/it: [first 19.63] 19.92 19.39 19.29 20.08 19.98  inst/it 17.75
+rec_jr_nohint    r     m=2  a2=4   cyc/it: [first 16.06] 16.11 16.18 16.12 15.88 15.98  inst/it 17.75
+rec_ret          r     m=2  a2=6   cyc/it: [first 20.97] 20.52 21.02 21.38 21.54 20.92  inst/it 17.84
+rec_jr_nohint    r     m=2  a2=6   cyc/it: [first 21.49] 21.09 21.41 21.05 21.30 20.83  inst/it 17.84
+rec_ret          r     m=2  a2=8   cyc/it: [first 21.36] 21.29 21.11 21.09 21.55 21.38  inst/it 17.88
+rec_jr_nohint    r     m=2  a2=8   cyc/it: [first 23.41] 23.52 23.36 23.55 23.54 23.21  inst/it 17.88
+rec_ret          r     m=2  a2=10  cyc/it: [first 21.87] 21.44 21.52 21.60 21.06 21.27  inst/it 17.90
+rec_jr_nohint    r     m=2  a2=10  cyc/it: [first 24.03] 23.89 23.57 23.64 23.83 23.75  inst/it 17.90
+rec_ret          r     m=2  a2=12  cyc/it: [first 22.18] 22.11 22.22 21.89 21.62 21.84  inst/it 17.92
+rec_jr_nohint    r     m=2  a2=12  cyc/it: [first 23.67] 24.23 24.11 23.49 23.57 24.07  inst/it 17.92
+rec_ret          r     m=2  a2=14  cyc/it: [first 22.43] 21.71 21.96 22.15 22.08 22.06  inst/it 17.93
+rec_jr_nohint    r     m=2  a2=14  cyc/it: [first 23.97] 24.12 23.26 24.06 23.68 23.56  inst/it 17.93
+rec_ret          r     m=2  a2=15  cyc/it: [first 22.28] 22.11 22.20 22.48 21.97 22.57  inst/it 17.94
+rec_jr_nohint    r     m=2  a2=15  cyc/it: [first 23.65] 24.11 23.84 23.60 23.80 23.82  inst/it 17.94
+rec_ret          r     m=2  a2=16  cyc/it: [first 22.31] 22.10 21.87 22.09 22.04 21.68  inst/it 17.94
+rec_jr_nohint    r     m=2  a2=16  cyc/it: [first 23.56] 23.98 24.16 23.95 24.02 23.46  inst/it 17.94
+rec_ret          r     m=2  a2=17  cyc/it: [first 22.42] 22.05 22.08 22.14 22.62 22.60  inst/it 17.95
+rec_jr_nohint    r     m=2  a2=17  cyc/it: [first 23.95] 24.15 23.68 23.57 23.92 23.81  inst/it 17.95
+rec_ret          r     m=2  a2=18  cyc/it: [first 22.43] 22.12 22.08 22.35 22.28 21.98  inst/it 17.95
+rec_jr_nohint    r     m=2  a2=18  cyc/it: [first 23.91] 23.74 23.88 23.54 23.71 23.41  inst/it 17.95
+rec_ret          r     m=2  a2=20  cyc/it: [first 22.82] 22.49 22.36 22.14 22.04 22.71  inst/it 17.95
+rec_jr_nohint    r     m=2  a2=20  cyc/it: [first 23.73] 23.70 23.58 23.35 23.47 23.73  inst/it 17.95
+rec_ret          r     m=2  a2=24  cyc/it: [first 22.48] 22.81 22.60 22.66 22.48 22.44  inst/it 17.96
+rec_jr_nohint    r     m=2  a2=24  cyc/it: [first 23.57] 23.90 23.83 23.53 23.80 23.90  inst/it 17.96
+rec_ret          r     m=2  a2=32  cyc/it: [first 22.68] 22.91 22.93 23.01 22.70 22.80  inst/it 17.97
+rec_jr_nohint    r     m=2  a2=32  cyc/it: [first 23.45] 24.17 23.37 23.31 23.34 23.72  inst/it 17.97
+rec_ret          r     m=2  a2=33  cyc/it: [first 22.56] 22.81 22.53 22.80 23.06 22.37  inst/it 17.97
+rec_jr_nohint    r     m=2  a2=33  cyc/it: [first 23.51] 23.92 23.41 23.73 23.63 23.45  inst/it 17.97
+rec_ret          r     m=2  a2=34  cyc/it: [first 22.66] 22.64 23.01 22.80 22.70 22.92  inst/it 17.97
+rec_jr_nohint    r     m=2  a2=34  cyc/it: [first 23.60] 23.70 23.69 23.74 23.35 23.63  inst/it 17.97
+rec_ret          r     m=2  a2=40  cyc/it: [first 22.68] 23.00 22.91 22.58 23.36 22.89  inst/it 17.98
+rec_jr_nohint    r     m=2  a2=40  cyc/it: [first 23.39] 23.62 23.17 23.83 23.17 23.57  inst/it 17.98
+rec_ret          r     m=2  a2=48  cyc/it: [first 22.78] 23.36 23.12 22.82 23.14 23.06  inst/it 17.98
+rec_jr_nohint    r     m=2  a2=48  cyc/it: [first 23.36] 23.70 23.49 23.51 23.30 23.58  inst/it 17.98
+rec_ret          r     m=2  a2=64  cyc/it: [first 23.20] 23.69 23.20 23.15 22.45 22.96  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=64  cyc/it: [first 23.56] 23.49 23.36 23.19 23.58 23.34  inst/it 17.99
+rec_ret          r     m=2  a2=66  cyc/it: [first 23.24] 22.85 23.20 23.14 22.95 23.31  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=66  cyc/it: [first 23.74] 23.54 23.66 23.94 23.51 23.28  inst/it 17.99
+rec_ret          r     m=2  a2=72  cyc/it: [first 23.18] 22.70 23.31 22.84 22.62 23.07  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=72  cyc/it: [first 23.26] 23.12 23.20 23.34 23.28 23.57  inst/it 17.99
+rec_ret          r     m=2  a2=96  cyc/it: [first 23.08] 22.86 23.08 23.24 23.17 23.26  inst/it 17.99
+rec_jr_nohint    r     m=2  a2=96  cyc/it: [first 23.40] 23.29 23.20 23.76 23.31 23.67  inst/it 17.99
+
+===== RUN 10  label=chain_s1  target=alpha  gem5_rc=0  wall=87s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j_dense    N=16    taken=1 cyc/blk: first 22.94 warm 1.068 1.068 1.066  inst/blk 1.31
+nop_dense  N=16    taken=0 cyc/blk: first 26.38 warm 0.380 0.379 0.377  inst/blk 2.31
+j_dense    N=64    taken=1 cyc/blk: first 16.59 warm 1.018 1.018 1.017  inst/blk 1.08
+nop_dense  N=64    taken=0 cyc/blk: first 16.47 warm 0.345 0.345 0.344  inst/blk 2.08
+j_dense    N=256   taken=1 cyc/blk: first 17.54 warm 3.884 3.884 3.883  inst/blk 1.02
+nop_dense  N=256   taken=0 cyc/blk: first 14.66 warm 0.337 0.337 0.337  inst/blk 2.02
+j_dense    N=512   taken=1 cyc/blk: first 15.38 warm 3.880 3.880 3.879  inst/blk 1.01
+nop_dense  N=512   taken=0 cyc/blk: first 15.61 warm 0.336 0.336 0.335  inst/blk 2.01
+j_dense    N=1024  taken=1 cyc/blk: first 14.97 warm 3.878 3.878 3.877  inst/blk 1.01
+nop_dense  N=1024  taken=0 cyc/blk: first 14.76 warm 0.335 0.335 0.335  inst/blk 2.01
+j_dense    N=2048  taken=1 cyc/blk: first 14.84 warm 3.877 3.877 3.876  inst/blk 1.00
+nop_dense  N=2048  taken=0 cyc/blk: first 14.77 warm 0.340 0.338 0.337  inst/blk 2.00
+j_dense    N=4096  taken=1 cyc/blk: first 14.82 warm 3.879 3.879 3.879  inst/blk 1.00
+nop_dense  N=4096  taken=0 cyc/blk: first 14.71 warm 0.425 0.410 0.404  inst/blk 2.00
+j_dense    N=8192  taken=1 cyc/blk: first 14.79 warm 3.877 3.878 3.877  inst/blk 1.00
+nop_dense  N=8192  taken=0 cyc/blk: first 14.68 warm 1.878 1.878 1.876  inst/blk 2.00
+j_dense    N=16384 taken=1 cyc/blk: first 14.78 warm 3.876 3.877 3.876  inst/blk 1.00
+nop_dense  N=16384 taken=0 cyc/blk: first 14.63 warm 1.877 1.877 1.876  inst/blk 2.00
+cond_chain N=16    taken=0 cyc/blk: first 65.88 warm 2.504 2.504 2.502  inst/blk 8.31
+cond_chain N=16    taken=1 cyc/blk: first 25.19 warm 2.517 2.511 2.509  inst/blk 6.31
+cond_chain N=64    taken=0 cyc/blk: first 58.62 warm 2.501 2.501 2.500  inst/blk 8.08
+cond_chain N=64    taken=1 cyc/blk: first 24.47 warm 24.016 24.016 24.016  inst/blk 6.08
+cond_chain N=256   taken=0 cyc/blk: first 59.21 warm 2.501 2.501 2.500  inst/blk 8.02
+cond_chain N=256   taken=1 cyc/blk: first 24.12 warm 24.005 24.004 24.004  inst/blk 6.02
+cond_chain N=512   taken=0 cyc/blk: first 58.99 warm 2.503 2.501 2.501  inst/blk 8.01
+cond_chain N=512   taken=1 cyc/blk: first 24.06 warm 24.003 24.002 24.002  inst/blk 6.01
+cond_chain N=1024  taken=0 cyc/blk: first 58.83 warm 2.567 2.545 2.542  inst/blk 8.01
+cond_chain N=1024  taken=1 cyc/blk: first 24.03 warm 24.002 24.001 24.001  inst/blk 6.01
+cond_chain N=2048  taken=0 cyc/blk: first 58.36 warm 7.508 7.508 7.507  inst/blk 8.00
+cond_chain N=2048  taken=1 cyc/blk: first 24.02 warm 24.001 24.001 24.001  inst/blk 6.00
+cond_chain N=4096  taken=0 cyc/blk: first 58.53 warm 7.504 7.504 7.503  inst/blk 8.00
+cond_chain N=4096  taken=1 cyc/blk: first 24.01 warm 24.001 24.001 24.001  inst/blk 6.00
+cond_chain N=8192  taken=0 cyc/blk: first 58.58 warm 7.503 7.503 7.501  inst/blk 8.00
+cond_chain N=8192  taken=1 cyc/blk: first 24.00 warm 24.001 24.001 24.001  inst/blk 6.00
+
+===== RUN 11  label=chain_s2  target=alpha  gem5_rc=0  wall=86s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+j_dense    N=16    taken=1 cyc/blk: first 22.94 warm 1.068 1.068 1.066  inst/blk 1.31
+nop_dense  N=16    taken=0 cyc/blk: first 26.38 warm 0.380 0.379 0.377  inst/blk 2.31
+j_dense    N=64    taken=1 cyc/blk: first 16.59 warm 1.018 1.018 1.017  inst/blk 1.08
+nop_dense  N=64    taken=0 cyc/blk: first 16.47 warm 0.345 0.345 0.344  inst/blk 2.08
+j_dense    N=256   taken=1 cyc/blk: first 17.54 warm 3.884 3.884 3.883  inst/blk 1.02
+nop_dense  N=256   taken=0 cyc/blk: first 14.66 warm 0.337 0.337 0.337  inst/blk 2.02
+j_dense    N=512   taken=1 cyc/blk: first 15.38 warm 3.880 3.880 3.879  inst/blk 1.01
+nop_dense  N=512   taken=0 cyc/blk: first 15.61 warm 0.336 0.336 0.335  inst/blk 2.01
+j_dense    N=1024  taken=1 cyc/blk: first 14.97 warm 3.878 3.878 3.877  inst/blk 1.01
+nop_dense  N=1024  taken=0 cyc/blk: first 14.76 warm 0.335 0.335 0.335  inst/blk 2.01
+j_dense    N=2048  taken=1 cyc/blk: first 14.84 warm 3.877 3.877 3.876  inst/blk 1.00
+nop_dense  N=2048  taken=0 cyc/blk: first 14.77 warm 0.340 0.338 0.337  inst/blk 2.00
+j_dense    N=4096  taken=1 cyc/blk: first 14.82 warm 3.879 3.879 3.879  inst/blk 1.00
+nop_dense  N=4096  taken=0 cyc/blk: first 14.71 warm 0.425 0.410 0.404  inst/blk 2.00
+j_dense    N=8192  taken=1 cyc/blk: first 14.79 warm 3.877 3.878 3.877  inst/blk 1.00
+nop_dense  N=8192  taken=0 cyc/blk: first 14.68 warm 1.878 1.878 1.876  inst/blk 2.00
+j_dense    N=16384 taken=1 cyc/blk: first 14.78 warm 3.876 3.877 3.876  inst/blk 1.00
+nop_dense  N=16384 taken=0 cyc/blk: first 14.63 warm 1.877 1.877 1.876  inst/blk 2.00
+cond_chain N=16    taken=0 cyc/blk: first 65.88 warm 2.504 2.504 2.502  inst/blk 8.31
+cond_chain N=16    taken=1 cyc/blk: first 25.19 warm 2.517 2.511 2.509  inst/blk 6.31
+cond_chain N=64    taken=0 cyc/blk: first 58.62 warm 2.501 2.501 2.500  inst/blk 8.08
+cond_chain N=64    taken=1 cyc/blk: first 24.47 warm 24.016 24.016 24.016  inst/blk 6.08
+cond_chain N=256   taken=0 cyc/blk: first 59.21 warm 2.501 2.501 2.500  inst/blk 8.02
+cond_chain N=256   taken=1 cyc/blk: first 24.12 warm 24.005 24.004 24.004  inst/blk 6.02
+cond_chain N=512   taken=0 cyc/blk: first 58.99 warm 2.503 2.501 2.501  inst/blk 8.01
+cond_chain N=512   taken=1 cyc/blk: first 24.06 warm 24.003 24.002 24.002  inst/blk 6.01
+cond_chain N=1024  taken=0 cyc/blk: first 58.83 warm 2.567 2.545 2.542  inst/blk 8.01
+cond_chain N=1024  taken=1 cyc/blk: first 24.03 warm 24.002 24.001 24.001  inst/blk 6.01
+cond_chain N=2048  taken=0 cyc/blk: first 58.36 warm 7.508 7.508 7.507  inst/blk 8.00
+cond_chain N=2048  taken=1 cyc/blk: first 24.02 warm 24.001 24.001 24.001  inst/blk 6.00
+cond_chain N=4096  taken=0 cyc/blk: first 58.53 warm 7.504 7.504 7.503  inst/blk 8.00
+cond_chain N=4096  taken=1 cyc/blk: first 24.01 warm 24.001 24.001 24.001  inst/blk 6.00
+cond_chain N=8192  taken=0 cyc/blk: first 58.58 warm 7.503 7.503 7.501  inst/blk 8.00
+cond_chain N=8192  taken=1 cyc/blk: first 24.00 warm 24.001 24.001 24.001  inst/blk 6.00
+
+runs=11
