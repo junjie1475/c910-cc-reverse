@@ -1,0 +1,97 @@
+===== RUN 1  label=wp3m0  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+wp3 W=N pos=4 m=0 ALIAS            cyc/it min=15.011 med=15.014 max=15.016 ins/it=8.00
+wp3 W=N pos=4 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=J pos=4 m=0 ALIAS            cyc/it min=18.009 med=18.010 max=18.010 ins/it=8.00
+wp3 W=J pos=4 m=0 ctrl             cyc/it min=14.010 med=14.011 max=14.011 ins/it=8.00
+wp3 W=B pos=4 m=0 ALIAS            cyc/it min=15.011 med=15.011 max=15.012 ins/it=8.00
+wp3 W=B pos=4 m=0 ctrl             cyc/it min=15.011 med=15.011 max=15.013 ins/it=8.00
+wp3 W=N pos=8 m=0 ALIAS            cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=N pos=8 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=J pos=8 m=0 ALIAS            cyc/it min=18.009 med=18.010 max=18.010 ins/it=8.00
+wp3 W=J pos=8 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=B pos=8 m=0 ALIAS            cyc/it min=15.011 med=15.011 max=15.011 ins/it=8.00
+wp3 W=B pos=8 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=N pos=4 m=0 ALIAS            cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=N pos=4 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=J pos=4 m=0 ALIAS            cyc/it min=18.009 med=18.010 max=18.010 ins/it=8.00
+wp3 W=J pos=4 m=0 ctrl             cyc/it min=14.010 med=14.011 max=14.011 ins/it=8.00
+wp3 W=B pos=4 m=0 ALIAS            cyc/it min=15.011 med=15.011 max=15.012 ins/it=8.00
+wp3 W=B pos=4 m=0 ctrl             cyc/it min=15.011 med=15.011 max=15.011 ins/it=8.00
+wp3 W=N pos=8 m=0 ALIAS            cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=N pos=8 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=J pos=8 m=0 ALIAS            cyc/it min=18.009 med=18.010 max=18.010 ins/it=8.00
+wp3 W=J pos=8 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp3 W=B pos=8 m=0 ALIAS            cyc/it min=15.011 med=15.011 max=15.011 ins/it=8.00
+wp3 W=B pos=8 m=0 ctrl             cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+
+===== RUN 2  label=wp3m6  target=alpha  gem5_rc=0  wall=19s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+wp3 W=N pos=4 m=6 ALIAS            cyc/it min=34.011 med=34.013 max=34.013 ins/it=15.00
+wp3 W=N pos=4 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=J pos=4 m=6 ALIAS            cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=J pos=4 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=4 m=6 ALIAS            cyc/it min=34.009 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=4 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=N pos=8 m=6 ALIAS            cyc/it min=33.011 med=33.012 max=33.012 ins/it=15.00
+wp3 W=N pos=8 m=6 ctrl             cyc/it min=33.011 med=33.012 max=33.012 ins/it=15.00
+wp3 W=J pos=8 m=6 ALIAS            cyc/it min=37.008 med=37.010 max=37.010 ins/it=15.00
+wp3 W=J pos=8 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=8 m=6 ALIAS            cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=8 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=N pos=4 m=6 ALIAS            cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=N pos=4 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=J pos=4 m=6 ALIAS            cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=J pos=4 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=4 m=6 ALIAS            cyc/it min=34.009 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=4 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=N pos=8 m=6 ALIAS            cyc/it min=33.011 med=33.012 max=33.012 ins/it=15.00
+wp3 W=N pos=8 m=6 ctrl             cyc/it min=33.011 med=33.012 max=33.012 ins/it=15.00
+wp3 W=J pos=8 m=6 ALIAS            cyc/it min=37.008 med=37.010 max=37.010 ins/it=15.00
+wp3 W=J pos=8 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=8 m=6 ALIAS            cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+wp3 W=B pos=8 m=6 ctrl             cyc/it min=34.010 med=34.011 max=34.011 ins/it=15.00
+
+===== RUN 3  label=wp3m2  target=alpha  gem5_rc=0  wall=12s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+wp3 W=N pos=4 m=2 ALIAS            cyc/it min=22.011 med=22.014 max=22.015 ins/it=11.00
+wp3 W=N pos=4 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=J pos=4 m=2 ALIAS            cyc/it min=22.011 med=22.012 max=22.012 ins/it=11.00
+wp3 W=J pos=4 m=2 ctrl             cyc/it min=21.010 med=21.011 max=21.011 ins/it=11.00
+wp3 W=B pos=4 m=2 ALIAS            cyc/it min=25.008 med=25.010 max=25.010 ins/it=11.00
+wp3 W=B pos=4 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=N pos=8 m=2 ALIAS            cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=N pos=8 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=J pos=8 m=2 ALIAS            cyc/it min=22.009 med=22.011 max=22.011 ins/it=11.00
+wp3 W=J pos=8 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=B pos=8 m=2 ALIAS            cyc/it min=25.009 med=25.010 max=25.010 ins/it=11.00
+wp3 W=B pos=8 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=N pos=4 m=2 ALIAS            cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=N pos=4 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=J pos=4 m=2 ALIAS            cyc/it min=22.011 med=22.012 max=22.012 ins/it=11.00
+wp3 W=J pos=4 m=2 ctrl             cyc/it min=21.010 med=21.011 max=21.011 ins/it=11.00
+wp3 W=B pos=4 m=2 ALIAS            cyc/it min=25.008 med=25.010 max=25.010 ins/it=11.00
+wp3 W=B pos=4 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=N pos=8 m=2 ALIAS            cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=N pos=8 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=J pos=8 m=2 ALIAS            cyc/it min=22.009 med=22.011 max=22.011 ins/it=11.00
+wp3 W=J pos=8 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+wp3 W=B pos=8 m=2 ALIAS            cyc/it min=25.009 med=25.010 max=25.010 ins/it=11.00
+wp3 W=B pos=8 m=2 ctrl             cyc/it min=22.010 med=22.011 max=22.011 ins/it=11.00
+
+runs=3
