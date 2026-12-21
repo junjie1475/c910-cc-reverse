@@ -1,0 +1,271 @@
+===== RUN 1  label=d16  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=d16 R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED              129.8     86    179     220.7    209    231      90.9
+none                    26.6     26     27     223.2    221    225     196.6
+fencei_x1               28.2     26     40     222.8    222    225     194.6
+fencei_x8               27.5     26     37     223.2    221    225     195.7
+fencei_x64              26.2     25     27     223.0    222    225     196.8
+fence_rw_x1             27.4     26     39     223.1    222    225     195.7
+fence_rw_x64            26.9     25     35     223.9    223    226     197.0
+nop_x64                 28.1     26     37     223.3    222    225     195.2
+nop_x4096               27.8     26     37     222.8    221    225     195.1
+getpid_x1               27.1     25     37     223.1    221    225     196.0
+getpid_x16              26.2     26     27     222.8    222    224     196.6
+sched_yield_x1          27.6     26     36     222.8    221    224     195.2
+write0_x1               26.4     25     27     222.8    222    225     196.4
+brk0_x1                 26.6     26     27     223.1    222    225     196.5
+clock_gettime_sys       27.8     26     37     223.2    221    225     195.4
+jchain64                29.9     26     41     223.2    221    224     193.3
+snprintf                72.9     52     90     178.4    161    198     105.5
+pollute_dir4k          126.3     91    165     128.8     92    164       2.4
+pollute_jc2048         125.8     78    176     124.3     72    172      -1.4
+ras_garbage32           55.8     36     74     199.6    187    222     143.8
+
+===== RUN 2  label=d32  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=d32 R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED              223.6    172    296     412.9    396    434     189.3
+none                    53.4     35     78     422.1    397    436     368.7
+fencei_x1               59.6     34     78     415.5    397    434     355.9
+fencei_x8               50.3     34     66     421.0    406    436     370.7
+fencei_x64              59.9     35     77     417.3    397    433     357.4
+fence_rw_x1             59.6     35     86     416.8    395    433     357.2
+fence_rw_x64            57.7     35     76     415.0    397    434     357.3
+nop_x64                 56.2     50     73     417.9    407    432     361.7
+nop_x4096               57.9     33     84     420.2    400    435     362.3
+getpid_x1               56.1     33     79     416.9    394    434     360.8
+getpid_x16              62.6     35     79     411.8    395    431     349.2
+sched_yield_x1          54.3     33     77     417.5    395    433     363.2
+write0_x1               58.4     35     78     418.0    394    434     359.6
+brk0_x1                 55.9     34     72     418.1    408    434     362.2
+clock_gettime_sys       66.6     46     85     412.9    396    431     346.3
+jchain64                52.2     35     64     423.1    418    435     370.8
+snprintf               179.3    125    219     293.1    259    345     113.7
+pollute_dir4k          236.7    176    274     243.9    210    301       7.2
+pollute_jc2048         230.5    162    295     239.2    172    306       8.7
+ras_garbage32          110.9     87    149     363.0    333    385     252.1
+
+===== RUN 3  label=z32  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=z32 R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED              237.2     44    437     396.7    363    429     159.5
+none                    64.0     44     84     418.0    401    429     354.0
+fencei_x1               64.0     44     84     415.0    401    429     351.0
+fencei_x8               64.0     44     84     415.0    401    429     351.0
+fencei_x64              64.0     44     84     415.0    401    429     351.0
+fence_rw_x1             65.3     44     92     415.5    402    429     350.2
+fence_rw_x64            64.5     45     84     415.0    401    429     350.5
+nop_x64                 65.3     44     92     415.0    401    429     349.7
+nop_x4096               66.7     44     92     415.0    401    429     348.3
+getpid_x1               64.0     44     84     415.0    401    429     351.0
+getpid_x16              70.0     44     96     409.0    389    429     339.0
+sched_yield_x1          64.0     44     84     415.0    401    429     351.0
+write0_x1               64.0     44     84     415.0    401    429     351.0
+brk0_x1                 64.0     44     84     415.0    401    429     351.0
+clock_gettime_sys       68.0     52     84     415.0    401    429     347.0
+jchain64                58.0     44     72     427.0    425    429     369.0
+snprintf               160.0     44    276     307.0    185    429     147.0
+pollute_dir4k          283.5    135    432     283.5    135    432       0.0
+pollute_jc2048         236.5     44    429     236.5     44    429       0.0
+ras_garbage32          110.0     44    176     379.8    324    429     269.8
+
+===== RUN 4  label=i32  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=i32 R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED              284.2    213    324     284.5    216    356       0.3
+none                    82.9     60    112     277.3    217    336     194.4
+fencei_x1               94.8     69    116     262.3    205    324     167.5
+fencei_x8               89.8     71    114     283.2    237    367     193.4
+fencei_x64              83.5     70    114     286.8    256    326     203.3
+fence_rw_x1             86.7     72     94     294.2    239    348     207.6
+fence_rw_x64            86.4     70    123     277.5    237    315     191.1
+nop_x64                 83.1     60     93     263.2    172    327     180.2
+nop_x4096               76.5     61    102     280.8    235    326     204.2
+getpid_x1               88.0     70    115     270.5    226    314     182.5
+getpid_x16              88.5     80    116     292.7    226    358     204.2
+sched_yield_x1          84.9     68    113     280.8    227    314     195.9
+write0_x1               86.7     70    116     282.2    237    316     195.5
+brk0_x1                 85.8     69    116     278.4    227    326     192.7
+clock_gettime_sys       94.0     81    114     271.3    203    314     177.3
+jchain64               103.3     91    115     287.3    248    349     184.0
+snprintf                90.5     59    114     295.9    248    337     205.4
+pollute_dir4k          145.8    135    155     282.2    197    325     136.5
+pollute_jc2048          86.3     71    105     270.2    246    314     183.8
+ras_garbage32           99.4     80    136     290.3    248    348     190.9
+
+===== RUN 5  label=j32  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=j32 R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED               61.2     59     73     137.0    137    137      75.8
+none                    36.8     31     42     137.0    137    137     100.2
+fencei_x1               45.0     45     45     137.0    137    137      92.0
+fencei_x8               43.5     42     45     137.0    137    137      93.5
+fencei_x64              42.0     42     42     137.0    137    137      95.0
+fence_rw_x1             42.0     42     42     137.0    137    137      95.0
+fence_rw_x64            42.0     42     42     137.0    137    137      95.0
+nop_x64                 42.0     42     42     137.0    137    137      95.0
+nop_x4096               47.0     47     47     137.0    137    137      90.0
+getpid_x1               36.5     31     42     137.0    137    137     100.5
+getpid_x16              50.0     50     50     137.0    137    137      87.0
+sched_yield_x1          42.0     42     42     137.0    137    137      95.0
+write0_x1               42.0     42     42     137.0    137    137      95.0
+brk0_x1                 42.0     42     42     137.0    137    137      95.0
+clock_gettime_sys       42.0     42     42     137.0    137    137      95.0
+jchain64                35.5     29     42     137.0    137    137     101.5
+snprintf                72.6     72     79     137.0    137    137      64.4
+pollute_dir4k          141.0    141    141     137.0    137    137      -4.0
+pollute_jc2048         137.0    137    137     137.0    137    137       0.0
+ras_garbage32           82.0     82     82     137.0    137    137      55.0
+
+===== RUN 6  label=j64  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=j64 R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED               88.4     85     89     261.0    261    261     172.6
+none                    68.4     66     77     261.0    261    261     192.6
+fencei_x1               71.0     71     71     261.0    261    261     190.0
+fencei_x8               69.5     68     71     261.0    261    261     191.5
+fencei_x64              69.8     68     90     261.0    261    261     191.2
+fence_rw_x1             72.5     68     77     261.0    261    261     188.5
+fence_rw_x64            77.0     77     77     261.0    261    261     184.0
+nop_x64                 68.0     68     68     261.0    261    261     193.0
+nop_x4096               69.0     69     69     261.0    261    261     192.0
+getpid_x1               67.0     66     68     261.0    261    261     194.0
+getpid_x16              70.0     70     70     261.0    261    261     191.0
+sched_yield_x1          68.0     68     68     261.0    261    261     193.0
+write0_x1               68.0     68     68     261.0    261    261     193.0
+brk0_x1                 68.0     68     68     261.0    261    261     193.0
+clock_gettime_sys       68.0     68     68     261.0    261    261     193.0
+jchain64                64.0     61     67     261.0    261    261     197.0
+snprintf               140.0    140    140     261.0    261    261     121.0
+pollute_dir4k          265.0    265    265     261.0    261    261      -4.0
+pollute_jc2048         261.0    261    261     261.0    261    261       0.0
+ras_garbage32          117.0    112    122     261.0    261    261     144.0
+
+===== RUN 7  label=ras  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=ras R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED               19.0     18     20      19.0     18     20       0.0
+none                    19.0     18     20      19.0     18     20       0.0
+fencei_x1               19.0     18     20      19.0     18     20       0.0
+fencei_x8               19.0     18     20      19.0     18     20       0.0
+fencei_x64              19.0     18     20      19.0     18     20       0.0
+fence_rw_x1             19.0     18     20      19.0     18     20       0.0
+fence_rw_x64            19.0     19     19      19.0     19     19       0.0
+nop_x64                 19.0     18     20      19.0     18     20       0.0
+nop_x4096               18.0     18     18      18.0     18     18       0.0
+getpid_x1               19.0     18     20      19.0     18     20       0.0
+getpid_x16              19.0     18     20      19.0     18     20       0.0
+sched_yield_x1          19.0     18     20      19.0     18     20       0.0
+write0_x1               19.0     18     20      19.0     18     20       0.0
+brk0_x1                 19.0     18     20      19.0     18     20       0.0
+clock_gettime_sys       19.0     18     20      19.0     18     20       0.0
+jchain64                19.0     18     20      19.0     18     20       0.0
+snprintf                58.0     53     63      58.0     53     63       0.0
+pollute_dir4k           20.5     18     23      22.5     18     27       2.0
+pollute_jc2048          20.5     18     23      20.5     18     23       0.0
+ras_garbage32           56.5     53     60      58.0     53     63       1.5
+
+===== RUN 8  label=d32_rev  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=d32 R=6 TRAIN=16 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+none                    56.0     34     80     419.4    395    437     363.5
+ras_garbage32           91.6     64    112     383.4    358    408     291.8
+pollute_jc2048         233.5    182    296     235.8    176    286       2.2
+pollute_dir4k          224.8    156    286     255.6    203    326      30.8
+snprintf               168.7    111    224     303.8    258    372     135.1
+jchain64                53.7     35     72     423.8    418    434     370.1
+clock_gettime_sys       62.6     44     84     414.8    397    433     352.2
+brk0_x1                 55.6     50     65     417.9    407    432     362.3
+write0_x1               52.6     33     76     420.2    400    435     367.7
+sched_yield_x1          55.3     33     79     416.9    394    434     361.6
+getpid_x16              63.2     35     84     411.8    395    431     348.5
+getpid_x1               55.2     33     77     417.5    395    433     362.2
+nop_x4096               62.5     35     78     418.0    394    434     355.5
+nop_x64                 54.3     34     69     418.1    408    434     363.8
+fence_rw_x64            62.5     36     78     413.4    396    432     350.9
+fence_rw_x1             60.8     51     84     415.1    397    422     354.2
+fencei_x64              56.0     36     78     419.3    399    432     363.3
+fencei_x8               54.6     35     78     420.2    394    435     365.7
+fencei_x1               57.5     37     81     418.7    397    435     361.2
+UNTRAINED              238.3    165    303     410.1    383    433     171.7
+
+===== RUN 9  label=d32_train4  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+SUMMARY test=d32 R=6 TRAIN=4 (warm-up rep discarded; n per cell=12)
+action             same_mean    min    max  opp_mean    min    max  opp-same
+UNTRAINED              223.6    172    296     412.9    396    434     189.3
+none                    53.4     35     78     422.1    397    436     368.7
+fencei_x1               58.2     34     78     416.2    397    439     358.0
+fencei_x8               50.3     34     66     421.0    406    436     370.7
+fencei_x64              59.9     35     77     417.3    397    433     357.4
+fence_rw_x1             59.6     35     78     416.8    395    433     357.2
+fence_rw_x64            57.2     35     76     415.0    397    434     357.8
+nop_x64                 56.2     50     72     417.9    407    432     361.7
+nop_x4096               56.6     33     84     420.2    400    435     363.7
+getpid_x1               55.3     33     79     416.9    394    434     361.6
+getpid_x16              62.6     35     79     411.8    395    431     349.2
+sched_yield_x1          54.3     33     77     417.5    395    433     363.2
+write0_x1               58.4     35     78     418.0    394    434     359.6
+brk0_x1                 55.0     34     72     418.1    408    434     363.1
+clock_gettime_sys       64.2     34     85     414.2    397    431     350.0
+jchain64                52.2     35     64     423.1    418    435     370.8
+snprintf               178.7    125    212     293.1    259    345     114.4
+pollute_dir4k          235.1    176    274     243.9    210    301       8.8
+pollute_jc2048         229.8    162    295     239.2    172    306       9.3
+ras_garbage32          111.6     87    149     363.0    333    385     251.4
+
+runs=9
