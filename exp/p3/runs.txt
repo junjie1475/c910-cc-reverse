@@ -1,0 +1,4 @@
+probe_indep_asc alpha pr probe 0 21 1
+probe_indep_desc alpha pr probe 0 22 -1
+probe_chase_asc alpha pr probe 1 23 1
+probe_chase_desc alpha pr probe 1 24 -1
