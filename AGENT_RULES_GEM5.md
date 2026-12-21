@@ -14,25 +14,28 @@ measurements. You work alone: you design, write, debug, run and analyse.
 - Some tasks name a target (`alpha`, `beta`, `gamma`). Use the one(s) your task names. If
   your task names none, use `alpha`.
 - You run code by creating `exp/<name>/` in your working directory with:
-  - `build.sh`: runs on an x86-64 Ubuntu 24.04 machine and must compile your programs with
+  - `build.sh`: runs on a Linux (Ubuntu 24.04) build machine and must compile your programs with
     `riscv64-linux-gnu-gcc -static -O2 ...` (gcc 13 cross compiler; add flags such as
     `-march=rv64gc` as you like). It must NOT run the programs.
   - `runs.txt`: one run per line: `<label> <target> <binary-path-relative-to-exp/<name>> [args...]`.
     Each line is one separate simulation. `build.sh` may generate `runs.txt` or you may
     commit it.
-- From your working directory run `./run-gem5.sh <name>`. It commits, pushes your branch,
-  dispatches the job, waits up to 8 minutes, and downloads `results/<name>/<tag>/log.txt`
-  (each run's stdout/stderr from your program, its exit status, and wall time) and
-  `build.txt`. Run it with a Bash timeout of at least 600000 ms. If it prints
-  `NOT FINISHED`, run the `./wait.sh ...` command it prints (again with a long timeout)
-  until it finishes; do not dispatch a duplicate. Simulation is slow, so expect jobs to take
-  tens of minutes.
-- Simulation speed: gem5 O3 simulates very roughly 0.1–1 million instructions per second of
-  wall time. Keep each run small (aim for well under 100 million dynamic instructions; each
-  run is killed after 25 minutes; the whole job must finish within about 70 minutes).
-  Measure the speed in your first job and plan accordingly.
-- `rdcycle`, `rdtime`, `rdinstret` may or may not work; find out. The simulator only returns
-  your program's own output: there are no simulator statistics.
+- From your working directory run `./run-gem5.sh <name>`. It commits your work locally,
+  submits the experiment to the remote simulation host, waits up to 8 minutes, and copies
+  back `results/<name>/<tag>/log.txt` (each run's stdout/stderr from your program, its exit
+  status, wall time, and simulator warnings such as unimplemented syscalls) and `build.txt`.
+  Run it with a Bash timeout of at least 600000 ms. If it prints `NOT FINISHED`, run the
+  `./wait-gem5.sh ...` command it prints (again with a long timeout) until it finishes; do
+  not submit a duplicate.
+- Simulation speed: about 1–1.5 million simulated instructions per second of wall time,
+  and runs from one job execute 2 at a time (other experiments share the host). Keep each
+  run small (aim for well under 200 million dynamic instructions; each run is killed after
+  25 minutes). Several short runs are better than one long one.
+- The target runs multithreaded programs (pthreads) on its cores. There is no fork/exec of
+  other programs, no signals delivered to handlers you install, and no real kernel.
+- `rdcycle`, `rdtime`, `rdinstret` and `clock_gettime` may or may not behave like hardware;
+  check before relying on them. The host returns only your program's own output: there are
+  no simulator statistics.
 - Budget: at most 10 jobs for this task. Put several variants and controls into one job.
   Catch compile errors locally first if you can (`riscv64-unknown-elf-gcc` exists locally
   for syntax/asm checks only; it is bare-metal newlib).
@@ -47,8 +50,10 @@ measurements. You work alone: you design, write, debug, run and analyse.
   your experiment directory, and do not try to read the simulator's configuration, its
   output directory, or anything else on the host.
 - Stay inside your working directory on this computer. Do not read other directories.
-- Do not edit `.github/`, `run.sh`, `run-gem5.sh` or `wait.sh`. Do not inspect git history
-  from before your branch.
+- Never run ssh, scp or rsync yourself, and never contact the simulation host except through
+  `./run-gem5.sh` and `./wait-gem5.sh`.
+- Do not edit `.github/`, `run-gem5.sh` or `wait-gem5.sh`. Do not inspect git history from
+  before your branch.
 
 ## What to deliver
 
