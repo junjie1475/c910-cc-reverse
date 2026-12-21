@@ -1,0 +1,667 @@
+===== RUN 1  label=timer  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+back2back 20
+back2back 20
+back2back 20
+back2back 20
+back2back 20
+back2back 20
+loop 100k cyc 100034 inst 200011 time 501 ns 50070
+loop 200k cyc 200034 inst 400011 time 1000 ns 100065
+loop 400k cyc 400034 inst 800011 time 2001 ns 200065
+END
+
+===== RUN 2  label=dcap  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dcap 4KB 3.11  tlbctl(1 line/page,1) 3.52
+dcap 8KB 3.05  tlbctl(1 line/page,2) 3.26
+dcap 12KB 3.04  tlbctl(1 line/page,3) 3.17
+dcap 16KB 3.03  tlbctl(1 line/page,4) 3.13
+dcap 20KB 3.02  tlbctl(1 line/page,5) 3.10
+dcap 24KB 3.02  tlbctl(1 line/page,6) 3.09
+dcap 28KB 3.02  tlbctl(1 line/page,7) 3.08
+dcap 32KB 3.01  tlbctl(1 line/page,8) 3.07
+dcap 36KB 3.01  tlbctl(1 line/page,9) 3.06
+dcap 40KB 3.01  tlbctl(1 line/page,10) 3.05
+dcap 44KB 3.01  tlbctl(1 line/page,11) 3.05
+dcap 48KB 3.01  tlbctl(1 line/page,12) 3.04
+dcap 52KB 3.01  tlbctl(1 line/page,13) 3.04
+dcap 56KB 3.01  tlbctl(1 line/page,14) 3.04
+dcap 60KB 3.01  tlbctl(1 line/page,15) 3.04
+dcap 64KB 3.01  tlbctl(1 line/page,16) 3.03
+dcap 80KB 17.06  tlbctl(1 line/page,20) 3.03
+dcap 96KB 17.00  tlbctl(1 line/page,24) 3.02
+dcap 112KB 17.00  tlbctl(1 line/page,28) 3.02
+dcap 128KB 17.00  tlbctl(1 line/page,32) 3.02
+dcap 192KB 17.00  tlbctl(1 line/page,48) 3.01
+dcap 256KB 17.00  tlbctl(1 line/page,64) 3.01
+dcap 512KB 17.00  tlbctl(1 line/page,128) 3.00
+dcap 768KB 17.00  tlbctl(1 line/page,192) 3.00
+dcap 1024KB 17.00  tlbctl(1 line/page,256) 3.00
+END
+
+===== RUN 3  label=dcap2  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dcap 4KB 3.11  tlbctl(1 line/page,1) 3.52
+dcap 8KB 3.05  tlbctl(1 line/page,2) 3.26
+dcap 12KB 3.04  tlbctl(1 line/page,3) 3.17
+dcap 16KB 3.03  tlbctl(1 line/page,4) 3.13
+dcap 20KB 3.02  tlbctl(1 line/page,5) 3.10
+dcap 24KB 3.02  tlbctl(1 line/page,6) 3.09
+dcap 28KB 3.02  tlbctl(1 line/page,7) 3.08
+dcap 32KB 3.01  tlbctl(1 line/page,8) 3.07
+dcap 36KB 3.01  tlbctl(1 line/page,9) 3.06
+dcap 40KB 3.01  tlbctl(1 line/page,10) 3.05
+dcap 44KB 3.01  tlbctl(1 line/page,11) 3.05
+dcap 48KB 3.01  tlbctl(1 line/page,12) 3.04
+dcap 52KB 3.01  tlbctl(1 line/page,13) 3.04
+dcap 56KB 3.01  tlbctl(1 line/page,14) 3.04
+dcap 60KB 3.01  tlbctl(1 line/page,15) 3.04
+dcap 64KB 3.01  tlbctl(1 line/page,16) 3.03
+dcap 80KB 17.09  tlbctl(1 line/page,20) 3.03
+dcap 96KB 17.00  tlbctl(1 line/page,24) 3.02
+dcap 112KB 17.00  tlbctl(1 line/page,28) 3.02
+dcap 128KB 17.00  tlbctl(1 line/page,32) 3.02
+dcap 192KB 17.00  tlbctl(1 line/page,48) 3.01
+dcap 256KB 17.00  tlbctl(1 line/page,64) 3.01
+dcap 512KB 17.00  tlbctl(1 line/page,128) 3.00
+dcap 768KB 17.00  tlbctl(1 line/page,192) 3.00
+dcap 1024KB 17.00  tlbctl(1 line/page,256) 3.00
+END
+
+===== RUN 4  label=dconf  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dconf S=1024: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:3.1/3.1 10:3.1/3.1 11:3.0/3.0 12:3.0/3.0 13:3.0/3.0 14:3.0/3.0 15:3.0/3.0 16:3.0/3.0 17:3.0/3.0 18:3.0/3.0 19:3.0/3.0 20:3.0/3.0
+dconf S=2048: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:3.1/3.1 10:3.1/3.1 11:3.0/3.0 12:3.0/3.0 13:3.0/3.0 14:3.0/3.0 15:3.0/3.0 16:3.0/3.0 17:3.0/3.0 18:3.0/3.0 19:3.0/3.0 20:3.0/3.0
+dconf S=4096: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:3.1/3.1 10:3.1/3.1 11:3.0/3.0 12:3.0/3.0 13:3.0/3.0 14:3.0/3.0 15:3.0/3.0 16:3.0/3.0 17:10.1/3.0 18:15.2/3.0 19:21.1/3.0 20:23.0/3.0
+dconf S=8192: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:16.5/3.1 10:23.9/3.1 11:21.6/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=16384: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=32768: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=65536: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=131072: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:65.5/3.0 18:57.0/3.0 19:57.0/3.0 20:57.0/3.0
+END
+
+===== RUN 5  label=dconf2  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dconf S=1024: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:3.1/3.1 10:3.1/3.1 11:3.0/3.0 12:3.0/3.0 13:3.0/3.0 14:3.0/3.0 15:3.0/3.0 16:3.0/3.0 17:3.0/3.0 18:3.0/3.0 19:3.0/3.0 20:3.0/3.0
+dconf S=2048: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:3.1/3.1 10:3.1/3.1 11:3.0/3.0 12:3.0/3.0 13:3.0/3.0 14:3.0/3.0 15:3.0/3.0 16:3.0/3.0 17:3.0/3.0 18:3.0/3.0 19:3.0/3.0 20:3.0/3.0
+dconf S=4096: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:3.1/3.1 10:3.1/3.1 11:3.0/3.0 12:3.0/3.0 13:3.0/3.0 14:3.0/3.0 15:3.0/3.0 16:3.0/3.0 17:8.1/3.0 18:16.0/3.0 19:17.6/3.0 20:23.0/3.0
+dconf S=8192: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:3.1/3.1 6:3.1/3.1 7:3.1/3.1 8:3.1/3.1 9:16.5/3.1 10:20.5/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=16384: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=32768: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=65536: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:17.0/3.0 18:17.0/3.0 19:17.0/3.0 20:17.0/3.0
+dconf S=131072: 1:3.5/3.5 2:3.3/3.3 3:3.2/3.2 4:3.1/3.1 5:34.0/3.1 6:17.1/3.1 7:17.1/3.1 8:17.1/3.1 9:17.1/3.1 10:17.1/3.1 11:17.0/3.0 12:17.0/3.0 13:17.0/3.0 14:17.0/3.0 15:17.0/3.0 16:17.0/3.0 17:64.8/3.0 18:57.0/3.0 19:57.0/3.0 20:57.0/3.0
+END
+
+===== RUN 6  label=icap  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+icap 4KB 1.27  ctl(same jumps, 1/4 footprint) 4.07
+icap 8KB 2.22  ctl(same jumps, 1/4 footprint) 4.05
+icap 12KB 3.77  ctl(same jumps, 1/4 footprint) 4.03
+icap 16KB 4.04  ctl(same jumps, 1/4 footprint) 4.04
+icap 20KB 4.03  ctl(same jumps, 1/4 footprint) 4.03
+icap 24KB 4.03  ctl(same jumps, 1/4 footprint) 4.03
+icap 28KB 4.07  ctl(same jumps, 1/4 footprint) 4.02
+icap 32KB 4.09  ctl(same jumps, 1/4 footprint) 4.01
+icap 36KB 6.09  ctl(same jumps, 1/4 footprint) 4.02
+icap 40KB 7.59  ctl(same jumps, 1/4 footprint) 4.00
+icap 44KB 7.71  ctl(same jumps, 1/4 footprint) 4.01
+icap 48KB 7.96  ctl(same jumps, 1/4 footprint) 4.01
+icap 52KB 8.02  ctl(same jumps, 1/4 footprint) 4.01
+icap 56KB 8.53  ctl(same jumps, 1/4 footprint) 4.01
+icap 60KB 9.21  ctl(same jumps, 1/4 footprint) 4.00
+icap 64KB 9.48  ctl(same jumps, 1/4 footprint) 4.00
+icap 80KB 11.03  ctl(same jumps, 1/4 footprint) 4.01
+icap 96KB 12.07  ctl(same jumps, 1/4 footprint) 4.01
+icap 112KB 12.93  ctl(same jumps, 1/4 footprint) 4.05
+icap 128KB 13.64  ctl(same jumps, 1/4 footprint) 4.11
+icap 192KB 15.20  ctl(same jumps, 1/4 footprint) 6.61
+icap 256KB 15.84  ctl(same jumps, 1/4 footprint) 8.88
+icap 384KB 16.55  ctl(same jumps, 1/4 footprint) -1.00
+icap 512KB 16.85  ctl(same jumps, 1/4 footprint) -1.00
+END
+
+===== RUN 7  label=icap2  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+icap 4KB 1.21  ctl(same jumps, 1/4 footprint) 4.00
+icap 8KB 2.22  ctl(same jumps, 1/4 footprint) 4.06
+icap 12KB 3.79  ctl(same jumps, 1/4 footprint) 4.03
+icap 16KB 4.03  ctl(same jumps, 1/4 footprint) 4.01
+icap 20KB 4.03  ctl(same jumps, 1/4 footprint) 4.01
+icap 24KB 4.03  ctl(same jumps, 1/4 footprint) 4.02
+icap 28KB 4.07  ctl(same jumps, 1/4 footprint) 4.01
+icap 32KB 4.08  ctl(same jumps, 1/4 footprint) 4.01
+icap 36KB 5.97  ctl(same jumps, 1/4 footprint) 4.01
+icap 40KB 7.58  ctl(same jumps, 1/4 footprint) 4.01
+icap 44KB 7.76  ctl(same jumps, 1/4 footprint) 4.01
+icap 48KB 7.95  ctl(same jumps, 1/4 footprint) 4.01
+icap 52KB 8.10  ctl(same jumps, 1/4 footprint) 4.00
+icap 56KB 8.64  ctl(same jumps, 1/4 footprint) 4.00
+icap 60KB 9.18  ctl(same jumps, 1/4 footprint) 4.00
+icap 64KB 9.34  ctl(same jumps, 1/4 footprint) 4.00
+icap 80KB 11.06  ctl(same jumps, 1/4 footprint) 4.01
+icap 96KB 12.15  ctl(same jumps, 1/4 footprint) 4.00
+icap 112KB 13.02  ctl(same jumps, 1/4 footprint) 4.04
+icap 128KB 13.53  ctl(same jumps, 1/4 footprint) 4.10
+icap 192KB 15.10  ctl(same jumps, 1/4 footprint) 6.55
+icap 256KB 15.85  ctl(same jumps, 1/4 footprint) 8.90
+icap 384KB 16.56  ctl(same jumps, 1/4 footprint) -1.00
+icap 512KB 16.84  ctl(same jumps, 1/4 footprint) -1.00
+END
+
+===== RUN 8  label=iconf  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+iconf S=1024: 1:1.9/1.9 2:1.5/1.4 3:1.3/1.3 4:2.7/1.2 5:2.4/1.2 6:1.1/1.1 7:1.1/1.1 8:1.9/1.1 9:1.7/1.1 10:1.7/1.1 11:1.6/1.1 12:1.6/1.1 13:1.0/1.1 14:1.5/1.1 15:2.3/1.1 16:2.0/1.1 17:2.8/1.1 18:2.7/1.0 19:2.9/1.0 20:3.0/1.0
+iconf S=2048: 1:1.9/1.7 2:1.5/1.4 3:1.3/1.3 4:2.7/1.2 5:2.4/1.2 6:2.1/1.1 7:2.0/1.1 8:1.9/1.1 9:1.1/1.1 10:1.7/1.1 11:1.6/1.1 12:1.6/1.1 13:1.5/1.1 14:1.5/1.1 15:2.3/1.1 16:2.2/1.1 17:3.9/1.1 18:5.8/1.1 19:6.7/1.0 20:8.0/1.0
+iconf S=4096: 1:1.7/1.7 2:1.4/1.4 3:3.3/1.3 4:2.7/1.2 5:2.4/1.2 6:2.1/1.1 7:1.1/1.1 8:1.9/1.1 9:4.5/1.1 10:6.6/1.1 11:6.6/1.1 12:6.6/1.1 13:6.5/1.1 14:6.9/1.1 15:6.8/1.1 16:7.2/1.1 17:8.0/1.1 18:8.8/1.1 19:9.5/1.0 20:9.9/1.0
+iconf S=8192: 1:1.7/1.9 2:1.5/1.4 3:3.3/1.3 4:1.2/1.2 5:7.4/1.2 6:7.1/1.2 7:6.9/1.1 8:6.8/1.1 9:7.2/1.1 10:8.3/1.1 11:8.8/1.1 12:9.9/1.1 13:10.3/1.1 14:10.7/1.1 15:11.5/1.1 16:11.9/1.1 17:12.5/1.1 18:12.7/1.1 19:12.8/1.0 20:13.3/1.0
+iconf S=16384: 1:1.7/1.7 2:1.6/1.4 3:1.4/1.3 4:1.2/1.2 5:11.4/1.2 6:10.1/1.1 7:11.1/1.1 8:11.6/1.1 9:12.0/1.1 10:12.6/1.1 11:12.6/1.1 12:13.0/1.1 13:13.1/1.0 14:13.4/1.1 15:13.9/1.0 16:14.4/1.1 17:14.2/1.1 18:14.4/1.1 19:14.8/1.0 20:15.1/1.0
+iconf S=32768: 1:1.7/1.7 2:1.1/1.4 3:1.3/1.1 4:1.2/1.2 5:12.1/1.2 6:9.3/1.2 7:11.1/1.1 8:11.0/1.1 9:11.8/1.1 10:12.5/1.1 11:12.4/1.1 12:12.9/1.1 13:13.1/1.1 14:13.5/1.1 15:13.6/1.1 16:14.3/1.1 17:14.2/1.1 18:14.6/1.1 19:14.7/1.0 20:15.0/1.0
+END
+
+===== RUN 9  label=iconf2  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+iconf S=1024: 1:1.9/1.9 2:1.5/1.4 3:1.3/1.3 4:2.7/1.2 5:2.4/1.2 6:1.2/1.1 7:2.0/1.1 8:1.9/1.1 9:1.8/1.1 10:1.7/1.0 11:1.0/1.1 12:1.6/1.1 13:1.5/1.1 14:1.9/1.1 15:2.2/1.1 16:2.5/1.1 17:2.3/1.0 18:3.0/1.1 19:2.9/1.0 20:3.1/1.0
+iconf S=2048: 1:1.9/1.7 2:1.4/1.4 3:1.3/1.3 4:1.2/1.2 5:2.4/1.2 6:2.1/1.1 7:2.0/1.1 8:1.9/1.1 9:1.1/1.1 10:1.7/1.1 11:1.6/1.1 12:1.6/1.1 13:1.5/1.1 14:1.9/1.0 15:2.3/1.1 16:2.2/1.1 17:3.7/1.1 18:5.5/1.1 19:6.9/1.0 20:8.0/1.0
+iconf S=4096: 1:1.7/1.7 2:1.5/1.4 3:1.3/1.3 4:1.2/1.2 5:1.2/1.2 6:2.2/1.1 7:1.1/1.1 8:1.9/1.1 9:4.5/1.1 10:6.0/1.1 11:6.6/1.1 12:6.1/1.1 13:6.5/1.1 14:6.5/1.1 15:6.8/1.1 16:7.5/1.1 17:8.4/1.1 18:8.8/1.1 19:9.1/1.1 20:9.8/1.0
+iconf S=8192: 1:1.7/1.7 2:1.4/1.1 3:3.3/1.3 4:2.7/1.2 5:7.4/1.2 6:6.1/1.1 7:7.0/1.1 8:6.8/1.1 9:7.9/1.1 10:8.0/1.1 11:9.2/1.1 12:9.7/1.1 13:10.4/1.1 14:10.6/1.1 15:11.6/1.0 16:11.8/1.0 17:12.5/1.1 18:12.6/1.1 19:13.0/1.0 20:13.1/1.0
+iconf S=16384: 1:1.7/1.7 2:1.5/1.4 3:3.3/1.3 4:1.2/1.2 5:12.0/1.2 6:9.5/1.1 7:10.9/1.1 8:11.3/1.1 9:11.9/1.1 10:12.7/1.1 11:12.6/1.1 12:12.8/1.0 13:13.1/1.1 14:13.5/1.1 15:13.9/1.1 16:14.4/1.1 17:14.6/1.1 18:14.5/1.1 19:14.9/1.0 20:14.9/1.0
+iconf S=32768: 1:1.7/1.7 2:1.5/1.1 3:1.3/1.3 4:2.8/1.2 5:12.0/1.2 6:9.7/1.1 7:10.4/1.1 8:11.1/1.1 9:11.8/1.1 10:12.1/1.1 11:12.7/1.1 12:13.1/1.1 13:13.1/1.1 14:13.6/1.1 15:13.8/1.1 16:14.3/1.0 17:14.1/1.1 18:14.4/1.1 19:14.8/1.1 20:15.0/1.0
+END
+
+===== RUN 10  label=dline  target=alpha  gem5_rc=0  wall=18s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+dline first=128 probe=0: 43 41 43 42
+dline first=128 probe=8: 42 42 42 42
+dline first=128 probe=16: 41 42 42 42
+dline first=128 probe=24: 42 42 42 42
+dline first=128 probe=32: 42 42 42 42
+dline first=128 probe=40: 42 42 42 42
+dline first=128 probe=48: 42 42 42 42
+dline first=128 probe=56: 42 42 42 42
+dline first=128 probe=64: 42 42 42 42
+dline first=128 probe=72: 42 42 42 42
+dline first=128 probe=80: 42 42 42 42
+dline first=128 probe=88: 42 42 42 42
+dline first=128 probe=96: 42 42 42 42
+dline first=128 probe=104: 42 42 42 42
+dline first=128 probe=112: 42 42 42 42
+dline first=128 probe=120: 42 42 42 42
+dline first=128 probe=128: 27 27 27 27
+dline first=128 probe=136: 27 27 27 27
+dline first=128 probe=144: 27 27 27 27
+dline first=128 probe=152: 27 27 27 27
+dline first=128 probe=160: 27 27 27 27
+dline first=128 probe=168: 27 27 27 27
+dline first=128 probe=176: 27 27 27 27
+dline first=128 probe=184: 27 27 27 27
+dline first=128 probe=192: 42 42 42 42
+dline first=128 probe=200: 42 42 42 42
+dline first=128 probe=208: 42 42 42 42
+dline first=128 probe=216: 42 42 42 42
+dline first=128 probe=224: 42 42 42 42
+dline first=128 probe=232: 42 42 42 42
+dline first=128 probe=240: 42 42 42 42
+dline first=128 probe=248: 42 42 42 42
+dline first=128 probe=256: 42 42 42 42
+dline first=128 probe=264: 42 42 42 42
+dline first=128 probe=272: 42 42 42 42
+dline first=128 probe=280: 42 42 42 42
+dline first=128 probe=288: 42 42 42 42
+dline first=128 probe=296: 42 42 42 42
+dline first=128 probe=304: 42 42 42 42
+dline first=128 probe=312: 42 42 42 42
+dline first=128 probe=320: 42 42 42 42
+dline first=152 probe=0: 42 42 42 42
+dline first=152 probe=8: 42 42 42 42
+dline first=152 probe=16: 42 42 42 42
+dline first=152 probe=24: 42 42 42 42
+dline first=152 probe=32: 42 42 42 42
+dline first=152 probe=40: 42 42 42 42
+dline first=152 probe=48: 42 42 42 42
+dline first=152 probe=56: 42 42 42 42
+dline first=152 probe=64: 42 42 42 42
+dline first=152 probe=72: 42 42 42 42
+dline first=152 probe=80: 42 42 42 42
+dline first=152 probe=88: 42 42 42 42
+dline first=152 probe=96: 42 42 42 42
+dline first=152 probe=104: 42 42 42 42
+dline first=152 probe=112: 42 42 42 42
+dline first=152 probe=120: 42 42 42 42
+dline first=152 probe=128: 27 27 27 27
+dline first=152 probe=136: 27 27 27 27
+dline first=152 probe=144: 27 27 27 27
+dline first=152 probe=152: 27 27 27 27
+dline first=152 probe=160: 27 27 27 27
+dline first=152 probe=168: 27 27 27 27
+dline first=152 probe=176: 27 27 27 27
+dline first=152 probe=184: 27 27 27 27
+dline first=152 probe=192: 42 42 42 42
+dline first=152 probe=200: 42 42 42 42
+dline first=152 probe=208: 42 42 42 42
+dline first=152 probe=216: 42 42 42 42
+dline first=152 probe=224: 42 42 42 42
+dline first=152 probe=232: 42 42 42 42
+dline first=152 probe=240: 42 42 42 42
+dline first=152 probe=248: 42 42 42 42
+dline first=152 probe=256: 42 42 42 42
+dline first=152 probe=264: 42 42 42 42
+dline first=152 probe=272: 42 42 42 42
+dline first=152 probe=280: 42 42 42 42
+dline first=152 probe=288: 42 42 42 42
+dline first=152 probe=296: 42 42 42 42
+dline first=152 probe=304: 42 42 42 42
+dline first=152 probe=312: 42 42 42 42
+dline first=152 probe=320: 42 42 42 42
+dline first=176 probe=0: 42 42 42 42
+dline first=176 probe=8: 42 42 42 42
+dline first=176 probe=16: 42 42 42 42
+dline first=176 probe=24: 42 42 42 42
+dline first=176 probe=32: 42 42 42 42
+dline first=176 probe=40: 42 42 42 42
+dline first=176 probe=48: 42 42 42 42
+dline first=176 probe=56: 42 42 42 42
+dline first=176 probe=64: 42 42 42 42
+dline first=176 probe=72: 42 42 42 42
+dline first=176 probe=80: 42 42 42 42
+dline first=176 probe=88: 42 42 42 42
+dline first=176 probe=96: 42 42 42 42
+dline first=176 probe=104: 42 42 42 42
+dline first=176 probe=112: 42 42 42 42
+dline first=176 probe=120: 42 42 42 42
+dline first=176 probe=128: 27 27 27 27
+dline first=176 probe=136: 27 27 27 27
+dline first=176 probe=144: 27 27 27 27
+dline first=176 probe=152: 27 27 27 27
+dline first=176 probe=160: 27 27 27 27
+dline first=176 probe=168: 27 27 27 27
+dline first=176 probe=176: 27 27 27 27
+dline first=176 probe=184: 27 27 27 27
+dline first=176 probe=192: 42 42 42 42
+dline first=176 probe=200: 42 42 42 42
+dline first=176 probe=208: 42 42 42 42
+dline first=176 probe=216: 42 42 42 42
+dline first=176 probe=224: 42 42 42 42
+dline first=176 probe=232: 42 42 42 42
+dline first=176 probe=240: 42 42 42 42
+dline first=176 probe=248: 42 42 42 42
+dline first=176 probe=256: 42 42 42 42
+dline first=176 probe=264: 42 42 42 42
+dline first=176 probe=272: 42 42 42 42
+dline first=176 probe=280: 42 42 42 42
+dline first=176 probe=288: 42 42 42 42
+dline first=176 probe=296: 42 42 42 42
+dline first=176 probe=304: 42 42 42 42
+dline first=176 probe=312: 42 42 42 42
+dline first=176 probe=320: 42 42 42 42
+END
+
+===== RUN 11  label=iline  target=alpha  gem5_rc=0  wall=43s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+iline first=128 probe=0: 41 41 41 41
+iline first=128 probe=4: 41 41 41 41
+iline first=128 probe=8: 41 41 41 41
+iline first=128 probe=12: 41 41 41 41
+iline first=128 probe=16: 41 41 41 41
+iline first=128 probe=20: 41 41 41 41
+iline first=128 probe=24: 41 41 41 41
+iline first=128 probe=28: 41 41 41 41
+iline first=128 probe=32: 41 41 41 41
+iline first=128 probe=36: 41 41 41 41
+iline first=128 probe=40: 41 41 41 41
+iline first=128 probe=44: 41 41 41 41
+iline first=128 probe=48: 41 41 41 41
+iline first=128 probe=52: 41 41 41 41
+iline first=128 probe=56: 41 41 41 41
+iline first=128 probe=60: 41 41 41 41
+iline first=128 probe=64: 41 41 41 41
+iline first=128 probe=68: 41 41 41 41
+iline first=128 probe=72: 41 41 41 41
+iline first=128 probe=76: 41 41 41 41
+iline first=128 probe=80: 41 41 41 41
+iline first=128 probe=84: 41 41 41 41
+iline first=128 probe=88: 41 41 41 41
+iline first=128 probe=92: 41 41 41 41
+iline first=128 probe=96: 41 41 41 41
+iline first=128 probe=100: 41 41 41 41
+iline first=128 probe=104: 41 41 41 41
+iline first=128 probe=108: 41 41 41 41
+iline first=128 probe=112: 41 41 41 41
+iline first=128 probe=116: 41 41 41 41
+iline first=128 probe=120: 41 41 41 41
+iline first=128 probe=124: 41 41 41 41
+iline first=128 probe=132: 28 28 28 28
+iline first=128 probe=136: 28 28 28 28
+iline first=128 probe=140: 28 28 28 28
+iline first=128 probe=144: 28 28 28 28
+iline first=128 probe=148: 28 28 28 28
+iline first=128 probe=152: 28 28 28 28
+iline first=128 probe=156: 28 28 28 28
+iline first=128 probe=160: 28 28 28 28
+iline first=128 probe=164: 28 28 28 28
+iline first=128 probe=168: 28 28 28 28
+iline first=128 probe=172: 28 28 28 28
+iline first=128 probe=176: 28 28 28 28
+iline first=128 probe=180: 28 28 28 28
+iline first=128 probe=184: 28 28 28 28
+iline first=128 probe=188: 28 28 28 20
+iline first=128 probe=192: 41 41 41 41
+iline first=128 probe=196: 41 41 41 41
+iline first=128 probe=200: 41 41 41 41
+iline first=128 probe=204: 41 41 41 41
+iline first=128 probe=208: 41 41 41 41
+iline first=128 probe=212: 41 41 41 41
+iline first=128 probe=216: 41 41 41 41
+iline first=128 probe=220: 41 41 41 41
+iline first=128 probe=224: 41 41 41 41
+iline first=128 probe=228: 41 41 41 41
+iline first=128 probe=232: 41 41 41 41
+iline first=128 probe=236: 41 41 41 41
+iline first=128 probe=240: 41 41 41 41
+iline first=128 probe=244: 41 41 41 41
+iline first=128 probe=248: 41 41 41 41
+iline first=128 probe=252: 41 41 41 41
+iline first=128 probe=256: 41 41 41 41
+iline first=128 probe=260: 41 41 41 41
+iline first=128 probe=264: 41 41 41 41
+iline first=128 probe=268: 41 41 41 41
+iline first=128 probe=272: 41 41 41 41
+iline first=128 probe=276: 41 41 41 41
+iline first=128 probe=280: 41 41 41 41
+iline first=128 probe=284: 41 41 41 41
+iline first=128 probe=288: 41 41 41 41
+iline first=128 probe=292: 41 41 41 41
+iline first=128 probe=296: 41 41 41 41
+iline first=128 probe=300: 41 41 41 41
+iline first=128 probe=304: 41 41 41 41
+iline first=128 probe=308: 41 41 41 41
+iline first=128 probe=312: 41 41 41 41
+iline first=128 probe=316: 41 41 41 41
+iline first=128 probe=320: 41 41 41 41
+iline first=152 probe=0: 41 41 41 41
+iline first=152 probe=4: 41 41 41 41
+iline first=152 probe=8: 41 41 41 41
+iline first=152 probe=12: 41 41 41 41
+iline first=152 probe=16: 41 41 41 41
+iline first=152 probe=20: 41 41 41 41
+iline first=152 probe=24: 41 41 41 41
+iline first=152 probe=28: 41 41 41 41
+iline first=152 probe=32: 41 41 41 41
+iline first=152 probe=36: 41 41 41 41
+iline first=152 probe=40: 41 41 41 41
+iline first=152 probe=44: 41 41 41 41
+iline first=152 probe=48: 41 41 41 41
+iline first=152 probe=52: 41 41 41 41
+iline first=152 probe=56: 41 41 41 41
+iline first=152 probe=60: 41 41 41 41
+iline first=152 probe=64: 41 41 41 41
+iline first=152 probe=68: 41 41 41 41
+iline first=152 probe=72: 41 41 22 41
+iline first=152 probe=76: 41 41 41 41
+iline first=152 probe=80: 41 41 41 41
+iline first=152 probe=84: 41 41 41 41
+iline first=152 probe=88: 41 41 41 41
+iline first=152 probe=92: 41 41 41 41
+iline first=152 probe=96: 41 41 41 41
+iline first=152 probe=100: 41 41 41 41
+iline first=152 probe=104: 41 41 41 41
+iline first=152 probe=108: 41 41 41 41
+iline first=152 probe=112: 41 41 41 41
+iline first=152 probe=116: 41 41 41 41
+iline first=152 probe=120: 41 41 41 41
+iline first=152 probe=124: 41 41 41 41
+iline first=152 probe=128: 28 28 28 28
+iline first=152 probe=132: 28 28 28 28
+iline first=152 probe=136: 28 28 28 28
+iline first=152 probe=140: 28 28 28 28
+iline first=152 probe=144: 28 28 28 28
+iline first=152 probe=148: 28 28 28 28
+iline first=152 probe=156: 28 28 28 28
+iline first=152 probe=160: 28 28 28 28
+iline first=152 probe=164: 28 28 28 28
+iline first=152 probe=168: 28 28 28 28
+iline first=152 probe=172: 28 28 28 28
+iline first=152 probe=176: 28 28 28 28
+iline first=152 probe=180: 28 28 28 28
+iline first=152 probe=184: 28 28 28 28
+iline first=152 probe=188: 28 28 28 28
+iline first=152 probe=192: 41 41 41 41
+iline first=152 probe=196: 41 41 41 41
+iline first=152 probe=200: 41 41 41 41
+iline first=152 probe=204: 41 41 41 41
+iline first=152 probe=208: 41 41 41 41
+iline first=152 probe=212: 41 41 41 41
+iline first=152 probe=216: 41 41 41 41
+iline first=152 probe=220: 41 41 41 41
+iline first=152 probe=224: 41 41 41 41
+iline first=152 probe=228: 41 41 41 41
+iline first=152 probe=232: 41 41 41 41
+iline first=152 probe=236: 41 41 41 41
+iline first=152 probe=240: 41 41 41 41
+iline first=152 probe=244: 41 41 41 41
+iline first=152 probe=248: 41 41 41 41
+iline first=152 probe=252: 41 41 41 41
+iline first=152 probe=256: 41 41 41 41
+iline first=152 probe=260: 41 41 41 41
+iline first=152 probe=264: 41 41 41 41
+iline first=152 probe=268: 41 41 41 41
+iline first=152 probe=272: 41 41 41 41
+iline first=152 probe=276: 41 41 41 41
+iline first=152 probe=280: 41 41 41 41
+iline first=152 probe=284: 41 41 22 41
+iline first=152 probe=288: 41 41 41 41
+iline first=152 probe=292: 41 41 41 41
+iline first=152 probe=296: 41 41 41 41
+iline first=152 probe=300: 41 41 41 41
+iline first=152 probe=304: 41 41 41 41
+iline first=152 probe=308: 41 41 41 41
+iline first=152 probe=312: 41 41 41 41
+iline first=152 probe=316: 41 41 41 41
+iline first=152 probe=320: 41 41 41 41
+iline first=188 probe=0: 41 41 41 41
+iline first=188 probe=4: 41 41 41 41
+iline first=188 probe=8: 41 41 41 41
+iline first=188 probe=12: 41 41 41 41
+iline first=188 probe=16: 41 41 41 41
+iline first=188 probe=20: 41 41 41 41
+iline first=188 probe=24: 41 41 41 41
+iline first=188 probe=28: 41 41 41 41
+iline first=188 probe=32: 41 41 41 41
+iline first=188 probe=36: 41 41 41 41
+iline first=188 probe=40: 41 41 41 41
+iline first=188 probe=44: 41 41 41 41
+iline first=188 probe=48: 41 41 41 41
+iline first=188 probe=52: 41 41 41 41
+iline first=188 probe=56: 41 41 41 41
+iline first=188 probe=60: 41 41 41 41
+iline first=188 probe=64: 41 41 41 41
+iline first=188 probe=68: 41 41 41 41
+iline first=188 probe=72: 41 41 41 41
+iline first=188 probe=76: 41 41 41 41
+iline first=188 probe=80: 41 41 41 41
+iline first=188 probe=84: 41 41 41 41
+iline first=188 probe=88: 41 41 41 41
+iline first=188 probe=92: 41 41 41 41
+iline first=188 probe=96: 41 41 41 41
+iline first=188 probe=100: 41 41 41 41
+iline first=188 probe=104: 41 41 41 22
+iline first=188 probe=108: 41 41 41 41
+iline first=188 probe=112: 41 41 41 41
+iline first=188 probe=116: 41 41 41 41
+iline first=188 probe=120: 41 41 41 41
+iline first=188 probe=124: 41 41 41 41
+iline first=188 probe=128: 28 28 28 28
+iline first=188 probe=132: 28 28 28 28
+iline first=188 probe=136: 28 28 28 28
+iline first=188 probe=140: 28 28 28 28
+iline first=188 probe=144: 28 28 28 28
+iline first=188 probe=148: 28 28 28 28
+iline first=188 probe=152: 28 28 28 28
+iline first=188 probe=156: 28 28 28 28
+iline first=188 probe=160: 28 28 28 28
+iline first=188 probe=164: 28 28 28 28
+iline first=188 probe=168: 28 28 28 28
+iline first=188 probe=172: 28 28 28 28
+iline first=188 probe=176: 28 28 28 28
+iline first=188 probe=180: 28 28 28 28
+iline first=188 probe=184: 28 28 28 28
+iline first=188 probe=192: 41 41 41 41
+iline first=188 probe=196: 41 41 41 41
+iline first=188 probe=200: 41 41 41 41
+iline first=188 probe=204: 41 41 41 41
+iline first=188 probe=208: 41 41 41 41
+iline first=188 probe=212: 41 41 41 41
+iline first=188 probe=216: 41 41 41 41
+iline first=188 probe=220: 41 41 41 41
+iline first=188 probe=224: 41 41 41 41
+iline first=188 probe=228: 41 41 41 41
+iline first=188 probe=232: 41 41 41 41
+iline first=188 probe=236: 41 41 41 41
+iline first=188 probe=240: 41 41 41 41
+iline first=188 probe=244: 41 41 41 41
+iline first=188 probe=248: 41 41 41 41
+iline first=188 probe=252: 41 41 41 41
+iline first=188 probe=256: 41 41 41 41
+iline first=188 probe=260: 41 41 41 41
+iline first=188 probe=264: 41 41 41 41
+iline first=188 probe=268: 41 41 41 41
+iline first=188 probe=272: 41 41 41 41
+iline first=188 probe=276: 41 41 41 41
+iline first=188 probe=280: 41 41 41 41
+iline first=188 probe=284: 41 41 41 41
+iline first=188 probe=288: 41 41 41 41
+iline first=188 probe=292: 41 41 41 22
+iline first=188 probe=296: 41 41 41 41
+iline first=188 probe=300: 41 41 41 41
+iline first=188 probe=304: 41 41 41 41
+iline first=188 probe=308: 41 41 41 41
+iline first=188 probe=312: 41 41 41 41
+iline first=188 probe=316: 41 41 41 41
+iline first=188 probe=320: 41 41 41 41
+iline first=192 probe=0: 41 41 41 41
+iline first=192 probe=4: 41 41 41 41
+iline first=192 probe=8: 41 41 41 41
+iline first=192 probe=12: 41 41 41 41
+iline first=192 probe=16: 41 41 41 41
+iline first=192 probe=20: 41 41 41 41
+iline first=192 probe=24: 41 41 41 41
+iline first=192 probe=28: 41 41 41 41
+iline first=192 probe=32: 41 41 41 41
+iline first=192 probe=36: 41 41 41 41
+iline first=192 probe=40: 41 41 41 41
+iline first=192 probe=44: 41 41 41 41
+iline first=192 probe=48: 41 41 41 41
+iline first=192 probe=52: 41 41 41 41
+iline first=192 probe=56: 41 41 41 41
+iline first=192 probe=60: 41 41 41 41
+iline first=192 probe=64: 41 41 41 41
+iline first=192 probe=68: 41 41 41 41
+iline first=192 probe=72: 41 41 41 41
+iline first=192 probe=76: 41 41 41 41
+iline first=192 probe=80: 41 41 41 41
+iline first=192 probe=84: 41 41 41 41
+iline first=192 probe=88: 41 41 41 41
+iline first=192 probe=92: 41 41 41 41
+iline first=192 probe=96: 41 41 41 41
+iline first=192 probe=100: 41 41 41 41
+iline first=192 probe=104: 41 41 41 41
+iline first=192 probe=108: 41 41 41 41
+iline first=192 probe=112: 41 41 41 41
+iline first=192 probe=116: 41 41 41 41
+iline first=192 probe=120: 41 41 41 41
+iline first=192 probe=124: 41 41 41 41
+iline first=192 probe=128: 41 41 41 41
+iline first=192 probe=132: 41 41 41 41
+iline first=192 probe=136: 41 41 41 41
+iline first=192 probe=140: 41 41 41 41
+iline first=192 probe=144: 41 41 41 41
+iline first=192 probe=148: 41 41 41 41
+iline first=192 probe=152: 41 41 41 41
+iline first=192 probe=156: 41 41 41 41
+iline first=192 probe=160: 41 41 41 41
+iline first=192 probe=164: 41 41 41 41
+iline first=192 probe=168: 41 41 41 41
+iline first=192 probe=172: 41 41 41 41
+iline first=192 probe=176: 41 41 41 41
+iline first=192 probe=180: 41 41 41 41
+iline first=192 probe=184: 41 41 41 41
+iline first=192 probe=188: 41 41 41 41
+iline first=192 probe=196: 28 28 28 28
+iline first=192 probe=200: 28 28 28 28
+iline first=192 probe=204: 28 28 28 28
+iline first=192 probe=208: 28 28 28 28
+iline first=192 probe=212: 28 28 28 28
+iline first=192 probe=216: 28 28 28 28
+iline first=192 probe=220: 28 28 28 28
+iline first=192 probe=224: 28 28 28 28
+iline first=192 probe=228: 28 28 28 28
+iline first=192 probe=232: 28 28 28 28
+iline first=192 probe=236: 28 28 28 28
+iline first=192 probe=240: 28 28 28 28
+iline first=192 probe=244: 28 28 28 28
+iline first=192 probe=248: 28 28 28 28
+iline first=192 probe=252: 28 28 28 28
+iline first=192 probe=256: 41 41 41 41
+iline first=192 probe=260: 41 41 41 41
+iline first=192 probe=264: 41 41 41 41
+iline first=192 probe=268: 28 41 41 41
+iline first=192 probe=272: 41 41 41 22
+iline first=192 probe=276: 41 41 41 41
+iline first=192 probe=280: 41 41 41 41
+iline first=192 probe=284: 41 41 41 41
+iline first=192 probe=288: 41 41 41 41
+iline first=192 probe=292: 41 41 41 41
+iline first=192 probe=296: 41 41 41 41
+iline first=192 probe=300: 41 41 41 41
+iline first=192 probe=304: 41 41 41 41
+iline first=192 probe=308: 41 41 41 41
+iline first=192 probe=312: 41 41 41 41
+iline first=192 probe=316: 41 41 41 41
+iline first=192 probe=320: 41 41 41 41
+END
+
+runs=11

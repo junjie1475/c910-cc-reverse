@@ -1,0 +1,11 @@
+timer alpha main timer
+dcap alpha main dcap
+dcap2 alpha main dcap 2
+dconf alpha main dconf
+dconf2 alpha main dconf 2
+icap alpha main icap
+icap2 alpha main icap 2
+iconf alpha main iconf
+iconf2 alpha main iconf 2
+dline alpha main dline
+iline alpha main iline
