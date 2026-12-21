@@ -1,0 +1,6 @@
+alpha_s1 alpha ras2 1
+alpha_s2 alpha ras2 2
+alpha_s3 alpha ras2 3
+beta_s1 beta ras2 1
+beta_s2 beta ras2 2
+beta_s3 beta ras2 3
