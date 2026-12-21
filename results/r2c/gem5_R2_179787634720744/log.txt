@@ -1,0 +1,74 @@
+===== RUN 1  label=q  target=alpha  gem5_rc=0  wall=9s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WP D=6 w=0 mode=random actual=A(no call) n=310 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=0 mode=random actual=B(calls w) n=290 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=0 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=0 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=1 mode=random actual=A(no call) n=288 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=1 mode=random actual=B(calls w) n=312 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=1 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=1 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=2 mode=random actual=A(no call) n=292 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=2 mode=random actual=B(calls w) n=308 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=2 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=2 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=3 mode=random actual=A(no call) n=292 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=3 mode=random actual=B(calls w) n=308 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 20.0
+WP D=6 w=3 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=3 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 20.0
+WP D=6 w=4 mode=random actual=A(no call) n=293 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=4 mode=random actual=B(calls w) n=307 | per-return innermost first: 15.0 15.0 15.0 15.0 20.0 20.0
+WP D=6 w=4 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=4 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 20.0 20.0
+WP D=8 w=0 mode=random actual=A(no call) n=285 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=0 mode=random actual=B(calls w) n=315 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=0 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=0 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=1 mode=random actual=A(no call) n=294 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=1 mode=random actual=B(calls w) n=306 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 20.0
+WP D=8 w=1 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=1 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 20.0
+WP D=8 w=2 mode=random actual=A(no call) n=295 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=2 mode=random actual=B(calls w) n=305 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 20.0 20.0
+WP D=8 w=2 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=2 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 20.0 20.0
+WP D=4 w=4 mode=random actual=A(no call) n=319 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=4 mode=random actual=B(calls w) n=281 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=4 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=4 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=5 mode=random actual=A(no call) n=305 | per-return innermost first: 17.2 17.2 17.2 17.2
+WP D=4 w=5 mode=random actual=B(calls w) n=295 | per-return innermost first: 20.0 20.0 20.0 20.0
+WP D=4 w=5 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=5 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 15.0 20.0
+WP D=4 w=6 mode=random actual=A(no call) n=306 | per-return innermost first: 15.0 15.0 17.6 17.6
+WP D=4 w=6 mode=random actual=B(calls w) n=294 | per-return innermost first: 15.0 15.0 20.0 20.0
+WP D=4 w=6 mode=allA actual=A(no call) n=200 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=6 mode=allB actual=B(calls w) n=200 | per-return innermost first: 15.0 15.0 20.0 20.0
+WP D=6 w=0 mode=random actual=A(no call) n=301 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=0 mode=random actual=B(calls w) n=299 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=1 mode=random actual=A(no call) n=309 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=1 mode=random actual=B(calls w) n=291 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=2 mode=random actual=A(no call) n=301 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=2 mode=random actual=B(calls w) n=299 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=3 mode=random actual=A(no call) n=306 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=3 mode=random actual=B(calls w) n=294 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 20.0
+WP D=6 w=4 mode=random actual=A(no call) n=290 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=6 w=4 mode=random actual=B(calls w) n=310 | per-return innermost first: 15.0 15.0 15.0 15.0 20.0 20.0
+WP D=8 w=0 mode=random actual=A(no call) n=310 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=0 mode=random actual=B(calls w) n=290 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=1 mode=random actual=A(no call) n=300 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=1 mode=random actual=B(calls w) n=300 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 20.0
+WP D=8 w=2 mode=random actual=A(no call) n=300 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 15.0 15.0
+WP D=8 w=2 mode=random actual=B(calls w) n=300 | per-return innermost first: 15.0 15.0 15.0 15.0 15.0 15.0 20.0 20.0
+WP D=4 w=4 mode=random actual=A(no call) n=302 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=4 mode=random actual=B(calls w) n=298 | per-return innermost first: 15.0 15.0 15.0 15.0
+WP D=4 w=5 mode=random actual=A(no call) n=286 | per-return innermost first: 18.1 18.1 18.1 18.1
+WP D=4 w=5 mode=random actual=B(calls w) n=314 | per-return innermost first: 20.0 20.0 20.0 20.0
+WP D=4 w=6 mode=random actual=A(no call) n=298 | per-return innermost first: 15.0 15.0 17.6 17.6
+WP D=4 w=6 mode=random actual=B(calls w) n=302 | per-return innermost first: 15.0 15.0 20.0 20.0
+
+runs=1
