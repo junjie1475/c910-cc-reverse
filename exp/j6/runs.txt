@@ -1,0 +1,3 @@
+seqI_1 alpha main repl 1 1 256 32 2
+seqI_2 alpha main repl 2 1 256 44 2
+seqD alpha main repl 3 0 256 0 2
