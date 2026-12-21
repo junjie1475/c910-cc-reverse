@@ -1,0 +1,22 @@
+t0 alpha p t 0
+t1 alpha p t 1
+t2 alpha p t 2
+t3 alpha p t 3
+i_flush alpha p i cbo.flush
+i_clean alpha p i cbo.clean
+i_inval alpha p i cbo.inval
+i_zero alpha p i cbo.zero
+i_civa alpha p i th.dcache.civa
+i_call alpha p i th.dcache.call
+i_prefr alpha p i prefetch.r
+i_prefw alpha p i prefetch.w
+i_fencei alpha p i fence.i
+i_fence alpha p i fence
+i_sfence alpha p i sfence.vma
+fr_c_flush alpha p fr 0 0 200
+fr_c_clean alpha p fr 0 1 200
+fr_c_inval alpha p fr 0 2 200
+fr_c_ctrl alpha p fr 0 3 200
+fr_c_none alpha p fr 0 6 200
+fr_c_evict alpha p fr 0 5 10
+fr_g_flush alpha p fr 3 0 200
