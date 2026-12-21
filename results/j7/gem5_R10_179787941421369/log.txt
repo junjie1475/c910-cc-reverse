@@ -1,0 +1,78 @@
+===== RUN 1  label=u5  target=alpha  gem5_rc=0  wall=24s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+lat mul=3.048 cyc  div=19.994 cyc (x=3)
+u5 b=J nd=0 ALIAS                  cyc/it min=33.007 med=33.012 max=33.014 ins/it=140.00
+u5 b=J nd=0 ctrl                   cyc/it min=27.009 med=27.009 max=27.009 ins/it=140.00
+u5 b=J nd=1 ALIAS                  cyc/it min=33.007 med=33.007 max=33.008 ins/it=141.00
+u5 b=J nd=1 ctrl                   cyc/it min=27.009 med=27.009 max=27.009 ins/it=141.00
+u5 b=J nd=2 ALIAS                  cyc/it min=33.015 med=33.015 max=33.015 ins/it=142.00
+u5 b=J nd=2 ctrl                   cyc/it min=29.516 med=29.516 max=29.516 ins/it=142.00
+u5 b=J nd=3 ALIAS                  cyc/it min=42.016 med=42.016 max=42.016 ins/it=143.00
+u5 b=J nd=3 ctrl                   cyc/it min=39.516 med=39.516 max=39.516 ins/it=143.00
+u5 b=B nd=0 ALIAS                  cyc/it min=38.010 med=38.010 max=38.010 ins/it=140.00
+u5 b=B nd=0 ctrl                   cyc/it min=27.009 med=27.009 max=27.009 ins/it=140.00
+u5 b=B nd=1 ALIAS                  cyc/it min=38.010 med=38.010 max=38.010 ins/it=141.00
+u5 b=B nd=1 ctrl                   cyc/it min=27.009 med=27.009 max=27.009 ins/it=141.00
+u5 b=B nd=2 ALIAS                  cyc/it min=38.013 med=38.013 max=38.013 ins/it=142.00
+u5 b=B nd=2 ctrl                   cyc/it min=29.516 med=29.516 max=29.516 ins/it=142.00
+u5 b=B nd=3 ALIAS                  cyc/it min=44.516 med=44.516 max=44.516 ins/it=143.00
+u5 b=B nd=3 ctrl                   cyc/it min=39.516 med=39.516 max=39.516 ins/it=143.00
+
+===== RUN 2  label=u6  target=alpha  gem5_rc=0  wall=18s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+u6 nd=0 dep ALIAS                  cyc/it min=38.009 med=38.013 max=38.016 ins/it=142.00
+u6 nd=0 dep ctrl                   cyc/it min=27.009 med=27.009 max=27.009 ins/it=142.00
+u6 nd=0 nodep ALIAS                cyc/it min=38.009 med=38.010 max=38.010 ins/it=142.00
+u6 nd=0 nodep ctrl                 cyc/it min=27.009 med=27.009 max=27.009 ins/it=142.00
+u6 nd=1 dep ALIAS                  cyc/it min=38.010 med=38.010 max=38.010 ins/it=143.00
+u6 nd=1 dep ctrl                   cyc/it min=27.009 med=27.009 max=27.009 ins/it=143.00
+u6 nd=1 nodep ALIAS                cyc/it min=38.010 med=38.010 max=38.010 ins/it=143.00
+u6 nd=1 nodep ctrl                 cyc/it min=27.009 med=27.009 max=27.009 ins/it=143.00
+u6 nd=2 dep ALIAS                  cyc/it min=38.013 med=38.013 max=38.014 ins/it=144.00
+u6 nd=2 dep ctrl                   cyc/it min=30.016 med=30.016 max=30.016 ins/it=144.00
+u6 nd=2 nodep ALIAS                cyc/it min=38.013 med=38.013 max=38.013 ins/it=144.00
+u6 nd=2 nodep ctrl                 cyc/it min=29.516 med=29.516 max=29.516 ins/it=144.00
+
+===== RUN 3  label=wp2  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+wp2 W=N wrongpath ALIAS            cyc/it min=36.013 med=36.013 max=40.005 ins/it=10.00
+wp2 W=N wrongpath ctrl             cyc/it min=40.005 med=40.006 max=40.006 ins/it=10.00
+wp2 W=N correctpath ALIAS          cyc/it min=10.009 med=10.009 max=10.010 ins/it=14.00
+wp2 W=N correctpath ctrl           cyc/it min=10.009 med=10.009 max=10.010 ins/it=14.00
+wp2 W=J wrongpath ALIAS            cyc/it min=36.011 med=36.011 max=36.011 ins/it=10.00
+wp2 W=J wrongpath ctrl             cyc/it min=40.005 med=40.006 max=40.006 ins/it=10.00
+wp2 W=J correctpath ALIAS          cyc/it min=13.011 med=13.011 max=13.015 ins/it=15.00
+wp2 W=J correctpath ctrl           cyc/it min=10.009 med=10.010 max=10.010 ins/it=15.00
+wp2 W=B wrongpath ALIAS            cyc/it min=39.009 med=39.009 max=39.009 ins/it=10.00
+wp2 W=B wrongpath ctrl             cyc/it min=40.005 med=40.006 max=40.006 ins/it=10.00
+wp2 W=B correctpath ALIAS          cyc/it min=18.009 med=18.009 max=18.009 ins/it=15.00
+wp2 W=B correctpath ctrl           cyc/it min=10.009 med=10.010 max=10.010 ins/it=15.00
+wp2 W=N wrongpath ALIAS            cyc/it min=40.005 med=40.006 max=40.006 ins/it=10.00
+wp2 W=N wrongpath ctrl             cyc/it min=40.005 med=40.006 max=40.006 ins/it=10.00
+wp2 W=N correctpath ALIAS          cyc/it min=10.009 med=10.009 max=10.010 ins/it=14.00
+wp2 W=N correctpath ctrl           cyc/it min=10.009 med=10.009 max=10.010 ins/it=14.00
+wp2 W=J wrongpath ALIAS            cyc/it min=36.011 med=36.011 max=36.011 ins/it=10.00
+wp2 W=J wrongpath ctrl             cyc/it min=40.005 med=40.006 max=40.006 ins/it=10.00
+wp2 W=J correctpath ALIAS          cyc/it min=13.011 med=13.011 max=13.011 ins/it=15.00
+wp2 W=J correctpath ctrl           cyc/it min=10.009 med=10.010 max=10.010 ins/it=15.00
+wp2 W=B wrongpath ALIAS            cyc/it min=39.009 med=39.009 max=39.009 ins/it=10.00
+wp2 W=B wrongpath ctrl             cyc/it min=40.005 med=40.006 max=40.006 ins/it=10.00
+wp2 W=B correctpath ALIAS          cyc/it min=18.009 med=18.009 max=18.009 ins/it=15.00
+wp2 W=B correctpath ctrl           cyc/it min=10.009 med=10.010 max=10.010 ins/it=15.00
+
+runs=3
