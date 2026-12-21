@@ -1,0 +1,12 @@
+cal1 alpha m c 1
+cal2 alpha m c 20
+pc1 alpha m p 1 200 1000
+pc2 alpha m p 20 1 1000
+pclong alpha m p 7 200 150000
+foot1 alpha m f 1
+foot2 alpha m f 23
+ss1 alpha m s 1
+ss2 alpha m s 20
+loop1 alpha m l 1
+loop2 alpha m l 20
+rnd alpha m r 5
