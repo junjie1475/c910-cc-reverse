@@ -1,0 +1,949 @@
++ python3 gen.py kern.S.check ktab.h.check
++ cmp kern.S kern.S.check
++ cmp ktab.h ktab.h.check
++ echo gen-consistent
+gen-consistent
++ gcc -O2 -o probe probe.c kern.S
++ ./probe
+# perf cycles ok fd=3
+# perf instr ok fd=4
+# perf brmiss ok fd=5
+# perf branch ok fd=6
+# rdcycle ok (16)
+K UF1_laN_ret 0 0 cyc=35.07 ins=24.58 miss=0.005 br=1.30 rdc=26.06 ns=14.08
+K UF1_laN_jr 0 0 cyc=36.75 ins=24.58 miss=0.008 br=1.30 rdc=26.48 ns=14.33
+K UF1_laN_j 0 0 cyc=20.43 ins=24.58 miss=0.005 br=1.30 rdc=11.05 ns=6.00
+K UF1_laF_ret 0 0 cyc=34.10 ins=32.58 miss=0.004 br=1.30 rdc=25.05 ns=13.58
+K UF1_laF_jr 0 0 cyc=34.39 ins=32.58 miss=0.005 br=1.30 rdc=25.39 ns=13.75
+K UF1_laF_j 0 0 cyc=22.02 ins=32.58 miss=0.004 br=1.30 rdc=13.05 ns=7.08
+K UF1_ldN_ret 0 0 cyc=27.27 ins=21.58 miss=0.005 br=1.30 rdc=18.03 ns=9.75
+K UF1_ldN_jr 0 0 cyc=27.18 ins=21.58 miss=0.004 br=1.30 rdc=18.03 ns=9.83
+K UF1_ldN_j 0 0 cyc=15.78 ins=21.58 miss=0.004 br=1.30 rdc=7.02 ns=3.83
+K UF1_ldF_ret 0 0 cyc=28.15 ins=29.58 miss=0.004 br=1.30 rdc=19.04 ns=10.33
+K UF1_ldF_jr 0 0 cyc=29.14 ins=29.58 miss=0.004 br=1.30 rdc=19.10 ns=10.33
+K UF1_ldF_j 0 0 cyc=20.72 ins=29.58 miss=0.004 br=1.30 rdc=11.04 ns=6.00
+K UF1_sreg_ret 0 0 cyc=29.33 ins=31.58 miss=0.005 br=1.30 rdc=20.04 ns=10.92
+K UF1_sreg_jr 0 0 cyc=29.07 ins=31.58 miss=0.004 br=1.30 rdc=20.04 ns=10.83
+K UF1_sreg_j 0 0 cyc=21.79 ins=31.58 miss=0.004 br=1.30 rdc=12.53 ns=6.83
+K UF16_laN_ret 0 0 cyc=349.43 ins=220.20 miss=0.018 br=1.38 rdc=320.13 ns=181.92
+K UF16_laN_jr 0 0 cyc=351.13 ins=219.99 miss=0.010 br=1.38 rdc=334.68 ns=181.50
+K UF16_laN_j 0 0 cyc=111.08 ins=219.58 miss=0.009 br=1.30 rdc=99.28 ns=53.75
+K UF16_laF_ret 0 0 cyc=283.62 ins=227.99 miss=0.011 br=1.35 rdc=261.16 ns=145.67
+K UF16_laF_jr 0 0 cyc=286.60 ins=228.41 miss=0.014 br=1.40 rdc=254.85 ns=146.09
+K UF16_laF_j 0 0 cyc=112.83 ins=227.58 miss=0.004 br=1.30 rdc=103.09 ns=55.92
+K UF16_ldN_ret 0 0 cyc=271.16 ins=217.20 miss=0.007 br=1.38 rdc=256.36 ns=138.84
+K UF16_ldN_jr 0 0 cyc=275.79 ins=216.79 miss=0.011 br=1.32 rdc=258.51 ns=140.34
+K UF16_ldN_j 0 0 cyc=100.68 ins=216.58 miss=0.005 br=1.30 rdc=89.85 ns=48.75
+K UF16_ldF_ret 0 0 cyc=268.41 ins=227.78 miss=0.057 br=1.59 rdc=229.43 ns=141.92
+K UF16_ldF_jr 0 0 cyc=258.00 ins=224.99 miss=0.008 br=1.32 rdc=230.26 ns=127.09
+K UF16_ldF_j 0 0 cyc=115.43 ins=224.79 miss=0.007 br=1.30 rdc=94.12 ns=51.25
+K VC_none_ret 0 0 cyc=177.90 ins=272.58 miss=0.006 br=1.30 rdc=165.28 ns=89.50
+K VC_none_j 0 0 cyc=160.18 ins=272.58 miss=0.004 br=1.30 rdc=149.20 ns=80.84
+K VC_la_ret 0 0 cyc=199.79 ins=266.99 miss=0.008 br=1.35 rdc=179.73 ns=101.84
+K VC_la_j 0 0 cyc=174.00 ins=266.58 miss=0.004 br=1.30 rdc=163.26 ns=88.42
+K VC_laF_ret 0 0 cyc=176.02 ins=274.58 miss=0.005 br=1.30 rdc=165.26 ns=89.50
+K VC_laF_j 0 0 cyc=159.68 ins=274.58 miss=0.004 br=1.30 rdc=149.20 ns=80.84
+K STld_ret_8 0 0 cyc=172.84 ins=148.58 miss=0.006 br=17.30 rdc=162.60 ns=88.09
+K STld_j_8 0 0 cyc=113.96 ins=148.58 miss=0.005 br=17.30 rdc=104.03 ns=56.33
+K STld_ret_11 0 0 cyc=243.41 ins=202.58 miss=0.009 br=23.30 rdc=232.48 ns=125.84
+K STld_j_11 0 0 cyc=165.29 ins=202.99 miss=0.017 br=23.35 rdc=150.03 ns=82.67
+K STld_ret_12 0 0 cyc=276.66 ins=220.99 miss=0.015 br=25.35 rdc=263.41 ns=142.75
+K STld_j_12 0 0 cyc=177.57 ins=220.99 miss=0.012 br=25.35 rdc=157.00 ns=89.50
+K STld_ret_13 0 0 cyc=307.08 ins=238.99 miss=0.013 br=27.35 rdc=292.59 ns=158.59
+K STld_j_13 0 0 cyc=194.16 ins=238.58 miss=0.006 br=27.30 rdc=178.65 ns=96.75
+K UF1_laN_ret 1 0 cyc=35.57 ins=24.58 miss=0.004 br=1.30 rdc=26.05 ns=14.08
+K UF1_laN_jr 1 0 cyc=36.57 ins=24.58 miss=0.005 br=1.30 rdc=26.44 ns=14.33
+K UF1_laN_j 1 0 cyc=20.36 ins=24.58 miss=0.004 br=1.30 rdc=11.05 ns=6.00
+K UF1_laF_ret 1 0 cyc=34.33 ins=32.58 miss=0.005 br=1.30 rdc=25.05 ns=13.58
+K UF1_laF_jr 1 0 cyc=35.13 ins=32.58 miss=0.005 br=1.30 rdc=25.44 ns=13.75
+K UF1_laF_j 1 0 cyc=22.68 ins=32.58 miss=0.005 br=1.30 rdc=13.10 ns=7.17
+K UF1_ldN_ret 1 0 cyc=27.39 ins=21.58 miss=0.005 br=1.30 rdc=18.03 ns=9.83
+K UF1_ldN_jr 1 0 cyc=27.63 ins=21.58 miss=0.005 br=1.30 rdc=18.03 ns=9.75
+K UF1_ldN_j 1 0 cyc=16.31 ins=21.58 miss=0.005 br=1.30 rdc=7.02 ns=3.83
+K UF1_ldF_ret 1 0 cyc=28.53 ins=29.58 miss=0.005 br=1.30 rdc=19.09 ns=10.42
+K UF1_ldF_jr 1 0 cyc=28.13 ins=29.58 miss=0.004 br=1.30 rdc=19.04 ns=10.42
+K UF1_ldF_j 1 0 cyc=19.92 ins=29.58 miss=0.004 br=1.30 rdc=11.03 ns=6.00
+K UF1_sreg_ret 1 0 cyc=29.31 ins=31.58 miss=0.004 br=1.30 rdc=20.04 ns=10.92
+K UF1_sreg_jr 1 0 cyc=29.42 ins=31.58 miss=0.004 br=1.30 rdc=20.08 ns=10.92
+K UF1_sreg_j 1 0 cyc=21.89 ins=31.58 miss=0.004 br=1.30 rdc=12.53 ns=6.83
+K UF16_laN_ret 1 0 cyc=331.19 ins=219.58 miss=0.004 br=1.30 rdc=320.34 ns=173.42
+K UF16_laN_jr 1 0 cyc=335.96 ins=219.58 miss=0.005 br=1.30 rdc=325.25 ns=176.09
+K UF16_laN_j 1 0 cyc=108.99 ins=219.58 miss=0.004 br=1.30 rdc=99.18 ns=53.75
+K UF16_laF_ret 1 0 cyc=270.04 ins=227.58 miss=0.005 br=1.30 rdc=259.44 ns=140.50
+K UF16_laF_jr 1 0 cyc=266.00 ins=227.58 miss=0.004 br=1.30 rdc=254.64 ns=138.09
+K UF16_laF_j 1 0 cyc=113.33 ins=227.58 miss=0.005 br=1.30 rdc=103.15 ns=55.92
+K UF16_ldN_ret 1 0 cyc=254.57 ins=216.58 miss=0.005 br=1.30 rdc=243.43 ns=131.84
+K UF16_ldN_jr 1 0 cyc=280.31 ins=216.99 miss=0.007 br=1.35 rdc=266.87 ns=144.67
+K UF16_ldN_j 1 0 cyc=101.20 ins=216.58 miss=0.007 br=1.30 rdc=89.96 ns=48.75
+K UF16_ldF_ret 1 0 cyc=247.60 ins=224.79 miss=0.006 br=1.32 rdc=230.24 ns=127.42
+K UF16_ldF_jr 1 0 cyc=238.85 ins=224.58 miss=0.004 br=1.30 rdc=229.42 ns=124.25
+K UF16_ldF_j 1 0 cyc=102.64 ins=224.58 miss=0.004 br=1.30 rdc=93.58 ns=50.67
+K VC_none_ret 1 0 cyc=175.17 ins=272.58 miss=0.005 br=1.30 rdc=165.07 ns=89.42
+K VC_none_j 1 0 cyc=161.68 ins=272.58 miss=0.006 br=1.30 rdc=149.20 ns=81.09
+K VC_la_ret 1 0 cyc=188.48 ins=266.58 miss=0.004 br=1.30 rdc=179.09 ns=97.00
+K VC_la_j 1 0 cyc=172.93 ins=266.58 miss=0.005 br=1.30 rdc=163.10 ns=88.25
+K VC_laF_ret 1 0 cyc=175.35 ins=274.58 miss=0.005 br=1.30 rdc=165.15 ns=89.75
+K VC_laF_j 1 0 cyc=159.57 ins=274.58 miss=0.004 br=1.30 rdc=149.10 ns=80.75
+K STld_ret_8 1 0 cyc=178.82 ins=148.58 miss=0.005 br=17.30 rdc=169.14 ns=91.59
+K STld_j_8 1 0 cyc=114.29 ins=148.58 miss=0.005 br=17.30 rdc=104.10 ns=56.42
+K STld_ret_11 1 0 cyc=243.48 ins=202.58 miss=0.006 br=23.30 rdc=232.51 ns=126.00
+K STld_j_11 1 0 cyc=154.18 ins=202.58 miss=0.006 br=23.30 rdc=143.17 ns=77.50
+K STld_ret_12 1 0 cyc=263.09 ins=220.58 miss=0.007 br=25.30 rdc=253.22 ns=137.09
+K STld_j_12 1 0 cyc=166.65 ins=220.58 miss=0.005 br=25.30 rdc=156.32 ns=84.67
+K STld_ret_13 1 0 cyc=294.25 ins=238.58 miss=0.007 br=27.30 rdc=283.34 ns=153.42
+K STld_j_13 1 0 cyc=188.10 ins=238.58 miss=0.004 br=27.30 rdc=178.19 ns=96.42
+LAP 1 1 cyc=15.23 ins=10.58 miss=0.004 br=2.30 rdc=6.02 ns=3.25
+LAP 1 2 cyc=30.23 ins=18.58 miss=0.005 br=3.30 rdc=20.95 ns=11.42
+LAP 1 3 cyc=35.18 ins=26.58 miss=0.005 br=4.30 rdc=26.24 ns=14.25
+LAP 1 4 cyc=39.44 ins=34.58 miss=0.005 br=5.30 rdc=29.93 ns=16.25
+LAP 1 5 cyc=42.80 ins=42.58 miss=0.004 br=6.30 rdc=34.01 ns=18.42
+LAP 1 6 cyc=47.27 ins=50.58 miss=0.004 br=7.30 rdc=38.35 ns=20.83
+LAP 1 7 cyc=51.57 ins=58.58 miss=0.005 br=8.30 rdc=42.37 ns=23.00
+LAP 1 8 cyc=55.76 ins=66.58 miss=0.004 br=9.30 rdc=46.36 ns=25.17
+LAP 1 9 cyc=59.62 ins=74.58 miss=0.004 br=10.30 rdc=50.37 ns=27.25
+LAP 1 10 cyc=63.64 ins=82.58 miss=0.004 br=11.30 rdc=54.39 ns=29.42
+LAP 1 11 cyc=67.62 ins=90.58 miss=0.004 br=12.30 rdc=58.35 ns=31.67
+LAP 1 12 cyc=71.34 ins=98.58 miss=0.004 br=13.30 rdc=62.35 ns=33.75
+LAP 1 13 cyc=81.88 ins=106.58 miss=0.004 br=14.30 rdc=72.78 ns=39.42
+LAP 1 14 cyc=85.71 ins=114.58 miss=0.004 br=15.30 rdc=76.79 ns=41.58
+LAP 1 15 cyc=90.00 ins=122.58 miss=0.005 br=16.30 rdc=80.79 ns=43.75
+LAP 1 16 cyc=93.60 ins=130.58 miss=0.004 br=17.30 rdc=84.78 ns=45.92
+LAP 1 17 cyc=107.74 ins=138.58 miss=1.004 br=18.30 rdc=98.41 ns=53.33
+LAP 1 18 cyc=112.57 ins=146.58 miss=1.004 br=19.30 rdc=102.52 ns=55.50
+LAP 1 19 cyc=116.77 ins=154.58 miss=1.004 br=20.30 rdc=106.48 ns=57.67
+LAP 1 20 cyc=120.30 ins=162.58 miss=1.005 br=21.30 rdc=110.47 ns=59.83
+LAP 1 21 cyc=125.76 ins=170.58 miss=1.006 br=22.30 rdc=114.66 ns=62.09
+LAP 1 22 cyc=119.07 ins=178.58 miss=0.006 br=23.30 rdc=108.78 ns=59.00
+LAP 1 23 cyc=143.87 ins=186.58 miss=1.868 br=24.30 rdc=133.65 ns=72.34
+LAP 1 24 cyc=149.04 ins=194.58 miss=2.006 br=25.30 rdc=137.93 ns=74.75
+LAP 1 25 cyc=141.16 ins=202.58 miss=1.005 br=26.30 rdc=130.72 ns=70.92
+LAP 1 26 cyc=144.98 ins=210.58 miss=1.005 br=27.30 rdc=134.70 ns=73.00
+LAP 1 27 cyc=159.34 ins=218.58 miss=1.062 br=28.30 rdc=138.89 ns=75.25
+LAP 1 28 cyc=155.04 ins=226.58 miss=1.005 br=29.30 rdc=142.80 ns=77.59
+LAP 1 29 cyc=157.29 ins=234.58 miss=1.005 br=30.30 rdc=146.79 ns=79.59
+LAP 1 30 cyc=161.07 ins=242.58 miss=1.005 br=31.30 rdc=150.74 ns=81.67
+LAP 1 31 cyc=164.46 ins=250.58 miss=1.005 br=32.30 rdc=154.67 ns=83.75
+LAP 1 32 cyc=168.69 ins=258.58 miss=1.004 br=33.30 rdc=158.72 ns=85.92
+LAP 1 33 cyc=173.00 ins=266.58 miss=1.005 br=34.30 rdc=162.73 ns=88.09
+LAP 1 34 cyc=175.73 ins=274.58 miss=1.004 br=35.30 rdc=166.52 ns=90.17
+LAP 1 35 cyc=181.23 ins=282.58 miss=1.005 br=36.30 rdc=170.43 ns=92.34
+LAP 1 36 cyc=183.78 ins=290.58 miss=1.005 br=37.30 rdc=174.47 ns=94.50
+LAP 1 37 cyc=188.45 ins=298.58 miss=1.004 br=38.30 rdc=178.56 ns=96.75
+LAP 1 38 cyc=192.56 ins=306.58 miss=1.004 br=39.30 rdc=182.71 ns=99.00
+LAP 1 39 cyc=196.38 ins=314.58 miss=1.004 br=40.30 rdc=186.63 ns=101.17
+LAP 1 40 cyc=199.84 ins=322.58 miss=1.004 br=41.30 rdc=190.64 ns=103.25
+LAP 1 41 cyc=205.06 ins=330.58 miss=1.004 br=42.30 rdc=194.69 ns=105.42
+LAP 1 42 cyc=207.79 ins=338.58 miss=1.005 br=43.30 rdc=198.61 ns=107.59
+LAP 1 43 cyc=212.00 ins=346.58 miss=1.005 br=44.30 rdc=202.61 ns=109.67
+LAP 1 44 cyc=216.12 ins=354.58 miss=1.004 br=45.30 rdc=206.62 ns=111.84
+LAP 1 45 cyc=220.29 ins=362.58 miss=1.005 br=46.30 rdc=210.63 ns=114.09
+LAP 1 46 cyc=224.45 ins=370.58 miss=1.004 br=47.30 rdc=214.52 ns=116.17
+LAP 1 47 cyc=228.52 ins=378.58 miss=1.005 br=48.30 rdc=218.59 ns=118.34
+LAP 1 48 cyc=232.29 ins=386.58 miss=1.004 br=49.30 rdc=222.64 ns=120.50
+LAP 1 49 cyc=237.39 ins=394.58 miss=1.004 br=50.30 rdc=226.76 ns=122.92
+LAP 1 50 cyc=240.18 ins=402.58 miss=1.004 br=51.30 rdc=230.59 ns=124.84
+LAP 1 51 cyc=244.09 ins=410.58 miss=1.004 br=52.30 rdc=234.59 ns=127.00
+LAP 1 52 cyc=248.84 ins=418.58 miss=1.004 br=53.30 rdc=238.88 ns=129.34
+LAP 1 53 cyc=252.43 ins=426.58 miss=1.004 br=54.30 rdc=242.60 ns=131.42
+LAP 1 54 cyc=256.61 ins=434.58 miss=1.004 br=55.30 rdc=246.63 ns=133.59
+LAP 1 55 cyc=260.35 ins=442.58 miss=1.004 br=56.30 rdc=250.55 ns=135.59
+LAP 1 56 cyc=264.50 ins=450.58 miss=1.004 br=57.30 rdc=254.49 ns=137.75
+LAP 1 57 cyc=268.49 ins=458.58 miss=1.004 br=58.30 rdc=258.56 ns=140.00
+LAP 1 58 cyc=272.27 ins=466.58 miss=1.004 br=59.30 rdc=262.61 ns=142.17
+LAP 1 59 cyc=276.15 ins=474.58 miss=1.004 br=60.30 rdc=266.59 ns=144.25
+LAP 1 60 cyc=281.59 ins=482.58 miss=1.004 br=61.30 rdc=270.78 ns=146.59
+LAP 1 61 cyc=285.64 ins=490.58 miss=1.004 br=62.30 rdc=275.18 ns=149.00
+LAP 1 62 cyc=290.63 ins=498.58 miss=1.005 br=63.30 rdc=279.20 ns=151.25
+LAP 1 63 cyc=294.04 ins=506.58 miss=1.004 br=64.30 rdc=283.16 ns=153.34
+LAP 1 64 cyc=309.66 ins=514.99 miss=1.010 br=65.35 rdc=295.57 ns=160.09
+LAP 1 65 cyc=307.22 ins=522.58 miss=1.006 br=66.30 rdc=292.99 ns=158.67
+LAP 1 66 cyc=306.60 ins=530.58 miss=1.005 br=67.30 rdc=295.10 ns=159.84
+LAP 1 67 cyc=314.31 ins=538.58 miss=1.006 br=68.30 rdc=300.57 ns=162.92
+LAP 1 68 cyc=332.20 ins=547.20 miss=1.014 br=69.35 rdc=303.50 ns=168.75
+LAP 1 69 cyc=320.19 ins=554.58 miss=1.005 br=70.30 rdc=306.78 ns=166.34
+LAP 1 70 cyc=322.87 ins=562.58 miss=1.005 br=71.30 rdc=311.49 ns=168.59
+LAP 1 71 cyc=336.69 ins=570.99 miss=1.009 br=72.35 rdc=315.22 ns=171.00
+LAP 1 72 cyc=340.15 ins=578.99 miss=1.008 br=73.35 rdc=319.66 ns=177.00
+LAP 1 73 cyc=345.24 ins=586.99 miss=1.010 br=74.35 rdc=332.45 ns=180.09
+LAP 1 74 cyc=356.00 ins=595.41 miss=1.011 br=75.40 rdc=336.55 ns=185.34
+LAP 1 75 cyc=343.83 ins=602.58 miss=1.004 br=76.30 rdc=331.05 ns=179.42
+LAP 1 76 cyc=349.25 ins=610.58 miss=1.005 br=77.30 rdc=336.15 ns=182.00
+LAP 1 77 cyc=351.17 ins=618.58 miss=1.004 br=78.30 rdc=339.58 ns=183.84
+LAP 1 78 cyc=354.50 ins=626.58 miss=1.004 br=79.30 rdc=343.22 ns=185.84
+LAP 1 79 cyc=358.44 ins=634.58 miss=1.004 br=80.30 rdc=347.20 ns=188.00
+LAP 1 80 cyc=364.79 ins=642.58 miss=1.005 br=81.30 rdc=351.39 ns=190.42
+LAP 1 81 cyc=367.40 ins=650.58 miss=1.004 br=82.30 rdc=355.82 ns=192.67
+LAP 1 82 cyc=386.65 ins=659.20 miss=1.011 br=83.38 rdc=360.29 ns=201.59
+LAP 1 83 cyc=374.63 ins=666.58 miss=1.005 br=84.30 rdc=363.60 ns=196.84
+LAP 1 84 cyc=390.12 ins=674.99 miss=1.009 br=85.35 rdc=367.46 ns=203.34
+LAP 1 85 cyc=386.56 ins=682.58 miss=1.006 br=86.30 rdc=371.53 ns=201.34
+LAP 1 86 cyc=387.72 ins=690.58 miss=1.004 br=87.30 rdc=375.99 ns=203.67
+LAP 1 87 cyc=390.73 ins=698.58 miss=1.005 br=88.30 rdc=379.06 ns=205.42
+LAP 1 88 cyc=394.05 ins=706.58 miss=1.004 br=89.30 rdc=383.35 ns=207.59
+LAP 1 89 cyc=398.74 ins=714.58 miss=1.004 br=90.30 rdc=387.57 ns=209.92
+LAP 1 90 cyc=402.93 ins=722.58 miss=1.004 br=91.30 rdc=391.10 ns=211.76
+LAP 1 91 cyc=407.42 ins=730.58 miss=1.004 br=92.30 rdc=395.49 ns=214.17
+LAP 1 92 cyc=410.15 ins=738.58 miss=1.004 br=93.30 rdc=399.06 ns=216.01
+LAP 1 93 cyc=414.87 ins=746.58 miss=1.005 br=94.30 rdc=403.55 ns=218.51
+LAP 1 94 cyc=419.01 ins=754.58 miss=1.004 br=95.30 rdc=406.84 ns=220.42
+LAP 1 95 cyc=422.52 ins=762.58 miss=1.005 br=96.30 rdc=410.90 ns=222.51
+LAP 1 96 cyc=441.62 ins=771.41 miss=1.011 br=97.40 rdc=427.56 ns=231.59
+LAP 1 97 cyc=439.24 ins=778.99 miss=1.008 br=98.35 rdc=426.30 ns=230.92
+LAP 1 98 cyc=444.69 ins=786.58 miss=1.004 br=99.30 rdc=423.40 ns=229.26
+LAP 1 99 cyc=441.95 ins=794.58 miss=1.005 br=100.30 rdc=428.57 ns=232.09
+LAP 1 100 cyc=454.45 ins=802.99 miss=1.008 br=101.35 rdc=431.14 ns=238.09
+LAP 1 101 cyc=472.61 ins=813.05 miss=1.025 br=102.52 rdc=436.79 ns=249.42
+LAP 1 102 cyc=451.27 ins=818.58 miss=1.005 br=103.30 rdc=439.18 ns=237.76
+LAP 1 103 cyc=480.53 ins=827.41 miss=1.011 br=104.40 rdc=459.20 ns=248.76
+LAP 1 104 cyc=470.28 ins=834.99 miss=1.007 br=105.35 rdc=446.76 ns=246.01
+LAP 1 105 cyc=464.10 ins=842.58 miss=1.005 br=106.30 rdc=451.55 ns=244.42
+LAP 1 106 cyc=480.66 ins=851.20 miss=1.013 br=107.38 rdc=456.03 ns=253.34
+LAP 1 107 cyc=482.37 ins=858.99 miss=1.010 br=108.35 rdc=468.59 ns=253.76
+LAP 1 108 cyc=476.47 ins=866.58 miss=1.006 br=109.30 rdc=462.61 ns=250.51
+LAP 1 109 cyc=491.38 ins=874.99 miss=1.011 br=110.35 rdc=476.03 ns=258.59
+LAP 1 110 cyc=483.60 ins=882.58 miss=1.007 br=111.30 rdc=471.65 ns=255.42
+LAP 1 111 cyc=489.84 ins=890.58 miss=1.006 br=112.30 rdc=475.32 ns=257.34
+LAP 1 112 cyc=503.06 ins=898.99 miss=1.008 br=113.35 rdc=488.70 ns=264.92
+LAP 1 113 cyc=493.66 ins=906.58 miss=1.005 br=114.30 rdc=482.70 ns=261.34
+LAP 1 114 cyc=515.75 ins=915.20 miss=1.011 br=115.38 rdc=495.53 ns=271.76
+LAP 1 115 cyc=503.67 ins=922.58 miss=1.005 br=116.30 rdc=490.77 ns=265.67
+LAP 1 116 cyc=516.42 ins=930.99 miss=1.008 br=117.35 rdc=502.27 ns=272.01
+LAP 1 117 cyc=520.97 ins=938.58 miss=1.006 br=118.30 rdc=500.61 ns=271.34
+LAP 1 118 cyc=531.58 ins=947.41 miss=1.012 br=119.40 rdc=511.74 ns=280.51
+LAP 1 119 cyc=542.04 ins=955.41 miss=1.014 br=120.40 rdc=520.33 ns=281.92
+LAP 1 120 cyc=542.05 ins=963.41 miss=1.011 br=121.40 rdc=525.20 ns=285.51
+LAP 1 121 cyc=544.20 ins=971.41 miss=1.010 br=122.40 rdc=523.42 ns=286.76
+LAP 1 122 cyc=539.64 ins=978.79 miss=1.010 br=123.32 rdc=523.40 ns=283.34
+LAP 1 123 cyc=558.68 ins=989.09 miss=1.023 br=124.53 rdc=522.46 ns=295.51
+LAP 1 124 cyc=551.46 ins=994.99 miss=1.012 br=125.35 rdc=536.72 ns=291.26
+LAP 1 125 cyc=541.16 ins=1002.58 miss=1.007 br=126.30 rdc=530.05 ns=287.09
+LAP 1 126 cyc=568.63 ins=1013.07 miss=1.041 br=127.53 rdc=533.80 ns=301.17
+LAP 1 127 cyc=551.02 ins=1018.58 miss=1.006 br=128.30 rdc=538.66 ns=291.84
+LAP 1 128 cyc=554.73 ins=1026.58 miss=1.006 br=129.30 rdc=542.38 ns=293.76
+LAP 1 129 cyc=560.16 ins=1034.58 miss=1.005 br=130.30 rdc=548.19 ns=296.76
+LAP 1 130 cyc=563.60 ins=1042.58 miss=1.006 br=131.30 rdc=551.49 ns=298.59
+LAP 1 131 cyc=570.27 ins=1050.58 miss=1.006 br=132.30 rdc=555.04 ns=300.92
+LAP 1 132 cyc=596.70 ins=1060.81 miss=1.017 br=133.50 rdc=560.08 ns=316.17
+LAP 1 133 cyc=574.98 ins=1066.58 miss=1.006 br=134.46 rdc=564.32 ns=305.51
+LAP 1 134 cyc=583.72 ins=1074.58 miss=1.005 br=135.30 rdc=567.93 ns=307.51
+LAP 1 135 cyc=594.82 ins=1083.41 miss=1.018 br=136.40 rdc=579.91 ns=314.01
+LAP 1 136 cyc=585.90 ins=1090.58 miss=1.005 br=137.30 rdc=575.60 ns=311.51
+LAP 1 137 cyc=589.89 ins=1098.58 miss=1.005 br=138.30 rdc=578.78 ns=313.34
+LAP 1 138 cyc=594.85 ins=1106.58 miss=1.006 br=139.30 rdc=582.49 ns=315.76
+LAP 1 139 cyc=597.70 ins=1114.58 miss=1.006 br=140.30 rdc=586.41 ns=317.67
+LAP 1 140 cyc=602.09 ins=1122.58 miss=1.005 br=141.30 rdc=590.46 ns=320.09
+LAP 1 141 cyc=605.86 ins=1130.58 miss=1.005 br=142.30 rdc=595.57 ns=322.34
+LAP 1 142 cyc=609.08 ins=1138.58 miss=1.004 br=143.30 rdc=598.36 ns=324.17
+LAP 1 143 cyc=616.65 ins=1146.58 miss=1.005 br=144.30 rdc=602.86 ns=326.43
+LAP 1 144 cyc=619.66 ins=1154.58 miss=1.004 br=145.30 rdc=607.03 ns=328.59
+LAP 1 145 cyc=622.22 ins=1162.58 miss=1.005 br=146.30 rdc=611.37 ns=330.84
+LAP 1 146 cyc=640.00 ins=1173.07 miss=1.016 br=147.53 rdc=613.59 ns=333.34
+LAP 1 147 cyc=629.05 ins=1178.58 miss=1.009 br=148.30 rdc=618.02 ns=335.09
+LAP 1 148 cyc=634.63 ins=1186.58 miss=1.004 br=149.30 rdc=623.32 ns=337.43
+LAP 1 149 cyc=637.84 ins=1194.58 miss=1.004 br=150.30 rdc=626.56 ns=339.26
+LAP 1 150 cyc=648.61 ins=1202.79 miss=1.007 br=151.32 rdc=635.14 ns=343.93
+LAP 1 151 cyc=650.52 ins=1210.58 miss=1.006 br=152.30 rdc=635.40 ns=344.09
+LAP 1 152 cyc=672.18 ins=1219.61 miss=1.015 br=153.43 rdc=655.88 ns=355.26
+LAP 1 153 cyc=655.46 ins=1226.58 miss=1.004 br=154.30 rdc=643.35 ns=348.26
+LAP 1 154 cyc=670.26 ins=1235.20 miss=1.010 br=155.38 rdc=656.10 ns=355.18
+LAP 1 155 cyc=673.38 ins=1242.99 miss=1.009 br=156.35 rdc=659.06 ns=356.84
+LAP 1 156 cyc=676.77 ins=1250.99 miss=1.008 br=157.35 rdc=662.51 ns=358.76
+LAP 1 157 cyc=669.87 ins=1258.58 miss=1.004 br=158.30 rdc=658.38 ns=356.43
+LAP 1 158 cyc=692.41 ins=1267.61 miss=1.018 br=159.43 rdc=668.99 ns=366.93
+LAP 1 159 cyc=686.52 ins=1274.99 miss=1.009 br=160.32 rdc=669.80 ns=362.68
+LAP 1 160 cyc=697.03 ins=1282.99 miss=1.010 br=161.35 rdc=682.17 ns=369.43
+LAP 2 1 cyc=15.61 ins=10.58 miss=0.004 br=2.30 rdc=6.02 ns=3.33
+LAP 2 3 cyc=25.54 ins=24.58 miss=0.004 br=3.30 rdc=16.11 ns=8.75
+LAP 2 5 cyc=45.38 ins=38.58 miss=0.005 br=4.30 rdc=36.05 ns=19.58
+LAP 2 7 cyc=57.48 ins=52.58 miss=0.004 br=5.30 rdc=48.03 ns=26.08
+LAP 2 9 cyc=76.11 ins=66.58 miss=0.005 br=6.30 rdc=66.11 ns=35.83
+LAP 2 11 cyc=88.84 ins=80.58 miss=0.004 br=7.30 rdc=78.26 ns=42.42
+LAP 2 13 cyc=107.43 ins=94.58 miss=0.004 br=8.30 rdc=96.13 ns=52.08
+LAP 2 15 cyc=202.62 ins=108.58 miss=0.005 br=9.30 rdc=190.67 ns=103.25
+LAP 2 17 cyc=218.28 ins=122.58 miss=0.006 br=10.30 rdc=206.84 ns=112.09
+LAP 2 19 cyc=246.88 ins=136.79 miss=0.010 br=11.32 rdc=233.36 ns=126.34
+LAP 2 21 cyc=260.20 ins=150.58 miss=0.005 br=12.30 rdc=250.58 ns=135.67
+LAP 2 23 cyc=273.82 ins=164.58 miss=0.005 br=13.30 rdc=261.64 ns=141.67
+LAP 2 25 cyc=350.28 ins=178.79 miss=0.010 br=14.32 rdc=337.94 ns=183.00
+LAP 2 27 cyc=394.71 ins=192.79 miss=0.009 br=15.32 rdc=381.87 ns=206.75
+LAP 2 29 cyc=418.38 ins=206.99 miss=0.010 br=16.35 rdc=403.76 ns=218.51
+LAP 2 31 cyc=430.50 ins=220.79 miss=0.011 br=17.32 rdc=417.02 ns=225.84
+LAP 2 33 cyc=456.76 ins=234.79 miss=1.006 br=18.32 rdc=443.36 ns=240.09
+LAP 2 35 cyc=465.25 ins=248.58 miss=1.004 br=19.30 rdc=453.72 ns=245.59
+LAP 2 37 cyc=481.67 ins=262.58 miss=1.004 br=20.30 rdc=469.65 ns=254.26
+LAP 2 39 cyc=585.91 ins=276.79 miss=1.008 br=21.32 rdc=572.56 ns=309.92
+LAP 2 41 cyc=607.94 ins=290.99 miss=1.008 br=22.35 rdc=591.00 ns=319.92
+LAP 2 43 cyc=606.13 ins=304.58 miss=0.006 br=23.30 rdc=592.77 ns=320.92
+LAP 2 45 cyc=648.67 ins=318.79 miss=1.906 br=24.32 rdc=633.79 ns=343.18
+LAP 2 47 cyc=688.90 ins=333.20 miss=2.010 br=25.38 rdc=675.74 ns=365.84
+LAP 2 49 cyc=750.66 ins=346.99 miss=2.006 br=26.35 rdc=736.13 ns=398.51
+LAP 2 51 cyc=783.10 ins=361.41 miss=1.442 br=27.40 rdc=766.86 ns=415.18
+LAP 2 53 cyc=772.57 ins=374.58 miss=1.006 br=28.30 rdc=759.50 ns=411.09
+LAP 2 55 cyc=797.00 ins=388.99 miss=1.010 br=29.35 rdc=782.90 ns=423.84
+LAP 2 57 cyc=814.75 ins=403.20 miss=1.012 br=30.38 rdc=800.66 ns=433.51
+LAP 2 59 cyc=837.97 ins=419.35 miss=1.022 br=31.54 rdc=825.57 ns=447.01
+LAP 2 61 cyc=851.18 ins=433.06 miss=1.017 br=32.52 rdc=818.53 ns=454.43
+LAP 2 63 cyc=949.80 ins=447.06 miss=1.016 br=33.53 rdc=935.59 ns=506.51
+LAP 2 65 cyc=951.66 ins=461.05 miss=1.019 br=34.52 rdc=936.41 ns=506.93
+LAP 2 67 cyc=988.36 ins=475.30 miss=1.020 br=35.54 rdc=975.33 ns=528.01
+LAP 2 69 cyc=994.67 ins=488.82 miss=1.017 br=36.51 rdc=974.68 ns=527.60
+LAP 2 71 cyc=1045.76 ins=503.36 miss=1.016 br=37.54 rdc=1032.62 ns=559.01
+LAP 2 73 cyc=1113.04 ins=517.36 miss=1.017 br=38.55 rdc=1100.32 ns=595.60
+LAP 2 75 cyc=1129.37 ins=531.35 miss=1.017 br=39.54 rdc=1115.87 ns=604.10
+LAP 2 77 cyc=1154.57 ins=545.75 miss=1.025 br=40.60 rdc=1122.77 ns=616.93
+LAP 2 79 cyc=1168.92 ins=559.35 miss=1.022 br=41.54 rdc=1151.54 ns=623.43
+LAP 2 81 cyc=1221.82 ins=574.92 miss=1.047 br=42.75 rdc=1178.52 ns=657.43
+LAP 2 83 cyc=1218.35 ins=590.70 miss=1.083 br=43.82 rdc=1183.77 ns=651.52
+LAP 2 85 cyc=1220.02 ins=601.70 miss=1.028 br=44.57 rdc=1204.77 ns=652.18
+LAP 2 87 cyc=1352.23 ins=617.78 miss=1.045 br=45.84 rdc=1335.75 ns=723.02
+LAP 2 89 cyc=1355.09 ins=630.73 miss=1.031 br=46.73 rdc=1340.37 ns=725.52
+LAP 2 91 cyc=1339.03 ins=643.37 miss=1.021 br=47.55 rdc=1325.43 ns=717.43
+LAP 2 93 cyc=1365.09 ins=657.68 miss=1.023 br=48.59 rdc=1350.53 ns=731.18
+LAP 2 95 cyc=1416.02 ins=672.38 miss=1.027 br=49.68 rdc=1389.71 ns=758.85
+LAP 2 97 cyc=1481.93 ins=686.02 miss=1.036 br=50.66 rdc=1466.07 ns=794.44
+LAP 2 99 cyc=1490.78 ins=699.79 miss=1.028 br=51.60 rdc=1464.21 ns=800.60
+LAP 2 101 cyc=1511.68 ins=713.72 miss=1.023 br=52.60 rdc=1495.00 ns=809.27
+LAP 2 103 cyc=1510.10 ins=727.38 miss=1.020 br=53.55 rdc=1496.70 ns=810.19
+LAP 2 105 cyc=1544.37 ins=741.97 miss=1.026 br=54.62 rdc=1529.34 ns=827.85
+LAP 2 107 cyc=1567.78 ins=758.31 miss=1.094 br=55.86 rdc=625.47 ns=859.02
+LAP 2 109 cyc=1567.67 ins=769.45 miss=1.049 br=56.57 rdc=1538.74 ns=840.52
+LAP 2 111 cyc=1710.71 ins=785.63 miss=1.049 br=57.83 rdc=1690.51 ns=915.27
+LAP 2 113 cyc=1692.11 ins=798.40 miss=1.034 br=58.68 rdc=1674.89 ns=907.69
+LAP 2 115 cyc=1714.81 ins=812.57 miss=1.032 br=59.70 rdc=1696.79 ns=920.69
+LAP 2 117 cyc=1688.51 ins=825.36 miss=1.018 br=60.55 rdc=1676.53 ns=907.61
+LAP 2 119 cyc=1727.79 ins=839.36 miss=1.019 br=61.54 rdc=1715.76 ns=928.94
+LAP 2 121 cyc=1802.41 ins=853.36 miss=1.016 br=62.54 rdc=1788.23 ns=968.27
+LAP 2 123 cyc=1818.97 ins=867.35 miss=1.014 br=63.54 rdc=1805.28 ns=977.52
+LAP 2 125 cyc=1836.47 ins=881.36 miss=1.017 br=64.54 rdc=1821.50 ns=987.44
+LAP 2 127 cyc=1850.23 ins=895.38 miss=1.019 br=65.55 rdc=1836.36 ns=994.69
+LAP 2 129 cyc=1881.93 ins=909.38 miss=1.023 br=66.55 rdc=1862.52 ns=1009.86
+LAP 2 131 cyc=1913.49 ins=924.00 miss=1.027 br=67.63 rdc=1894.45 ns=1028.03
+LAP 2 133 cyc=1909.59 ins=937.38 miss=1.018 br=68.55 rdc=1891.02 ns=1026.44
+LAP 2 135 cyc=2008.82 ins=951.46 miss=1.020 br=69.57 rdc=1995.09 ns=1080.03
+LAP 2 137 cyc=2038.54 ins=965.46 miss=1.022 br=70.58 rdc=2022.90 ns=1094.94
+LAP 2 139 cyc=2054.53 ins=979.78 miss=1.026 br=71.61 rdc=2038.61 ns=1103.53
+LAP 2 141 cyc=2055.11 ins=996.35 miss=1.051 br=72.81 rdc=1416.57 ns=1111.53
+LAP 2 143 cyc=2080.63 ins=1007.37 miss=1.019 br=73.55 rdc=2067.74 ns=1119.19
+LAP 2 145 cyc=2155.25 ins=1021.38 miss=1.020 br=74.55 rdc=2143.05 ns=1159.95
+LAP 2 147 cyc=2167.50 ins=1035.38 miss=1.017 br=75.55 rdc=2156.89 ns=1167.28
+LAP 2 149 cyc=2183.12 ins=1049.37 miss=1.018 br=76.55 rdc=2170.81 ns=1175.11
+LAP 2 151 cyc=2237.56 ins=1066.38 miss=1.046 br=77.83 rdc=2215.50 ns=1204.86
+LAP 2 153 cyc=2268.01 ins=1079.04 miss=1.024 br=78.71 rdc=2244.17 ns=1214.61
+LAP 2 155 cyc=2270.36 ins=1092.40 miss=1.029 br=79.67 rdc=2255.57 ns=1220.78
+LAP 2 157 cyc=2284.17 ins=1107.01 miss=1.044 br=80.86 rdc=2266.98 ns=1234.86
+LAP 2 159 cyc=2380.63 ins=1122.11 miss=1.040 br=81.80 rdc=2362.63 ns=1293.62
+LAP 3 1 cyc=16.14 ins=10.58 miss=0.004 br=2.30 rdc=6.03 ns=3.33
+LAP 3 4 cyc=39.60 ins=30.58 miss=0.004 br=3.30 rdc=30.11 ns=16.33
+LAP 3 7 cyc=63.86 ins=50.58 miss=0.004 br=4.30 rdc=54.15 ns=29.33
+LAP 3 10 cyc=88.50 ins=70.58 miss=0.005 br=5.30 rdc=78.51 ns=42.50
+LAP 3 13 cyc=115.99 ins=90.58 miss=0.004 br=6.30 rdc=105.81 ns=57.25
+LAP 3 16 cyc=145.89 ins=110.58 miss=0.005 br=7.30 rdc=135.07 ns=73.25
+LAP 3 19 cyc=144.37 ins=130.58 miss=0.005 br=8.30 rdc=134.61 ns=72.92
+LAP 3 22 cyc=193.36 ins=150.58 miss=0.006 br=9.30 rdc=178.54 ns=96.75
+LAP 3 25 cyc=235.14 ins=170.58 miss=0.006 br=10.30 rdc=223.97 ns=121.34
+LAP 3 28 cyc=268.25 ins=190.79 miss=0.011 br=11.32 rdc=250.39 ns=136.25
+LAP 3 31 cyc=278.82 ins=210.58 miss=0.004 br=12.30 rdc=268.97 ns=145.67
+LAP 3 34 cyc=300.16 ins=230.58 miss=0.006 br=13.30 rdc=287.53 ns=157.17
+LAP 3 37 cyc=439.31 ins=250.99 miss=0.010 br=14.35 rdc=424.15 ns=230.17
+LAP 3 40 cyc=473.47 ins=270.99 miss=0.012 br=15.35 rdc=458.13 ns=248.01
+LAP 3 43 cyc=496.11 ins=291.41 miss=0.011 br=16.40 rdc=482.15 ns=261.09
+LAP 3 46 cyc=505.71 ins=310.99 miss=0.010 br=17.35 rdc=491.41 ns=266.17
+LAP 3 49 cyc=701.48 ins=332.24 miss=1.017 br=18.48 rdc=688.90 ns=372.93
+LAP 3 52 cyc=564.56 ins=350.99 miss=1.023 br=19.35 rdc=550.25 ns=297.92
+LAP 3 55 cyc=612.78 ins=370.99 miss=1.010 br=20.35 rdc=598.73 ns=324.17
+LAP 3 58 cyc=784.09 ins=390.79 miss=1.011 br=21.32 rdc=761.97 ns=412.59
+LAP 3 61 cyc=811.34 ins=410.99 miss=1.019 br=22.35 rdc=794.18 ns=429.93
+LAP 3 64 cyc=842.11 ins=433.05 miss=0.020 br=23.52 rdc=825.13 ns=446.76
+LAP 3 67 cyc=842.49 ins=451.20 miss=1.310 br=24.40 rdc=824.37 ns=446.43
+LAP 3 70 cyc=870.04 ins=472.84 miss=1.655 br=25.52 rdc=854.40 ns=462.51
+LAP 3 73 cyc=1062.33 ins=493.13 miss=1.021 br=26.52 rdc=1051.93 ns=569.26
+LAP 3 76 cyc=871.28 ins=510.58 miss=1.007 br=27.30 rdc=849.11 ns=463.68
+LAP 3 79 cyc=989.27 ins=533.36 miss=1.015 br=28.55 rdc=977.75 ns=529.26
+LAP 3 82 cyc=1127.32 ins=553.36 miss=1.016 br=29.55 rdc=1116.24 ns=604.10
+LAP 3 85 cyc=1157.28 ins=573.36 miss=1.018 br=30.55 rdc=1128.52 ns=620.27
+LAP 3 88 cyc=1155.67 ins=593.10 miss=1.019 br=31.52 rdc=1134.55 ns=619.85
+LAP 3 91 cyc=1248.77 ins=613.07 miss=1.016 br=32.53 rdc=1236.70 ns=669.35
+LAP 3 94 cyc=1191.48 ins=633.36 miss=1.016 br=33.55 rdc=1180.25 ns=638.77
+LAP 3 97 cyc=1397.17 ins=653.36 miss=1.019 br=34.54 rdc=1382.93 ns=748.52
+LAP 3 100 cyc=1270.68 ins=673.77 miss=1.028 br=35.60 rdc=1256.27 ns=680.02
+LAP 3 103 cyc=1317.23 ins=693.47 miss=1.023 br=36.58 rdc=1300.45 ns=704.18
+LAP 3 106 cyc=1510.41 ins=713.98 miss=1.029 br=37.63 rdc=1492.03 ns=807.69
+LAP 3 109 cyc=1522.81 ins=733.76 miss=1.024 br=38.60 rdc=1508.03 ns=816.35
+LAP 3 112 cyc=1524.89 ins=753.36 miss=1.019 br=39.55 rdc=1507.61 ns=816.52
+LAP 3 115 cyc=1559.78 ins=773.98 miss=1.027 br=40.61 rdc=1542.56 ns=836.52
+LAP 3 118 cyc=1582.97 ins=794.69 miss=1.038 br=41.71 rdc=1562.57 ns=850.35
+LAP 3 121 cyc=1708.32 ins=813.88 miss=1.024 br=42.63 rdc=1693.59 ns=916.69
+LAP 3 124 cyc=1644.06 ins=834.61 miss=1.029 br=43.70 rdc=1629.51 ns=882.02
+LAP 3 127 cyc=1655.46 ins=853.49 miss=1.021 br=44.58 rdc=1641.76 ns=888.69
+LAP 3 130 cyc=1872.53 ins=875.00 miss=1.034 br=45.76 rdc=1849.66 ns=1006.78
+LAP 3 133 cyc=1891.92 ins=894.76 miss=1.038 br=46.74 rdc=1837.90 ns=1019.36
+LAP 3 136 cyc=1905.26 ins=914.54 miss=1.028 br=47.71 rdc=1890.56 ns=1023.28
+LAP 3 139 cyc=1937.49 ins=935.04 miss=1.033 br=48.76 rdc=1923.02 ns=1041.03
+LAP 3 142 cyc=1915.44 ins=953.78 miss=1.025 br=49.60 rdc=1900.38 ns=1028.69
+LAP 3 145 cyc=2067.63 ins=975.43 miss=1.032 br=50.81 rdc=2044.87 ns=1110.28
+LAP 3 148 cyc=2025.43 ins=995.43 miss=1.039 br=51.81 rdc=2001.92 ns=1088.53
+LAP 3 151 cyc=2058.67 ins=1016.86 miss=1.044 br=52.99 rdc=2017.72 ns=1110.69
+LAP 3 154 cyc=2216.32 ins=1035.90 miss=1.028 br=53.77 rdc=2201.16 ns=1191.45
+LAP 3 157 cyc=2238.85 ins=1055.94 miss=1.038 br=54.79 rdc=2224.16 ns=1203.78
+LAP 3 160 cyc=2266.74 ins=1075.49 miss=1.030 br=55.82 rdc=2251.79 ns=1218.70
+LAP 4 1 cyc=15.16 ins=10.58 miss=0.005 br=2.30 rdc=6.04 ns=3.33
+LAP 4 5 cyc=35.62 ins=36.58 miss=0.005 br=3.30 rdc=25.16 ns=13.67
+LAP 4 9 cyc=65.17 ins=62.58 miss=0.004 br=4.30 rdc=54.21 ns=29.33
+LAP 4 13 cyc=90.19 ins=88.58 miss=0.004 br=5.30 rdc=79.39 ns=43.00
+LAP 4 17 cyc=115.32 ins=114.58 miss=0.004 br=6.30 rdc=104.21 ns=56.50
+LAP 4 21 cyc=227.08 ins=140.58 miss=0.006 br=7.30 rdc=214.08 ns=115.92
+LAP 4 25 cyc=316.40 ins=166.58 miss=0.007 br=8.30 rdc=303.93 ns=164.67
+LAP 4 29 cyc=383.19 ins=192.99 miss=0.011 br=9.35 rdc=370.19 ns=200.42
+LAP 4 33 cyc=415.39 ins=218.58 miss=0.007 br=10.30 rdc=404.00 ns=218.67
+LAP 4 37 cyc=460.73 ins=244.99 miss=0.010 br=11.35 rdc=447.72 ns=242.59
+LAP 4 41 cyc=521.45 ins=270.58 miss=0.005 br=12.30 rdc=509.84 ns=276.01
+LAP 4 45 cyc=580.89 ins=296.79 miss=0.010 br=13.32 rdc=568.41 ns=307.76
+LAP 4 49 cyc=673.65 ins=322.58 miss=0.007 br=14.30 rdc=662.29 ns=358.51
+LAP 4 53 cyc=721.32 ins=348.58 miss=0.006 br=15.30 rdc=708.97 ns=384.26
+LAP 4 57 cyc=784.71 ins=375.41 miss=0.012 br=16.40 rdc=768.48 ns=416.09
+LAP 4 61 cyc=807.89 ins=401.82 miss=0.014 br=17.45 rdc=795.68 ns=430.76
+LAP 4 65 cyc=901.79 ins=429.30 miss=2.010 br=18.54 rdc=887.73 ns=480.60
+LAP 4 69 cyc=956.52 ins=455.76 miss=1.032 br=19.60 rdc=940.91 ns=509.51
+LAP 4 73 cyc=1072.25 ins=481.92 miss=1.032 br=20.63 rdc=1040.28 ns=572.43
+LAP 4 77 cyc=1108.28 ins=507.36 miss=1.022 br=21.54 rdc=1081.77 ns=585.60
+LAP 4 81 cyc=1161.29 ins=533.73 miss=1.028 br=22.60 rdc=1144.50 ns=619.77
+LAP 4 85 cyc=1186.93 ins=559.77 miss=0.030 br=23.60 rdc=1169.06 ns=635.02
+LAP 4 89 cyc=1279.76 ins=586.17 miss=1.451 br=24.65 rdc=1231.54 ns=685.10
+LAP 4 93 cyc=1322.46 ins=612.39 miss=1.069 br=25.67 rdc=1299.51 ns=708.18
+LAP 4 97 cyc=1400.13 ins=639.12 miss=1.702 br=26.74 rdc=1375.38 ns=757.10
+LAP 4 101 cyc=1427.23 ins=664.68 miss=1.046 br=27.69 rdc=1380.22 ns=765.77
+LAP 4 105 cyc=1475.02 ins=689.34 miss=1.016 br=28.54 rdc=1463.23 ns=792.02
+LAP 4 109 cyc=1498.50 ins=715.37 miss=1.018 br=29.55 rdc=1486.99 ns=805.19
+LAP 4 113 cyc=1584.80 ins=741.37 miss=1.018 br=30.54 rdc=1570.65 ns=850.19
+LAP 4 117 cyc=1628.89 ins=767.36 miss=1.016 br=31.54 rdc=1616.93 ns=875.02
+LAP 4 121 cyc=1757.53 ins=796.19 miss=1.028 br=32.93 rdc=1741.43 ns=943.52
+LAP 4 125 cyc=1778.28 ins=819.99 miss=1.029 br=33.63 rdc=1762.78 ns=954.27
+LAP 4 129 cyc=1850.17 ins=845.78 miss=1.028 br=34.60 rdc=1820.65 ns=991.86
+LAP 4 133 cyc=1870.33 ins=871.74 miss=1.024 br=35.60 rdc=1853.34 ns=1003.19
+LAP 4 137 cyc=1946.02 ins=897.57 miss=1.021 br=36.57 rdc=1931.29 ns=1045.28
+LAP 4 141 cyc=2018.61 ins=923.78 miss=1.022 br=37.61 rdc=2003.62 ns=1084.44
+LAP 4 145 cyc=2138.99 ins=949.96 miss=1.023 br=38.62 rdc=2124.68 ns=1150.03
+LAP 4 149 cyc=2146.62 ins=975.55 miss=1.023 br=39.58 rdc=2131.21 ns=1153.61
+LAP 4 153 cyc=2203.05 ins=1004.09 miss=1.040 br=40.79 rdc=2177.36 ns=1183.28
+LAP 4 157 cyc=2229.18 ins=1028.21 miss=1.028 br=41.68 rdc=2211.30 ns=1198.20
+LAP 5 1 cyc=15.77 ins=10.58 miss=0.004 br=2.30 rdc=6.06 ns=3.33
+LAP 5 6 cyc=48.69 ins=42.58 miss=0.005 br=3.30 rdc=39.16 ns=21.25
+LAP 5 11 cyc=81.92 ins=74.58 miss=0.004 br=4.30 rdc=72.26 ns=39.17
+LAP 5 16 cyc=156.92 ins=106.58 miss=0.005 br=5.30 rdc=146.79 ns=79.50
+LAP 5 21 cyc=209.30 ins=138.58 miss=0.004 br=6.30 rdc=198.92 ns=107.67
+LAP 5 26 cyc=308.32 ins=170.58 miss=0.005 br=7.30 rdc=297.70 ns=161.25
+LAP 5 31 cyc=383.62 ins=202.58 miss=0.009 br=8.30 rdc=369.63 ns=200.09
+LAP 5 36 cyc=422.73 ins=234.58 miss=0.004 br=9.30 rdc=412.03 ns=223.01
+LAP 5 41 cyc=518.43 ins=266.79 miss=0.008 br=10.32 rdc=505.09 ns=273.42
+LAP 5 46 cyc=592.01 ins=299.41 miss=0.010 br=11.40 rdc=580.23 ns=314.09
+LAP 5 51 cyc=711.17 ins=333.35 miss=0.017 br=12.55 rdc=697.80 ns=377.76
+LAP 5 56 cyc=743.24 ins=362.58 miss=0.008 br=13.30 rdc=729.73 ns=395.01
+LAP 5 61 cyc=794.59 ins=394.58 miss=0.008 br=14.30 rdc=780.61 ns=423.76
+LAP 5 66 cyc=875.56 ins=426.58 miss=0.008 br=15.30 rdc=860.00 ns=466.26
+LAP 5 71 cyc=950.21 ins=461.35 miss=0.016 br=16.54 rdc=924.86 ns=500.60
+LAP 5 76 cyc=1058.70 ins=493.06 miss=0.016 br=17.53 rdc=1045.86 ns=566.18
+LAP 5 81 cyc=1161.88 ins=525.36 miss=1.026 br=18.55 rdc=1127.28 ns=619.27
+LAP 5 86 cyc=1228.67 ins=557.47 miss=1.024 br=19.58 rdc=1214.30 ns=657.35
+LAP 5 91 cyc=1293.88 ins=589.07 miss=1.016 br=20.60 rdc=1280.34 ns=692.93
+LAP 5 96 cyc=1390.41 ins=621.38 miss=1.023 br=21.55 rdc=1375.19 ns=744.35
+LAP 5 101 cyc=1452.91 ins=653.38 miss=1.018 br=22.55 rdc=1428.56 ns=777.52
+LAP 5 106 cyc=1482.29 ins=685.52 miss=0.023 br=23.58 rdc=1466.76 ns=795.44
+LAP 5 111 cyc=1614.69 ins=718.60 miss=1.032 br=24.73 rdc=1598.73 ns=865.44
+LAP 5 116 cyc=1670.41 ins=749.90 miss=1.031 br=25.63 rdc=1653.20 ns=894.77
+LAP 5 121 cyc=1779.33 ins=782.40 miss=1.030 br=26.68 rdc=1762.54 ns=954.94
+LAP 5 126 cyc=1833.62 ins=814.71 miss=1.033 br=27.70 rdc=1815.45 ns=983.69
+LAP 5 131 cyc=1894.48 ins=846.17 miss=1.028 br=28.65 rdc=1859.85 ns=1017.53
+LAP 5 136 cyc=1960.87 ins=878.71 miss=1.029 br=29.70 rdc=1946.73 ns=1056.53
+LAP 5 141 cyc=2060.72 ins=911.44 miss=1.034 br=30.84 rdc=2046.75 ns=1107.78
+LAP 5 146 cyc=2101.51 ins=941.57 miss=1.021 br=31.57 rdc=2087.45 ns=1129.86
+LAP 5 151 cyc=2170.13 ins=973.57 miss=1.026 br=32.57 rdc=2152.12 ns=1166.36
+LAP 5 156 cyc=2291.81 ins=1009.01 miss=1.053 br=33.90 rdc=2247.29 ns=1228.45
+LAP 6 1 cyc=16.37 ins=10.58 miss=0.005 br=2.30 rdc=7.09 ns=3.92
+LAP 6 7 cyc=43.86 ins=48.58 miss=0.005 br=3.30 rdc=34.04 ns=18.42
+LAP 6 13 cyc=80.95 ins=86.58 miss=0.009 br=4.30 rdc=69.82 ns=37.83
+LAP 6 19 cyc=172.88 ins=124.58 miss=0.007 br=5.30 rdc=161.41 ns=87.42
+LAP 6 25 cyc=305.82 ins=162.58 miss=0.005 br=6.30 rdc=293.08 ns=158.75
+LAP 6 31 cyc=364.29 ins=200.58 miss=0.005 br=7.30 rdc=351.50 ns=190.34
+LAP 6 37 cyc=438.44 ins=238.58 miss=0.007 br=8.30 rdc=427.22 ns=231.26
+LAP 6 43 cyc=550.71 ins=276.99 miss=0.011 br=9.35 rdc=536.21 ns=290.34
+LAP 6 49 cyc=667.31 ins=314.99 miss=0.009 br=10.35 rdc=652.91 ns=353.59
+LAP 6 55 cyc=709.66 ins=352.99 miss=0.015 br=11.35 rdc=689.78 ns=373.59
+LAP 6 61 cyc=786.93 ins=390.58 miss=0.007 br=12.30 rdc=771.98 ns=418.01
+LAP 6 67 cyc=891.22 ins=428.58 miss=0.008 br=13.30 rdc=872.36 ns=474.68
+LAP 6 73 cyc=1024.16 ins=469.13 miss=0.017 br=14.52 rdc=1004.45 ns=543.76
+LAP 6 79 cyc=1069.59 ins=507.28 miss=0.023 br=15.55 rdc=1052.40 ns=569.68
+LAP 6 85 cyc=1155.41 ins=545.78 miss=0.022 br=16.59 rdc=1142.63 ns=618.52
+LAP 6 91 cyc=1254.20 ins=583.88 miss=0.025 br=17.59 rdc=1232.10 ns=671.35
+LAP 6 97 cyc=1430.50 ins=621.13 miss=1.018 br=18.53 rdc=1417.48 ns=767.52
+LAP 6 103 cyc=1474.95 ins=659.38 miss=1.024 br=19.55 rdc=1454.76 ns=791.02
+LAP 6 109 cyc=1525.08 ins=697.78 miss=1.020 br=20.60 rdc=1509.80 ns=817.27
+LAP 6 115 cyc=1541.51 ins=735.38 miss=1.018 br=21.55 rdc=1528.60 ns=827.35
+LAP 6 121 cyc=1775.62 ins=773.34 miss=1.016 br=22.54 rdc=1762.29 ns=953.86
+LAP 6 127 cyc=1755.24 ins=811.38 miss=0.018 br=23.55 rdc=1741.44 ns=942.52
+LAP 6 133 cyc=1859.06 ins=849.88 miss=1.024 br=24.63 rdc=1843.80 ns=998.03
+LAP 6 139 cyc=1943.09 ins=887.36 miss=1.022 br=25.55 rdc=1927.42 ns=1043.86
+LAP 6 145 cyc=2127.26 ins=925.48 miss=1.022 br=26.58 rdc=2112.93 ns=1143.53
+LAP 6 151 cyc=2073.77 ins=964.29 miss=1.028 br=27.65 rdc=2058.12 ns=1113.94
+LAP 6 157 cyc=2188.96 ins=1001.36 miss=1.021 br=28.55 rdc=2172.93 ns=1177.11
+LAP 8 1 cyc=15.58 ins=10.58 miss=0.004 br=2.30 rdc=6.02 ns=3.33
+LAP 8 9 cyc=67.97 ins=60.58 miss=0.004 br=3.30 rdc=58.08 ns=31.50
+LAP 8 17 cyc=154.47 ins=110.58 miss=0.004 br=4.30 rdc=143.72 ns=77.84
+LAP 8 25 cyc=268.65 ins=160.58 miss=0.004 br=5.30 rdc=256.75 ns=139.00
+LAP 8 33 cyc=374.11 ins=210.58 miss=0.004 br=6.30 rdc=362.82 ns=196.50
+LAP 8 41 cyc=520.81 ins=260.58 miss=0.004 br=7.30 rdc=509.37 ns=275.76
+LAP 8 49 cyc=682.46 ins=310.58 miss=0.005 br=8.30 rdc=670.90 ns=363.18
+LAP 8 57 cyc=725.54 ins=360.58 miss=0.005 br=9.30 rdc=713.20 ns=386.51
+LAP 8 65 cyc=877.71 ins=413.05 miss=0.015 br=10.53 rdc=862.70 ns=467.10
+LAP 8 73 cyc=1052.88 ins=463.93 miss=0.028 br=11.63 rdc=1021.98 ns=564.01
+LAP 8 81 cyc=1089.16 ins=513.35 miss=0.019 br=12.54 rdc=1076.42 ns=582.68
+LAP 8 89 cyc=1232.08 ins=563.54 miss=0.021 br=13.58 rdc=1217.58 ns=659.10
+LAP 8 97 cyc=1383.89 ins=613.35 miss=0.018 br=14.54 rdc=1368.53 ns=741.60
+LAP 8 105 cyc=1455.43 ins=663.99 miss=0.039 br=15.64 rdc=1426.20 ns=781.10
+LAP 8 113 cyc=1578.41 ins=713.34 miss=0.017 br=16.54 rdc=1564.87 ns=847.02
+LAP 8 121 cyc=1742.82 ins=763.37 miss=0.021 br=17.54 rdc=1725.73 ns=934.27
+LAP 8 129 cyc=1839.66 ins=813.87 miss=1.022 br=18.62 rdc=1824.31 ns=987.61
+LAP 8 137 cyc=1989.57 ins=864.38 miss=1.034 br=19.68 rdc=1958.02 ns=1067.36
+LAP 8 145 cyc=2149.66 ins=914.59 miss=1.032 br=20.70 rdc=2131.55 ns=1155.20
+LAP 8 153 cyc=2173.71 ins=963.39 miss=1.022 br=21.55 rdc=2155.75 ns=1166.86
+LAP 12 1 cyc=14.89 ins=10.58 miss=0.004 br=2.30 rdc=6.02 ns=3.33
+LAP 12 13 cyc=101.09 ins=84.58 miss=0.006 br=3.30 rdc=91.25 ns=49.42
+LAP 12 25 cyc=160.33 ins=158.58 miss=0.005 br=4.30 rdc=147.36 ns=79.75
+LAP 12 37 cyc=437.13 ins=232.99 miss=0.009 br=5.35 rdc=424.00 ns=229.59
+LAP 12 49 cyc=624.48 ins=306.58 miss=0.006 br=6.30 rdc=610.99 ns=330.84
+LAP 12 61 cyc=779.86 ins=380.58 miss=0.008 br=7.30 rdc=766.81 ns=415.09
+LAP 12 73 cyc=975.44 ins=457.05 miss=0.013 br=8.52 rdc=954.33 ns=521.10
+LAP 12 85 cyc=1148.16 ins=531.36 miss=0.018 br=9.54 rdc=1133.80 ns=613.68
+LAP 12 97 cyc=1330.84 ins=605.27 miss=0.015 br=10.55 rdc=1317.13 ns=712.93
+LAP 12 109 cyc=1502.05 ins=679.88 miss=0.021 br=11.62 rdc=1480.47 ns=805.52
+LAP 12 121 cyc=1664.64 ins=753.55 miss=0.026 br=12.57 rdc=1647.41 ns=892.77
+LAP 12 133 cyc=1849.96 ins=828.17 miss=0.037 br=13.65 rdc=1831.40 ns=994.02
+LAP 12 145 cyc=2016.78 ins=902.17 miss=0.026 br=14.65 rdc=2000.38 ns=1084.11
+LAP 12 157 cyc=2189.38 ins=976.17 miss=0.028 br=15.66 rdc=2171.24 ns=1179.70
+LAP 1 1 cyc=16.40 ins=10.58 miss=0.004 br=2.30 rdc=6.08 ns=3.33
+LAP 1 2 cyc=30.58 ins=18.58 miss=0.004 br=3.30 rdc=21.09 ns=11.42
+LAP 1 3 cyc=37.72 ins=26.58 miss=0.005 br=4.30 rdc=26.25 ns=14.25
+LAP 1 4 cyc=40.28 ins=34.58 miss=0.005 br=5.30 rdc=30.01 ns=16.33
+LAP 1 5 cyc=44.38 ins=42.58 miss=0.004 br=6.30 rdc=34.03 ns=18.50
+LAP 1 6 cyc=49.77 ins=50.58 miss=0.005 br=7.30 rdc=38.51 ns=20.92
+LAP 1 7 cyc=52.80 ins=58.58 miss=0.005 br=8.30 rdc=42.45 ns=23.08
+LAP 1 8 cyc=57.41 ins=66.58 miss=0.004 br=9.30 rdc=46.45 ns=25.17
+LAP 1 9 cyc=60.29 ins=74.58 miss=0.004 br=10.30 rdc=50.48 ns=27.33
+LAP 1 10 cyc=65.42 ins=82.58 miss=0.005 br=11.30 rdc=54.57 ns=29.58
+LAP 1 11 cyc=68.52 ins=90.58 miss=0.004 br=12.30 rdc=58.47 ns=31.67
+LAP 1 12 cyc=72.77 ins=98.58 miss=0.004 br=13.30 rdc=62.43 ns=33.83
+LAP 1 13 cyc=83.22 ins=106.58 miss=0.004 br=14.30 rdc=72.91 ns=39.50
+LAP 1 14 cyc=87.40 ins=114.58 miss=0.004 br=15.30 rdc=77.02 ns=41.75
+LAP 1 15 cyc=90.73 ins=122.58 miss=0.005 br=16.30 rdc=80.85 ns=43.83
+LAP 1 16 cyc=95.40 ins=130.58 miss=0.004 br=17.30 rdc=84.96 ns=46.00
+LAP 1 17 cyc=109.83 ins=138.58 miss=1.004 br=18.30 rdc=98.64 ns=53.50
+LAP 1 18 cyc=112.63 ins=146.58 miss=1.004 br=19.30 rdc=102.55 ns=55.58
+LAP 1 19 cyc=116.32 ins=154.58 miss=1.004 br=20.30 rdc=106.57 ns=57.67
+LAP 1 20 cyc=120.18 ins=162.58 miss=1.004 br=21.30 rdc=110.55 ns=59.92
+LAP 1 21 cyc=124.78 ins=170.58 miss=1.005 br=22.30 rdc=114.49 ns=62.00
+LAP 1 22 cyc=118.91 ins=178.58 miss=0.005 br=23.30 rdc=108.91 ns=59.08
+LAP 1 23 cyc=131.80 ins=186.58 miss=1.004 br=24.30 rdc=122.53 ns=66.33
+LAP 1 24 cyc=147.82 ins=194.58 miss=2.004 br=25.30 rdc=137.71 ns=74.59
+LAP 1 25 cyc=153.36 ins=202.58 miss=2.005 br=26.30 rdc=141.82 ns=76.84
+LAP 1 26 cyc=144.58 ins=210.58 miss=1.004 br=27.30 rdc=134.51 ns=72.92
+LAP 1 27 cyc=148.87 ins=218.58 miss=1.005 br=28.30 rdc=138.59 ns=75.09
+LAP 1 28 cyc=152.52 ins=226.58 miss=1.004 br=29.30 rdc=142.49 ns=77.25
+LAP 1 29 cyc=158.02 ins=234.58 miss=1.006 br=30.30 rdc=146.95 ns=79.67
+LAP 1 30 cyc=160.90 ins=242.58 miss=1.004 br=31.30 rdc=150.64 ns=81.59
+LAP 1 31 cyc=164.59 ins=250.58 miss=1.005 br=32.30 rdc=154.54 ns=83.75
+LAP 1 32 cyc=169.97 ins=258.58 miss=1.005 br=33.30 rdc=158.62 ns=85.92
+LAP 1 33 cyc=177.27 ins=266.58 miss=1.006 br=34.30 rdc=162.76 ns=88.25
+LAP 1 34 cyc=183.77 ins=274.79 miss=1.007 br=35.30 rdc=167.10 ns=90.59
+LAP 1 35 cyc=181.12 ins=282.58 miss=1.005 br=36.30 rdc=170.61 ns=92.50
+LAP 1 36 cyc=186.99 ins=290.58 miss=1.005 br=37.30 rdc=174.83 ns=94.75
+LAP 1 37 cyc=196.33 ins=298.58 miss=1.006 br=38.30 rdc=178.73 ns=97.17
+LAP 1 38 cyc=194.34 ins=306.58 miss=1.004 br=39.30 rdc=182.93 ns=99.25
+LAP 1 39 cyc=197.29 ins=314.58 miss=1.005 br=40.30 rdc=186.66 ns=101.25
+LAP 1 40 cyc=203.32 ins=322.58 miss=1.005 br=41.30 rdc=191.12 ns=103.59
+LAP 1 41 cyc=205.42 ins=330.58 miss=1.007 br=42.30 rdc=194.79 ns=105.67
+LAP 1 42 cyc=209.98 ins=338.58 miss=1.005 br=43.30 rdc=198.71 ns=107.75
+LAP 1 43 cyc=214.69 ins=346.58 miss=1.005 br=44.30 rdc=202.74 ns=109.84
+LAP 1 44 cyc=217.36 ins=354.58 miss=1.008 br=45.30 rdc=206.85 ns=112.00
+LAP 1 45 cyc=221.40 ins=362.58 miss=1.005 br=46.30 rdc=210.78 ns=114.17
+LAP 1 46 cyc=227.81 ins=370.58 miss=1.006 br=47.30 rdc=215.12 ns=116.75
+LAP 1 47 cyc=229.67 ins=378.58 miss=1.004 br=48.30 rdc=218.83 ns=118.42
+LAP 1 48 cyc=234.77 ins=386.58 miss=1.004 br=49.30 rdc=222.83 ns=120.67
+LAP 1 49 cyc=238.47 ins=394.58 miss=1.005 br=50.30 rdc=226.66 ns=122.75
+LAP 1 50 cyc=248.13 ins=402.79 miss=1.008 br=51.32 rdc=231.53 ns=127.25
+LAP 1 51 cyc=244.33 ins=410.58 miss=1.004 br=52.30 rdc=234.47 ns=127.09
+LAP 1 52 cyc=248.85 ins=418.58 miss=1.004 br=53.30 rdc=238.47 ns=129.09
+LAP 1 53 cyc=252.84 ins=426.58 miss=1.004 br=54.30 rdc=242.52 ns=131.25
+LAP 1 54 cyc=257.16 ins=434.58 miss=1.004 br=55.30 rdc=246.42 ns=133.42
+LAP 1 55 cyc=260.43 ins=442.58 miss=1.004 br=56.30 rdc=250.48 ns=135.59
+LAP 1 56 cyc=264.04 ins=450.58 miss=1.004 br=57.30 rdc=254.47 ns=137.84
+LAP 1 57 cyc=268.52 ins=458.58 miss=1.004 br=58.30 rdc=258.48 ns=139.92
+LAP 1 58 cyc=272.96 ins=466.58 miss=1.004 br=59.30 rdc=262.47 ns=142.25
+LAP 1 59 cyc=276.59 ins=474.58 miss=1.004 br=60.30 rdc=266.57 ns=144.25
+LAP 1 60 cyc=280.29 ins=482.58 miss=1.004 br=61.30 rdc=270.65 ns=146.50
+LAP 1 61 cyc=285.14 ins=490.58 miss=1.005 br=62.30 rdc=274.48 ns=148.67
+LAP 1 62 cyc=288.20 ins=498.58 miss=1.004 br=63.30 rdc=278.47 ns=150.67
+LAP 1 63 cyc=293.03 ins=506.58 miss=1.003 br=64.30 rdc=282.69 ns=153.09
+LAP 1 64 cyc=296.27 ins=514.58 miss=1.004 br=65.30 rdc=286.51 ns=155.09
+LAP 1 65 cyc=300.92 ins=522.58 miss=1.004 br=66.30 rdc=290.67 ns=157.34
+LAP 1 66 cyc=306.40 ins=530.58 miss=1.008 br=67.30 rdc=295.17 ns=160.17
+LAP 1 67 cyc=315.72 ins=538.79 miss=1.010 br=68.32 rdc=299.22 ns=162.00
+LAP 1 68 cyc=313.88 ins=546.58 miss=1.004 br=69.30 rdc=303.11 ns=164.09
+LAP 1 69 cyc=318.41 ins=554.58 miss=1.003 br=70.30 rdc=307.19 ns=166.34
+LAP 1 70 cyc=329.73 ins=562.79 miss=1.008 br=71.30 rdc=311.64 ns=168.75
+LAP 1 71 cyc=333.14 ins=570.79 miss=1.008 br=72.32 rdc=318.85 ns=172.67
+LAP 1 72 cyc=329.85 ins=578.58 miss=1.004 br=73.30 rdc=319.07 ns=172.84
+LAP 1 73 cyc=332.99 ins=586.58 miss=1.005 br=74.30 rdc=323.02 ns=174.92
+LAP 1 74 cyc=336.27 ins=594.58 miss=1.006 br=75.30 rdc=326.42 ns=176.75
+LAP 1 75 cyc=352.57 ins=602.99 miss=1.008 br=76.35 rdc=331.60 ns=182.92
+LAP 1 76 cyc=349.73 ins=610.58 miss=1.004 br=77.30 rdc=335.13 ns=181.59
+LAP 1 77 cyc=356.77 ins=618.79 miss=1.007 br=78.32 rdc=340.06 ns=186.50
+LAP 1 78 cyc=354.09 ins=626.58 miss=1.005 br=79.30 rdc=343.31 ns=185.92
+LAP 1 79 cyc=369.25 ins=634.99 miss=1.008 br=80.32 rdc=350.86 ns=190.42
+LAP 1 80 cyc=365.35 ins=642.58 miss=1.006 br=81.30 rdc=351.47 ns=190.59
+LAP 1 81 cyc=377.25 ins=651.00 miss=1.012 br=82.35 rdc=356.06 ns=197.17
+LAP 1 82 cyc=369.99 ins=658.58 miss=1.005 br=83.30 rdc=359.10 ns=194.42
+LAP 1 83 cyc=377.57 ins=666.58 miss=1.008 br=84.30 rdc=363.50 ns=196.84
+LAP 1 84 cyc=384.28 ins=674.79 miss=1.008 br=85.32 rdc=367.34 ns=200.92
+LAP 1 85 cyc=393.03 ins=682.79 miss=1.007 br=86.32 rdc=371.42 ns=204.51
+LAP 1 86 cyc=388.75 ins=690.58 miss=1.008 br=87.30 rdc=375.55 ns=203.42
+LAP 1 87 cyc=396.69 ins=698.58 miss=1.008 br=88.30 rdc=379.21 ns=205.84
+LAP 1 88 cyc=405.49 ins=706.99 miss=1.007 br=89.35 rdc=387.18 ns=212.17
+LAP 1 89 cyc=414.82 ins=715.20 miss=1.013 br=90.38 rdc=388.02 ns=217.01
+LAP 1 90 cyc=402.21 ins=722.58 miss=1.004 br=91.30 rdc=390.59 ns=211.67
+LAP 1 91 cyc=404.38 ins=730.58 miss=1.004 br=92.30 rdc=394.50 ns=213.59
+LAP 1 92 cyc=409.46 ins=738.58 miss=1.004 br=93.30 rdc=399.29 ns=216.26
+LAP 1 93 cyc=415.12 ins=746.58 miss=1.004 br=94.30 rdc=403.52 ns=218.67
+LAP 1 94 cyc=417.45 ins=754.58 miss=1.004 br=95.30 rdc=407.11 ns=220.42
+LAP 1 95 cyc=423.78 ins=762.58 miss=1.005 br=96.30 rdc=410.91 ns=222.59
+LAP 1 96 cyc=428.83 ins=770.58 miss=1.006 br=97.30 rdc=415.29 ns=225.01
+LAP 1 97 cyc=432.66 ins=778.58 miss=1.005 br=98.30 rdc=419.45 ns=227.26
+LAP 1 98 cyc=437.17 ins=786.58 miss=1.004 br=99.30 rdc=423.97 ns=229.59
+LAP 1 99 cyc=437.30 ins=794.58 miss=1.004 br=100.30 rdc=426.82 ns=231.17
+LAP 1 100 cyc=442.21 ins=802.58 miss=1.004 br=101.30 rdc=431.09 ns=233.42
+LAP 1 101 cyc=444.47 ins=810.58 miss=1.005 br=102.30 rdc=434.66 ns=235.26
+LAP 1 102 cyc=448.81 ins=818.58 miss=1.005 br=103.30 rdc=438.48 ns=237.42
+LAP 1 103 cyc=453.21 ins=826.58 miss=1.005 br=104.30 rdc=442.51 ns=239.51
+LAP 1 104 cyc=458.21 ins=834.58 miss=1.005 br=105.30 rdc=447.21 ns=242.17
+LAP 1 105 cyc=461.48 ins=842.58 miss=1.005 br=106.30 rdc=450.74 ns=244.26
+LAP 1 106 cyc=465.60 ins=850.58 miss=1.004 br=107.30 rdc=454.68 ns=246.17
+LAP 1 107 cyc=468.86 ins=858.58 miss=1.006 br=108.30 rdc=458.49 ns=248.26
+LAP 1 108 cyc=473.20 ins=866.58 miss=1.005 br=109.30 rdc=462.57 ns=250.51
+LAP 1 109 cyc=477.46 ins=874.58 miss=1.005 br=110.30 rdc=466.77 ns=252.76
+LAP 1 110 cyc=494.24 ins=882.99 miss=1.010 br=111.32 rdc=475.89 ns=258.17
+LAP 1 111 cyc=495.56 ins=890.99 miss=1.014 br=112.35 rdc=474.65 ns=261.09
+LAP 1 112 cyc=511.41 ins=901.08 miss=1.025 br=113.53 rdc=479.90 ns=270.59
+LAP 1 113 cyc=494.26 ins=906.58 miss=1.006 br=114.30 rdc=482.77 ns=261.42
+LAP 1 114 cyc=516.17 ins=915.41 miss=1.014 br=115.40 rdc=502.45 ns=272.01
+LAP 1 115 cyc=523.70 ins=923.61 miss=1.015 br=116.40 rdc=508.23 ns=275.34
+LAP 1 116 cyc=512.16 ins=930.58 miss=1.006 br=117.30 rdc=495.83 ns=268.34
+LAP 1 117 cyc=526.66 ins=938.99 miss=1.012 br=118.35 rdc=508.07 ns=275.09
+LAP 1 118 cyc=520.95 ins=946.79 miss=1.010 br=119.32 rdc=506.92 ns=274.59
+LAP 1 119 cyc=518.74 ins=954.58 miss=1.006 br=120.30 rdc=507.29 ns=274.51
+LAP 1 120 cyc=525.18 ins=962.58 miss=1.005 br=121.30 rdc=512.20 ns=277.51
+LAP 1 121 cyc=538.00 ins=970.99 miss=1.010 br=122.35 rdc=522.93 ns=283.09
+LAP 1 122 cyc=535.23 ins=978.58 miss=1.006 br=123.30 rdc=521.22 ns=282.67
+LAP 1 123 cyc=547.13 ins=986.99 miss=1.011 br=124.35 rdc=531.61 ns=288.17
+LAP 1 124 cyc=539.02 ins=994.58 miss=1.005 br=125.30 rdc=527.39 ns=285.67
+LAP 1 125 cyc=562.22 ins=1002.58 miss=1.007 br=126.30 rdc=530.63 ns=287.84
+LAP 1 126 cyc=556.34 ins=1010.99 miss=1.012 br=127.35 rdc=535.51 ns=289.92
+LAP 1 127 cyc=553.31 ins=1018.58 miss=1.014 br=128.30 rdc=538.62 ns=292.26
+LAP 1 128 cyc=553.43 ins=1026.58 miss=1.005 br=129.30 rdc=542.32 ns=293.76
+LAP 1 129 cyc=573.80 ins=1035.20 miss=1.010 br=130.32 rdc=553.15 ns=299.51
+LAP 1 130 cyc=569.61 ins=1042.79 miss=1.006 br=131.32 rdc=556.32 ns=301.26
+LAP 1 131 cyc=593.43 ins=1053.21 miss=1.010 br=132.32 rdc=558.89 ns=304.09
+LAP 1 132 cyc=578.68 ins=1058.79 miss=1.009 br=133.32 rdc=563.96 ns=305.92
+LAP 1 133 cyc=576.02 ins=1066.58 miss=1.006 br=134.30 rdc=563.36 ns=305.01
+LAP 1 134 cyc=587.04 ins=1074.79 miss=1.008 br=135.32 rdc=567.60 ns=309.84
+LAP 1 135 cyc=590.22 ins=1082.79 miss=1.010 br=136.32 rdc=571.79 ns=311.01
+LAP 1 136 cyc=589.19 ins=1090.58 miss=1.006 br=137.30 rdc=575.64 ns=311.67
+LAP 1 137 cyc=591.57 ins=1098.58 miss=1.006 br=138.30 rdc=579.19 ns=313.59
+LAP 1 138 cyc=595.73 ins=1106.58 miss=1.006 br=139.30 rdc=583.97 ns=316.26
+LAP 1 139 cyc=605.08 ins=1114.79 miss=1.008 br=140.32 rdc=587.41 ns=320.34
+LAP 1 140 cyc=615.24 ins=1122.99 miss=1.011 br=141.35 rdc=600.88 ns=325.42
+LAP 1 141 cyc=622.20 ins=1130.99 miss=1.012 br=142.35 rdc=607.91 ns=329.26
+LAP 1 142 cyc=615.28 ins=1138.79 miss=1.009 br=143.32 rdc=601.00 ns=325.59
+LAP 1 143 cyc=615.04 ins=1146.58 miss=1.005 br=144.30 rdc=602.95 ns=326.51
+LAP 1 144 cyc=623.22 ins=1154.79 miss=1.009 br=145.32 rdc=605.70 ns=330.43
+LAP 1 145 cyc=634.98 ins=1162.99 miss=1.009 br=146.35 rdc=612.12 ns=336.26
+LAP 1 146 cyc=625.76 ins=1170.58 miss=1.005 br=147.30 rdc=614.41 ns=332.59
+LAP 1 147 cyc=629.36 ins=1178.58 miss=1.004 br=148.30 rdc=618.26 ns=334.59
+LAP 1 148 cyc=637.02 ins=1186.58 miss=1.006 br=149.30 rdc=622.87 ns=337.51
+LAP 1 149 cyc=643.87 ins=1194.79 miss=1.007 br=150.32 rdc=629.17 ns=341.01
+LAP 1 150 cyc=642.72 ins=1202.58 miss=1.004 br=151.30 rdc=631.37 ns=341.84
+LAP 1 151 cyc=646.43 ins=1210.58 miss=1.005 br=152.30 rdc=635.27 ns=343.84
+LAP 1 152 cyc=650.86 ins=1218.58 miss=1.007 br=153.30 rdc=639.50 ns=346.18
+LAP 1 153 cyc=673.84 ins=1229.11 miss=1.019 br=154.52 rdc=646.75 ns=359.43
+LAP 1 154 cyc=657.27 ins=1234.58 miss=1.004 br=155.30 rdc=645.01 ns=349.34
+LAP 1 155 cyc=662.58 ins=1242.58 miss=1.006 br=156.30 rdc=650.93 ns=352.43
+LAP 1 156 cyc=666.08 ins=1250.58 miss=1.004 br=157.30 rdc=653.68 ns=354.09
+LAP 1 157 cyc=669.03 ins=1258.58 miss=1.006 br=158.30 rdc=657.16 ns=355.84
+LAP 1 158 cyc=675.49 ins=1266.58 miss=1.005 br=159.30 rdc=661.45 ns=358.01
+LAP 1 159 cyc=696.92 ins=1277.07 miss=1.019 br=160.53 rdc=672.32 ns=370.34
+LAP 1 160 cyc=686.73 ins=1282.58 miss=1.012 br=161.30 rdc=671.13 ns=363.34
+LAP 2 1 cyc=15.13 ins=10.58 miss=0.004 br=2.30 rdc=6.02 ns=3.33
+LAP 2 3 cyc=25.26 ins=24.58 miss=0.004 br=3.30 rdc=16.05 ns=8.75
+LAP 2 5 cyc=45.23 ins=38.58 miss=0.004 br=4.30 rdc=36.03 ns=19.50
+LAP 2 7 cyc=57.35 ins=52.58 miss=0.004 br=5.30 rdc=48.04 ns=26.08
+LAP 2 9 cyc=75.36 ins=66.58 miss=0.004 br=6.30 rdc=66.07 ns=35.83
+LAP 2 11 cyc=87.99 ins=80.58 miss=0.004 br=7.30 rdc=78.10 ns=42.33
+LAP 2 13 cyc=106.52 ins=94.58 miss=0.005 br=8.30 rdc=96.21 ns=52.17
+LAP 2 15 cyc=207.87 ins=108.79 miss=0.009 br=9.32 rdc=193.04 ns=105.75
+LAP 2 17 cyc=218.12 ins=122.58 miss=0.009 br=10.30 rdc=206.79 ns=112.00
+LAP 2 19 cyc=242.18 ins=136.58 miss=0.005 br=11.30 rdc=229.59 ns=125.00
+LAP 2 21 cyc=257.21 ins=150.58 miss=0.005 br=12.30 rdc=244.57 ns=132.50
+LAP 2 23 cyc=270.83 ins=164.58 miss=0.005 br=13.30 rdc=259.39 ns=140.59
+LAP 2 25 cyc=345.31 ins=178.58 miss=0.006 br=14.30 rdc=335.02 ns=181.42
+LAP 2 27 cyc=394.50 ins=192.79 miss=0.009 br=15.32 rdc=377.42 ns=206.76
+LAP 2 29 cyc=415.03 ins=206.79 miss=0.011 br=16.32 rdc=399.93 ns=217.01
+LAP 2 31 cyc=423.88 ins=220.58 miss=0.006 br=17.30 rdc=412.96 ns=223.51
+LAP 2 33 cyc=460.83 ins=234.58 miss=1.054 br=18.30 rdc=439.08 ns=244.09
+LAP 2 35 cyc=476.29 ins=248.59 miss=1.716 br=19.30 rdc=465.83 ns=252.17
+LAP 2 37 cyc=490.48 ins=262.99 miss=1.010 br=20.35 rdc=476.80 ns=258.34
+LAP 2 39 cyc=584.50 ins=276.58 miss=1.008 br=21.30 rdc=569.62 ns=308.34
+LAP 2 41 cyc=606.66 ins=290.99 miss=1.011 br=22.35 rdc=592.77 ns=321.09
+LAP 2 43 cyc=610.52 ins=304.79 miss=0.011 br=23.32 rdc=595.50 ns=322.42
+LAP 2 45 cyc=641.74 ins=321.09 miss=1.705 br=24.52 rdc=627.90 ns=345.01
+LAP 2 47 cyc=686.09 ins=332.79 miss=2.006 br=25.32 rdc=668.25 ns=362.26
+LAP 2 49 cyc=741.26 ins=346.58 miss=2.006 br=26.30 rdc=730.13 ns=395.51
+LAP 2 51 cyc=754.84 ins=360.58 miss=1.006 br=27.30 rdc=742.28 ns=402.18
+LAP 2 53 cyc=768.84 ins=374.58 miss=1.006 br=28.30 rdc=757.80 ns=410.18
+LAP 2 55 cyc=784.00 ins=388.58 miss=1.005 br=29.30 rdc=772.81 ns=418.68
+LAP 2 57 cyc=818.38 ins=405.12 miss=1.020 br=30.52 rdc=789.65 ns=438.76
+LAP 2 59 cyc=832.68 ins=419.06 miss=1.019 br=31.53 rdc=804.43 ns=447.34
+LAP 2 61 cyc=829.10 ins=430.58 miss=1.005 br=32.30 rdc=817.85 ns=442.84
+LAP 2 63 cyc=940.98 ins=447.11 miss=1.018 br=33.52 rdc=917.26 ns=502.68
+LAP 2 65 cyc=956.66 ins=461.12 miss=1.019 br=34.52 rdc=931.73 ns=511.85
+LAP 2 67 cyc=970.00 ins=475.07 miss=1.014 br=35.53 rdc=947.51 ns=519.18
+LAP 2 69 cyc=989.25 ins=489.35 miss=1.020 br=36.54 rdc=976.47 ns=529.68
+LAP 2 71 cyc=1033.05 ins=503.39 miss=1.021 br=37.55 rdc=1021.51 ns=553.43
+LAP 2 73 cyc=1112.54 ins=517.35 miss=1.035 br=38.54 rdc=1083.42 ns=596.01
+LAP 2 75 cyc=1127.35 ins=531.33 miss=1.025 br=39.53 rdc=1092.98 ns=602.77
+LAP 2 77 cyc=1138.00 ins=545.29 miss=1.018 br=40.54 rdc=1124.27 ns=609.93
+LAP 2 79 cyc=1147.38 ins=559.07 miss=1.021 br=41.53 rdc=1121.19 ns=614.85
+LAP 2 81 cyc=1161.85 ins=573.07 miss=1.018 br=42.53 rdc=1149.50 ns=623.18
+LAP 2 83 cyc=1179.29 ins=587.07 miss=1.018 br=43.53 rdc=1152.38 ns=631.27
+LAP 2 85 cyc=1192.38 ins=601.07 miss=1.017 br=44.52 rdc=1167.92 ns=639.35
+LAP 2 87 cyc=1290.65 ins=615.07 miss=1.017 br=45.53 rdc=1277.65 ns=692.18
+LAP 2 89 cyc=1309.03 ins=629.37 miss=1.020 br=46.55 rdc=1296.77 ns=702.35
+LAP 2 91 cyc=1325.51 ins=643.36 miss=1.023 br=47.55 rdc=1310.73 ns=711.10
+LAP 2 93 cyc=1338.62 ins=657.32 miss=1.024 br=48.54 rdc=1325.98 ns=717.93
+LAP 2 95 cyc=1380.75 ins=671.36 miss=1.022 br=49.55 rdc=1367.11 ns=741.52
+LAP 2 97 cyc=1453.27 ins=685.36 miss=1.021 br=50.55 rdc=1440.78 ns=780.10
+LAP 2 99 cyc=1466.34 ins=699.36 miss=1.021 br=51.55 rdc=1455.35 ns=787.94
+LAP 2 101 cyc=1487.48 ins=713.36 miss=1.022 br=52.55 rdc=1468.12 ns=797.85
+LAP 2 103 cyc=1512.71 ins=727.33 miss=1.022 br=53.55 rdc=1489.46 ns=811.27
+LAP 2 105 cyc=1518.84 ins=741.36 miss=1.022 br=54.55 rdc=1500.49 ns=815.60
+LAP 2 107 cyc=1528.70 ins=755.38 miss=1.017 br=55.55 rdc=1517.55 ns=821.27
+LAP 2 109 cyc=1544.90 ins=769.36 miss=1.017 br=56.54 rdc=1529.30 ns=829.44
+LAP 2 111 cyc=1643.17 ins=783.36 miss=1.016 br=57.54 rdc=1630.90 ns=882.94
+LAP 2 113 cyc=1660.22 ins=797.36 miss=1.016 br=58.55 rdc=1647.84 ns=892.11
+LAP 2 115 cyc=1675.62 ins=811.13 miss=1.020 br=59.53 rdc=1662.00 ns=900.02
+LAP 2 117 cyc=1692.87 ins=825.37 miss=1.022 br=60.55 rdc=1675.74 ns=909.52
+LAP 2 119 cyc=1730.57 ins=839.36 miss=1.018 br=61.55 rdc=1716.68 ns=930.52
+LAP 2 121 cyc=1802.00 ins=853.36 miss=1.020 br=62.55 rdc=1790.04 ns=968.94
+LAP 2 123 cyc=1833.86 ins=867.36 miss=1.020 br=63.54 rdc=1818.97 ns=984.69
+LAP 2 125 cyc=1867.35 ins=881.58 miss=1.024 br=64.57 rdc=1851.71 ns=1003.03
+LAP 2 127 cyc=1865.24 ins=896.07 miss=1.024 br=65.72 rdc=1837.86 ns=1005.78
+LAP 2 129 cyc=1881.06 ins=911.89 miss=1.043 br=66.78 rdc=1695.45 ns=1016.44
+LAP 2 131 cyc=1876.54 ins=923.36 miss=1.019 br=67.55 rdc=1864.70 ns=1009.36
+LAP 2 133 cyc=1899.54 ins=937.39 miss=1.020 br=68.55 rdc=1881.28 ns=1019.78
+LAP 2 135 cyc=2001.67 ins=951.35 miss=1.016 br=69.54 rdc=1984.99 ns=1076.53
+LAP 2 137 cyc=2011.36 ins=965.38 miss=1.018 br=70.55 rdc=1998.65 ns=1081.69
+LAP 2 139 cyc=2026.87 ins=979.38 miss=1.020 br=71.55 rdc=2012.10 ns=1090.69
+LAP 2 141 cyc=2039.77 ins=993.38 miss=1.018 br=72.55 rdc=2025.30 ns=1097.28
+LAP 2 143 cyc=2081.40 ins=1007.38 miss=1.020 br=73.56 rdc=2067.26 ns=1120.11
+LAP 2 145 cyc=2152.63 ins=1021.36 miss=1.020 br=74.55 rdc=2139.49 ns=1158.53
+LAP 2 147 cyc=2171.39 ins=1035.59 miss=1.025 br=75.60 rdc=2156.73 ns=1168.11
+LAP 2 149 cyc=2182.96 ins=1049.36 miss=1.016 br=76.55 rdc=2170.77 ns=1174.78
+LAP 2 151 cyc=2197.10 ins=1063.36 miss=1.022 br=77.55 rdc=2181.20 ns=1182.36
+LAP 2 153 cyc=2218.89 ins=1077.38 miss=1.021 br=78.55 rdc=2200.14 ns=1193.61
+LAP 2 155 cyc=2227.74 ins=1091.36 miss=1.015 br=79.55 rdc=2214.53 ns=1199.11
+LAP 2 157 cyc=2247.14 ins=1105.37 miss=1.018 br=80.55 rdc=2232.08 ns=1209.03
+LAP 2 159 cyc=2343.62 ins=1119.36 miss=1.018 br=81.55 rdc=2329.38 ns=1260.87
+LAP 3 1 cyc=15.86 ins=10.58 miss=0.005 br=2.30 rdc=6.03 ns=3.33
+LAP 3 4 cyc=39.14 ins=30.58 miss=0.004 br=3.30 rdc=30.08 ns=16.33
+LAP 3 7 cyc=63.55 ins=50.58 miss=0.004 br=4.30 rdc=54.07 ns=29.25
+LAP 3 10 cyc=87.48 ins=70.58 miss=0.004 br=5.30 rdc=78.21 ns=42.42
+LAP 3 13 cyc=111.89 ins=90.58 miss=0.004 br=6.30 rdc=102.55 ns=55.50
+LAP 3 16 cyc=145.30 ins=110.58 miss=0.005 br=7.30 rdc=135.85 ns=73.59
+LAP 3 19 cyc=142.85 ins=130.58 miss=0.005 br=8.30 rdc=133.29 ns=72.17
+LAP 3 22 cyc=188.10 ins=150.58 miss=0.004 br=9.30 rdc=177.45 ns=96.00
+LAP 3 25 cyc=234.60 ins=170.58 miss=0.005 br=10.30 rdc=223.76 ns=121.09
+LAP 3 28 cyc=261.25 ins=190.58 miss=0.005 br=11.30 rdc=249.82 ns=135.34
+LAP 3 31 cyc=281.89 ins=210.58 miss=0.005 br=12.30 rdc=270.81 ns=146.59
+LAP 3 34 cyc=305.74 ins=230.58 miss=0.006 br=13.30 rdc=293.14 ns=158.75
+LAP 3 37 cyc=430.06 ins=250.58 miss=0.008 br=14.30 rdc=416.00 ns=225.67
+LAP 3 40 cyc=464.47 ins=270.58 miss=0.005 br=15.30 rdc=450.94 ns=244.17
+LAP 3 43 cyc=482.46 ins=290.58 miss=0.006 br=16.30 rdc=468.76 ns=254.09
+LAP 3 46 cyc=494.69 ins=310.58 miss=0.008 br=17.30 rdc=483.06 ns=261.76
+LAP 3 49 cyc=687.43 ins=331.83 miss=1.019 br=18.46 rdc=673.48 ns=365.93
+LAP 3 52 cyc=571.71 ins=350.58 miss=1.011 br=19.30 rdc=553.97 ns=301.92
+LAP 3 55 cyc=601.70 ins=370.58 miss=1.005 br=20.30 rdc=590.58 ns=319.67
+LAP 3 58 cyc=780.81 ins=390.99 miss=1.012 br=21.35 rdc=769.48 ns=416.51
+LAP 3 61 cyc=792.99 ins=410.58 miss=1.006 br=22.30 rdc=782.42 ns=423.68
+LAP 3 64 cyc=786.06 ins=430.58 miss=0.006 br=23.30 rdc=775.54 ns=419.68
+LAP 3 67 cyc=840.48 ins=452.81 miss=2.005 br=24.50 rdc=815.97 ns=449.01
+LAP 3 70 cyc=845.44 ins=473.32 miss=2.005 br=25.54 rdc=829.06 ns=451.51
+LAP 3 73 cyc=1053.92 ins=493.07 miss=1.020 br=26.53 rdc=1040.92 ns=564.26
+LAP 3 76 cyc=879.38 ins=513.13 miss=1.263 br=27.52 rdc=865.81 ns=471.10
+LAP 3 79 cyc=1000.86 ins=533.09 miss=1.024 br=28.52 rdc=974.29 ns=535.93
+LAP 3 82 cyc=1129.07 ins=553.07 miss=1.017 br=29.53 rdc=1117.00 ns=604.60
+LAP 3 85 cyc=1162.16 ins=573.30 miss=1.018 br=30.54 rdc=1149.03 ns=622.18
+LAP 3 88 cyc=1177.34 ins=593.36 miss=1.024 br=31.54 rdc=1140.31 ns=629.02
+LAP 3 91 cyc=1210.94 ins=613.08 miss=1.014 br=32.52 rdc=1197.71 ns=648.35
+LAP 3 94 cyc=1199.65 ins=633.07 miss=1.014 br=33.53 rdc=1186.76 ns=642.43
+LAP 3 97 cyc=1399.31 ins=653.13 miss=1.014 br=34.53 rdc=1382.89 ns=748.69
+LAP 3 100 cyc=1251.72 ins=673.08 miss=1.018 br=35.53 rdc=1229.27 ns=670.52
+LAP 3 103 cyc=1315.02 ins=693.33 miss=1.017 br=36.55 rdc=1299.35 ns=703.43
+LAP 3 106 cyc=1484.20 ins=713.36 miss=1.016 br=37.55 rdc=1471.39 ns=796.44
+LAP 3 109 cyc=1499.60 ins=733.35 miss=1.020 br=38.55 rdc=1487.34 ns=805.60
+LAP 3 112 cyc=1516.84 ins=753.07 miss=1.017 br=39.53 rdc=1501.61 ns=812.77
+LAP 3 115 cyc=1535.76 ins=773.36 miss=1.021 br=40.54 rdc=1520.67 ns=825.10
+LAP 3 118 cyc=1537.11 ins=793.36 miss=1.020 br=41.55 rdc=1523.43 ns=825.77
+LAP 3 121 cyc=1726.97 ins=813.34 miss=1.020 br=42.54 rdc=1713.15 ns=927.52
+LAP 3 124 cyc=1575.07 ins=833.36 miss=1.017 br=43.54 rdc=1562.57 ns=846.10
+LAP 3 127 cyc=1665.36 ins=853.36 miss=1.018 br=44.55 rdc=1652.63 ns=894.94
+LAP 3 130 cyc=1819.62 ins=873.09 miss=1.017 br=45.53 rdc=1806.40 ns=978.19
+LAP 3 133 cyc=1846.91 ins=893.36 miss=1.016 br=46.54 rdc=1834.36 ns=993.27
+LAP 3 136 cyc=1862.37 ins=913.76 miss=1.040 br=47.60 rdc=1839.11 ns=1000.19
+LAP 3 139 cyc=1903.72 ins=933.35 miss=1.020 br=48.54 rdc=1885.34 ns=1024.19
+LAP 3 142 cyc=1883.90 ins=953.36 miss=1.015 br=49.55 rdc=1868.98 ns=1013.28
+LAP 3 145 cyc=2091.19 ins=973.36 miss=1.021 br=50.55 rdc=2064.55 ns=1125.53
+LAP 3 148 cyc=1927.99 ins=993.36 miss=1.016 br=51.55 rdc=1910.30 ns=1035.94
+LAP 3 151 cyc=1998.96 ins=1013.38 miss=1.018 br=52.55 rdc=1984.20 ns=1074.36
+LAP 3 154 cyc=2201.92 ins=1034.31 miss=1.030 br=53.67 rdc=2159.29 ns=1184.53
+LAP 3 157 cyc=2229.41 ins=1054.81 miss=1.030 br=54.73 rdc=2213.47 ns=1199.70
+LAP 3 160 cyc=2224.86 ins=1073.38 miss=1.016 br=55.55 rdc=2206.91 ns=1196.61
+LAP 4 1 cyc=15.38 ins=10.58 miss=0.005 br=2.30 rdc=6.03 ns=3.25
+LAP 4 5 cyc=35.12 ins=36.58 miss=0.004 br=3.30 rdc=25.15 ns=13.75
+LAP 4 9 cyc=64.43 ins=62.58 miss=0.005 br=4.30 rdc=54.81 ns=29.67
+LAP 4 13 cyc=89.68 ins=88.58 miss=0.005 br=5.30 rdc=79.30 ns=43.00
+LAP 4 17 cyc=117.35 ins=114.58 miss=0.006 br=6.30 rdc=106.35 ns=57.67
+LAP 4 21 cyc=222.67 ins=140.58 miss=0.005 br=7.30 rdc=212.69 ns=115.17
+LAP 4 25 cyc=312.83 ins=166.58 miss=0.006 br=8.30 rdc=301.44 ns=163.84
+LAP 4 29 cyc=369.77 ins=192.59 miss=0.007 br=9.30 rdc=359.16 ns=194.75
+LAP 4 33 cyc=411.49 ins=218.58 miss=0.005 br=10.30 rdc=399.70 ns=216.67
+LAP 4 37 cyc=450.86 ins=244.58 miss=0.005 br=11.30 rdc=438.48 ns=237.76
+LAP 4 41 cyc=520.91 ins=270.58 miss=0.005 br=12.30 rdc=507.98 ns=275.01
+LAP 4 45 cyc=580.24 ins=296.58 miss=0.004 br=13.30 rdc=566.77 ns=307.34
+LAP 4 49 cyc=700.38 ins=325.06 miss=0.021 br=14.53 rdc=682.06 ns=372.09
+LAP 4 53 cyc=732.84 ins=348.58 miss=0.007 br=15.30 rdc=716.72 ns=390.18
+LAP 4 57 cyc=784.33 ins=377.34 miss=0.018 br=16.54 rdc=758.06 ns=418.26
+LAP 4 61 cyc=812.94 ins=401.41 miss=0.013 br=17.38 rdc=781.24 ns=430.43
+LAP 4 65 cyc=879.94 ins=426.58 miss=1.011 br=18.32 rdc=856.40 ns=469.43
+LAP 4 69 cyc=943.49 ins=455.35 miss=1.284 br=19.54 rdc=930.64 ns=503.85
+LAP 4 73 cyc=1049.68 ins=481.05 miss=1.017 br=20.52 rdc=1036.51 ns=561.10
+LAP 4 77 cyc=1093.88 ins=507.38 miss=1.018 br=21.55 rdc=1079.30 ns=584.35
+LAP 4 81 cyc=1135.93 ins=533.35 miss=1.020 br=22.55 rdc=1122.71 ns=607.85
+LAP 4 85 cyc=1159.04 ins=559.37 miss=0.023 br=23.55 rdc=1135.43 ns=621.60
+LAP 4 89 cyc=1247.87 ins=585.37 miss=1.942 br=24.55 rdc=1230.82 ns=669.18
+LAP 4 93 cyc=1303.32 ins=611.07 miss=1.536 br=25.52 rdc=1290.96 ns=699.60
+LAP 4 97 cyc=1366.67 ins=637.32 miss=1.019 br=26.54 rdc=1355.18 ns=733.44
+LAP 4 101 cyc=1414.59 ins=663.07 miss=1.016 br=27.52 rdc=1403.07 ns=759.44
+LAP 4 105 cyc=1481.33 ins=689.37 miss=1.024 br=28.55 rdc=1451.03 ns=795.19
+LAP 4 109 cyc=1502.35 ins=715.37 miss=1.022 br=29.55 rdc=1487.38 ns=805.60
+LAP 4 113 cyc=1583.91 ins=741.35 miss=1.020 br=30.54 rdc=1571.55 ns=850.85
+LAP 4 117 cyc=1623.20 ins=767.32 miss=1.020 br=31.54 rdc=1609.54 ns=871.86
+LAP 4 121 cyc=1755.72 ins=793.38 miss=1.022 br=32.55 rdc=1741.45 ns=942.77
+LAP 4 125 cyc=1770.69 ins=819.34 miss=1.020 br=33.54 rdc=1757.96 ns=951.86
+LAP 4 129 cyc=1820.75 ins=845.34 miss=1.016 br=34.54 rdc=1809.41 ns=979.52
+LAP 4 133 cyc=1846.09 ins=871.36 miss=1.016 br=35.56 rdc=1831.01 ns=991.94
+LAP 4 137 cyc=1918.58 ins=897.36 miss=1.014 br=36.55 rdc=1907.66 ns=1032.44
+LAP 4 141 cyc=1975.44 ins=923.36 miss=1.016 br=37.55 rdc=1963.43 ns=1062.61
+LAP 4 145 cyc=2096.13 ins=949.36 miss=1.019 br=38.55 rdc=2079.73 ns=1125.61
+LAP 4 149 cyc=2124.96 ins=975.38 miss=1.020 br=39.55 rdc=2112.26 ns=1143.45
+LAP 4 153 cyc=2161.74 ins=1001.36 miss=1.016 br=40.55 rdc=2148.44 ns=1163.53
+LAP 4 157 cyc=2193.91 ins=1027.36 miss=1.024 br=41.55 rdc=2173.40 ns=1180.20
+LAP 5 1 cyc=15.25 ins=10.58 miss=0.004 br=2.30 rdc=6.04 ns=3.33
+LAP 5 6 cyc=48.39 ins=42.58 miss=0.005 br=3.30 rdc=39.09 ns=21.17
+LAP 5 11 cyc=81.57 ins=74.58 miss=0.005 br=4.30 rdc=72.12 ns=39.08
+LAP 5 16 cyc=156.08 ins=106.58 miss=0.005 br=5.30 rdc=146.40 ns=79.25
+LAP 5 21 cyc=208.64 ins=138.58 miss=0.005 br=6.30 rdc=198.25 ns=107.34
+LAP 5 26 cyc=300.34 ins=170.58 miss=0.004 br=7.30 rdc=290.58 ns=157.42
+LAP 5 31 cyc=375.06 ins=202.58 miss=0.005 br=8.30 rdc=363.77 ns=196.92
+LAP 5 36 cyc=414.98 ins=234.58 miss=0.005 br=9.30 rdc=405.43 ns=219.42
+LAP 5 41 cyc=498.51 ins=266.58 miss=0.006 br=10.30 rdc=488.23 ns=264.34
+LAP 5 46 cyc=559.25 ins=298.58 miss=0.006 br=11.30 rdc=549.02 ns=297.17
+LAP 5 51 cyc=653.86 ins=330.58 miss=0.006 br=12.30 rdc=641.81 ns=347.93
+LAP 5 56 cyc=716.65 ins=362.58 miss=0.006 br=13.30 rdc=705.60 ns=381.93
+LAP 5 61 cyc=783.51 ins=394.58 miss=0.008 br=14.30 rdc=771.05 ns=417.34
+LAP 5 66 cyc=856.09 ins=426.58 miss=0.007 br=15.30 rdc=844.44 ns=457.84
+LAP 5 71 cyc=935.63 ins=460.80 miss=0.015 br=16.50 rdc=923.16 ns=499.76
+LAP 5 76 cyc=1026.16 ins=493.08 miss=0.017 br=17.52 rdc=995.00 ns=538.85
+LAP 5 81 cyc=1150.47 ins=525.78 miss=1.028 br=18.59 rdc=1112.61 ns=614.68
+LAP 5 86 cyc=1210.86 ins=557.35 miss=1.017 br=19.54 rdc=1198.56 ns=648.85
+LAP 5 91 cyc=1277.87 ins=589.07 miss=1.016 br=20.53 rdc=1251.44 ns=685.85
+LAP 5 96 cyc=1364.15 ins=621.35 miss=1.018 br=21.54 rdc=1351.18 ns=732.19
+LAP 5 101 cyc=1435.39 ins=653.34 miss=1.014 br=22.54 rdc=1423.06 ns=770.27
+LAP 5 106 cyc=1455.61 ins=685.36 miss=0.020 br=23.55 rdc=1433.56 ns=781.19
+LAP 5 111 cyc=1570.61 ins=717.36 miss=1.014 br=24.55 rdc=1558.06 ns=843.77
+LAP 5 116 cyc=1638.50 ins=749.36 miss=1.018 br=25.55 rdc=1624.09 ns=880.52
+LAP 5 121 cyc=1716.18 ins=781.07 miss=1.014 br=26.53 rdc=1704.68 ns=922.52
+LAP 5 126 cyc=1778.54 ins=813.36 miss=1.016 br=27.54 rdc=1764.46 ns=955.44
+LAP 5 131 cyc=1859.39 ins=845.36 miss=1.016 br=28.54 rdc=1839.68 ns=997.69
+LAP 5 136 cyc=1938.58 ins=877.36 miss=1.016 br=29.55 rdc=1925.30 ns=1042.11
+LAP 5 141 cyc=2022.77 ins=909.38 miss=1.019 br=30.55 rdc=2004.93 ns=1086.53
+LAP 5 146 cyc=2093.81 ins=941.38 miss=1.022 br=31.55 rdc=2075.92 ns=1124.11
+LAP 5 151 cyc=2170.25 ins=974.15 miss=1.040 br=32.63 rdc=2150.72 ns=1166.53
+LAP 5 156 cyc=2207.77 ins=1005.36 miss=1.016 br=33.55 rdc=2195.23 ns=1188.03
+LAP 6 1 cyc=16.25 ins=10.58 miss=0.004 br=2.30 rdc=7.04 ns=3.83
+LAP 6 7 cyc=43.25 ins=48.58 miss=0.003 br=3.30 rdc=34.09 ns=18.50
+LAP 6 13 cyc=78.42 ins=86.58 miss=0.004 br=4.30 rdc=69.09 ns=37.42
+LAP 6 19 cyc=170.19 ins=124.58 miss=0.004 br=5.30 rdc=159.40 ns=86.84
+LAP 6 25 cyc=302.39 ins=162.58 miss=0.004 br=6.30 rdc=292.65 ns=158.42
+LAP 6 31 cyc=355.39 ins=200.58 miss=0.004 br=7.30 rdc=342.33 ns=186.92
+LAP 6 37 cyc=429.96 ins=238.58 miss=0.006 br=8.30 rdc=416.93 ns=226.76
+LAP 6 43 cyc=520.56 ins=276.58 miss=0.004 br=9.30 rdc=510.09 ns=276.26
+LAP 6 49 cyc=653.09 ins=314.58 miss=0.006 br=10.30 rdc=641.84 ns=347.68
+LAP 6 55 cyc=702.62 ins=352.99 miss=0.013 br=11.35 rdc=689.19 ns=373.09
+LAP 6 61 cyc=782.67 ins=390.79 miss=0.012 br=12.32 rdc=770.41 ns=417.01
+LAP 6 67 cyc=880.44 ins=428.58 miss=0.005 br=13.30 rdc=867.81 ns=469.76
+LAP 6 73 cyc=975.34 ins=466.58 miss=0.008 br=14.30 rdc=955.41 ns=520.93
+LAP 6 79 cyc=1039.88 ins=507.36 miss=0.020 br=15.54 rdc=1028.59 ns=557.18
+LAP 6 85 cyc=1126.93 ins=545.10 miss=0.022 br=16.52 rdc=1099.79 ns=604.18
+LAP 6 91 cyc=1216.88 ins=583.07 miss=0.013 br=17.53 rdc=1205.55 ns=652.52
+LAP 6 97 cyc=1417.99 ins=621.36 miss=1.013 br=18.55 rdc=1406.62 ns=761.60
+LAP 6 103 cyc=1435.66 ins=659.36 miss=1.017 br=19.54 rdc=1420.84 ns=771.35
+LAP 6 109 cyc=1489.60 ins=697.36 miss=1.016 br=20.55 rdc=1477.45 ns=801.77
+LAP 6 115 cyc=1541.93 ins=735.36 miss=1.023 br=21.55 rdc=1520.75 ns=825.19
+LAP 6 121 cyc=1773.80 ins=773.11 miss=1.021 br=22.53 rdc=1758.61 ns=951.86
+LAP 6 127 cyc=1730.92 ins=811.36 miss=0.019 br=23.55 rdc=1717.37 ns=929.61
+LAP 6 133 cyc=1840.04 ins=849.38 miss=1.026 br=24.55 rdc=1821.34 ns=986.69
+LAP 6 139 cyc=1953.96 ins=887.37 miss=1.018 br=25.55 rdc=1939.33 ns=1049.86
+LAP 6 145 cyc=2115.26 ins=928.79 miss=1.038 br=26.86 rdc=2087.36 ns=1145.11
+LAP 6 151 cyc=2071.06 ins=963.90 miss=1.030 br=27.59 rdc=2054.74 ns=1114.36
+LAP 6 157 cyc=2187.46 ins=1001.38 miss=1.022 br=28.55 rdc=2173.78 ns=1177.61
+LAP 8 1 cyc=15.35 ins=10.58 miss=0.004 br=2.30 rdc=6.02 ns=3.33
+LAP 8 9 cyc=68.09 ins=60.58 miss=0.004 br=3.30 rdc=58.02 ns=31.50
+LAP 8 17 cyc=156.08 ins=110.58 miss=0.005 br=4.30 rdc=145.18 ns=78.67
+LAP 8 25 cyc=258.30 ins=160.58 miss=0.005 br=5.30 rdc=248.17 ns=134.34
+LAP 8 33 cyc=368.31 ins=210.58 miss=0.005 br=6.30 rdc=358.49 ns=194.09
+LAP 8 41 cyc=507.44 ins=260.58 miss=0.006 br=7.30 rdc=497.76 ns=269.42
+LAP 8 49 cyc=673.43 ins=310.58 miss=0.006 br=8.30 rdc=662.84 ns=359.26
+LAP 8 57 cyc=717.01 ins=360.58 miss=0.006 br=9.30 rdc=706.42 ns=382.34
+LAP 8 65 cyc=862.41 ins=413.37 miss=0.024 br=10.55 rdc=850.76 ns=461.26
+LAP 8 73 cyc=996.20 ins=463.07 miss=0.014 br=11.53 rdc=983.55 ns=533.60
+LAP 8 81 cyc=1071.31 ins=513.35 miss=0.014 br=12.54 rdc=1059.86 ns=574.01
+LAP 8 89 cyc=1200.59 ins=563.36 miss=0.015 br=13.55 rdc=1187.89 ns=643.52
+LAP 8 97 cyc=1346.18 ins=613.36 miss=0.015 br=14.54 rdc=1334.08 ns=722.85
+LAP 8 105 cyc=1416.73 ins=663.36 miss=0.017 br=15.55 rdc=1404.44 ns=760.94
+LAP 8 113 cyc=1547.96 ins=713.07 miss=0.017 br=16.53 rdc=1535.31 ns=831.27
+LAP 8 121 cyc=1695.94 ins=763.36 miss=0.017 br=17.55 rdc=1682.12 ns=910.52
+LAP 8 129 cyc=1811.92 ins=813.36 miss=1.019 br=18.55 rdc=1797.65 ns=974.19
+LAP 8 137 cyc=1952.10 ins=863.38 miss=1.018 br=19.55 rdc=1940.54 ns=1050.61
+LAP 8 145 cyc=2099.66 ins=913.36 miss=1.016 br=20.55 rdc=2084.42 ns=1129.28
+LAP 8 153 cyc=2151.80 ins=963.36 miss=1.020 br=21.55 rdc=2135.80 ns=1158.61
+LAP 12 1 cyc=16.72 ins=10.58 miss=0.004 br=2.30 rdc=7.02 ns=3.83
+LAP 12 13 cyc=99.95 ins=84.58 miss=0.004 br=3.30 rdc=91.03 ns=49.33
+LAP 12 25 cyc=150.97 ins=158.58 miss=0.005 br=4.30 rdc=141.63 ns=76.67
+LAP 12 37 cyc=422.17 ins=232.58 miss=0.005 br=5.30 rdc=410.62 ns=222.84
+LAP 12 49 cyc=544.56 ins=306.58 miss=0.005 br=6.30 rdc=534.38 ns=289.26
+LAP 12 61 cyc=767.62 ins=380.58 miss=0.006 br=7.30 rdc=756.18 ns=409.26
+LAP 12 73 cyc=934.61 ins=457.13 miss=0.015 br=8.52 rdc=907.22 ns=499.35
+LAP 12 85 cyc=1123.58 ins=529.40 miss=0.013 br=9.40 rdc=1111.71 ns=601.68
+LAP 12 97 cyc=1322.75 ins=605.07 miss=0.018 br=10.53 rdc=1309.99 ns=709.18
+LAP 12 109 cyc=1472.58 ins=679.34 miss=0.018 br=11.54 rdc=1460.24 ns=790.35
+LAP 12 121 cyc=1627.43 ins=753.13 miss=0.016 br=12.53 rdc=1615.77 ns=874.61
+LAP 12 133 cyc=1831.76 ins=827.35 miss=0.020 br=13.54 rdc=1818.12 ns=984.02
+LAP 12 145 cyc=1974.66 ins=901.38 miss=0.022 br=14.55 rdc=1957.60 ns=1062.44
+LAP 12 157 cyc=2148.25 ins=975.38 miss=0.018 br=15.55 rdc=2136.54 ns=1156.36
+exit=0
