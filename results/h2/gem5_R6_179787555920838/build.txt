@@ -1,0 +1,27 @@
+00000000000107cc <kern>:
+   107cc:	04a05463          	blez	a0,10814 <kern+0x48>
+   107d0:	6821                	lui	a6,0x8
+   107d2:	4601                	li	a2,0
+   107d4:	4701                	li	a4,0
+   107d6:	4781                	li	a5,0
+   107d8:	0007c317          	auipc	t1,0x7c
+   107dc:	10830313          	addi	t1,t1,264 # 8c8e0 <A>
+   107e0:	00074897          	auipc	a7,0x74
+   107e4:	10088893          	addi	a7,a7,256 # 848e0 <B>
+   107e8:	187d                	addi	a6,a6,-1 # 7fff <__libc_dlerror_result+0x7faf>
+   107ea:	010676b3          	and	a3,a2,a6
+   107ee:	00d305b3          	add	a1,t1,a3
+   107f2:	96c6                	add	a3,a3,a7
+   107f4:	0005c583          	lbu	a1,0(a1)
+   107f8:	0006c683          	lbu	a3,0(a3)
+   107fc:	c191                	beqz	a1,10800 <kern+0x34>
+   107fe:	0785                	addi	a5,a5,1
+   10800:	c291                	beqz	a3,10804 <kern+0x38>
+   10802:	0705                	addi	a4,a4,1
+   10804:	0605                	addi	a2,a2,1
+   10806:	fec512e3          	bne	a0,a2,107ea <kern+0x1e>
+   1080a:	00379513          	slli	a0,a5,0x3
+   1080e:	8d1d                	sub	a0,a0,a5
+   10810:	953a                	add	a0,a0,a4
+   10812:	8082                	ret
+build_rc=0

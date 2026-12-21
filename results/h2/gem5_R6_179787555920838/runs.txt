@@ -1,0 +1,3 @@
+single alpha bp2 65536 3 c0:c0 c1:c0 alt:c0 p3:c0 p4:c0 p8one:c0 p8:c0 p16:c0 r50:c0 r75:c0 r90:c0
+pair   alpha bp2 65536 3 c0:c0 r50:c0 c0:r50 r50:same r50:inv r50:r50 alt:same alt:inv
+repeat alpha bp2 65536 3 r50:r50 r50:inv r50:same alt:c0 p4:c0 c0:c0
