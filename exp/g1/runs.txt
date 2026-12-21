@@ -1,0 +1,13 @@
+probe alpha m probe
+thr1 alpha m threads 1
+thr2 alpha m threads 2
+thr3 alpha m threads 3
+thr4 alpha m threads 4
+thr7 alpha m threads 7
+thr8 alpha m threads 8
+thr15 alpha m threads 15
+sweep_cyc alpha m sweep 1 0 22
+sweep_ns alpha m sweep 0 0 22
+inter_idle alpha m inter 0 0 16 64 256 512 1024 2048 4096
+inter_l1 alpha m inter 0 16 16 64 256 512 1024 2048 4096
+inter_8m alpha m inter 0 8192 16 64 256 512 1024 2048 4096
