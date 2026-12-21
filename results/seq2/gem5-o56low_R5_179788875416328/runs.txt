@@ -1,0 +1,15 @@
+n1 alpha d n1 opp g_ret 1 700 20 8 54 1
+n2 alpha d n2 opp g_ret 1 700 20 8 54 1
+n4 alpha d n4 opp g_ret 1 700 20 8 54 1
+n8 alpha d n8 opp g_ret 1 700 20 8 54 1
+n16 alpha d n16 opp g_ret 1 700 20 8 54 1
+n32 alpha d n32 opp g_ret 1 700 20 8 54 1
+n64 alpha d n64 opp g_ret 1 700 20 8 54 1
+s64 alpha d s64 opp g_ret 1 700 20 8 54 1
+s16 alpha d s16 opp g_ret 1 700 20 8 54 1
+n4f1 alpha d n4 opp g_ret 1 1 20 8 54 1
+hyst alpha s 3 T*8,N*6 N*8,T*6 T*8,N*1,T*4 T*8,N*2,T*4 T*8,g_divloop:1000,T*2,N*6 T*8,g_divloop:1000,N*6 N*8,g_divloop:1000,T*6
+alNT alpha s 2 T*8,al7*8,T*3 T*8,ct7*8,T*3 T*8,al8*8,T*3 T*8,ct8*8,T*3 T*8,al9*8,T*3 T*8,ct9*8,T*3 T*8,al10*8,T*3 T*8,ct10*8,T*3 T*8,al11*8,T*3 T*8,ct11*8,T*3 T*8,al12*8,T*3 T*8,ct12*8,T*3 T*8,al13*8,T*3 T*8,ct13*8,T*3 T*8,al14*8,T*3 T*8,ct14*8,T*3 T*8,al15*8,T*3 T*8,ct15*8,T*3 T*8,al16*8,T*3 T*8,ct16*8,T*3 T*8,al17*8,T*3 T*8,ct17*8,T*3 T*8,al18*8,T*3 T*8,ct18*8,T*3 T*8,al19*8,T*3 T*8,ct19*8,T*3 T*8,al20*8,T*3 T*8,ct20*8,T*3 T*8,al21*8,T*3 T*8,ct21*8,T*3
+alT alpha s 2 T*8,al7:1*8,T*3 T*8,ct7:1*8,T*3 T*8,al8:1*8,T*3 T*8,ct8:1*8,T*3 T*8,al9:1*8,T*3 T*8,ct9:1*8,T*3 T*8,al10:1*8,T*3 T*8,ct10:1*8,T*3 T*8,al11:1*8,T*3 T*8,ct11:1*8,T*3 T*8,al12:1*8,T*3 T*8,ct12:1*8,T*3 T*8,al13:1*8,T*3 T*8,ct13:1*8,T*3 T*8,al14:1*8,T*3 T*8,ct14:1*8,T*3 T*8,al15:1*8,T*3 T*8,ct15:1*8,T*3 T*8,al16:1*8,T*3 T*8,ct16:1*8,T*3 T*8,al17:1*8,T*3 T*8,ct17:1*8,T*3 T*8,al18:1*8,T*3 T*8,ct18:1*8,T*3 T*8,al19:1*8,T*3 T*8,ct19:1*8,T*3 T*8,al20:1*8,T*3 T*8,ct20:1*8,T*3 T*8,al21:1*8,T*3 T*8,ct21:1*8,T*3
+alTonN alpha s 2 T*8,N*8,al7:1*8,N*3 T*8,N*8,ct7:1*8,N*3 T*8,N*8,al8:1*8,N*3 T*8,N*8,ct8:1*8,N*3 T*8,N*8,al9:1*8,N*3 T*8,N*8,ct9:1*8,N*3 T*8,N*8,al10:1*8,N*3 T*8,N*8,ct10:1*8,N*3 T*8,N*8,al11:1*8,N*3 T*8,N*8,ct11:1*8,N*3 T*8,N*8,al12:1*8,N*3 T*8,N*8,ct12:1*8,N*3 T*8,N*8,al13:1*8,N*3 T*8,N*8,ct13:1*8,N*3 T*8,N*8,al14:1*8,N*3 T*8,N*8,ct14:1*8,N*3 T*8,N*8,al15:1*8,N*3 T*8,N*8,ct15:1*8,N*3 T*8,N*8,al16:1*8,N*3 T*8,N*8,ct16:1*8,N*3 T*8,N*8,al17:1*8,N*3 T*8,N*8,ct17:1*8,N*3 T*8,N*8,al18:1*8,N*3 T*8,N*8,ct18:1*8,N*3 T*8,N*8,al19:1*8,N*3 T*8,N*8,ct19:1*8,N*3 T*8,N*8,al20:1*8,N*3 T*8,N*8,ct20:1*8,N*3 T*8,N*8,al21:1*8,N*3 T*8,N*8,ct21:1*8,N*3
+blk alpha s 2 T*8,g_br_64:32,T*3 T*8,N*8,g_br_64:32,N*3 T*8,g_br_64:33,T*3 T*8,N*8,g_br_64:33,N*3 T*8,g_br_64:34,T*3 T*8,N*8,g_br_64:34,N*3 T*8,g_nop_64:32,T*3 T*8,N*8,g_nop_64:32,N*3 T*8,g_br_512:32,T*3 T*8,N*8,g_br_512:32,N*3 T*8,g_br_512:33,T*3 T*8,N*8,g_br_512:33,N*3 T*8,g_br_512:34,T*3 T*8,N*8,g_br_512:34,N*3 T*8,g_nop_512:32,T*3 T*8,N*8,g_nop_512:32,N*3 T*8,g_br_4k:32,T*3 T*8,N*8,g_br_4k:32,N*3 T*8,g_br_4k:33,T*3 T*8,N*8,g_br_4k:33,N*3 T*8,g_br_4k:34,T*3 T*8,N*8,g_br_4k:34,N*3 T*8,g_nop_4k:32,T*3 T*8,N*8,g_nop_4k:32,N*3 T*8,g_br_32k:32,T*3 T*8,N*8,g_br_32k:32,N*3 T*8,g_br_32k:33,T*3 T*8,N*8,g_br_32k:33,N*3 T*8,g_br_32k:34,T*3 T*8,N*8,g_br_32k:34,N*3 T*8,g_nop_32k:32,T*3 T*8,N*8,g_nop_32k:32,N*3

@@ -1,0 +1,750 @@
+===== RUN 1  label=n1  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52
+rep0 probe raw: 1:57
+gapcyc=15 nogap=15 trainedT=3 trainedNT=5
+train0 mean=54.87 slowT=1 slowNT=2
+train1 mean=54.87 slowT=1 slowNT=2
+train2 mean=52.00 slowT=0 slowNT=0
+train3 mean=52.00 slowT=0 slowNT=0
+train4 mean=52.00 slowT=0 slowNT=0
+train5 mean=52.00 slowT=0 slowNT=0
+train10 mean=52.00 slowT=0 slowNT=0
+train17 mean=52.00 slowT=0 slowNT=0
+train18 mean=52.00 slowT=0 slowNT=0
+train19 mean=52.00 slowT=0 slowNT=0
+PROBE0 mean=58.50 slowT=3 slowNT=5
+opp1 mean=58.50 slowT=3 slowNT=5
+opp2 mean=52.00 slowT=0 slowNT=0
+opp3 mean=52.00 slowT=0 slowNT=0
+opp4 mean=52.00 slowT=0 slowNT=0
+opp5 mean=52.00 slowT=0 slowNT=0
+opp6 mean=52.00 slowT=0 slowNT=0
+opp7 mean=52.00 slowT=0 slowNT=0
+opp8 mean=52.00 slowT=0 slowNT=0
+opp9 mean=52.00 slowT=0 slowNT=0
+histctl: 52:32
+histPROBE: 57:5 61:3
+
+===== RUN 2  label=n2  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52
+rep0 probe raw: 1:57 1:57
+gapcyc=15 nogap=15 trainedT=8 trainedNT=8
+train0 mean=54.06 slowT=3 slowNT=2
+train1 mean=54.06 slowT=3 slowNT=2
+train2 mean=52.00 slowT=0 slowNT=0
+train3 mean=52.00 slowT=0 slowNT=0
+train4 mean=52.00 slowT=0 slowNT=0
+train5 mean=52.00 slowT=0 slowNT=0
+train10 mean=52.00 slowT=0 slowNT=0
+train17 mean=52.00 slowT=0 slowNT=0
+train18 mean=52.00 slowT=0 slowNT=0
+train19 mean=52.00 slowT=0 slowNT=0
+PROBE0 mean=59.00 slowT=8 slowNT=8
+opp1 mean=59.00 slowT=8 slowNT=8
+opp2 mean=52.00 slowT=0 slowNT=0
+opp3 mean=52.00 slowT=0 slowNT=0
+opp4 mean=52.00 slowT=0 slowNT=0
+opp5 mean=52.00 slowT=0 slowNT=0
+opp6 mean=52.00 slowT=0 slowNT=0
+opp7 mean=52.00 slowT=0 slowNT=0
+opp8 mean=52.00 slowT=0 slowNT=0
+opp9 mean=52.00 slowT=0 slowNT=0
+histctl: 52:64
+histPROBE: 57:8 61:8
+
+===== RUN 3  label=n4  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:61
+gapcyc=15 nogap=15 trainedT=15 trainedNT=17
+train0 mean=54.53 slowT=9 slowNT=4
+train1 mean=53.90 slowT=5 slowNT=4
+train2 mean=52.00 slowT=0 slowNT=0
+train3 mean=52.00 slowT=0 slowNT=0
+train4 mean=52.00 slowT=0 slowNT=0
+train5 mean=52.00 slowT=0 slowNT=0
+train10 mean=52.00 slowT=0 slowNT=0
+train17 mean=52.00 slowT=0 slowNT=0
+train18 mean=52.00 slowT=0 slowNT=0
+train19 mean=52.00 slowT=0 slowNT=0
+PROBE0 mean=58.87 slowT=15 slowNT=17
+opp1 mean=58.87 slowT=15 slowNT=17
+opp2 mean=52.00 slowT=0 slowNT=0
+opp3 mean=52.00 slowT=0 slowNT=0
+opp4 mean=52.00 slowT=0 slowNT=0
+opp5 mean=52.00 slowT=0 slowNT=0
+opp6 mean=52.00 slowT=0 slowNT=0
+opp7 mean=52.00 slowT=0 slowNT=0
+opp8 mean=52.00 slowT=0 slowNT=0
+opp9 mean=52.00 slowT=0 slowNT=0
+histctl: 52:128
+histPROBE: 57:17 61:15
+
+===== RUN 4  label=n8  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:61 1:57 1:57 0:61 0:61
+gapcyc=15 nogap=15 trainedT=33 trainedNT=31
+train0 mean=55.62 slowT=23 slowNT=13
+train1 mean=55.23 slowT=18 slowNT=13
+train2 mean=52.00 slowT=0 slowNT=0
+train3 mean=52.00 slowT=0 slowNT=0
+train4 mean=52.00 slowT=0 slowNT=0
+train5 mean=52.00 slowT=0 slowNT=0
+train10 mean=52.00 slowT=0 slowNT=0
+train17 mean=52.00 slowT=0 slowNT=0
+train18 mean=52.00 slowT=0 slowNT=0
+train19 mean=52.00 slowT=0 slowNT=0
+PROBE0 mean=59.06 slowT=33 slowNT=31
+opp1 mean=59.06 slowT=33 slowNT=31
+opp2 mean=52.00 slowT=0 slowNT=0
+opp3 mean=52.00 slowT=0 slowNT=0
+opp4 mean=52.00 slowT=0 slowNT=0
+opp5 mean=52.00 slowT=0 slowNT=0
+opp6 mean=52.00 slowT=0 slowNT=0
+opp7 mean=52.00 slowT=0 slowNT=0
+opp8 mean=52.00 slowT=0 slowNT=0
+opp9 mean=52.00 slowT=0 slowNT=0
+histctl: 52:256
+histPROBE: 57:31 61:33
+
+===== RUN 5  label=n16  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:61 1:57 1:57 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 0:61 0:61
+gapcyc=15 nogap=15 trainedT=62 trainedNT=66
+train0 mean=54.60 slowT=45 slowNT=12
+train1 mean=54.50 slowT=46 slowNT=10
+train2 mean=53.25 slowT=32 slowNT=0
+train3 mean=53.25 slowT=32 slowNT=0
+train4 mean=53.25 slowT=32 slowNT=0
+train5 mean=53.25 slowT=32 slowNT=0
+train10 mean=53.25 slowT=32 slowNT=0
+train17 mean=53.25 slowT=32 slowNT=0
+train18 mean=53.25 slowT=32 slowNT=0
+train19 mean=53.25 slowT=32 slowNT=0
+PROBE0 mean=56.68 slowT=30 slowNT=66
+opp1 mean=55.70 slowT=16 slowNT=66
+opp2 mean=53.40 slowT=0 slowNT=36
+opp3 mean=53.40 slowT=0 slowNT=36
+opp4 mean=53.40 slowT=0 slowNT=36
+opp5 mean=53.40 slowT=0 slowNT=36
+opp6 mean=53.40 slowT=0 slowNT=36
+opp7 mean=53.40 slowT=0 slowNT=36
+opp8 mean=53.40 slowT=0 slowNT=36
+opp9 mean=53.40 slowT=0 slowNT=36
+histctl: 52:384 57:128
+histPROBE: 52:32 57:66 61:30
+
+===== RUN 6  label=n32  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:52 1:57 1:57 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 0:52 1:57 1:57 1:57 1:57 0:52 0:52
+gapcyc=15 nogap=15 trainedT=123 trainedNT=133
+train0 mean=54.50 slowT=123 slowNT=3
+train1 mean=54.38 slowT=122 slowNT=0
+train2 mean=54.38 slowT=122 slowNT=0
+train3 mean=54.38 slowT=122 slowNT=0
+train4 mean=54.38 slowT=122 slowNT=0
+train5 mean=54.38 slowT=122 slowNT=0
+train10 mean=54.38 slowT=122 slowNT=0
+train17 mean=54.38 slowT=122 slowNT=0
+train18 mean=54.38 slowT=122 slowNT=0
+train19 mean=54.38 slowT=122 slowNT=0
+PROBE0 mean=54.73 slowT=4 slowNT=133
+opp1 mean=54.55 slowT=0 slowNT=131
+opp2 mean=54.55 slowT=0 slowNT=131
+opp3 mean=54.55 slowT=0 slowNT=131
+opp4 mean=54.55 slowT=0 slowNT=131
+opp5 mean=54.55 slowT=0 slowNT=131
+opp6 mean=54.55 slowT=0 slowNT=131
+opp7 mean=54.55 slowT=0 slowNT=131
+opp8 mean=54.55 slowT=0 slowNT=131
+opp9 mean=54.55 slowT=0 slowNT=131
+histctl: 52:536 57:488
+histPROBE: 52:119 57:133 61:4
+
+===== RUN 7  label=n64  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:52 1:57 1:57 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 0:52 1:57 1:57 1:57 1:57 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 0:52 0:52 1:57 0:52 1:57 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 0:52 1:57 0:52 0:52 1:57 0:52 0:52 0:52
+gapcyc=15 nogap=15 trainedT=253 trainedNT=259
+train0 mean=54.47 slowT=253 slowNT=0
+train1 mean=54.47 slowT=253 slowNT=0
+train2 mean=54.47 slowT=253 slowNT=0
+train3 mean=54.47 slowT=253 slowNT=0
+train4 mean=54.47 slowT=253 slowNT=0
+train5 mean=54.47 slowT=253 slowNT=0
+train10 mean=54.47 slowT=253 slowNT=0
+train17 mean=54.47 slowT=253 slowNT=0
+train18 mean=54.47 slowT=253 slowNT=0
+train19 mean=54.47 slowT=253 slowNT=0
+PROBE0 mean=54.52 slowT=0 slowNT=259
+opp1 mean=54.52 slowT=0 slowNT=259
+opp2 mean=54.52 slowT=0 slowNT=259
+opp3 mean=54.52 slowT=0 slowNT=259
+opp4 mean=54.52 slowT=0 slowNT=259
+opp5 mean=54.52 slowT=0 slowNT=259
+opp6 mean=54.52 slowT=0 slowNT=259
+opp7 mean=54.52 slowT=0 slowNT=259
+opp8 mean=54.52 slowT=0 slowNT=259
+opp9 mean=54.52 slowT=0 slowNT=259
+histctl: 52:1036 57:1012
+histPROBE: 52:253 57:259
+
+===== RUN 8  label=s64  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 0:52 0:52 1:57 0:52 0:52 0:52 0:52 1:57 1:57 0:52 0:52 0:52 0:52 0:52 0:52 1:57 1:57 1:57 0:52 1:57 1:57 0:52 1:57 0:52 1:57 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 0:52 1:57 1:57 0:52 1:57 1:57 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:52 1:57 1:57 0:61 0:52 0:52 0:52 1:57 1:57 1:57 0:61 0:61 0:52 0:52 0:61 0:52 0:52 1:57 1:57 1:57 1:57 1:57 0:61 1:57 1:57 1:57 1:57 0:61 0:61 1:57 1:57 1:57 1:57 1:57 1:57 0:61 0:61 0:52 1:57 0:52 0:61 1:57 0:52 1:57 0:61 0:61 0:61 0:52 0:52 1:57 1:57 1:57 0:61 0:61 1:57 0:61 0:61 1:57 0:52 0:52 0:52
+gapcyc=15 nogap=15 trainedT=253 trainedNT=259
+train0 mean=54.88 slowT=195 slowNT=56
+train1 mean=54.54 slowT=178 slowNT=46
+train2 mean=52.87 slowT=90 slowNT=0
+train3 mean=52.87 slowT=90 slowNT=0
+train4 mean=52.87 slowT=90 slowNT=0
+train5 mean=52.87 slowT=90 slowNT=0
+train10 mean=52.87 slowT=90 slowNT=0
+train17 mean=52.87 slowT=90 slowNT=0
+train18 mean=52.87 slowT=90 slowNT=0
+train19 mean=52.87 slowT=90 slowNT=0
+PROBE0 mean=57.35 slowT=161 slowNT=259
+opp1 mean=56.41 slowT=108 slowNT=258
+opp2 mean=52.91 slowT=0 slowNT=94
+opp3 mean=52.91 slowT=0 slowNT=94
+opp4 mean=52.91 slowT=0 slowNT=94
+opp5 mean=52.91 slowT=0 slowNT=94
+opp6 mean=52.91 slowT=0 slowNT=94
+opp7 mean=52.91 slowT=0 slowNT=94
+opp8 mean=52.91 slowT=0 slowNT=94
+opp9 mean=52.91 slowT=0 slowNT=94
+histctl: 52:1688 57:360
+histPROBE: 52:92 57:259 61:161
+
+===== RUN 9  label=s16  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57 0:52 0:52 1:57 1:57 1:57 1:57 0:52 0:52 0:52 1:57 1:57 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:61 1:57 1:57 0:61 0:61 0:61 0:61 1:57 1:57 1:57 0:61 0:61 0:61
+gapcyc=15 nogap=15 trainedT=62 trainedNT=66
+train0 mean=55.03 slowT=38 slowNT=22
+train1 mean=54.75 slowT=31 slowNT=22
+train2 mean=52.00 slowT=0 slowNT=0
+train3 mean=52.00 slowT=0 slowNT=0
+train4 mean=52.00 slowT=0 slowNT=0
+train5 mean=52.00 slowT=0 slowNT=0
+train10 mean=52.00 slowT=0 slowNT=0
+train17 mean=52.00 slowT=0 slowNT=0
+train18 mean=52.00 slowT=0 slowNT=0
+train19 mean=52.00 slowT=0 slowNT=0
+PROBE0 mean=58.93 slowT=62 slowNT=66
+opp1 mean=58.93 slowT=62 slowNT=66
+opp2 mean=52.00 slowT=0 slowNT=0
+opp3 mean=52.00 slowT=0 slowNT=0
+opp4 mean=52.00 slowT=0 slowNT=0
+opp5 mean=52.00 slowT=0 slowNT=0
+opp6 mean=52.00 slowT=0 slowNT=0
+opp7 mean=52.00 slowT=0 slowNT=0
+opp8 mean=52.00 slowT=0 slowNT=0
+opp9 mean=52.00 slowT=0 slowNT=0
+histctl: 52:512
+histPROBE: 57:66 61:62
+
+===== RUN 10  label=n4f1  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rep0 pass0 raw: 0:52 0:52 0:52 1:57
+rep0 probe raw: 1:57 1:57 1:57 0:61
+gapcyc=15 nogap=15 trainedT=15 trainedNT=17
+train0 mean=54.53 slowT=9 slowNT=4
+train1 mean=53.90 slowT=5 slowNT=4
+train2 mean=52.00 slowT=0 slowNT=0
+train3 mean=52.00 slowT=0 slowNT=0
+train4 mean=52.00 slowT=0 slowNT=0
+train5 mean=52.00 slowT=0 slowNT=0
+train10 mean=52.00 slowT=0 slowNT=0
+train17 mean=52.00 slowT=0 slowNT=0
+train18 mean=52.00 slowT=0 slowNT=0
+train19 mean=52.00 slowT=0 slowNT=0
+PROBE0 mean=58.87 slowT=15 slowNT=17
+opp1 mean=58.87 slowT=15 slowNT=17
+opp2 mean=52.00 slowT=0 slowNT=0
+opp3 mean=52.00 slowT=0 slowNT=0
+opp4 mean=52.00 slowT=0 slowNT=0
+opp5 mean=52.00 slowT=0 slowNT=0
+opp6 mean=52.00 slowT=0 slowNT=0
+opp7 mean=52.00 slowT=0 slowNT=0
+opp8 mean=52.00 slowT=0 slowNT=0
+opp9 mean=52.00 slowT=0 slowNT=0
+histctl: 52:128
+histPROBE: 57:17 61:15
+
+===== RUN 11  label=hyst  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+T*8,N*6
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52
+  r2 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52
+N*8,T*6
+  r0 N52 N52 N52 N52 N52 N52 N52 N52 T57 T57 T52 T52 T52 T52
+  r1 N61 N61 N52 N52 N52 N52 N52 N52 T57 T56 T52 T52 T52 T52
+  r2 N61 N61 N52 N52 N52 N52 N52 N52 T56 T56 T52 T52 T52 T52
+T*8,N*1,T*4
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N61 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 N60 T52 T52 T52 T52
+  r2 T52 T52 T52 T52 T52 T52 T52 T52 N60 T52 T52 T52 T52
+T*8,N*2,T*4
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 T56 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 N60 N61 T56 T52 T52 T52
+  r2 T52 T52 T52 T52 T52 T52 T52 T52 N60 N61 T56 T52 T52 T52
+T*8,g_divloop:1000,T*2,N*6
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52
+  r2 T57 T57 T52 T52 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52
+T*8,g_divloop:1000,N*6
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52
+  r2 T56 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52
+N*8,g_divloop:1000,T*6
+  r0 N52 N52 N52 N52 N52 N52 N52 N52 T57 T57 T52 T52 T52 T52
+  r1 N61 N61 N52 N52 N52 N52 N52 N52 T57 T57 T52 T52 T52 T52
+  r2 N61 N61 N52 N52 N52 N52 N52 N52 T57 T57 T52 T52 T52 T52
+
+===== RUN 12  label=alNT  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+T*8,al7*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,ct7*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al8*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,ct8*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al9*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,ct9*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al10*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T57 T52
+T*8,ct10*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al11*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct11*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al12*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct12*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al13*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct13*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al14*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct14*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al15*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct15*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al16*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct16*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al17*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct17*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al18*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct18*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al19*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct19*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al20*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct20*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al21*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,ct21*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+
+===== RUN 13  label=alT  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+T*8,al7:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,ct7:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al8:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,ct8:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al9:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+T*8,ct9:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al10:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+T*8,ct10:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al11:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+T*8,ct11:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al12:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct12:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al13:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct13:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al14:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct14:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al15:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct15:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al16:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct16:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al17:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct17:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al18:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct18:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al19:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct19:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al20:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct20:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,al21:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T56 T52 T52
+T*8,ct21:1*8,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+
+===== RUN 14  label=alTonN  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+T*8,N*8,al7:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct7:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al8:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct8:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al9:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct9:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N61 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al10:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct10:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al11:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct11:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al12:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct12:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al13:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct13:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al14:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct14:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al15:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct15:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al16:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct16:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al17:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct17:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al18:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct18:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al19:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct19:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al20:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct20:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,al21:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,N*8,ct21:1*8,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+
+===== RUN 15  label=blk  target=alpha  gem5_rc=0  wall=37s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+T*8,g_br_64:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_br_64:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_64:33,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_br_64:33,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_64:34,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_br_64:34,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_nop_64:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_nop_64:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_512:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,N*8,g_br_512:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_512:33,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+T*8,N*8,g_br_512:33,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_512:34,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_br_512:34,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_nop_512:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_nop_512:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_4k:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,N*8,g_br_4k:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_4k:33,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+T*8,N*8,g_br_4k:33,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_4k:34,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_br_4k:34,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_nop_4k:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_nop_4k:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_32k:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T57 T52
+T*8,N*8,g_br_32k:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_32k:33,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T57 T52 T52
+T*8,N*8,g_br_32k:33,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_br_32k:34,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_br_32k:34,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+T*8,g_nop_32k:32,T*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+  r1 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52 T52
+T*8,N*8,g_nop_32k:32,N*3
+  r0 T57 T52 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+  r1 T57 T57 T52 T52 T52 T52 T52 T52 N60 N61 N52 N52 N52 N52 N52 N52 N52 N52 N52
+
+runs=15
