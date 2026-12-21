@@ -1,0 +1,3 @@
+timer alpha timer
+wait alpha bp 0
+intf alpha bp 1
