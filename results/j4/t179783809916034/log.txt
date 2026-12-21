@@ -1,0 +1,287 @@
+ 07:30:20 up 6 days, 12:57,  0 user,  load average: 2.58, 3.69, 3.31
+pool 16384 pages, phys-contiguous successors 10333, win=0x3fb4000000 win2=0x3fb4200000
+######## pass 0
+# L1I k-sweep (direct jal for I), offset 0x100; colours = addr bits 12-14. A: PA equal/VA distinct, B: VA equal/PA distinct, C: both equal, D: both distinct
+I_k  1  A    2.00  B    2.00  C    2.00  D    2.00
+I_k  2  A    1.50  B    1.50  C    1.50  D    1.50
+I_k  3  A    1.33  B   40.91  C   40.51  D    1.33
+I_k  4  A    2.02  B   40.26  C   40.52  D    2.00
+I_k  5  A    4.08  B   41.04  C   40.05  D    4.62
+I_k  6  A    4.05  B   40.56  C   39.49  D    4.54
+I_k  7  A    4.83  B   40.36  C   40.31  D    4.71
+I_k  8  A    4.69  B   40.35  C   40.25  D    4.33
+I_k  9  A    4.33  B   40.46  C   40.31  D    4.40
+I_k 10  A    4.70  B   38.68  C   38.68  D    4.50
+# L1I alias test: one physical page mapped at V_j = base + j*step; chain V_0+0x100 -> V_1+0x108 -> ... (same physical line)
+I_alias cong32K k=2       2.00  (pa check 1)
+I_alias cong32K k=3       1.33  (pa check 1)
+I_alias cong32K k=4       1.50  (pa check 1)
+I_alias cong128K k=3      1.33  (pa check 1)
+I_alias noncong4K k=3     1.36  (pa check 1)
+I_alias noncong4K k=4     1.50  (pa check 1)
+I_alias same VA k=3       1.33  (pa check 1)
+# L1I way-size test (bits 12-16): k lines, matched-domain bits[12,m) equal & bits[m,17) distinct, other domain distinct
+I_way dom=PA m=12 (bits 12..11 equal) k3    1.33 k4    2.42
+I_way dom=PA m=13 (bits 12..12 equal) k3    1.33 k4    2.33
+I_way dom=PA m=14 (bits 12..13 equal) k3    1.33 k4    2.33
+I_way dom=PA m=15 (bits 12..14 equal) k3    1.33 k4    2.33
+I_way dom=PA m=16 (bits 12..15 equal) k3    1.33 k4    2.33
+I_way dom=PA m=17 (bits 12..16 equal) k3    1.33 k4    2.33
+I_way dom=VA m=12 (bits 12..11 equal) k3    1.33 k4    2.75
+I_way dom=VA m=13 (bits 12..12 equal) k3    2.33 k4    3.00
+I_way dom=VA m=14 (bits 12..13 equal) k3    2.67 k4    2.83
+I_way dom=VA m=15 (bits 12..14 equal) k3   39.03 k4   40.54
+I_way dom=VA m=16 (bits 12..15 equal) k3   40.97 k4   41.13
+I_way dom=VA m=17 (bits 12..16 equal) k3   40.06 k4   41.24
+# L1I replacement sequences, lines A..D in one set (pages congruent in VA and PA); per-iteration cycles
+I_repl set0 AB      per-access    1.50 per-iter    3.00
+I_repl set0 ABC     per-access   38.02 per-iter  114.05
+I_repl set0 ABCD    per-access   40.39 per-iter  161.56
+I_repl set0 ABAC    per-access   30.40 per-iter  121.60
+I_repl set0 ABCB    per-access   29.72 per-iter  118.87
+I_repl set0 ABACAD  per-access   32.36 per-iter  194.15
+I_repl set0 ABACBC  per-access   20.07 per-iter  120.42
+I_repl set0 ABCBA   per-access   23.46 per-iter  117.28
+I_repl set0 ABBC    per-access   30.51 per-iter  122.05
+I_repl set0 AABBCC  per-access   22.24 per-iter  133.45
+I_repl set0 ABCAB   per-access   24.97 per-iter  124.84
+I_repl set1 AB      per-access    1.50 per-iter    3.00
+I_repl set1 ABC     per-access   40.02 per-iter  120.05
+I_repl set1 ABCD    per-access   40.55 per-iter  162.18
+I_repl set1 ABAC    per-access   29.84 per-iter  119.37
+I_repl set1 ABCB    per-access   29.62 per-iter  118.47
+I_repl set1 ABACAD  per-access   29.43 per-iter  176.59
+I_repl set1 ABACBC  per-access   20.85 per-iter  125.07
+I_repl set1 ABCBA   per-access   23.89 per-iter  119.45
+I_repl set1 ABBC    per-access   29.50 per-iter  118.00
+I_repl set1 AABBCC  per-access   21.03 per-iter  126.19
+I_repl set1 ABCAB   per-access   24.69 per-iter  123.46
+I_repl set2 AB      per-access    1.50 per-iter    3.00
+I_repl set2 ABC     per-access   39.26 per-iter  117.77
+I_repl set2 ABCD    per-access   38.81 per-iter  155.24
+I_repl set2 ABAC    per-access   29.74 per-iter  118.95
+I_repl set2 ABCB    per-access   29.54 per-iter  118.16
+I_repl set2 ABACAD  per-access   33.18 per-iter  199.10
+I_repl set2 ABACBC  per-access   20.44 per-iter  122.66
+I_repl set2 ABCBA   per-access   24.43 per-iter  122.13
+I_repl set2 ABBC    per-access   28.52 per-iter  114.07
+I_repl set2 AABBCC  per-access   20.47 per-iter  122.84
+I_repl set2 ABCAB   per-access   23.92 per-iter  119.59
+# L1D k-sweep (direct jal for I), offset 0x200; colours = addr bits 12-14. A: PA equal/VA distinct, B: VA equal/PA distinct, C: both equal, D: both distinct
+D_k  1  A    3.00  B    3.00  C    3.00  D    3.00
+D_k  2  A    3.00  B    3.00  C    3.00  D    3.00
+D_k  3  A   50.47  B    3.00  C   50.52  D    3.00
+D_k  4  A   50.51  B    3.00  C   50.21  D    3.00
+D_k  5  A   50.42  B    3.00  C   50.32  D    3.00
+D_k  6  A   50.42  B    3.00  C   50.21  D    3.00
+D_k  7  A   50.48  B    3.00  C   50.23  D    3.00
+D_k  8  A   50.49  B    3.00  C   50.52  D    3.00
+D_k  9  A   50.22  B    3.00  C   50.32  D    3.00
+D_k 10  A   50.55  B    3.00  C   50.30  D    3.00
+# L1D alias test: one physical page mapped at V_j = base + j*step; chain V_0+0x100 -> V_1+0x108 -> ... (same physical line)
+D_alias cong32K k=2       3.00  (pa check 1)
+D_alias cong32K k=3       3.00  (pa check 1)
+D_alias cong32K k=4       3.00  (pa check 1)
+D_alias cong128K k=3      3.00  (pa check 1)
+D_alias noncong4K k=3     3.00  (pa check 1)
+D_alias noncong4K k=4     3.00  (pa check 1)
+D_alias same VA k=3       3.00  (pa check 1)
+######## pass 1
+# L1I k-sweep (direct jal for I), offset 0x100; colours = addr bits 12-14. A: PA equal/VA distinct, B: VA equal/PA distinct, C: both equal, D: both distinct
+I_k  1  A    2.00  B    2.00  C    2.00  D    2.00
+I_k  2  A    1.50  B    1.50  C    1.50  D    1.50
+I_k  3  A    1.33  B   38.40  C   37.48  D    1.33
+I_k  4  A    2.75  B   37.49  C   37.26  D    2.75
+I_k  5  A    4.00  B   37.17  C   37.15  D    4.00
+I_k  6  A    4.17  B   37.25  C   37.17  D    4.17
+I_k  7  A    4.29  B   37.30  C   37.22  D    4.29
+I_k  8  A    4.25  B   37.29  C   37.19  D    4.25
+I_k  9  A    4.33  B   38.59  C   37.36  D    4.67
+I_k 10  A    4.50  B   38.42  C   38.35  D    4.70
+# L1I alias test: one physical page mapped at V_j = base + j*step; chain V_0+0x100 -> V_1+0x108 -> ... (same physical line)
+I_alias cong32K k=2       1.50  (pa check 1)
+I_alias cong32K k=3       1.33  (pa check 1)
+I_alias cong32K k=4       1.50  (pa check 1)
+I_alias cong128K k=3      1.33  (pa check 1)
+I_alias noncong4K k=3     1.33  (pa check 1)
+I_alias noncong4K k=4     1.50  (pa check 1)
+I_alias same VA k=3       1.33  (pa check 1)
+# L1I way-size test (bits 12-16): k lines, matched-domain bits[12,m) equal & bits[m,17) distinct, other domain distinct
+I_way dom=PA m=12 (bits 12..11 equal) k3    1.33 k4    2.33
+I_way dom=PA m=13 (bits 12..12 equal) k3    1.33 k4    2.33
+I_way dom=PA m=14 (bits 12..13 equal) k3    1.33 k4    2.33
+I_way dom=PA m=15 (bits 12..14 equal) k3    1.33 k4    2.42
+I_way dom=PA m=16 (bits 12..15 equal) k3    1.50 k4    2.43
+I_way dom=PA m=17 (bits 12..16 equal) k3    1.33 k4    2.42
+I_way dom=VA m=12 (bits 12..11 equal) k3    1.33 k4    2.00
+I_way dom=VA m=13 (bits 12..12 equal) k3    2.33 k4    3.00
+I_way dom=VA m=14 (bits 12..13 equal) k3    2.67 k4    2.50
+I_way dom=VA m=15 (bits 12..14 equal) k3   38.15 k4   40.85
+I_way dom=VA m=16 (bits 12..15 equal) k3   38.66 k4   38.73
+I_way dom=VA m=17 (bits 12..16 equal) k3   38.16 k4   38.76
+# L1I replacement sequences, lines A..D in one set (pages congruent in VA and PA); per-iteration cycles
+I_repl set0 AB      per-access    1.50 per-iter    3.00
+I_repl set0 ABC     per-access   38.02 per-iter  114.06
+I_repl set0 ABCD    per-access   37.99 per-iter  151.96
+I_repl set0 ABAC    per-access   28.91 per-iter  115.62
+I_repl set0 ABCB    per-access   29.30 per-iter  117.21
+I_repl set0 ABACAD  per-access   29.08 per-iter  174.49
+I_repl set0 ABACBC  per-access   19.90 per-iter  119.38
+I_repl set0 ABCBA   per-access   23.69 per-iter  118.45
+I_repl set0 ABBC    per-access   28.95 per-iter  115.82
+I_repl set0 AABBCC  per-access   20.85 per-iter  125.10
+I_repl set0 ABCAB   per-access   24.31 per-iter  121.55
+I_repl set1 AB      per-access    1.50 per-iter    3.00
+I_repl set1 ABC     per-access   38.14 per-iter  114.43
+I_repl set1 ABCD    per-access   38.28 per-iter  153.11
+I_repl set1 ABAC    per-access   29.19 per-iter  116.75
+I_repl set1 ABCB    per-access   28.95 per-iter  115.81
+I_repl set1 ABACAD  per-access   32.29 per-iter  193.77
+I_repl set1 ABACBC  per-access   20.16 per-iter  120.94
+I_repl set1 ABCBA   per-access   23.55 per-iter  117.76
+I_repl set1 ABBC    per-access   28.94 per-iter  115.76
+I_repl set1 AABBCC  per-access   20.92 per-iter  125.52
+I_repl set1 ABCAB   per-access   24.45 per-iter  122.23
+I_repl set2 AB      per-access    1.50 per-iter    3.00
+I_repl set2 ABC     per-access   38.21 per-iter  114.64
+I_repl set2 ABCD    per-access   39.52 per-iter  158.09
+I_repl set2 ABAC    per-access   29.32 per-iter  117.28
+I_repl set2 ABCB    per-access   29.05 per-iter  116.18
+I_repl set2 ABACAD  per-access   33.66 per-iter  201.95
+I_repl set2 ABACBC  per-access   21.41 per-iter  128.46
+I_repl set2 ABCBA   per-access   24.72 per-iter  123.62
+I_repl set2 ABBC    per-access   30.57 per-iter  122.30
+I_repl set2 AABBCC  per-access   20.94 per-iter  125.65
+I_repl set2 ABCAB   per-access   24.31 per-iter  121.54
+# L1D k-sweep (direct jal for I), offset 0x200; colours = addr bits 12-14. A: PA equal/VA distinct, B: VA equal/PA distinct, C: both equal, D: both distinct
+D_k  1  A    3.00  B    3.00  C    3.00  D    3.00
+D_k  2  A    3.00  B    3.00  C    3.00  D    3.00
+D_k  3  A   52.16  B    3.00  C   50.33  D    3.00
+D_k  4  A   50.44  B    3.00  C   50.91  D    3.00
+D_k  5  A   50.30  B    3.00  C   50.54  D    3.00
+D_k  6  A   50.29  B    3.00  C   50.39  D    3.00
+D_k  7  A   50.32  B    3.00  C   50.28  D    3.00
+D_k  8  A   50.30  B    3.00  C   50.22  D    3.00
+D_k  9  A   50.32  B    3.00  C   50.22  D    3.00
+D_k 10  A   50.26  B    3.00  C   50.34  D    3.00
+# L1D alias test: one physical page mapped at V_j = base + j*step; chain V_0+0x100 -> V_1+0x108 -> ... (same physical line)
+D_alias cong32K k=2       3.00  (pa check 1)
+D_alias cong32K k=3       3.00  (pa check 1)
+D_alias cong32K k=4       3.00  (pa check 1)
+D_alias cong128K k=3      3.00  (pa check 1)
+D_alias noncong4K k=3     3.00  (pa check 1)
+D_alias noncong4K k=4     3.00  (pa check 1)
+D_alias same VA k=3       3.00  (pa check 1)
+# L1I line-size conflict: P0+0x100 -> P1+0x100 -> P2+0x100+d (pages congruent in VA and PA)
+I_line d=  0   37.15
+I_line d=  4   37.17
+I_line d=  8   37.25
+I_line d= 12   37.24
+I_line d= 16   37.25
+I_line d= 20   37.18
+I_line d= 24   37.27
+I_line d= 28   37.20
+I_line d= 32   37.27
+I_line d= 36   37.18
+I_line d= 40   37.14
+I_line d= 44   37.37
+I_line d= 48   37.27
+I_line d= 52   37.23
+I_line d= 56   37.85
+I_line d= 60   37.83
+I_line d= 64    2.67
+I_line d= 68    2.67
+I_line d= 72    3.11
+I_line d= 76    2.78
+I_line d= 80    2.67
+I_line d= 84    2.67
+I_line d= 88    2.78
+I_line d= 92    2.78
+I_line d= 96    2.67
+I_line d=100    2.67
+I_line d=104    3.11
+I_line d=108    2.89
+I_line d=112    2.67
+I_line d=116    2.67
+I_line d=120    3.11
+I_line d=124    2.84
+I_line d=128    2.67
+I_line d=132    2.67
+I_line d=136    3.06
+I_line d=140    2.78
+I_line d=144    2.67
+I_line d=148    2.67
+I_line d=152    3.11
+I_line d=156    2.78
+I_line d=160   37.87
+# L1D way-size test (bits 12-16): k lines, matched-domain bits[12,m) equal & bits[m,17) distinct, other domain distinct
+D_way dom=PA m=12 (bits 12..11 equal) k3    3.00 k4    3.00
+D_way dom=PA m=13 (bits 12..12 equal) k3    3.00 k4    3.00
+D_way dom=PA m=14 (bits 12..13 equal) k3    3.00 k4    3.00
+D_way dom=PA m=15 (bits 12..14 equal) k3   50.16 k4   50.28
+D_way dom=PA m=16 (bits 12..15 equal) k3   50.62 k4   50.51
+D_way dom=PA m=17 (bits 12..16 equal) k3   50.45 k4   50.53
+D_way dom=VA m=12 (bits 12..11 equal) k3    3.00 k4    3.00
+D_way dom=VA m=13 (bits 12..12 equal) k3    3.00 k4    3.00
+D_way dom=VA m=14 (bits 12..13 equal) k3    3.00 k4    3.00
+D_way dom=VA m=15 (bits 12..14 equal) k3    3.00 k4    3.00
+D_way dom=VA m=16 (bits 12..15 equal) k3    3.00 k4    3.00
+D_way dom=VA m=17 (bits 12..16 equal) k3    3.00 k4    3.00
+# L1D replacement sequences, lines A..D in one set (pages congruent in VA and PA); per-iteration cycles
+D_repl set0 AB      per-access    3.00 per-iter    6.00
+D_repl set0 ABC     per-access   50.35 per-iter  151.06
+D_repl set0 ABCD    per-access   50.19 per-iter  200.75
+D_repl set0 ABAC    per-access   38.61 per-iter  154.44
+D_repl set0 ABCB    per-access   39.57 per-iter  158.27
+D_repl set0 ABACAD  per-access   40.06 per-iter  240.39
+D_repl set0 ABACBC  per-access   27.21 per-iter  163.26
+D_repl set0 ABCBA   per-access   32.17 per-iter  160.85
+D_repl set0 ABBC    per-access   39.51 per-iter  158.04
+D_repl set0 AABBCC  per-access   27.16 per-iter  162.98
+D_repl set0 ABCAB   per-access   32.01 per-iter  160.07
+D_repl set1 AB      per-access    3.00 per-iter    6.00
+D_repl set1 ABC     per-access   51.83 per-iter  155.48
+D_repl set1 ABCD    per-access   51.78 per-iter  207.11
+D_repl set1 ABAC    per-access   39.19 per-iter  156.75
+D_repl set1 ABCB    per-access   39.52 per-iter  158.10
+D_repl set1 ABACAD  per-access   39.56 per-iter  237.37
+D_repl set1 ABACBC  per-access   27.17 per-iter  163.04
+D_repl set1 ABCBA   per-access   32.05 per-iter  160.23
+D_repl set1 ABBC    per-access   39.23 per-iter  156.94
+D_repl set1 AABBCC  per-access   27.32 per-iter  163.92
+D_repl set1 ABCAB   per-access   32.10 per-iter  160.49
+D_repl set2 AB      per-access    3.00 per-iter    6.00
+D_repl set2 ABC     per-access   51.62 per-iter  154.87
+D_repl set2 ABCD    per-access   51.88 per-iter  207.50
+D_repl set2 ABAC    per-access   39.43 per-iter  157.70
+D_repl set2 ABCB    per-access   39.31 per-iter  157.24
+D_repl set2 ABACAD  per-access   39.66 per-iter  237.97
+D_repl set2 ABACBC  per-access   27.30 per-iter  163.81
+D_repl set2 ABCBA   per-access   32.05 per-iter  160.24
+D_repl set2 ABBC    per-access   39.29 per-iter  157.18
+D_repl set2 AABBCC  per-access   27.77 per-iter  166.59
+D_repl set2 ABCAB   per-access   31.98 per-iter  159.92
+# L1D line-size conflict: P0+0x100 -> P1+0x100 -> P2+0x100+d (pages congruent in VA and PA)
+D_line d=  0   47.93
+D_line d=  8   51.34
+D_line d= 16   50.38
+D_line d= 24   50.49
+D_line d= 32   50.20
+D_line d= 40   26.73
+D_line d= 48   50.28
+D_line d= 56   50.21
+D_line d= 64    3.00
+D_line d= 72    3.00
+D_line d= 80    3.00
+D_line d= 88    3.00
+D_line d= 96    3.00
+D_line d=104    3.00
+D_line d=112    3.00
+D_line d=120    3.00
+D_line d=128    3.00
+D_line d=136    3.00
+D_line d=144    3.00
+D_line d=152    3.00
+D_line d=160    3.00
+mremap verify failures: 0
+exit=0
