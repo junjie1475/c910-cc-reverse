@@ -1,0 +1,49 @@
+riscv-runner-53
+kernel.perf_event_paranoid = -1
+ 13:07:44 up 6 days, 16:39,  0 user,  load average: 1.25, 0.72, 0.87
+INFO host=riscv-runner-53
+PERF K=32 S=64 steady=87.0 per pass: brmiss=0.17 r2=44.48 r3=96.67 r4=0.11 r5=0.00 r6=0.06 r7=0.00 r8=0.01 r9=1.50 ra=0.23 rb=0.23 rc=0.01 rd=2.12 re=1.90 rf=0.00 r10=2.11 r11=0.00 r12=0.19 r13=0.01 r14=0.14 r15=0.14 r16=0.00 r17=0.00 r18=0.00 r19=0.00 r1a=0.00 r1b=0.00 r1c=0.00
+PERF K=2048 S=4 steady=4123.0 per pass: brmiss=1.00 r2=2183.70 r3=4336.35 r4=6.15 r5=0.00 r6=1.05 r7=0.00 r8=0.35 r9=10.90 ra=4.50 rb=4.50 rc=0.35 rd=23.35 re=37.65 rf=0.05 r10=23.25 r11=0.10 r12=9.70 r13=1.00 r14=0.00 r15=0.00 r16=0.00 r17=0.00 r18=0.00 r19=0.00 r1a=0.00 r1b=0.00 r1c=0.00
+PERF K=3072 S=4 steady=8479.0 per pass: brmiss=0.60 r2=3207.70 r3=8614.45 r4=6.40 r5=0.70 r6=1.15 r7=0.00 r8=0.50 r9=10.90 ra=4.50 rb=4.50 rc=0.25 rd=23.35 re=37.90 rf=0.30 r10=23.20 r11=0.10 r12=10.25 r13=1.40 r14=3.20 r15=0.00 r16=0.00 r17=0.00 r18=0.00 r19=0.00 r1a=0.00 r1b=0.00 r1c=0.00
+PERF K=4096 S=4 steady=12798.0 per pass: brmiss=0.65 r2=4231.70 r3=13029.00 r4=5.85 r5=0.30 r6=1.15 r7=0.00 r8=1.05 r9=69.10 ra=4.50 rb=4.50 rc=1.15 rd=23.35 re=47.15 rf=0.40 r10=23.40 r11=0.90 r12=213.25 r13=3.55 r14=0.05 r15=0.00 r16=0.00 r17=0.00 r18=0.00 r19=0.00 r1a=0.00 r1b=0.00 r1c=0.00
+PERF K=8192 S=4 steady=32790.0 per pass: brmiss=0.50 r2=8410.20 r3=32965.50 r4=7.30 r5=1.35 r6=1.15 r7=0.00 r8=0.30 r9=10.90 ra=4.50 rb=4.80 rc=1.35 rd=23.35 re=37.55 rf=14.40 r10=23.10 r11=0.35 r12=181.95 r13=4.70 r14=0.00 r15=0.00 r16=0.00 r17=0.00 r18=0.00 r19=0.00 r1a=0.00 r1b=0.00 r1c=0.00
+INFO host=riscv-runner-53
+PAGES K=16 pagestride=0x1000 grouped     tailInPage0: P1=55 P2=55 P3=55 P4=55 P5=55 P6=69 P8=73 P16=94
+PAGES K=16 pagestride=0x1000 grouped     tailSeparate: P1=55 P2=55 P3=55 P4=61 P5=61 P6=69 P8=78 P16=100
+PAGES K=16 pagestride=0x1000 interleaved tailInPage0: P1=55 P2=55 P3=55 P4=55 P5=94 P6=92 P8=93 P16=93
+PAGES K=16 pagestride=0x1000 interleaved tailSeparate: P1=55 P2=55 P3=55 P4=61 P5=94 P6=99 P8=94 P16=100
+PAGES K=16 pagestride=0x9000 grouped     tailInPage0: P1=55 P2=55 P3=55 P4=55 P5=55 P6=67 P8=70 P16=91
+PAGES K=16 pagestride=0x9000 grouped     tailSeparate: P1=55 P2=55 P3=55 P4=61 P5=61 P6=67 P8=73 P16=97
+PAGES K=16 pagestride=0x9000 interleaved tailInPage0: P1=55 P2=55 P3=55 P4=55 P5=94 P6=94 P8=91 P16=91
+PAGES K=16 pagestride=0x9000 interleaved tailSeparate: P1=55 P2=55 P3=55 P4=61 P5=74 P6=97 P8=97 P16=97
+PAGES K=64 pagestride=0x1000 grouped     tailInPage0: P1=151 P2=151 P3=151 P4=151 P5=184 P6=200 P8=227 P16=277
+PAGES K=64 pagestride=0x1000 grouped     tailSeparate: P1=151 P2=151 P3=151 P4=160 P5=182 P6=162 P8=216 P16=279
+PAGES K=64 pagestride=0x1000 interleaved tailInPage0: P1=151 P2=151 P3=151 P4=151 P5=332 P6=320 P8=329 P16=328
+PAGES K=64 pagestride=0x1000 interleaved tailSeparate: P1=151 P2=151 P3=151 P4=157 P5=327 P6=325 P8=331 P16=335
+PAGES K=64 pagestride=0x9000 grouped     tailInPage0: P1=151 P2=151 P3=151 P4=151 P5=163 P6=166 P8=172 P16=288
+PAGES K=64 pagestride=0x9000 grouped     tailSeparate: P1=151 P2=151 P3=151 P4=160 P5=163 P6=166 P8=172 P16=290
+PAGES K=64 pagestride=0x9000 interleaved tailInPage0: P1=151 P2=151 P3=151 P4=151 P5=334 P6=334 P8=331 P16=331
+PAGES K=64 pagestride=0x9000 interleaved tailSeparate: P1=151 P2=151 P3=151 P4=157 P5=337 P6=337 P8=337 P16=337
+PAGEBITS K=16 P=2 grouped tailInPage0, page spacing 2^b: b12=55 b13=55 b14=55 b15=55 b16=55 b17=55 b18=55
+PAGEBITS K=16 P=3 grouped tailInPage0, page spacing 2^b: b12=55 b13=55 b14=55 b15=197 b16=197 b17=197 b18=197
+PAGEBITS K=16 P=4 grouped tailInPage0, page spacing 2^b: b12=55 b13=55 b14=55 b15=239 b16=241 b17=239 b18=239
+INFO host=riscv-runner-53
+UPD beq-chain stale target rewrite, no evict: passes 1586  156  149  147  145  143  141  139  steady=87 [min 87 max 87]
+UPD beq-chain stale target rewrite + BTB evict: passes 1585  166   89   87   87   87   87   87  steady=87 [min 87 max 87]
+UPD beq-chain stale target control same code: passes 1049   89   87   87   87   87   87   87  steady=87 [min 87 max 87]
+UPD phantom (jal->nop;jal@+4) rewrite, no evict: passes 1049  130   89   89   87   87   87   87  steady=87 [min 87 max 87]
+UPD phantom (jal->nop;jal@+4) rewrite + BTB evict: passes 1048  147   87   87   87   87   87   87  steady=87 [min 87 max 87]
+UPD phantom (jal->nop;jal@+4) control same code: passes 1052   89   87   87   87   87   87   87  steady=87 [min 87 max 87]
+INFO host=riscv-runner-53
+LATPAD K=1 pad= 0 warm: 45 50 55 60 65 78 75  cold-warm: 11 13 15 15 15 7 15
+LATPAD K=1 pad= 8 warm: 47 54 61 68 75 90 89  cold-warm: 11 13 15 15 15 7 15
+LATPAD K=1 pad=12 warm: 48 56 64 72 80 96 96  cold-warm: 11 13 15 15 15 7 15
+LATPAD K=1 pad=16 warm: 49 58 67 76 85 102 103  cold-warm: 11 13 15 15 15 7 15
+LATPAD K=1 pad=20 warm: 50 61 70 82 91 111 112  cold-warm: 11 12 15 13 14 4 13
+LATPAD K=1 pad=24 warm: 51 65 77 89 102 123 127  cold-warm: 11 10 11 10 9 0 9
+LATPAD K=1 pad=28 warm: 53 69 82 98 112 135 141  cold-warm: 10 8 9 6 6 -3 7
+LATPAD K=1 pad=32 warm: 56 72 88 105 123 147 156  cold-warm: 8 7 6 5 4 -4 4
+LATPAD K=1 pad=40 warm: 61 80 102 121 142 171 183  cold-warm: 5 4 3 4 4 -4 3
+LATPAD K=1 pad=48 warm: 67 92 116 137 163 195 211  cold-warm: 1 0 2 4 2 -5 5
+done
+exit=0
