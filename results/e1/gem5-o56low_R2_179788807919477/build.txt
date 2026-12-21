@@ -1,0 +1,4 @@
+t.S:1:8: error: "index" after #line is not a positive integer
+    1 | # line index: A push i ->i (0..63), B push i ->64+i, SL=128, T1=129, T2=130
+      |        ^~~~~
+build_rc=1

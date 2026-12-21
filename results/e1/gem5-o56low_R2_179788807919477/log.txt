@@ -1,0 +1,16 @@
+===== RUN 1  label=kind1  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 2  label=kind2  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 3  label=nat  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 4  label=mapU0  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 5  label=mapU64  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+runs=5
