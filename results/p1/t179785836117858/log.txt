@@ -1,0 +1,73 @@
+=== uname / platform (identification only) ===
+Linux riscv-runner-24 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
+nproc=4
+=== build ===
+built ok
+=== main run (N=2000, 4MiB thrash) ===
+### 2000 4194304
+config N=2000 thrash=4096 KiB KNOWN=23 CTRL=47 STRIDE=4096
+legal: fence.tso=1 fence.i=1 lr.d=1 rdcycle=1 rdtime=1
+CALIB cached_med=75 evicted_med=632 threshold=353
+CALIB cached[p10,p50,p90]=75,75,75 evicted[p10,p50,p90]=536,632,1008
+CTRL POS_arch_load  hit_known=1.000 hit_ctrl=0.000 avg_known_cyc=78.5
+CTRL NEG_nothing    hit_known=0.017 hit_ctrl=0.001 avg_known_cyc=838.7
+BASE loadfault  none hit_known=0.408 hit_ctrl=0.000 med_known_cyc=456
+BASE storefault none hit_known=0.040 hit_ctrl=0.000 med_known_cyc=681
+--- barriers (load-fault trigger) ---
+BAR none         hit_known=0.809 hit_ctrl=0.000 med_known_cyc=312 N=2000
+BAR fence.rw.rw  hit_known=0.001 hit_ctrl=0.000 med_known_cyc=538 N=2000
+BAR fence.r.r    hit_known=0.003 hit_ctrl=0.000 med_known_cyc=540 N=2000
+BAR fence.r.w    hit_known=0.002 hit_ctrl=0.000 med_known_cyc=662 N=2000
+BAR fence.w.r    hit_known=0.001 hit_ctrl=0.000 med_known_cyc=545 N=2000
+BAR fence.w.w    hit_known=0.376 hit_ctrl=0.000 med_known_cyc=455 N=2000
+BAR fence.tso    hit_known=0.882 hit_ctrl=0.000 med_known_cyc=310 N=2000
+BAR fence.i      hit_known=0.000 hit_ctrl=0.000 med_known_cyc=545 N=2000
+BAR lr.d         hit_known=0.881 hit_ctrl=0.000 med_known_cyc=310 N=2000
+BAR rdcycle      hit_known=0.001 hit_ctrl=0.000 med_known_cyc=538 N=2000
+BAR rdtime       hit_known=0.001 hit_ctrl=0.000 med_known_cyc=592 N=2000
+=== repeat for stability (N=2000) ===
+### 2000 4194304
+config N=2000 thrash=4096 KiB KNOWN=23 CTRL=47 STRIDE=4096
+legal: fence.tso=1 fence.i=1 lr.d=1 rdcycle=1 rdtime=1
+CALIB cached_med=75 evicted_med=654 threshold=364
+CALIB cached[p10,p50,p90]=75,75,75 evicted[p10,p50,p90]=536,654,994
+CTRL POS_arch_load  hit_known=0.999 hit_ctrl=0.003 avg_known_cyc=78.5
+CTRL NEG_nothing    hit_known=0.004 hit_ctrl=0.002 avg_known_cyc=881.0
+BASE loadfault  none hit_known=0.913 hit_ctrl=0.000 med_known_cyc=310
+BASE storefault none hit_known=0.707 hit_ctrl=0.000 med_known_cyc=352
+--- barriers (load-fault trigger) ---
+BAR none         hit_known=0.873 hit_ctrl=0.000 med_known_cyc=310 N=2000
+BAR fence.rw.rw  hit_known=0.001 hit_ctrl=0.000 med_known_cyc=540 N=2000
+BAR fence.r.r    hit_known=0.002 hit_ctrl=0.000 med_known_cyc=536 N=2000
+BAR fence.r.w    hit_known=0.011 hit_ctrl=0.001 med_known_cyc=558 N=2000
+BAR fence.w.r    hit_known=0.043 hit_ctrl=0.001 med_known_cyc=536 N=2000
+BAR fence.w.w    hit_known=0.793 hit_ctrl=0.000 med_known_cyc=310 N=2000
+BAR fence.tso    hit_known=0.934 hit_ctrl=0.000 med_known_cyc=310 N=2000
+BAR fence.i      hit_known=0.031 hit_ctrl=0.000 med_known_cyc=554 N=2000
+BAR lr.d         hit_known=0.893 hit_ctrl=0.002 med_known_cyc=310 N=2000
+BAR rdcycle      hit_known=0.006 hit_ctrl=0.000 med_known_cyc=538 N=2000
+BAR rdtime       hit_known=0.006 hit_ctrl=0.000 med_known_cyc=539 N=2000
+=== larger thrash control (N=1500, 8MiB) ===
+### 1500 8388608
+config N=1500 thrash=8192 KiB KNOWN=23 CTRL=47 STRIDE=4096
+legal: fence.tso=1 fence.i=1 lr.d=1 rdcycle=1 rdtime=1
+CALIB cached_med=75 evicted_med=536 threshold=305
+CALIB cached[p10,p50,p90]=75,75,75 evicted[p10,p50,p90]=536,536,591
+CTRL POS_arch_load  hit_known=0.999 hit_ctrl=0.000 avg_known_cyc=77.1
+CTRL NEG_nothing    hit_known=0.001 hit_ctrl=0.000 avg_known_cyc=565.3
+BASE loadfault  none hit_known=0.001 hit_ctrl=0.000 med_known_cyc=312
+BASE storefault none hit_known=0.037 hit_ctrl=0.000 med_known_cyc=538
+--- barriers (load-fault trigger) ---
+BAR none         hit_known=0.001 hit_ctrl=0.000 med_known_cyc=312 N=1500
+BAR fence.rw.rw  hit_known=0.000 hit_ctrl=0.000 med_known_cyc=538 N=1500
+BAR fence.r.r    hit_known=0.000 hit_ctrl=0.000 med_known_cyc=538 N=1500
+BAR fence.r.w    hit_known=0.000 hit_ctrl=0.000 med_known_cyc=538 N=1500
+BAR fence.w.r    hit_known=0.000 hit_ctrl=0.000 med_known_cyc=535 N=1500
+BAR fence.w.w    hit_known=0.001 hit_ctrl=0.000 med_known_cyc=310 N=1500
+BAR fence.tso    hit_known=0.000 hit_ctrl=0.000 med_known_cyc=312 N=1500
+BAR fence.i      hit_known=0.000 hit_ctrl=0.000 med_known_cyc=540 N=1500
+BAR lr.d         hit_known=0.001 hit_ctrl=0.000 med_known_cyc=312 N=1500
+BAR rdcycle      hit_known=0.000 hit_ctrl=0.000 med_known_cyc=538 N=1500
+BAR rdtime       hit_known=0.000 hit_ctrl=0.000 med_known_cyc=538 N=1500
+DONE
+exit=0
