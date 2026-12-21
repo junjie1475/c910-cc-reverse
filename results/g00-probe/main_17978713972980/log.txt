@@ -1,0 +1,19 @@
+===== RUN 1  label=small  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0102af3 at pc (0x105b4=>0x105b8).(0=>1): Can't find CLINT in system
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc1000a58f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc1000a58f814]
+----- program output
+
+===== RUN 2  label=big  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0102af3 at pc (0x105b4=>0x105b8).(0=>1): Can't find CLINT in system
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xbf6b56baf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xbf6b56baf814]
+----- program output
+
+runs=2
