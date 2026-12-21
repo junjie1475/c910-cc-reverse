@@ -1,0 +1,6 @@
+o_nt gamma o_nt 1
+o_tn gamma o_tn 1 local
+o_jn gamma o_jn 1
+o_pn gamma o_pn 1
+two gamma two 3
+dist gamma dist 3
