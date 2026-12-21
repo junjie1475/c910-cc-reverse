@@ -1,0 +1,4 @@
+/usr/lib/gcc-cross/riscv64-linux-gnu/13/../../../../riscv64-linux-gnu/bin/ld: /tmp/cc2wbHPa.o(.text+0x3002): 4094 bytes required for alignment to 4096-byte boundary, but only 4092 present
+/usr/lib/gcc-cross/riscv64-linux-gnu/13/../../../../riscv64-linux-gnu/bin/ld: can't relax section: bad value
+collect2: error: ld returned 1 exit status
+build_rc=1

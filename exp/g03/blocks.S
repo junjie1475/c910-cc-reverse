@@ -21,7 +21,9 @@ probe_block:
     .endr
     mv a0,a1
     ret
+    .balign 4
 probe_end:
+    .option norvc
 
 # rewarm: straight-line loads over probe_block code and pats data (no branches)
     .globl rewarm

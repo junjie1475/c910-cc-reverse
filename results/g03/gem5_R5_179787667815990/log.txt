@@ -1,0 +1,28 @@
+===== RUN 1  label=d_rvc_norw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 2  label=d_rvc_rw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 3  label=d_norvc_norw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 4  label=d_norvc_rw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 5  label=d_pad1_norw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 6  label=d_pad4_norw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 7  label=long_rvc_rw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 8  label=intf_rand_rvc_rw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 9  label=intf_bias_rvc_rw  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+runs=9
