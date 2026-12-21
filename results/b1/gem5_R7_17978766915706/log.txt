@@ -1,0 +1,226 @@
+===== RUN 1  label=c4  target=alpha  gem5_rc=0  wall=70s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100424 inst=102041 ns=50147 x=100000
+CALIB dep_adds=100000 cyc=100064 inst=102041 ns=50032 x=100000
+CFG timer=c isz=4 stride=4 G=64
+N=8 iters=25000 per_branch min=1.125 med=1.125 max=1.125
+N=16 iters=12500 per_branch min=1.062 med=1.063 max=1.063
+N=24 iters=8333 per_branch min=1.042 med=1.042 max=1.042
+N=32 iters=6250 per_branch min=1.031 med=1.031 max=1.031
+N=48 iters=4166 per_branch min=1.021 med=1.021 max=1.021
+N=64 iters=3125 per_branch min=1.016 med=1.016 max=1.016
+N=96 iters=2083 per_branch min=1.010 med=1.011 max=1.011
+N=128 iters=1562 per_branch min=1.008 med=1.008 max=1.008
+N=192 iters=1041 per_branch min=2.693 med=2.693 max=2.693
+N=256 iters=781 per_branch min=3.535 med=3.535 max=3.535
+N=320 iters=625 per_branch min=3.534 med=3.535 max=3.535
+N=384 iters=520 per_branch min=3.534 med=3.534 max=3.534
+N=448 iters=446 per_branch min=3.534 med=3.534 max=3.534
+N=512 iters=390 per_branch min=3.533 med=3.533 max=3.533
+N=640 iters=312 per_branch min=3.533 med=3.533 max=3.533
+N=768 iters=260 per_branch min=3.533 med=3.533 max=3.533
+N=896 iters=223 per_branch min=3.532 med=3.533 max=3.533
+N=1024 iters=195 per_branch min=3.532 med=3.532 max=3.532
+N=1280 iters=156 per_branch min=3.532 med=3.532 max=3.532
+N=1536 iters=130 per_branch min=3.532 med=3.532 max=3.532
+N=1792 iters=111 per_branch min=3.532 med=3.532 max=3.532
+N=2048 iters=97 per_branch min=3.532 med=3.532 max=3.532
+N=2560 iters=78 per_branch min=3.532 med=3.532 max=3.532
+N=3072 iters=65 per_branch min=3.532 med=3.532 max=3.532
+N=3584 iters=55 per_branch min=3.532 med=3.532 max=3.532
+N=4096 iters=48 per_branch min=3.532 med=3.532 max=3.532
+N=5120 iters=39 per_branch min=3.532 med=3.532 max=3.532
+N=6144 iters=32 per_branch min=3.532 med=3.532 max=3.532
+N=7168 iters=27 per_branch min=3.531 med=3.532 max=3.532
+N=8192 iters=24 per_branch min=3.532 med=3.532 max=3.532
+N=10240 iters=19 per_branch min=3.533 med=3.533 max=3.533
+N=12288 iters=16 per_branch min=3.533 med=3.533 max=3.533
+N=16384 iters=12 per_branch min=3.532 med=3.532 max=3.532
+N=24576 iters=8 per_branch min=3.532 med=3.532 max=3.532
+N=32768 iters=6 per_branch min=3.532 med=3.532 max=3.532
+
+===== RUN 2  label=c2  target=alpha  gem5_rc=0  wall=60s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100424 inst=102041 ns=50147 x=100000
+CALIB dep_adds=100000 cyc=100064 inst=102041 ns=50032 x=100000
+CFG timer=c isz=2 stride=2 G=64
+N=8 iters=25000 per_branch min=1.125 med=1.125 max=1.125
+N=16 iters=12500 per_branch min=1.062 med=1.063 max=1.063
+N=24 iters=8333 per_branch min=1.042 med=1.042 max=1.042
+N=32 iters=6250 per_branch min=1.031 med=1.031 max=1.031
+N=48 iters=4166 per_branch min=1.021 med=1.021 max=1.021
+N=64 iters=3125 per_branch min=1.016 med=1.016 max=1.016
+N=96 iters=2083 per_branch min=1.010 med=1.011 max=1.011
+N=128 iters=1562 per_branch min=1.008 med=1.008 max=1.008
+N=192 iters=1041 per_branch min=1.005 med=1.005 max=1.005
+N=256 iters=781 per_branch min=1.004 med=1.004 max=1.004
+N=320 iters=625 per_branch min=1.916 med=1.916 max=1.916
+N=384 iters=520 per_branch min=2.524 med=2.524 max=2.524
+N=448 iters=446 per_branch min=2.958 med=2.958 max=2.958
+N=512 iters=390 per_branch min=3.283 med=3.283 max=3.283
+N=640 iters=312 per_branch min=3.283 med=3.283 max=3.283
+N=768 iters=260 per_branch min=3.283 med=3.283 max=3.283
+N=896 iters=223 per_branch min=3.282 med=3.283 max=3.283
+N=1024 iters=195 per_branch min=3.282 med=3.282 max=3.282
+N=1280 iters=156 per_branch min=3.282 med=3.282 max=3.282
+N=1536 iters=130 per_branch min=3.282 med=3.282 max=3.282
+N=1792 iters=111 per_branch min=3.282 med=3.282 max=3.282
+N=2048 iters=97 per_branch min=3.282 med=3.282 max=3.282
+N=2560 iters=78 per_branch min=3.282 med=3.282 max=3.282
+N=3072 iters=65 per_branch min=3.282 med=3.282 max=3.282
+N=3584 iters=55 per_branch min=3.282 med=3.282 max=3.282
+N=4096 iters=48 per_branch min=3.282 med=3.282 max=3.282
+N=5120 iters=39 per_branch min=3.282 med=3.282 max=3.282
+N=6144 iters=32 per_branch min=3.282 med=3.282 max=3.282
+N=7168 iters=27 per_branch min=3.282 med=3.282 max=3.282
+N=8192 iters=24 per_branch min=3.281 med=3.282 max=3.282
+N=10240 iters=19 per_branch min=3.281 med=3.282 max=3.282
+N=12288 iters=16 per_branch min=3.281 med=3.281 max=3.282
+N=16384 iters=12 per_branch min=3.282 med=3.282 max=3.282
+N=24576 iters=8 per_branch min=3.282 med=3.282 max=3.282
+N=32768 iters=6 per_branch min=3.282 med=3.282 max=3.282
+
+===== RUN 3  label=c8  target=alpha  gem5_rc=0  wall=91s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100424 inst=102041 ns=50147 x=100000
+CALIB dep_adds=100000 cyc=100064 inst=102041 ns=50032 x=100000
+CFG timer=c isz=4 stride=8 G=64
+N=8 iters=25000 per_branch min=1.125 med=1.125 max=1.125
+N=16 iters=12500 per_branch min=1.062 med=1.063 max=1.063
+N=24 iters=8333 per_branch min=1.042 med=1.042 max=1.042
+N=32 iters=6250 per_branch min=1.031 med=1.031 max=1.031
+N=48 iters=4166 per_branch min=1.021 med=1.021 max=1.021
+N=64 iters=3125 per_branch min=1.016 med=1.016 max=1.016
+N=96 iters=2083 per_branch min=2.719 med=2.719 max=2.719
+N=128 iters=1562 per_branch min=3.539 med=3.539 max=3.539
+N=192 iters=1041 per_branch min=3.537 med=3.537 max=3.537
+N=256 iters=781 per_branch min=3.535 med=3.535 max=3.535
+N=320 iters=625 per_branch min=3.534 med=3.535 max=3.535
+N=384 iters=520 per_branch min=3.534 med=3.534 max=3.534
+N=448 iters=446 per_branch min=3.534 med=3.534 max=3.534
+N=512 iters=390 per_branch min=3.533 med=3.533 max=3.533
+N=640 iters=312 per_branch min=3.533 med=3.533 max=3.533
+N=768 iters=260 per_branch min=3.533 med=3.533 max=3.533
+N=896 iters=223 per_branch min=3.532 med=3.533 max=3.533
+N=1024 iters=195 per_branch min=3.532 med=3.532 max=3.532
+N=1280 iters=156 per_branch min=3.532 med=3.532 max=3.532
+N=1536 iters=130 per_branch min=3.532 med=3.532 max=3.532
+N=1792 iters=111 per_branch min=3.532 med=3.532 max=3.532
+N=2048 iters=97 per_branch min=3.532 med=3.532 max=3.532
+N=2560 iters=78 per_branch min=3.532 med=3.532 max=3.532
+N=3072 iters=65 per_branch min=3.532 med=3.532 max=3.532
+N=3584 iters=55 per_branch min=3.532 med=3.532 max=3.532
+N=4096 iters=48 per_branch min=3.535 med=3.535 max=3.535
+N=5120 iters=39 per_branch min=3.566 med=3.566 max=3.566
+N=6144 iters=32 per_branch min=3.564 med=3.564 max=3.564
+N=7168 iters=27 per_branch min=3.631 med=3.631 max=3.631
+N=8192 iters=24 per_branch min=3.658 med=3.658 max=3.658
+N=10240 iters=19 per_branch min=3.669 med=3.669 max=3.669
+N=12288 iters=16 per_branch min=3.715 med=3.715 max=3.715
+N=16384 iters=12 per_branch min=3.750 med=3.750 max=3.751
+N=24576 iters=8 per_branch min=3.793 med=3.793 max=3.793
+N=32768 iters=6 per_branch min=3.810 med=3.810 max=3.810
+
+===== RUN 4  label=c16  target=alpha  gem5_rc=0  wall=128s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100424 inst=102041 ns=50147 x=100000
+CALIB dep_adds=100000 cyc=100064 inst=102041 ns=50032 x=100000
+CFG timer=c isz=4 stride=16 G=64
+N=8 iters=25000 per_branch min=1.125 med=1.125 max=1.125
+N=16 iters=12500 per_branch min=1.062 med=1.063 max=1.063
+N=24 iters=8333 per_branch min=1.042 med=1.042 max=1.042
+N=32 iters=6250 per_branch min=1.031 med=1.031 max=1.031
+N=48 iters=4166 per_branch min=2.729 med=2.729 max=2.729
+N=64 iters=3125 per_branch min=3.547 med=3.547 max=3.547
+N=96 iters=2083 per_branch min=3.573 med=3.573 max=3.573
+N=128 iters=1562 per_branch min=3.539 med=3.539 max=3.539
+N=192 iters=1041 per_branch min=3.537 med=3.537 max=3.537
+N=256 iters=781 per_branch min=3.535 med=3.535 max=3.535
+N=320 iters=625 per_branch min=3.534 med=3.535 max=3.535
+N=384 iters=520 per_branch min=3.534 med=3.534 max=3.534
+N=448 iters=446 per_branch min=3.534 med=3.534 max=3.534
+N=512 iters=390 per_branch min=3.533 med=3.533 max=3.533
+N=640 iters=312 per_branch min=3.533 med=3.533 max=3.533
+N=768 iters=260 per_branch min=3.533 med=3.533 max=3.533
+N=896 iters=223 per_branch min=3.532 med=3.533 max=3.533
+N=1024 iters=195 per_branch min=3.532 med=3.532 max=3.532
+N=1280 iters=156 per_branch min=3.532 med=3.532 max=3.532
+N=1536 iters=130 per_branch min=3.532 med=3.532 max=3.532
+N=1792 iters=111 per_branch min=3.539 med=3.539 max=3.539
+N=2048 iters=97 per_branch min=3.534 med=3.535 max=3.535
+N=2560 iters=78 per_branch min=4.258 med=4.258 max=4.258
+N=3072 iters=65 per_branch min=4.371 med=4.371 max=4.371
+N=3584 iters=55 per_branch min=4.446 med=4.446 max=4.446
+N=4096 iters=48 per_branch min=4.551 med=4.551 max=4.552
+N=5120 iters=39 per_branch min=4.729 med=4.729 max=4.730
+N=6144 iters=32 per_branch min=4.903 med=4.903 max=4.903
+N=7168 iters=27 per_branch min=5.005 med=5.005 max=5.005
+N=8192 iters=24 per_branch min=5.067 med=5.067 max=5.067
+N=10240 iters=19 per_branch min=5.193 med=5.193 max=5.193
+N=12288 iters=16 per_branch min=5.252 med=5.252 max=5.252
+N=16384 iters=12 per_branch min=5.371 med=5.371 max=5.371
+N=24576 iters=8 per_branch min=5.459 med=5.459 max=5.459
+N=32768 iters=6 per_branch min=5.504 med=5.504 max=5.504
+
+===== RUN 5  label=c32  target=alpha  gem5_rc=0  wall=156s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100424 inst=102041 ns=50147 x=100000
+CALIB dep_adds=100000 cyc=100064 inst=102041 ns=50032 x=100000
+CFG timer=c isz=4 stride=32 G=64
+N=8 iters=25000 per_branch min=1.125 med=1.125 max=1.125
+N=16 iters=12500 per_branch min=1.062 med=1.063 max=1.063
+N=24 iters=8333 per_branch min=2.625 med=2.625 max=2.625
+N=32 iters=6250 per_branch min=3.344 med=3.344 max=3.344
+N=48 iters=4166 per_branch min=3.229 med=3.229 max=3.229
+N=64 iters=3125 per_branch min=3.172 med=3.172 max=3.172
+N=96 iters=2083 per_branch min=3.073 med=3.073 max=3.073
+N=128 iters=1562 per_branch min=3.039 med=3.039 max=3.039
+N=192 iters=1041 per_branch min=3.037 med=3.037 max=3.037
+N=256 iters=781 per_branch min=3.035 med=3.035 max=3.035
+N=320 iters=625 per_branch min=3.034 med=3.035 max=3.035
+N=384 iters=520 per_branch min=3.034 med=3.034 max=3.034
+N=448 iters=446 per_branch min=3.034 med=3.034 max=3.034
+N=512 iters=390 per_branch min=3.033 med=3.033 max=3.033
+N=640 iters=312 per_branch min=3.033 med=3.033 max=3.033
+N=768 iters=260 per_branch min=3.033 med=3.033 max=3.033
+N=896 iters=223 per_branch min=3.032 med=3.033 max=3.033
+N=1024 iters=195 per_branch min=3.041 med=3.041 max=3.042
+N=1280 iters=156 per_branch min=5.052 med=5.052 max=5.052
+N=1536 iters=130 per_branch min=5.040 med=5.040 max=5.040
+N=1792 iters=111 per_branch min=5.066 med=5.066 max=5.066
+N=2048 iters=97 per_branch min=5.603 med=5.603 max=5.603
+N=2560 iters=78 per_branch min=6.258 med=6.258 max=6.258
+N=3072 iters=65 per_branch min=6.849 med=6.849 max=6.849
+N=3584 iters=55 per_branch min=7.131 med=7.131 max=7.131
+N=4096 iters=48 per_branch min=7.471 med=7.471 max=7.471
+N=5120 iters=39 per_branch min=7.811 med=7.811 max=7.811
+N=6144 iters=32 per_branch min=8.048 med=8.048 max=8.048
+N=7168 iters=27 per_branch min=8.235 med=8.236 max=8.236
+N=8192 iters=24 per_branch min=8.368 med=8.368 max=8.368
+N=10240 iters=19 per_branch min=8.569 med=8.570 max=8.570
+N=12288 iters=16 per_branch min=8.693 med=8.693 max=8.693
+N=16384 iters=12 per_branch min=8.863 med=8.863 max=8.864
+N=24576 iters=8 per_branch min=9.019 med=9.019 max=9.019
+N=32768 iters=6 per_branch min=9.096 med=9.096 max=9.096
+
+runs=5
