@@ -35,6 +35,9 @@ measurements. You work alone: you design, write, debug, run and analyse.
   look up documentation, RTL, papers or datasheets).
 - Stay inside your working directory. Do not read other directories on this computer.
 - Do not edit `.github/`, `run.sh` or `wait.sh`.
+- Never change system state on the board: no CPU hotplug, no writes under /sys or /proc,
+  no sysctl changes, no kernel module loading, no reboots. The runner is shared community
+  infrastructure; read-only inspection only (sudo is allowed for reads such as pagemap).
 - Prior knowledge you hold about this CPU may be wrong; if you rely on it to choose an
   experiment, the conclusion must still rest on the measurement.
 
