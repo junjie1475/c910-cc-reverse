@@ -1,0 +1,317 @@
+===== RUN 1  label=dsize  target=alpha  gem5_rc=0  wall=137s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+size E=64 S=1KB cyc/load=3.000 rep=3.000
+size E=64 S=2KB cyc/load=3.000 rep=3.000
+size E=64 S=4KB cyc/load=3.000 rep=3.000
+size E=64 S=6KB cyc/load=3.000 rep=3.000
+size E=64 S=8KB cyc/load=3.000 rep=3.000
+size E=64 S=12KB cyc/load=3.000 rep=3.000
+size E=64 S=16KB cyc/load=3.000 rep=3.000
+size E=64 S=20KB cyc/load=3.000 rep=3.000
+size E=64 S=24KB cyc/load=3.000 rep=3.000
+size E=64 S=28KB cyc/load=3.000 rep=3.000
+size E=64 S=32KB cyc/load=3.000 rep=3.000
+size E=64 S=36KB cyc/load=3.000 rep=3.000
+size E=64 S=40KB cyc/load=3.000 rep=3.000
+size E=64 S=48KB cyc/load=3.000 rep=3.000
+size E=64 S=56KB cyc/load=3.000 rep=3.000
+size E=64 S=64KB cyc/load=3.000 rep=3.000
+size E=64 S=80KB cyc/load=17.040 rep=17.017
+size E=64 S=96KB cyc/load=17.000 rep=16.978
+size E=64 S=112KB cyc/load=17.000 rep=16.966
+size E=64 S=128KB cyc/load=17.000 rep=16.983
+size E=64 S=160KB cyc/load=17.000 rep=16.978
+size E=64 S=192KB cyc/load=17.000 rep=16.978
+size E=64 S=256KB cyc/load=17.000 rep=17.000
+size E=64 S=384KB cyc/load=17.000 rep=17.000
+size E=64 S=512KB cyc/load=17.000 rep=17.000
+size E=64 S=768KB cyc/load=17.000 rep=17.000
+size E=64 S=1024KB cyc/load=17.000 rep=17.000
+size E=64 S=1536KB cyc/load=17.000 rep=17.000
+size E=64 S=2048KB cyc/load=17.000 rep=17.000
+size E=64 S=3072KB cyc/load=163.757 rep=161.245
+size E=64 S=4096KB cyc/load=164.501 rep=164.511
+size E=64 S=8192KB cyc/load=165.729 rep=165.729
+
+===== RUN 2  label=dline  target=alpha  gem5_rc=0  wall=16s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+line d=8 cyc/load=10.000 (avg of off0 + offd)
+line d=16 cyc/load=10.000 (avg of off0 + offd)
+line d=32 cyc/load=10.000 (avg of off0 + offd)
+line d=64 cyc/load=17.000 (avg of off0 + offd)
+line d=128 cyc/load=17.000 (avg of off0 + offd)
+line d=256 cyc/load=17.000 (avg of off0 + offd)
+line d=8 cyc/load=10.000 (avg of off0 + offd)
+line d=16 cyc/load=10.000 (avg of off0 + offd)
+line d=32 cyc/load=10.000 (avg of off0 + offd)
+line d=64 cyc/load=17.000 (avg of off0 + offd)
+line d=128 cyc/load=17.000 (avg of off0 + offd)
+line d=256 cyc/load=17.000 (avg of off0 + offd)
+line ctrl off0-only cyc/load=17.000
+
+===== RUN 3  label=dassoc  target=alpha  gem5_rc=0  wall=56s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+assoc T=1024: 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:3.0 10:3.0 11:3.0 12:3.0 13:3.0 14:3.0 15:3.0 16:3.0 17:3.0 18:3.0 19:3.0 20:3.0 21:3.0 22:3.0 23:3.0 24:3.0 25:3.0 26:3.0 27:3.0 28:3.0 29:3.0 30:3.0 31:3.0 32:3.0 33:3.0 34:3.0 35:3.0 36:3.0 37:3.0 38:3.0 39:3.0 40:3.0
+assoc T=2048: 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:3.0 10:3.0 11:3.0 12:3.0 13:3.0 14:3.0 15:3.0 16:3.0 17:3.0 18:3.0 19:3.0 20:3.0 21:3.0 22:3.0 23:3.0 24:3.0 25:3.0 26:3.0 27:3.0 28:3.0 29:3.0 30:3.0 31:3.0 32:3.0 33:5.1 34:8.1 35:9.5 36:11.7 37:12.5 38:16.2 39:16.0 40:18.3
+assoc T=4096: 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:3.0 10:3.0 11:3.0 12:3.0 13:3.0 14:3.0 15:3.0 16:3.0 17:8.8 18:15.8 19:19.3 20:23.0 21:18.6 22:17.8 23:18.5 24:17.0 25:17.0 26:17.0 27:17.0 28:17.0 29:17.0 30:17.0 31:17.0 32:17.0 33:17.0 34:17.0 35:17.0 36:17.0 37:17.0 38:17.0 39:17.0 40:17.0
+assoc T=8192: 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:18.3 10:20.4 11:18.5 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0 25:17.0 26:17.0 27:17.0 28:17.0 29:17.0 30:17.0 31:17.0 32:17.0 33:17.0 34:17.0 35:17.0 36:17.0 37:17.0 38:17.0 39:17.0 40:17.0
+assoc T=16384: 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0 25:17.0 26:17.0 27:17.0 28:17.0 29:17.0 30:17.0 31:17.0 32:17.0 33:17.0 34:17.0 35:17.0 36:17.0 37:17.0 38:17.0 39:17.0 40:17.0
+assoc T=32768: 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0 25:17.0 26:17.0 27:17.0 28:17.0 29:17.0 30:17.0 31:17.0 32:17.0 33:17.0 34:17.0 35:17.0 36:17.0 37:17.0 38:17.0 39:17.0 40:17.0
+assoc T=65536: 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0 25:17.0 26:17.0 27:17.0 28:17.0 29:17.0 30:17.0 31:17.0 32:17.0 33:37.6 34:57.0 35:59.3 36:57.0 37:57.0 38:57.0 39:57.0 40:57.0
+assoc T=131072: 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:57.0 18:57.0 19:57.0 20:57.0 21:57.0 22:57.0 23:57.0 24:57.0 25:57.0 26:59.9 27:57.0 28:57.0 29:57.0 30:57.0 31:57.0 32:57.0 33:57.0 34:57.0 35:57.0 36:57.0 37:57.0 38:57.0 39:57.0 40:57.0
+assoc T=262144: 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:57.0 18:57.0 19:57.0 20:57.0 21:57.0 22:57.0 23:57.0 24:57.0 25:57.0 26:57.0 27:57.0 28:57.0 29:57.0 30:57.0 31:57.0 32:73.0 33:57.0 34:57.0 35:57.0 36:57.0 37:57.0 38:57.0 39:57.0 40:57.0
+
+===== RUN 4  label=tlb  target=alpha  gem5_rc=0  wall=13s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+tlb P=4 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=8 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=16 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=24 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=32 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=48 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=64 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=96 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=128 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=192 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=256 pages(1 line each, spread offsets) cyc/load=3.000
+tlb P=384 pages(1 line each, spread offsets) cyc/load=17.000
+tlb P=512 pages(1 line each, spread offsets) cyc/load=17.000
+tlb P=1024 pages(1 line each, spread offsets) cyc/load=17.000
+tlb P=2048 pages(1 line each, spread offsets) cyc/load=163.502
+
+===== RUN 5  label=sled  target=alpha  gem5_rc=0  wall=33s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+sled S=1KB cyc/nop=0.1693 ipc=5.999 cyc/64B=2.709
+sled S=2KB cyc/nop=0.1680 ipc=5.999 cyc/64B=2.688
+sled S=4KB cyc/nop=0.1673 ipc=5.999 cyc/64B=2.677
+sled S=8KB cyc/nop=0.1670 ipc=5.999 cyc/64B=2.672
+sled S=12KB cyc/nop=0.1669 ipc=5.999 cyc/64B=2.670
+sled S=16KB cyc/nop=0.1668 ipc=5.999 cyc/64B=2.670
+sled S=20KB cyc/nop=0.1668 ipc=5.999 cyc/64B=2.669
+sled S=24KB cyc/nop=0.1668 ipc=5.999 cyc/64B=2.669
+sled S=28KB cyc/nop=0.1680 ipc=5.956 cyc/64B=2.688
+sled S=32KB cyc/nop=0.1720 ipc=5.816 cyc/64B=2.752
+sled S=36KB cyc/nop=0.5984 ipc=1.672 cyc/64B=9.575
+sled S=40KB cyc/nop=0.9405 ipc=1.064 cyc/64B=15.049
+sled S=48KB cyc/nop=0.9400 ipc=1.064 cyc/64B=15.040
+sled S=56KB cyc/nop=0.9397 ipc=1.065 cyc/64B=15.035
+sled S=64KB cyc/nop=0.9394 ipc=1.065 cyc/64B=15.030
+sled S=80KB cyc/nop=0.9390 ipc=1.065 cyc/64B=15.024
+sled S=96KB cyc/nop=0.9388 ipc=1.065 cyc/64B=15.020
+sled S=128KB cyc/nop=0.9385 ipc=1.066 cyc/64B=15.015
+sled S=192KB cyc/nop=0.9381 ipc=1.066 cyc/64B=15.010
+sled S=256KB cyc/nop=0.9380 ipc=1.066 cyc/64B=15.008
+sled S=384KB cyc/nop=0.9378 ipc=1.066 cyc/64B=15.005
+sled S=512KB cyc/nop=0.9378 ipc=1.066 cyc/64B=15.004
+
+===== RUN 6  label=chain  target=alpha  gem5_rc=0  wall=115s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+chain ch64_4 p1=64 p2=4 cyc/jump=4.016 rep=4.016
+chain ch8_4 p1=8 p2=4 cyc/jump=1.109 rep=1.109
+chain ch64_8 p1=64 p2=8 cyc/jump=4.008 rep=4.008
+chain ch8_8 p1=8 p2=8 cyc/jump=4.000 rep=4.000
+chain ch64_12 p1=64 p2=12 cyc/jump=4.005 rep=4.005
+chain ch8_12 p1=8 p2=12 cyc/jump=3.990 rep=3.990
+chain ch64_16 p1=64 p2=16 cyc/jump=4.004 rep=4.004
+chain ch8_16 p1=8 p2=16 cyc/jump=3.992 rep=3.992
+chain ch64_20 p1=64 p2=20 cyc/jump=4.003 rep=4.003
+chain ch8_20 p1=8 p2=20 cyc/jump=4.003 rep=4.003
+chain ch64_24 p1=64 p2=24 cyc/jump=4.003 rep=4.003
+chain ch8_24 p1=8 p2=24 cyc/jump=3.997 rep=3.997
+chain ch64_28 p1=64 p2=28 cyc/jump=4.148 rep=4.148
+chain ch8_28 p1=8 p2=28 cyc/jump=3.998 rep=3.998
+chain ch64_32 p1=64 p2=32 cyc/jump=4.231 rep=4.231
+chain ch8_32 p1=8 p2=32 cyc/jump=3.998 rep=3.998
+chain ch64_40 p1=64 p2=40 cyc/jump=17.024 rep=17.024
+chain ch8_40 p1=8 p2=40 cyc/jump=3.992 rep=3.992
+chain ch64_48 p1=64 p2=48 cyc/jump=17.020 rep=17.020
+chain ch8_48 p1=8 p2=48 cyc/jump=3.996 rep=3.996
+chain ch64_64 p1=64 p2=64 cyc/jump=17.015 rep=17.015
+chain ch8_64 p1=8 p2=64 cyc/jump=3.997 rep=3.997
+chain ch64_96 p1=64 p2=96 cyc/jump=17.010 rep=17.010
+chain ch8_96 p1=8 p2=96 cyc/jump=3.998 rep=3.998
+chain ch64_128 p1=64 p2=128 cyc/jump=17.007 rep=17.007
+chain ch8_128 p1=8 p2=128 cyc/jump=3.999 rep=3.999
+chain ch64_256 p1=64 p2=256 cyc/jump=17.004 rep=17.004
+chain ch8_256 p1=8 p2=256 cyc/jump=4.018 rep=4.018
+
+===== RUN 7  label=iline  target=alpha  gem5_rc=0  wall=35s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+iline il4 p1=4 p2=0 cyc/jump=8.507 rep=8.507
+iline il8 p1=8 p2=0 cyc/jump=10.001 rep=10.001
+iline il16 p1=16 p2=0 cyc/jump=10.001 rep=10.001
+iline il32 p1=32 p2=0 cyc/jump=10.506 rep=10.506
+iline il64 p1=64 p2=0 cyc/jump=17.007 rep=17.007
+iline il128 p1=128 p2=0 cyc/jump=17.007 rep=17.007
+
+===== RUN 8  label=iassoc  target=alpha  gem5_rc=0  wall=793s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+iassoc ia4096_1 p1=4096 p2=1 cyc/jump=2.000 rep=2.000
+iassoc ia4096_2 p1=4096 p2=2 cyc/jump=4.500 rep=4.500
+iassoc ia4096_3 p1=4096 p2=3 cyc/jump=4.333 rep=4.333
+iassoc ia4096_4 p1=4096 p2=4 cyc/jump=4.250 rep=4.250
+iassoc ia4096_5 p1=4096 p2=5 cyc/jump=4.200 rep=4.200
+iassoc ia4096_6 p1=4096 p2=6 cyc/jump=4.167 rep=4.167
+iassoc ia4096_7 p1=4096 p2=7 cyc/jump=4.143 rep=4.143
+iassoc ia4096_8 p1=4096 p2=8 cyc/jump=4.125 rep=4.125
+iassoc ia4096_9 p1=4096 p2=9 cyc/jump=11.333 rep=11.333
+iassoc ia4096_10 p1=4096 p2=10 cyc/jump=17.100 rep=17.100
+iassoc ia4096_11 p1=4096 p2=11 cyc/jump=17.091 rep=17.091
+iassoc ia4096_12 p1=4096 p2=12 cyc/jump=17.083 rep=17.083
+iassoc ia4096_13 p1=4096 p2=13 cyc/jump=17.077 rep=17.077
+iassoc ia4096_14 p1=4096 p2=14 cyc/jump=17.071 rep=17.071
+iassoc ia4096_15 p1=4096 p2=15 cyc/jump=17.067 rep=17.067
+iassoc ia4096_16 p1=4096 p2=16 cyc/jump=17.063 rep=17.063
+iassoc ia4096_17 p1=4096 p2=17 cyc/jump=17.059 rep=17.059
+iassoc ia4096_18 p1=4096 p2=18 cyc/jump=17.056 rep=17.056
+iassoc ia4096_19 p1=4096 p2=19 cyc/jump=17.053 rep=17.053
+iassoc ia4096_20 p1=4096 p2=20 cyc/jump=17.050 rep=17.050
+iassoc ia4096_21 p1=4096 p2=21 cyc/jump=17.048 rep=17.048
+iassoc ia4096_22 p1=4096 p2=22 cyc/jump=17.046 rep=17.046
+iassoc ia4096_23 p1=4096 p2=23 cyc/jump=17.044 rep=17.044
+iassoc ia4096_24 p1=4096 p2=24 cyc/jump=17.042 rep=17.042
+iassoc ia8192_1 p1=8192 p2=1 cyc/jump=2.000 rep=2.000
+iassoc ia8192_2 p1=8192 p2=2 cyc/jump=4.500 rep=4.500
+iassoc ia8192_3 p1=8192 p2=3 cyc/jump=4.333 rep=4.333
+iassoc ia8192_4 p1=8192 p2=4 cyc/jump=4.250 rep=4.250
+iassoc ia8192_5 p1=8192 p2=5 cyc/jump=17.200 rep=17.200
+iassoc ia8192_6 p1=8192 p2=6 cyc/jump=17.167 rep=17.167
+iassoc ia8192_7 p1=8192 p2=7 cyc/jump=17.143 rep=17.143
+iassoc ia8192_8 p1=8192 p2=8 cyc/jump=17.125 rep=17.125
+iassoc ia8192_9 p1=8192 p2=9 cyc/jump=17.111 rep=17.111
+iassoc ia8192_10 p1=8192 p2=10 cyc/jump=17.100 rep=17.100
+iassoc ia8192_11 p1=8192 p2=11 cyc/jump=17.091 rep=17.091
+iassoc ia8192_12 p1=8192 p2=12 cyc/jump=17.083 rep=17.083
+iassoc ia8192_13 p1=8192 p2=13 cyc/jump=17.077 rep=17.077
+iassoc ia8192_14 p1=8192 p2=14 cyc/jump=17.071 rep=17.071
+iassoc ia8192_15 p1=8192 p2=15 cyc/jump=17.067 rep=17.067
+iassoc ia8192_16 p1=8192 p2=16 cyc/jump=17.063 rep=17.063
+iassoc ia8192_17 p1=8192 p2=17 cyc/jump=17.059 rep=17.059
+iassoc ia8192_18 p1=8192 p2=18 cyc/jump=17.056 rep=17.056
+iassoc ia8192_19 p1=8192 p2=19 cyc/jump=17.053 rep=17.053
+iassoc ia8192_20 p1=8192 p2=20 cyc/jump=17.050 rep=17.050
+iassoc ia8192_21 p1=8192 p2=21 cyc/jump=17.048 rep=17.048
+iassoc ia8192_22 p1=8192 p2=22 cyc/jump=17.046 rep=17.046
+iassoc ia8192_23 p1=8192 p2=23 cyc/jump=17.044 rep=17.044
+iassoc ia8192_24 p1=8192 p2=24 cyc/jump=17.042 rep=17.042
+iassoc ia16384_1 p1=16384 p2=1 cyc/jump=2.000 rep=2.000
+iassoc ia16384_2 p1=16384 p2=2 cyc/jump=4.500 rep=4.500
+iassoc ia16384_3 p1=16384 p2=3 cyc/jump=4.333 rep=4.333
+iassoc ia16384_4 p1=16384 p2=4 cyc/jump=4.250 rep=4.250
+iassoc ia16384_5 p1=16384 p2=5 cyc/jump=17.200 rep=17.200
+iassoc ia16384_6 p1=16384 p2=6 cyc/jump=17.167 rep=17.167
+iassoc ia16384_7 p1=16384 p2=7 cyc/jump=17.143 rep=17.143
+iassoc ia16384_8 p1=16384 p2=8 cyc/jump=17.125 rep=17.125
+iassoc ia16384_9 p1=16384 p2=9 cyc/jump=17.111 rep=17.111
+iassoc ia16384_10 p1=16384 p2=10 cyc/jump=17.100 rep=17.100
+iassoc ia16384_11 p1=16384 p2=11 cyc/jump=17.091 rep=17.091
+iassoc ia16384_12 p1=16384 p2=12 cyc/jump=17.083 rep=17.083
+iassoc ia16384_13 p1=16384 p2=13 cyc/jump=17.077 rep=17.077
+iassoc ia16384_14 p1=16384 p2=14 cyc/jump=17.071 rep=17.071
+iassoc ia16384_15 p1=16384 p2=15 cyc/jump=17.067 rep=17.067
+iassoc ia16384_16 p1=16384 p2=16 cyc/jump=17.063 rep=17.063
+iassoc ia16384_17 p1=16384 p2=17 cyc/jump=17.059 rep=17.059
+iassoc ia16384_18 p1=16384 p2=18 cyc/jump=17.056 rep=17.056
+iassoc ia16384_19 p1=16384 p2=19 cyc/jump=17.053 rep=17.053
+iassoc ia16384_20 p1=16384 p2=20 cyc/jump=17.050 rep=17.050
+iassoc ia16384_21 p1=16384 p2=21 cyc/jump=17.048 rep=17.048
+iassoc ia16384_22 p1=16384 p2=22 cyc/jump=17.046 rep=17.046
+iassoc ia16384_23 p1=16384 p2=23 cyc/jump=17.044 rep=17.044
+iassoc ia16384_24 p1=16384 p2=24 cyc/jump=17.042 rep=17.042
+iassoc ia32768_1 p1=32768 p2=1 cyc/jump=2.000 rep=2.000
+iassoc ia32768_2 p1=32768 p2=2 cyc/jump=4.500 rep=4.500
+iassoc ia32768_3 p1=32768 p2=3 cyc/jump=4.333 rep=4.333
+iassoc ia32768_4 p1=32768 p2=4 cyc/jump=4.250 rep=4.250
+iassoc ia32768_5 p1=32768 p2=5 cyc/jump=17.200 rep=17.200
+iassoc ia32768_6 p1=32768 p2=6 cyc/jump=17.167 rep=17.167
+iassoc ia32768_7 p1=32768 p2=7 cyc/jump=17.143 rep=17.143
+iassoc ia32768_8 p1=32768 p2=8 cyc/jump=17.125 rep=17.125
+iassoc ia32768_9 p1=32768 p2=9 cyc/jump=17.111 rep=17.111
+iassoc ia32768_10 p1=32768 p2=10 cyc/jump=17.100 rep=17.100
+iassoc ia32768_11 p1=32768 p2=11 cyc/jump=17.091 rep=17.091
+iassoc ia32768_12 p1=32768 p2=12 cyc/jump=17.083 rep=17.083
+iassoc ia32768_13 p1=32768 p2=13 cyc/jump=17.077 rep=17.077
+iassoc ia32768_14 p1=32768 p2=14 cyc/jump=17.071 rep=17.071
+iassoc ia32768_15 p1=32768 p2=15 cyc/jump=17.067 rep=17.067
+iassoc ia32768_16 p1=32768 p2=16 cyc/jump=17.063 rep=17.063
+iassoc ia32768_17 p1=32768 p2=17 cyc/jump=17.059 rep=17.059
+iassoc ia32768_18 p1=32768 p2=18 cyc/jump=17.056 rep=17.056
+iassoc ia32768_19 p1=32768 p2=19 cyc/jump=17.053 rep=17.053
+iassoc ia32768_20 p1=32768 p2=20 cyc/jump=17.050 rep=17.050
+iassoc ia32768_21 p1=32768 p2=21 cyc/jump=17.048 rep=17.048
+iassoc ia32768_22 p1=32768 p2=22 cyc/jump=17.046 rep=17.046
+iassoc ia32768_23 p1=32768 p2=23 cyc/jump=17.044 rep=17.044
+iassoc ia32768_24 p1=32768 p2=24 cyc/jump=17.042 rep=17.042
+iassoc ia65536_1 p1=65536 p2=1 cyc/jump=2.000 rep=2.000
+iassoc ia65536_2 p1=65536 p2=2 cyc/jump=4.500 rep=4.500
+iassoc ia65536_3 p1=65536 p2=3 cyc/jump=4.333 rep=4.333
+iassoc ia65536_4 p1=65536 p2=4 cyc/jump=4.250 rep=4.250
+iassoc ia65536_5 p1=65536 p2=5 cyc/jump=17.200 rep=17.200
+iassoc ia65536_6 p1=65536 p2=6 cyc/jump=17.167 rep=17.167
+iassoc ia65536_7 p1=65536 p2=7 cyc/jump=17.143 rep=17.143
+iassoc ia65536_8 p1=65536 p2=8 cyc/jump=17.125 rep=17.125
+iassoc ia65536_9 p1=65536 p2=9 cyc/jump=17.111 rep=17.111
+iassoc ia65536_10 p1=65536 p2=10 cyc/jump=17.100 rep=17.100
+iassoc ia65536_11 p1=65536 p2=11 cyc/jump=17.091 rep=17.091
+iassoc ia65536_12 p1=65536 p2=12 cyc/jump=17.083 rep=17.083
+iassoc ia65536_13 p1=65536 p2=13 cyc/jump=17.077 rep=17.077
+iassoc ia65536_14 p1=65536 p2=14 cyc/jump=17.071 rep=17.071
+iassoc ia65536_15 p1=65536 p2=15 cyc/jump=17.067 rep=17.067
+
+===== RUN 9  label=vipt  target=alpha  gem5_rc=0  wall=22s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+vipt W=8192 X(virt-same-color,phys-consec): 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:3.0 10:3.0 11:3.0 12:3.0 13:3.0 14:3.0 15:3.0 16:3.0 17:9.6 18:13.6 19:19.1 20:20.4 21:20.2 22:17.8 23:18.5 24:17.0
+vipt W=8192 Y(virt-consec,phys-W-spaced): 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:16.4 10:20.4 11:21.6 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0
+vipt W=16384 X(virt-same-color,phys-consec): 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:3.0 10:3.0 11:3.0 12:3.0 13:3.0 14:3.0 15:3.0 16:3.0 17:7.9 18:17.2 19:17.6 20:18.7 21:19.4 22:17.8 23:17.0 24:17.0
+vipt W=16384 Y(virt-consec,phys-W-spaced): 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0
+vipt W=32768 X(virt-same-color,phys-consec): 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:3.0 10:3.0 11:3.0 12:3.0 13:3.0 14:3.0 15:3.0 16:3.0 17:9.1 18:12.7 19:16.6 20:20.4 21:19.4 22:18.5 23:17.0 24:17.0
+vipt W=32768 Y(virt-consec,phys-W-spaced): 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0
+vipt W=65536 X(virt-same-color,phys-consec): 1:3.0 2:3.0 3:3.0 4:3.0 5:3.0 6:3.0 7:3.0 8:3.0 9:3.0 10:3.0 11:3.0 12:3.0 13:3.0 14:3.0 15:3.0 16:3.0 17:8.8 18:12.7 19:19.3 20:22.1 21:18.6 22:20.9 23:17.7 24:17.0
+vipt W=65536 Y(virt-consec,phys-W-spaced): 1:3.0 2:3.0 3:3.0 4:3.0 5:34.0 6:17.0 7:17.0 8:17.0 9:17.0 10:17.0 11:17.0 12:17.0 13:17.0 14:17.0 15:17.0 16:17.0 17:17.0 18:17.0 19:17.0 20:17.0 21:17.0 22:17.0 23:17.0 24:17.0
+
+===== RUN 10  label=alias  target=alpha  gem5_rc=124  wall=1500s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.hh:2076: warn: mmap: writing to shared mmap region is currently unsupported. The write succeeds on the target, but it will not be propagated to the host or shared mappings
+[sim] src/sim/syscall_emul.hh:1427: warn: mremapping to new vaddr 0x4000000000006000-0x4000000000008000, adding 8192
+[sim] src/sim/syscall_emul.hh:1446: warn: returning 0x4000000000006000 as start
+----- program output
+
+runs=10

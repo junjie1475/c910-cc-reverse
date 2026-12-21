@@ -1,0 +1,3 @@
+ivipt alpha jit ivipt
+irepl32k alpha jit irepl 32768
+irepl8k alpha jit irepl 8192
