@@ -1,0 +1,250 @@
++ gcc -O2 -o ijt ijt.c ij_asm.S
++ ./ijt
+empty          c0:299 c8:1 c10:7 c11:7 c13:7 c14:23 c16:7
+ij_direct      c0:4306 c8:1 c10:7 c11:7 c13:7 c14:22 c16:7
+ij_const       c0:12312 c8:1 c10:1007 c11:1007 c13:7 c14:24 c16:7
+ij_ldconst     c0:15331 c8:2 c10:1007 c11:1007 c13:8 c14:2033 c16:10
+ij_call        c0:17310 c8:2 c10:1007 c11:1007 c13:7 c14:32 c16:9
+ij_alt         c0:12310 c8:1 c10:1007 c11:1007 c13:7 c14:33 c16:10
+ij_alt4        c0:15314 c8:2 c10:1007 c11:1007 c13:7 c14:33 c16:12
++ ./ijt
+empty          c0:299 c8:1 c10:7 c11:7 c13:7 c14:23 c16:7
+ij_direct      c0:4317 c8:2 c10:7 c11:7 c13:7 c14:24 c16:7
+ij_const       c0:12312 c8:1 c10:1007 c11:1007 c13:7 c14:24 c16:7
+ij_ldconst     c0:15327 c8:1 c10:1007 c11:1007 c13:8 c14:2032 c16:10
+ij_call        c0:17318 c8:2 c10:1007 c11:1007 c13:7 c14:32 c16:9
+ij_alt         c0:12310 c8:1 c10:1007 c11:1007 c13:7 c14:32 c16:7
+ij_alt4        c0:15314 c8:2 c10:1007 c11:1007 c13:7 c14:34 c16:12
++ gcc -O2 -o rassweep rassweep.c bench_asm.S
++ ./rassweep
+cascade cycles (median of 1001); columns n=1..12
+none          32    35    38    41    44    47    50    56    68    80    92   104
+udeep1        32    35    38    41    44    47    53    65   153    89   101   113
+udeep2        32    35    38    41    44    47    53   141   153    89   101   113
+udeep3        32    35    38    41    44    47    53   141   153    89   101   113
+udeep4        32    35    38    41    44    50   129   141   153    98   110   189
+udeep5        32    35    38    41    47    59   129   141   153   107   177   189
+udeep6        32    35    38    44    56   117   129   141   153   165   177   189
+udeep7        32    35    41    53   105   117   129   141   153   165   177   189
+udeep8        32    38    81    93   105   117   129   141   153   165   177   189
+udeep10       57    69    81    93   105   117   129   141   153   165   177   189
+getpid        32    35    38    41    44    50    62   141    86   116   110   189
+getppid       32    38    50    62    74    86    98   110   153   165   177   189
+enosys        32    35    38    41    44    47    50    56    68    80    92   104
+getuid        32    35    38    41    44    50    62   141   153    98   110   122
++ sudo sysctl -w net.core.bpf_jit_enable=1
+net.core.bpf_jit_enable = 1
++ gcc -O2 -o xpriv xpriv.c
++ sudo OUT=/home/runner/work/c910-cc-reverse/c910-cc-reverse/out ./xpriv
+p1dir: fd=3 insns=662 jited_len=2008 ksym=ffffffdff8000640
+  kernel p1: size64 ret=8 (expect 8)  size214 ret=0 (expect 0)
+p2call: fd=4 insns=335 jited_len=1086 ksym=ffffffdff8002484
+  kernel p2 ret=7 (expect 7)
+  user copy u0=1ff8000640 ret NT=8 T=0 (expect 8,0)
+=== DIR: probe = user copy@u0 run once with NT data; trainer before each probe ===
+DIR trainer none                                     cyc med    804 p10    804 | mis8 med   10 mean   10.38 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer kernel p1 NT x4 (control)                cyc med   1246 p10   1204 | mis8 med   11 mean   12.77 | h10    1 h11 med    1 mean    2.12 | h14    3
+DIR trainer kernel p1 T x4                           cyc med   1237 p10   1128 | mis8 med    8 mean    8.43 | h10    1 h11 med    1 mean    1.01 | h14    3
+DIR trainer user@u0 T x4 (pos ctrl)                  cyc med    800 p10    800 | mis8 med    9 mean    9.13 | h10    1 h11 med    1 mean    1.18 | h14    3
+DIR trainer user@u0^(1<<14) T x4                     cyc med   1436 p10   1436 | mis8 med    9 mean    9.03 | h10    1 h11 med    1 mean    1.01 | h14    3
+DIR trainer user@u0^(1<<16) T x4                     cyc med   1436 p10   1436 | mis8 med    9 mean    9.02 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<18) T x4                     cyc med   1436 p10   1433 | mis8 med    9 mean    8.84 | h10    1 h11 med    1 mean    1.24 | h14    3
+DIR trainer user@u0^(1<<20) T x4                     cyc med   1436 p10   1436 | mis8 med    9 mean    9.01 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<22) T x4                     cyc med    800 p10    800 | mis8 med    9 mean    9.04 | h10    1 h11 med    1 mean    1.15 | h14    3
+DIR trainer user@u0^(1<<24) T x4                     cyc med    800 p10    800 | mis8 med    9 mean    9.03 | h10    1 h11 med    1 mean    1.01 | h14    3
+DIR trainer user@u0^(1<<26) T x4                     cyc med    800 p10    793 | mis8 med    9 mean    8.74 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<28) T x4                     cyc med    800 p10    793 | mis8 med    9 mean    8.82 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<30) T x4                     cyc med    800 p10    800 | mis8 med    9 mean    9.00 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<32) T x4                     cyc med    800 p10    800 | mis8 med    9 mean    9.00 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<34) T x4                     cyc med    800 p10    800 | mis8 med    9 mean    9.00 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<36) T x4                     cyc med    800 p10    800 | mis8 med    9 mean    9.00 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIR trainer user@u0^(1<<37) T x4                     cyc med    800 p10    800 | mis8 med    9 mean    9.00 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIRrev probeT trainer none                           cyc med    736 p10    736 | mis8 med    0 mean    0.00 | h10    1 h11 med    1 mean    1.00 | h14    3
+DIRrev probeT trainer kernel NT x4                   cyc med   1133 p10   1090 | mis8 med    6 mean    6.02 | h10    1 h11 med    1 mean    1.00 | h14    4
+DIRrev probeT trainer kernel T x4 (control)          cyc med   1113 p10   1025 | mis8 med    0 mean    0.01 | h10    1 h11 med    1 mean    1.00 | h14    4
+=== DIR kernel-probe: probe = kernel p1 NT x1 (counters around syscall incl. kernel), trainer = user copy ===
+KDIR trainer none                                    cyc med  10753 p10  10444 | mis8 med   22 mean   22.14 | h10  136 h11 med  136 mean  136.49 | h14 1271
+KDIR trainer user@u0 NT x4 (control)                 cyc med  11206 p10  10937 | mis8 med   25 mean   25.49 | h10  136 h11 med  136 mean  136.42 | h14 1267
+KDIR trainer user@u0 T x4                            cyc med  11076 p10  10806 | mis8 med   21 mean   21.08 | h10  136 h11 med  136 mean  136.56 | h14 1268
+KDIR trainer user@u0^(1<<30) T x4                    cyc med  11012 p10  10875 | mis8 med   20 mean   20.43 | h10  136 h11 med  136 mean  136.40 | h14 1270
+  call@112 rs=x6 seq@10e len=4 is32=1
+  call@21a rs=x6 seq@216 len=4 is32=1
+  call@322 rs=x6 seq@31e len=4 is32=1
+  call@42a rs=x6 seq@426 len=4 is32=1
+  patch u-copy@1ff8002484 -> stubA 1ff8003100: 4 calls
+  user p2 copy ret=7 (expect 7)
+=== IND: probe = user copy@w0 (4 jalr -> stubA); trainer before each ===
+IND trainer none                                     cyc med    447 p10    447 | mis8 med    0 mean    0.01 | h10    5 h11 med    5 mean    5.00 | h14    9
+IND trainer kernel p2 x4 (jalr->kernel helper)       cyc med    886 p10    856 | mis8 med    8 mean    7.96 | h10    5 h11 med    5 mean    5.00 | h14    9
+IND trainer user@w0^(1<<16) x4 (jalr->stubB)         cyc med    767 p10    767 | mis8 med    0 mean    0.00 | h10    5 h11 med    5 mean    5.00 | h14    9
+IND trainer user@w0^(1<<20) x4 (jalr->stubB)         cyc med    767 p10    767 | mis8 med    0 mean    0.08 | h10    5 h11 med    5 mean    5.19 | h14    9
+IND trainer user@w0^(1<<24) x4 (jalr->stubB)         cyc med    448 p10    448 | mis8 med    0 mean    0.00 | h10    5 h11 med    5 mean    5.00 | h14    9
+IND trainer user@w0^(1<<30) x4 (jalr->stubB)         cyc med    448 p10    448 | mis8 med    0 mean    0.00 | h10    5 h11 med    5 mean    5.00 | h14    9
+IND trainer user@w0^(1<<37) x4 (jalr->stubB)         cyc med    448 p10    448 | mis8 med    0 mean    0.00 | h10    5 h11 med    5 mean    5.00 | h14    9
++ sudo sysctl -w net.core.bpf_jit_enable=0
+net.core.bpf_jit_enable = 0
++ for f in $OUT/p2call*.bin
+++ basename /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/p2call_ffffffdff8002484.bin .bin
++ A=p2call_ffffffdff8002484
++ A=ffffffdff8002484
++ objdump -D -b binary -m riscv:rv64 --adjust-vma=0xffffffdff8002484 /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/p2call_ffffffdff8002484.bin
++ head -80
+
+/home/runner/work/c910-cc-reverse/c910-cc-reverse/out/p2call_ffffffdff8002484.bin:     file format binary
+
+
+Disassembly of section .data:
+
+ffffffdff8002484 <.data>:
+ffffffdff8002484:	02000813          	li	a6,32
+ffffffdff8002488:	713d                	addi	sp,sp,-32
+ffffffdff800248a:	ec06                	sd	ra,24(sp)
+ffffffdff800248c:	e822                	sd	s0,16(sp)
+ffffffdff800248e:	e426                	sd	s1,8(sp)
+ffffffdff8002490:	1000                	addi	s0,sp,32
+ffffffdff8002492:	84aa                	mv	s1,a0
+ffffffdff8002494:	0704e583          	lwu	a1,112(s1)
+ffffffdff8002498:	1582                	slli	a1,a1,0x20
+ffffffdff800249a:	9181                	srli	a1,a1,0x20
+ffffffdff800249c:	80000637          	lui	a2,0x80000
+ffffffdff80024a0:	367d                	addiw	a2,a2,-1 # 0x7fffffff
+ffffffdff80024a2:	00c59363          	bne	a1,a2,0xffffffdff80024a8
+ffffffdff80024a6:	872e                	mv	a4,a1
+ffffffdff80024a8:	00c59363          	bne	a1,a2,0xffffffdff80024ae
+ffffffdff80024ac:	872e                	mv	a4,a1
+ffffffdff80024ae:	00c59363          	bne	a1,a2,0xffffffdff80024b4
+ffffffdff80024b2:	872e                	mv	a4,a1
+ffffffdff80024b4:	00c59363          	bne	a1,a2,0xffffffdff80024ba
+ffffffdff80024b8:	872e                	mv	a4,a1
+ffffffdff80024ba:	00c59363          	bne	a1,a2,0xffffffdff80024c0
+ffffffdff80024be:	872e                	mv	a4,a1
+ffffffdff80024c0:	00c59363          	bne	a1,a2,0xffffffdff80024c6
+ffffffdff80024c4:	872e                	mv	a4,a1
+ffffffdff80024c6:	00c59363          	bne	a1,a2,0xffffffdff80024cc
+ffffffdff80024ca:	872e                	mv	a4,a1
+ffffffdff80024cc:	00c59363          	bne	a1,a2,0xffffffdff80024d2
+ffffffdff80024d0:	872e                	mv	a4,a1
+ffffffdff80024d2:	00c59363          	bne	a1,a2,0xffffffdff80024d8
+ffffffdff80024d6:	872e                	mv	a4,a1
+ffffffdff80024d8:	00c59363          	bne	a1,a2,0xffffffdff80024de
+ffffffdff80024dc:	872e                	mv	a4,a1
+ffffffdff80024de:	00c59363          	bne	a1,a2,0xffffffdff80024e4
+ffffffdff80024e2:	872e                	mv	a4,a1
+ffffffdff80024e4:	00c59363          	bne	a1,a2,0xffffffdff80024ea
+ffffffdff80024e8:	872e                	mv	a4,a1
+ffffffdff80024ea:	00c59363          	bne	a1,a2,0xffffffdff80024f0
+ffffffdff80024ee:	872e                	mv	a4,a1
+ffffffdff80024f0:	00c59363          	bne	a1,a2,0xffffffdff80024f6
+ffffffdff80024f4:	872e                	mv	a4,a1
+ffffffdff80024f6:	00c59363          	bne	a1,a2,0xffffffdff80024fc
+ffffffdff80024fa:	872e                	mv	a4,a1
+ffffffdff80024fc:	00c59363          	bne	a1,a2,0xffffffdff8002502
+ffffffdff8002500:	872e                	mv	a4,a1
+ffffffdff8002502:	00c59363          	bne	a1,a2,0xffffffdff8002508
+ffffffdff8002506:	872e                	mv	a4,a1
+ffffffdff8002508:	00c59363          	bne	a1,a2,0xffffffdff800250e
+ffffffdff800250c:	872e                	mv	a4,a1
+ffffffdff800250e:	00c59363          	bne	a1,a2,0xffffffdff8002514
+ffffffdff8002512:	872e                	mv	a4,a1
+ffffffdff8002514:	00c59363          	bne	a1,a2,0xffffffdff800251a
+ffffffdff8002518:	872e                	mv	a4,a1
+ffffffdff800251a:	00c59363          	bne	a1,a2,0xffffffdff8002520
+ffffffdff800251e:	872e                	mv	a4,a1
+ffffffdff8002520:	00c59363          	bne	a1,a2,0xffffffdff8002526
+ffffffdff8002524:	872e                	mv	a4,a1
+ffffffdff8002526:	00c59363          	bne	a1,a2,0xffffffdff800252c
+ffffffdff800252a:	872e                	mv	a4,a1
+ffffffdff800252c:	00c59363          	bne	a1,a2,0xffffffdff8002532
+ffffffdff8002530:	872e                	mv	a4,a1
+ffffffdff8002532:	00c59363          	bne	a1,a2,0xffffffdff8002538
+ffffffdff8002536:	872e                	mv	a4,a1
+ffffffdff8002538:	00c59363          	bne	a1,a2,0xffffffdff800253e
+ffffffdff800253c:	872e                	mv	a4,a1
+ffffffdff800253e:	00c59363          	bne	a1,a2,0xffffffdff8002544
+ffffffdff8002542:	872e                	mv	a4,a1
+ffffffdff8002544:	00c59363          	bne	a1,a2,0xffffffdff800254a
+ffffffdff8002548:	872e                	mv	a4,a1
+ffffffdff800254a:	00c59363          	bne	a1,a2,0xffffffdff8002550
+ffffffdff800254e:	872e                	mv	a4,a1
+ffffffdff8002550:	00c59363          	bne	a1,a2,0xffffffdff8002556
+ffffffdff8002554:	872e                	mv	a4,a1
+ffffffdff8002556:	00c59363          	bne	a1,a2,0xffffffdff800255c
++ for f in $OUT/p1dir*.bin
+++ basename /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/p1dir_ffffffdff8000640.bin .bin
++ A=p1dir_ffffffdff8000640
++ A=ffffffdff8000640
++ head -40
++ objdump -D -b binary -m riscv:rv64 --adjust-vma=0xffffffdff8000640 /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/p1dir_ffffffdff8000640.bin
+
+/home/runner/work/c910-cc-reverse/c910-cc-reverse/out/p1dir_ffffffdff8000640.bin:     file format binary
+
+
+Disassembly of section .data:
+
+ffffffdff8000640 <.data>:
+ffffffdff8000640:	02000813          	li	a6,32
+ffffffdff8000644:	717d                	addi	sp,sp,-16
+ffffffdff8000646:	e422                	sd	s0,8(sp)
+ffffffdff8000648:	0800                	addi	s0,sp,16
+ffffffdff800064a:	07056583          	lwu	a1,112(a0)
+ffffffdff800064e:	1582                	slli	a1,a1,0x20
+ffffffdff8000650:	9181                	srli	a1,a1,0x20
+ffffffdff8000652:	80000637          	lui	a2,0x80000
+ffffffdff8000656:	367d                	addiw	a2,a2,-1 # 0x7fffffff
+ffffffdff8000658:	06400693          	li	a3,100
+ffffffdff800065c:	4781                	li	a5,0
+ffffffdff800065e:	4701                	li	a4,0
+ffffffdff8000660:	00c59363          	bne	a1,a2,0xffffffdff8000666
+ffffffdff8000664:	872e                	mv	a4,a1
+ffffffdff8000666:	00c59363          	bne	a1,a2,0xffffffdff800066c
+ffffffdff800066a:	872e                	mv	a4,a1
+ffffffdff800066c:	00c59363          	bne	a1,a2,0xffffffdff8000672
+ffffffdff8000670:	872e                	mv	a4,a1
+ffffffdff8000672:	00c59363          	bne	a1,a2,0xffffffdff8000678
+ffffffdff8000676:	872e                	mv	a4,a1
+ffffffdff8000678:	00c59363          	bne	a1,a2,0xffffffdff800067e
+ffffffdff800067c:	872e                	mv	a4,a1
+ffffffdff800067e:	00c59363          	bne	a1,a2,0xffffffdff8000684
+ffffffdff8000682:	872e                	mv	a4,a1
+ffffffdff8000684:	00c59363          	bne	a1,a2,0xffffffdff800068a
+ffffffdff8000688:	872e                	mv	a4,a1
+ffffffdff800068a:	00c59363          	bne	a1,a2,0xffffffdff8000690
+ffffffdff800068e:	872e                	mv	a4,a1
+ffffffdff8000690:	00c59363          	bne	a1,a2,0xffffffdff8000696
+ffffffdff8000694:	872e                	mv	a4,a1
+ffffffdff8000696:	00c59363          	bne	a1,a2,0xffffffdff800069c
+ffffffdff800069a:	872e                	mv	a4,a1
+ffffffdff800069c:	00c59363          	bne	a1,a2,0xffffffdff80006a2
++ objdump -D -b binary -m riscv:rv64 --adjust-vma=0xffffffdff8000640 /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/p1dir_ffffffdff8000640.bin
++ tail -30
+ffffffdff8000dc2:	00c59363          	bne	a1,a2,0xffffffdff8000dc8
+ffffffdff8000dc6:	872e                	mv	a4,a1
+ffffffdff8000dc8:	00c59363          	bne	a1,a2,0xffffffdff8000dce
+ffffffdff8000dcc:	872e                	mv	a4,a1
+ffffffdff8000dce:	00c59363          	bne	a1,a2,0xffffffdff8000dd4
+ffffffdff8000dd2:	872e                	mv	a4,a1
+ffffffdff8000dd4:	00c59363          	bne	a1,a2,0xffffffdff8000dda
+ffffffdff8000dd8:	872e                	mv	a4,a1
+ffffffdff8000dda:	00c59363          	bne	a1,a2,0xffffffdff8000de0
+ffffffdff8000dde:	872e                	mv	a4,a1
+ffffffdff8000de0:	00c59363          	bne	a1,a2,0xffffffdff8000de6
+ffffffdff8000de4:	872e                	mv	a4,a1
+ffffffdff8000de6:	00c59363          	bne	a1,a2,0xffffffdff8000dec
+ffffffdff8000dea:	872e                	mv	a4,a1
+ffffffdff8000dec:	00c59363          	bne	a1,a2,0xffffffdff8000df2
+ffffffdff8000df0:	872e                	mv	a4,a1
+ffffffdff8000df2:	00c59363          	bne	a1,a2,0xffffffdff8000df8
+ffffffdff8000df6:	872e                	mv	a4,a1
+ffffffdff8000df8:	00c59363          	bne	a1,a2,0xffffffdff8000dfe
+ffffffdff8000dfc:	872e                	mv	a4,a1
+ffffffdff8000dfe:	00c59363          	bne	a1,a2,0xffffffdff8000e04
+ffffffdff8000e02:	872e                	mv	a4,a1
+ffffffdff8000e04:	00c59363          	bne	a1,a2,0xffffffdff8000e0a
+ffffffdff8000e08:	872e                	mv	a4,a1
+ffffffdff8000e0a:	00b6e363          	bltu	a3,a1,0xffffffdff8000e10
+ffffffdff8000e0e:	0785                	addi	a5,a5,1
+ffffffdff8000e10:	6422                	ld	s0,8(sp)
+ffffffdff8000e12:	6141                	addi	sp,sp,16
+ffffffdff8000e14:	853e                	mv	a0,a5
+ffffffdff8000e16:	8082                	ret
+exit=0
