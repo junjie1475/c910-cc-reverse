@@ -1,0 +1,37 @@
+# perf: 1
+# per-iteration medians of 7 runs x 16 passes x 65536 iters: perf cycles, perf branch-misses, ns
+base         const    bmiss min..max 0.5196..0.5239 | cyc   12.559 bmiss  0.5201 ns   6.911
+base         indep    bmiss min..max 1.0131..1.0166 | cyc   16.165 bmiss  1.0145 ns   8.728
+base         same     bmiss min..max 0.5153..0.5162 | cyc   11.923 bmiss  0.5154 ns   6.451
+base         inv      bmiss min..max 0.5140..0.5147 | cyc   11.687 bmiss  0.5146 ns   6.307
+base         SUMMARY extra B-misses vs const: indep=0.4943 same=-0.0047 inv=-0.0055
+next         const    bmiss min..max 0.5177..0.5222 | cyc   11.596 bmiss  0.5186 ns   6.255
+next         indep    bmiss min..max 1.0117..1.0153 | cyc   15.758 bmiss  1.0127 ns   8.512
+next         same     bmiss min..max 0.5163..0.5173 | cyc   10.949 bmiss  0.5168 ns   5.905
+next         inv      bmiss min..max 0.5108..0.5122 | cyc   11.060 bmiss  0.5114 ns   5.968
+next         SUMMARY extra B-misses vs const: indep=0.4941 same=-0.0018 inv=-0.0072
+none         const    bmiss min..max 0.0000..0.0001 | cyc    4.219 bmiss  0.0001 ns   2.265
+none         indep    bmiss min..max 0.5078..0.5405 | cyc   10.826 bmiss  0.5226 ns   5.843
+none         same     bmiss min..max 0.5043..0.5255 | cyc   10.870 bmiss  0.5202 ns   5.866
+none         inv      bmiss min..max 0.5070..0.5379 | cyc   11.233 bmiss  0.5262 ns   6.064
+none         SUMMARY extra B-misses vs const: indep=0.5225 same=0.5201 inv=0.5260
+pathc        const    bmiss min..max 0.0002..0.0003 | cyc   25.856 bmiss  0.0002 ns  13.975
+pathc        indep    bmiss min..max 0.5234..0.5249 | cyc   29.601 bmiss  0.5234 ns  16.019
+pathc        same     bmiss min..max 0.5268..0.5275 | cyc   29.904 bmiss  0.5271 ns  16.180
+pathc        inv      bmiss min..max 0.5271..0.5278 | cyc   29.880 bmiss  0.5273 ns  16.163
+pathc        SUMMARY extra B-misses vs const: indep=0.5232 same=0.5268 inv=0.5271
+pathu        const    bmiss min..max 0.0001..0.0015 | cyc   23.735 bmiss  0.0002 ns  12.827
+pathu        indep    bmiss min..max 0.5007..0.5010 | cyc   27.246 bmiss  0.5007 ns  14.728
+pathu        same     bmiss min..max 0.5036..0.5046 | cyc   27.484 bmiss  0.5041 ns  14.919
+pathu        inv      bmiss min..max 0.5038..0.5045 | cyc   27.525 bmiss  0.5040 ns  14.878
+pathu        SUMMARY extra B-misses vs const: indep=0.5005 same=0.5039 inv=0.5038
+pathi        const    bmiss min..max 0.0001..0.0004 | cyc   22.128 bmiss  0.0002 ns  11.968
+pathi        indep    bmiss min..max 0.4991..0.5000 | cyc   26.009 bmiss  0.4993 ns  14.059
+pathi        same     bmiss min..max 0.5042..0.5049 | cyc   26.314 bmiss  0.5045 ns  14.231
+pathi        inv      bmiss min..max 0.5040..0.5050 | cyc   25.855 bmiss  0.5045 ns  14.019
+pathi        SUMMARY extra B-misses vs const: indep=0.4991 same=0.5043 inv=0.5043
+pathc_const  const    bmiss min..max 0.0002..0.0032 | cyc   25.755 bmiss  0.0011 ns  14.014
+pathc_const  indep    bmiss min..max 0.5165..0.5169 | cyc   29.506 bmiss  0.5167 ns  15.994
+pathc_const  same     bmiss min..max 0.5195..0.5198 | cyc   29.685 bmiss  0.5196 ns  16.047
+pathc_const  inv      bmiss min..max 0.5188..0.5192 | cyc   29.869 bmiss  0.5190 ns  16.240
+pathc_const  SUMMARY extra B-misses vs const: indep=0.5156 same=0.5184 inv=0.5179
