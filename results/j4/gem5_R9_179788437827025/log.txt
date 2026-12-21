@@ -1,0 +1,19 @@
+===== RUN 1  label=g0  target=alpha  gem5_rc=134  wall=4s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x5000010000000000 at pc (0x3001c=>0x3001e).(0=>1): immediate = 0
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xaf54b8ddf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xaf54b8ddf814]
+----- program output
+
+===== RUN 2  label=g8192  target=alpha  gem5_rc=134  wall=4s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x5000010000000000 at pc (0x24001c=>0x24001e).(0=>1): immediate = 0
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc4340ce7f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc4340ce7f814]
+----- program output
+
+runs=2

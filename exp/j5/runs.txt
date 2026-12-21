@@ -1,0 +1,3 @@
+pair32 alpha bp pair 0 32
+g0 alpha grp 0 30
+g8192 alpha grp 8192 30
