@@ -1,0 +1,5 @@
+d4   alpha gadget_0 42 180 40 90 12 4
+d8   alpha gadget_0 42 180 40 90 12 8
+d16  alpha gadget_0 42 180 40 90 12 16
+d32  alpha gadget_0 42 180 40 90 12 32
+train30 alpha gadget_0 42 180 40 90 30 16
