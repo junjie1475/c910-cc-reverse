@@ -16,7 +16,7 @@
 
 ## Evidence
 
-Results paths: `results/j1/…211405`, `j2/…924996`, `j3/…016297`, `j4/…513417`, `j5/…421982`.
+Results paths: `results/j1/…211405`, `j2/…924996`, `j3/…016297`, `j4/…513417`, `j5/…421982`, `j6/…827878`.
 
 **Capacity** (random-order chase, one access per 64 B line, cycles/access; j1, j2)
 
@@ -45,7 +45,7 @@ Controls: one line per page over up to 256 pages stays at 3.0 cycles, so the L1D
 **Line size** (evict, touch one offset, time another; j1, 4 trials per point)
 
 - L1D: after touching +128, +152 or +176, offsets +128..+184 take 27 cycles; +0..+120 and +192..+320 take 41-43.
-- L1I: after executing at +128, +152 or +188, offsets +128..+188 take 28 cycles (one 20); below +128 and from +192 up take 41, apart from five isolated 20-28 readings. After executing at +192, the fast range is +196..+252.
+- L1I: after executing at +128, +152 or +188, offsets +128..+188 take 28 cycles (one 20); below +128 and from +192 up take 41, apart from six isolated 20-28 readings. After executing at +192, the fast range is +196..+252.
 - The fast block is exactly 64 B, 64 B aligned, whichever offset was touched. No adjacent-line prefetch was seen.
 
 **Indexing** (j3; j2 repeats the L1D part). Pages were first touched in a random order, so touch rank stands for physical page number. Page sets were chosen to share only the virtual colour or only the rank colour. Cycles/access, 10 page sets per cell:
@@ -62,29 +62,35 @@ Controls: one line per page over up to 256 pages stays at 3.0 cycles, so the L1D
 - Identical in two seeds with lazy touching and in a third run that mapped each page separately with `MAP_FIXED`.
 - The next cache level also follows touch rank (24 pages: 57-102 cycles for same rank, 12-20 otherwise), an independent check that touch order sets the physical address.
 
-**Replacement** (j5, every set tested twice, 256 trials per cell; I-side repeated with a second probe offset, same result). A-H are lines of one set, accessed in the listed order, then one line is probed. L1D hit = 27, miss = 41 cycles. L1I resident = 27, evicted = 32 (sometimes 40).
+**Replacement** (j5 and j6, every set tested twice, 256 trials per cell; I-side repeated with a second probe offset, same result). A-H are lines of one set, accessed in the listed order, then one line is probed. L1D hit = 27, miss = 41 cycles. L1I resident = 27, evicted = 32 (sometimes 40).
 
-| Sequence | Evicted in 256/256 trials, L1I and L1D alike | LRU | FIFO | tree-PLRU |
-|---|---|---|---|---|
-| ABCD | none | none | none | none |
-| ABCDE | A | A | A | A |
-| ABCDAE | B | B | A | C |
-| ABCDBE | A | A | A | D or C |
-| ABCDABCE | D | D | A | A or B |
-| ABCDDCBAE | D | D | A | D or C |
-| ABCDEF | A, B | A, B | A, B | A, C |
-| (ABCDE)x5 | A | A | A | - |
-| (ABCDE)x5 AB | C | C | C | - |
+| Sequence | Evicted in 256/256 trials, L1I and L1D alike | LRU | FIFO | tree-PLRU, neighbouring fill | tree-PLRU, interleaved fill |
+|---|---|---|---|---|---|
+| ABCD | none | none | none | none | none |
+| ABCDE | A | A | A | A | A |
+| ABCDAE | B | B | A | **C** | B |
+| ABCDBE | A | A | A | **C** | A |
+| ABCDABCE | D | D | A | **A** | D |
+| ABCDDCBAE | D | D | A | D | D |
+| ABCDEF | A, B | A, B | A, B | **A, C** | A, B |
+| ABCDADE (j6) | B | B | A | B | **C** |
+| ABCDBCE (j6) | A | A | A | A | **D** |
+| ABCDACDE (j6) | B | B | A | B | **A** |
+| ABCDBAE (j6) | C | C | A | C | **D** |
+| ABCDCBE, ABCDDAE, ABCDABDE, ABCDCAE (j6) | A, B, C, B | A, B, C, B | A, A, A, A | D, C, A, D | A, B, C, B |
+| (ABCDE)x5 | A | A | A | - | - |
+| (ABCDE)x5 AB | C | C | C | - | - |
 
+- Bold marks tree-PLRU mispredictions. I enumerated all 24 line-to-way placements for a binary-tree PLRU. Only the 8 interleaved ones fit the j5 data, and j6 (for example ABCDADE evicting B) rules those out too.
 - Random replacement would spread evictions over all ways; none of the sequences showed that.
 - The next-oldest line was also lost in 12/256 (L1I) or 3-4/256 (L1D) trials. In j4 the L1I cases were the same 4 of 128 sets every time, consistent with the test harness's own code sharing those sets.
 
 ## Method and caveats
 
-- 5 jobs, all on `alpha`. `rdcycle` was checked first: a 2-instruction loop runs at 1.000 cycle/iteration and scales linearly. L1I tests use generated code with `fence.i`.
-- **L1I replacement needed a corrected reading.** The printed `miss%` column uses a cutoff of 35 (j2) or 39 (j3-j5) cycles. In j4/j5 an evicted L1I line costs 32, so that column reads about 0 there; use the latency histograms. The 32-cycle class appears only for lines LRU predicts evicted, plus the few harness-set cases.
+- 6 jobs, all on `alpha`. `rdcycle` was checked first: a 2-instruction loop runs at 1.000 cycle/iteration and scales linearly. L1I tests use generated code with `fence.i`.
+- **L1I replacement needed a corrected reading.** The printed `miss%` column uses a cutoff of 35 (j2) or 39 (j3-j6) cycles. In j4-j6 an evicted L1I line costs 32, so that column reads about 0 there; use the latency histograms. The 32-cycle class appears only for lines LRU predicts evicted, plus the few harness-set cases.
 - When sets were visited in random order (j3, j4), about 40% of L1I probes were fast for every line, resident or not. I attribute this to the call target being predicted and fetched early, but did not prove it. Visiting sets in sequence removed it.
 - **Unexplained:** L1I loops over more than 4 conflicting lines, and footprints just above 32 KiB, cost less than strict LRU with a full penalty per miss predicts (36 KB: 5.98 cycles). Taken alone, those curves could suggest random replacement. The per-line probes contradict that, including after repeated cyclic patterns. Overlapped or run-ahead instruction fetch is a likely cause, not a demonstrated one.
 - Physical addresses were not read directly; they are inferred from first-touch order, supported by the sequential control and the next-level check.
-- The tree-PLRU column assumes a standard binary tree filled in way order; where two victims are listed, it depends on the way pairing.
+- The tree-PLRU exclusion covers the standard binary-tree form only.
 - j2's indexing runs crashed before the L1I part because of a bug in my test (jump range over 1 MiB); fixed in j3.
