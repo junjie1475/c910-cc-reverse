@@ -1,0 +1,158 @@
+===== RUN 1  label=j4r  target=alpha  gem5_rc=0  wall=16s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50033 x=100000
+CFG kind=j timer=c isz=4 stride=4 G=64
+N=120 iters=1666 per_branch min=1.008 med=1.008 max=1.009
+N=128 iters=1562 per_branch min=1.008 med=1.008 max=1.008
+N=136 iters=1470 per_branch min=1.272 med=1.272 max=1.272
+N=144 iters=1388 per_branch min=1.577 med=1.577 max=1.577
+N=256 iters=781 per_branch min=3.535 med=3.535 max=3.535
+N=1024 iters=195 per_branch min=3.532 med=3.532 max=3.532
+N=4096 iters=48 per_branch min=3.532 med=3.532 max=3.532
+
+===== RUN 2  label=c2r  target=alpha  gem5_rc=0  wall=12s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=2 stride=2 G=64
+N=248 iters=806 per_branch min=1.004 med=1.004 max=1.004
+N=256 iters=781 per_branch min=1.004 med=1.004 max=1.004
+N=264 iters=757 per_branch min=1.140 med=1.140 max=1.140
+N=272 iters=735 per_branch min=1.261 med=1.261 max=1.261
+N=512 iters=390 per_branch min=3.283 med=3.283 max=3.283
+N=2048 iters=97 per_branch min=3.282 med=3.282 max=3.282
+
+===== RUN 3  label=b4r  target=alpha  gem5_rc=0  wall=25s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=b timer=c isz=4 stride=4 G=64
+N=120 iters=1666 per_branch min=1.008 med=1.008 max=1.009
+N=128 iters=1562 per_branch min=1.008 med=1.008 max=1.008
+N=136 iters=1470 per_branch min=1.890 med=1.890 max=1.890
+N=144 iters=1388 per_branch min=2.688 med=2.688 max=2.688
+N=256 iters=781 per_branch min=8.895 med=8.895 max=8.895
+N=1024 iters=195 per_branch min=8.892 med=8.892 max=8.892
+
+===== RUN 4  label=kj256  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=256 G=64
+N=2 iters=100000 per_branch min=1.500 med=1.500 max=1.500
+N=3 iters=66666 per_branch min=3.333 med=3.333 max=3.334
+
+===== RUN 5  label=kj510  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=510 G=64
+N=2 iters=100000 per_branch min=2.500 med=2.500 max=2.500
+N=3 iters=66666 per_branch min=2.000 med=2.000 max=2.000
+
+===== RUN 6  label=kj512  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=512 G=64
+N=2 iters=100000 per_branch min=4.500 med=4.500 max=4.500
+N=3 iters=66666 per_branch min=4.333 med=4.333 max=4.334
+
+===== RUN 7  label=kj768  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=768 G=64
+N=2 iters=100000 per_branch min=1.500 med=1.500 max=1.500
+N=3 iters=66666 per_branch min=3.333 med=3.333 max=3.334
+
+===== RUN 8  label=kj1022  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=1022 G=64
+N=2 iters=100000 per_branch min=2.500 med=2.500 max=2.500
+N=3 iters=66666 per_branch min=2.000 med=2.000 max=2.000
+
+===== RUN 9  label=kj1024  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=1024 G=64
+N=2 iters=100000 per_branch min=4.500 med=4.500 max=4.500
+N=3 iters=66666 per_branch min=4.333 med=4.333 max=4.334
+
+===== RUN 10  label=kj1026  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=1026 G=64
+N=2 iters=100000 per_branch min=1.500 med=1.500 max=1.500
+N=3 iters=66666 per_branch min=1.333 med=1.333 max=1.334
+
+===== RUN 11  label=kj2046  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=2046 G=64
+N=2 iters=100000 per_branch min=2.500 med=2.500 max=2.500
+N=3 iters=66666 per_branch min=2.000 med=2.000 max=2.000
+
+===== RUN 12  label=kj2048  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+CALIB dep_adds=100000 cyc=100426 inst=102041 ns=50148 x=100000
+CALIB dep_adds=100000 cyc=100065 inst=102041 ns=50032 x=100000
+CFG kind=j timer=c isz=4 stride=2048 G=64
+N=2 iters=100000 per_branch min=4.500 med=4.500 max=4.500
+N=3 iters=66666 per_branch min=4.333 med=4.333 max=4.334
+
+runs=12

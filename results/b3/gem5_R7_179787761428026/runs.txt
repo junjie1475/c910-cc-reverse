@@ -1,0 +1,12 @@
+j4r alpha btb cj 4 4 64 5 120 128 136 144 256 1024 4096
+c2r alpha btb cj 2 2 64 5 248 256 264 272 512 2048
+b4r alpha btb cb 4 4 64 5 120 128 136 144 256 1024
+kj256 alpha btb cj 4 256 64 5 2 3
+kj510 alpha btb cj 4 510 64 5 2 3
+kj512 alpha btb cj 4 512 64 5 2 3
+kj768 alpha btb cj 4 768 64 5 2 3
+kj1022 alpha btb cj 4 1022 64 5 2 3
+kj1024 alpha btb cj 4 1024 64 5 2 3
+kj1026 alpha btb cj 4 1026 64 5 2 3
+kj2046 alpha btb cj 4 2046 64 5 2 3
+kj2048 alpha btb cj 4 2048 64 5 2 3
