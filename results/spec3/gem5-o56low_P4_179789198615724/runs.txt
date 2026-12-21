@@ -1,0 +1,4 @@
+pos_inbound alpha gadget_0 42 180 40 90 20 200 1
+att_lat0    alpha gadget_0 42 180 40 90 20 0 0
+att_lat200  alpha gadget_0 42 180 40 90 20 200 0
+att_lat600  alpha gadget_0 42 180 40 90 20 600 0
