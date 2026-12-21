@@ -1,0 +1,244 @@
+===== RUN 1  label=ff  target=alpha  gem5_rc=0  wall=30s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+time(cbo.flush) same-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=56 p10=56 med=56 p90=56 max=56 mean=56.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) same-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=56 p10=56 med=56 p90=56 max=56 mean=56.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) same-core victim act=store: unique-max decode 99/100
+   victim line                     n=100 min=61 p10=61 med=61 p90=61 max=61 mean=61.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) cross-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=56 p10=56 med=56 p90=56 max=56 mean=56.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) cross-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=56 p10=56 med=58 p90=58 max=63 mean=57.6
+time(cbo.flush) cross-core victim act=store: unique-max decode 99/100
+   victim line                     n=100 min=63 p10=63 med=63 p90=63 max=63 mean=63.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=65 mean=58.0
+time(cbo.clean) same-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) same-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) same-core victim act=store: unique-max decode 0/100
+   victim line                     n=100 min=57 p10=57 med=57 p90=57 max=57 mean=57.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) cross-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) cross-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) cross-core victim act=store: unique-max decode 99/100
+   victim line                     n=100 min=63 p10=63 med=63 p90=63 max=63 mean=63.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.inval) same-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) same-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) same-core victim act=store: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) cross-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) cross-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) cross-core victim act=store: unique-max decode 0/100
+   victim line                     n=100 min=30 p10=30 med=30 p90=30 max=30 mean=30.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=58 max=58 mean=56.3
+
+===== RUN 2  label=ff_s2  target=alpha  gem5_rc=0  wall=30s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+time(cbo.flush) same-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=56 p10=56 med=56 p90=56 max=56 mean=56.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) same-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=56 p10=56 med=56 p90=56 max=56 mean=56.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) same-core victim act=store: unique-max decode 99/100
+   victim line                     n=100 min=61 p10=61 med=61 p90=61 max=61 mean=61.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) cross-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=56 p10=56 med=56 p90=56 max=56 mean=56.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=56 max=63 mean=56.0
+time(cbo.flush) cross-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=56 p10=56 med=58 p90=58 max=63 mean=57.7
+time(cbo.flush) cross-core victim act=store: unique-max decode 99/100
+   victim line                     n=100 min=63 p10=63 med=63 p90=63 max=63 mean=63.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=65 mean=58.0
+time(cbo.clean) same-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) same-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) same-core victim act=store: unique-max decode 0/100
+   victim line                     n=100 min=57 p10=57 med=57 p90=57 max=57 mean=57.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) cross-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) cross-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.clean) cross-core victim act=store: unique-max decode 99/100
+   victim line                     n=100 min=63 p10=63 med=63 p90=63 max=63 mean=63.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=66 mean=58.0
+time(cbo.inval) same-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) same-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) same-core victim act=store: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) cross-core victim act=none: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) cross-core victim act=load: unique-max decode 0/100
+   victim line                     n=100 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+   other lines                     n=1500 min=58 p10=58 med=58 p90=58 max=58 mean=58.0
+time(cbo.inval) cross-core victim act=store: unique-max decode 0/100
+   victim line                     n=100 min=30 p10=30 med=30 p90=30 max=30 mean=30.0
+   other lines                     n=1500 min=56 p10=56 med=56 p90=58 max=58 mean=56.3
+
+===== RUN 3  label=timers  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rdtime hit                         n=64 min=0 p10=0 med=0 p90=0 max=1 mean=0.1
+rdtime flushed                     n=64 min=0 p10=0 med=1 p90=1 max=3 mean=0.7
+counter-thread hit                 n=64 min=24 p10=24 med=24 p90=24 max=25 mean=24.0
+counter-thread flushed             n=64 min=162 p10=162 med=162 p90=190 max=678 mean=174.4
+counter-thread hit                 n=64 min=24 p10=24 med=24 p90=24 max=25 mean=24.0
+counter-thread flushed             n=64 min=162 p10=162 med=162 p90=190 max=807 mean=180.4
+counter-thread hit                 n=64 min=24 p10=24 med=24 p90=24 max=25 mean=24.0
+counter-thread flushed             n=64 min=162 p10=162 med=162 p90=190 max=837 mean=176.0
+
+===== RUN 4  label=fr_s2  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+F+R same-core victim: exact-decode 100/100, total below-threshold(60)=100
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=132 p10=132 med=132 p90=161 max=885 mean=150.0
+F+R same-core victim idle: exact-decode 0/100, total below-threshold(60)=0
+   secret line                     n=100 min=132 p10=132 med=132 p90=161 max=189 mean=140.1
+   other lines                     n=1500 min=132 p10=132 med=132 p90=161 max=889 mean=150.1
+no-reset control: exact-decode 0/100, total below-threshold(60)=1600
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=23 p10=23 med=23 p90=23 max=37 mean=23.0
+E+R L1-evict same-core (thr 30): exact-decode 100/100, total below-threshold(30)=100
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=37 p10=37 med=37 p90=37 max=37 mean=37.0
+E+R L1-evict idle: exact-decode 0/100, total below-threshold(30)=0
+   secret line                     n=100 min=37 p10=37 med=37 p90=37 max=37 mean=37.0
+   other lines                     n=1500 min=37 p10=37 med=37 p90=37 max=37 mean=37.0
+E+R L2-evict same-core: exact-decode 99/100, total below-threshold(60)=101
+   secret line                     n=100 min=23 p10=23 med=23 p90=23 max=23 mean=23.0
+   other lines                     n=1500 min=37 p10=161 med=189 p90=189 max=866 mean=187.8
+E+R L2-evict idle: exact-decode 0/100, total below-threshold(60)=4
+   secret line                     n=100 min=161 p10=161 med=189 p90=189 max=832 mean=192.1
+   other lines                     n=1500 min=37 p10=161 med=189 p90=189 max=870 mean=188.4
+
+===== RUN 5  label=frx_s2  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+F+R cross-core: exact-decode 100/100, total below-threshold(100)=100
+   secret line                     n=100 min=39 p10=39 med=39 p90=39 max=39 mean=39.0
+   other lines                     n=1500 min=132 p10=134 med=134 p90=163 max=886 mean=152.6
+F+R cross-core idle: exact-decode 0/100, total below-threshold(100)=0
+   secret line                     n=100 min=134 p10=134 med=134 p90=163 max=750 mean=151.2
+   other lines                     n=1500 min=134 p10=134 med=134 p90=163 max=869 mean=150.7
+E+R L2-evict cross-core: exact-decode 16/100, total below-threshold(100)=16
+   secret line                     n=100 min=39 p10=39 med=191 p90=191 max=746 mean=184.8
+   other lines                     n=1500 min=134 p10=163 med=191 p90=191 max=879 mean=191.5
+E+R L2-evict cross-core idle: exact-decode 0/100, total below-threshold(100)=0
+   secret line                     n=100 min=134 p10=163 med=191 p90=191 max=744 mean=189.1
+   other lines                     n=1500 min=134 p10=163 med=191 p90=191 max=890 mean=191.0
+E+R L2-evict cross-core, victim private copy absent: exact-decode 100/100, total below-threshold(100)=100
+   secret line                     n=100 min=39 p10=39 med=39 p90=39 max=39 mean=39.0
+   other lines                     n=1500 min=134 p10=163 med=191 p90=191 max=879 mean=192.1
+
+===== RUN 6  label=pp1_s2  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+P+P L1 same-core: argmax-decode 60/60 (chance 1.9)
+   victim set probe                n=60 min=106 p10=106 med=106 p90=106 max=106 mean=106.0
+   other sets probe                n=1860 min=92 p10=92 med=92 p90=92 max=92 mean=92.0
+P+P L1 idle: argmax-decode 1/60 (chance 1.9)
+   victim set probe                n=60 min=92 p10=92 med=92 p90=92 max=92 mean=92.0
+   other sets probe                n=1860 min=92 p10=92 med=92 p90=92 max=92 mean=92.0
+P+P L1 same-core: argmax-decode 60/60 (chance 1.9)
+   victim set probe                n=60 min=106 p10=106 med=106 p90=106 max=106 mean=106.0
+   other sets probe                n=1860 min=92 p10=92 med=92 p90=92 max=92 mean=92.0
+P+P L1 idle: argmax-decode 0/60 (chance 1.9)
+   victim set probe                n=60 min=92 p10=92 med=92 p90=92 max=92 mean=92.0
+   other sets probe                n=1860 min=92 p10=92 med=92 p90=92 max=92 mean=92.0
+
+===== RUN 7  label=ppx_s2  target=alpha  gem5_rc=0  wall=15s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+P+P L2 same-core: argmax-decode 60/60 (chance 3.8)
+   victim set probe                n=60 min=674 p10=674 med=702 p90=702 max=1357 mean=715.9
+   other sets probe                n=900 min=536 p10=536 med=536 p90=536 max=536 mean=536.0
+P+P L2 same-core idle: argmax-decode 6/60 (chance 3.8)
+   victim set probe                n=60 min=536 p10=536 med=536 p90=536 max=536 mean=536.0
+   other sets probe                n=900 min=536 p10=536 med=536 p90=536 max=536 mean=536.0
+P+P L2 cross-core: argmax-decode 17/60 (chance 3.8)
+   victim set probe                n=60 min=536 p10=536 med=536 p90=688 max=1389 mean=592.0
+   other sets probe                n=900 min=536 p10=536 med=536 p90=536 max=536 mean=536.0
+P+P L2 cross-core idle: argmax-decode 1/60 (chance 3.8)
+   victim set probe                n=60 min=536 p10=536 med=536 p90=536 max=536 mean=536.0
+   other sets probe                n=900 min=536 p10=536 med=536 p90=536 max=536 mean=536.0
+P+P L2 cross-core,victim self-flush first: argmax-decode 60/60 (chance 3.8)
+   victim set probe                n=60 min=660 p10=660 med=688 p90=688 max=1223 mean=687.3
+   other sets probe                n=900 min=536 p10=536 med=536 p90=536 max=536 mean=536.0
+
+runs=7
