@@ -1,0 +1,255 @@
+===== RUN 1  label=d_rvc_norw  target=alpha  gem5_rc=0  wall=44s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=4
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=6999 t1=1454 t14=1024 t15=1024 MEAS=1024 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1442 t1=1078 t14=1024 t15=1024 MEAS=2679 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1869 t1=1078 t14=1024 t15=1024 MEAS=2119 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1528 t1=1078 t14=1024 t15=1024 MEAS=1500 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1365 t1=1078 t14=1024 t15=1024 MEAS=1621 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1440 t1=1078 t14=1024 t15=1024 MEAS=2409 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1572 t1=1078 t14=1024 t15=1024 MEAS=2330 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1419 t1=1078 t14=1024 t15=1024 MEAS=1066 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1387 t1=1078 t14=1024 t15=1024 MEAS=2335 nt=139 | slot_pre=69669 slot_base=12310
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=1897 t1=1078 t14=1024 t15=1024 MEAS=1024 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1387 t1=1078 t14=1024 t15=1024 MEAS=2321 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1869 t1=1078 t14=1024 t15=1024 MEAS=1705 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1528 t1=1078 t14=1024 t15=1024 MEAS=1090 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1365 t1=1078 t14=1024 t15=1024 MEAS=1214 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1440 t1=1078 t14=1024 t15=1024 MEAS=1694 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1572 t1=1078 t14=1024 t15=1024 MEAS=1352 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1419 t1=1078 t14=1024 t15=1024 MEAS=1066 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1387 t1=1078 t14=1024 t15=1024 MEAS=2335 nt=139 | slot_pre=69669 slot_base=12310
+
+===== RUN 2  label=d_rvc_rw  target=alpha  gem5_rc=0  wall=45s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=4
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=6291 t1=1453 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=12388 slot_base=12388
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1430 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=12388 slot_base=12388
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1870 t1=1078 t14=1013 t15=1013 MEAS=1696 nt=119 | slot_pre=12388 slot_base=12388
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1528 t1=1078 t14=1013 t15=1013 MEAS=1057 nt=117 | slot_pre=12388 slot_base=12388
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1353 t1=1078 t14=1013 t15=1013 MEAS=1166 nt=127 | slot_pre=12388 slot_base=12388
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1418 t1=1078 t14=1013 t15=1013 MEAS=1697 nt=125 | slot_pre=12388 slot_base=12388
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1551 t1=1078 t14=1013 t15=1013 MEAS=1320 nt=113 | slot_pre=12388 slot_base=12388
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1407 t1=1078 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=69956 slot_base=12388
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=69956 slot_base=12388
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=1870 t1=1078 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=12388 slot_base=12388
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=12388 slot_base=12388
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1870 t1=1078 t14=1013 t15=1013 MEAS=1696 nt=119 | slot_pre=12388 slot_base=12388
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1528 t1=1078 t14=1013 t15=1013 MEAS=1057 nt=117 | slot_pre=12388 slot_base=12388
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1353 t1=1078 t14=1013 t15=1013 MEAS=1166 nt=127 | slot_pre=12388 slot_base=12388
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1418 t1=1078 t14=1013 t15=1013 MEAS=1697 nt=125 | slot_pre=12388 slot_base=12388
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1551 t1=1078 t14=1013 t15=1013 MEAS=1320 nt=113 | slot_pre=12388 slot_base=12388
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1407 t1=1078 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=69956 slot_base=12388
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=69956 slot_base=12388
+
+===== RUN 3  label=d_norvc_norw  target=alpha  gem5_rc=0  wall=49s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=4
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=8366 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=2010 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=2446 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=2205 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=2129 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=2132 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=2272 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1833 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1580 nt=139 | slot_pre=69669 slot_base=12310
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=1833 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1562 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1833 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1729 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1736 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1877 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1833 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1580 nt=139 | slot_pre=69669 slot_base=12310
+
+===== RUN 4  label=d_norvc_rw  target=alpha  gem5_rc=0  wall=53s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=4
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=9089 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=12382 slot_base=12382
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1806 t1=1805 t14=1805 t15=1805 MEAS=1562 nt=139 | slot_pre=12382 slot_base=12382
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1782 nt=119 | slot_pre=12382 slot_base=12382
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=12382 slot_base=12382
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1695 nt=127 | slot_pre=12382 slot_base=12382
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1717 nt=125 | slot_pre=12382 slot_base=12382
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1848 nt=113 | slot_pre=12382 slot_base=12382
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=69949 slot_base=12382
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1562 nt=139 | slot_pre=69949 slot_base=12382
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=12382 slot_base=12382
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1562 nt=139 | slot_pre=12382 slot_base=12382
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1782 nt=119 | slot_pre=12382 slot_base=12382
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=12382 slot_base=12382
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1695 nt=127 | slot_pre=12382 slot_base=12382
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1717 nt=125 | slot_pre=12382 slot_base=12382
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1848 nt=113 | slot_pre=12382 slot_base=12382
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1805 nt=117 | slot_pre=69949 slot_base=12382
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1805 t1=1805 t14=1805 t15=1805 MEAS=1562 nt=139 | slot_pre=69949 slot_base=12382
+
+===== RUN 5  label=d_pad1_norw  target=alpha  gem5_rc=0  wall=52s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=4
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=10896 t1=1375 t14=1012 t15=1012 MEAS=1012 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1359 t1=1045 t14=1012 t15=1012 MEAS=2679 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1847 t1=1056 t14=1012 t15=1012 MEAS=2104 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1496 t1=1045 t14=1012 t15=1012 MEAS=1540 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1302 t1=1045 t14=1012 t15=1012 MEAS=1599 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1337 t1=1045 t14=1012 t15=1012 MEAS=2063 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1490 t1=1045 t14=1012 t15=1012 MEAS=1752 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1369 t1=1045 t14=1012 t15=1012 MEAS=1054 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1314 t1=1045 t14=1012 t15=1012 MEAS=2336 nt=139 | slot_pre=69669 slot_base=12310
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=1875 t1=1056 t14=1012 t15=1012 MEAS=1012 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1314 t1=1056 t14=1012 t15=1012 MEAS=2322 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1847 t1=1056 t14=1012 t15=1012 MEAS=1719 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1496 t1=1045 t14=1012 t15=1012 MEAS=1101 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1302 t1=1045 t14=1012 t15=1012 MEAS=1190 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1337 t1=1045 t14=1012 t15=1012 MEAS=1678 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1490 t1=1045 t14=1012 t15=1012 MEAS=1341 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1369 t1=1045 t14=1012 t15=1012 MEAS=1054 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1314 t1=1045 t14=1012 t15=1012 MEAS=2336 nt=139 | slot_pre=69669 slot_base=12310
+
+===== RUN 6  label=d_pad4_norw  target=alpha  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=4
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=18554 t1=1906 t14=1906 t15=1906 MEAS=1906 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1906 t1=1906 t14=1906 t15=1906 MEAS=2038 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=2296 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=2302 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=2908 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=2236 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=2375 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1934 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1669 nt=139 | slot_pre=69669 slot_base=12310
+DIAG sel=0 w=0 r=0 M=1 ds=0 | t0=1934 t1=1906 t14=1906 t15=1906 MEAS=1906 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=1 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1652 nt=139 | slot_pre=12310 slot_base=12310
+DIAG sel=2 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1906 nt=119 | slot_pre=12310 slot_base=12310
+DIAG sel=3 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1934 nt=117 | slot_pre=12310 slot_base=12310
+DIAG sel=4 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1825 nt=127 | slot_pre=12310 slot_base=12310
+DIAG sel=5 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1835 nt=125 | slot_pre=12310 slot_base=12310
+DIAG sel=6 w=0 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1983 nt=113 | slot_pre=12310 slot_base=12310
+DIAG sel=0 w=1 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1934 nt=117 | slot_pre=69669 slot_base=12310
+DIAG sel=1 w=1 r=0 M=1 ds=0 | t0=1907 t1=1906 t14=1906 t15=1906 MEAS=1669 nt=139 | slot_pre=69669 slot_base=12310
+
+===== RUN 7  label=long_rvc_rw  target=alpha  gem5_rc=0  wall=246s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=262144 mode=0
+WAIT sel=0 w=0 r=0 M=1 ds=0 | t0=6458 t1=1396 t14=1138 t15=1138 MEAS=1138 nt=117 | slot_pre=786636 slot_base=786636
+WAIT sel=1 w=0 r=0 M=1 ds=0 | t0=1361 t1=1153 t14=1138 t15=1138 MEAS=2337 nt=139 | slot_pre=786636 slot_base=786636
+WAIT sel=2 w=0 r=0 M=1 ds=0 | t0=1841 t1=1153 t14=1138 t15=1138 MEAS=1716 nt=119 | slot_pre=786636 slot_base=786636
+WAIT sel=0 w=0 r=0 M=1 ds=0 | t0=1492 t1=1153 t14=1138 t15=1138 MEAS=1138 nt=117 | slot_pre=786636 slot_base=786636
+WAIT sel=0 w=1 r=0 M=1 ds=0 | t0=1341 t1=1153 t14=1138 t15=1138 MEAS=1137 nt=117 | slot_pre=6751432 slot_base=786636
+WAIT sel=1 w=1 r=0 M=1 ds=0 | t0=1328 t1=1153 t14=1138 t15=1138 MEAS=2336 nt=139 | slot_pre=4736304 slot_base=786636
+WAIT sel=2 w=1 r=0 M=1 ds=0 | t0=1841 t1=1153 t14=1138 t15=1138 MEAS=1714 nt=119 | slot_pre=4735604 slot_base=786636
+WAIT sel=0 w=1 r=0 M=1 ds=0 | t0=1492 t1=1153 t14=1138 t15=1138 MEAS=1138 nt=117 | slot_pre=4735265 slot_base=786636
+WAIT sel=0 w=2 r=0 M=1 ds=0 | t0=1341 t1=1153 t14=1138 t15=1138 MEAS=1137 nt=117 | slot_pre=43565476 slot_base=786636
+WAIT sel=1 w=2 r=0 M=1 ds=0 | t0=1328 t1=1153 t14=1138 t15=1138 MEAS=2336 nt=139 | slot_pre=43565231 slot_base=786636
+WAIT sel=2 w=2 r=0 M=1 ds=0 | t0=1841 t1=1153 t14=1138 t15=1138 MEAS=1714 nt=119 | slot_pre=43562680 slot_base=786636
+WAIT sel=0 w=2 r=0 M=1 ds=0 | t0=1492 t1=1153 t14=1138 t15=1138 MEAS=1137 nt=117 | slot_pre=43563249 slot_base=786636
+CAL sel=3 w=0 r=0 M=1 ds=0 | t0=1319 t1=1153 t14=1138 t15=1138 MEAS=1162 nt=117 | slot_pre=786636 slot_base=786636
+CAL sel=4 w=0 r=0 M=1 ds=0 | t0=1338 t1=1153 t14=1138 t15=1138 MEAS=1237 nt=127 | slot_pre=786636 slot_base=786636
+CAL sel=5 w=0 r=0 M=1 ds=0 | t0=1405 t1=1153 t14=1138 t15=1138 MEAS=1701 nt=125 | slot_pre=786636 slot_base=786636
+CAL sel=6 w=0 r=0 M=1 ds=0 | t0=1482 t1=1153 t14=1138 t15=1138 MEAS=1345 nt=113 | slot_pre=786636 slot_base=786636
+
+===== RUN 8  label=intf_rand_rvc_rw  target=alpha  gem5_rc=0  wall=60s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=2
+INTF-none sel=0 w=0 r=0 M=1 ds=0 | t0=6255 t1=1453 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=12388 slot_base=12388
+INTF-none sel=1 w=0 r=0 M=1 ds=0 | t0=1419 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=12388 slot_base=12388
+INTF sel=0 w=0 r=1 M=16 ds=0 | t0=1870 t1=1078 t14=1013 t15=1013 MEAS=1046 nt=117 | slot_pre=13702 slot_base=12388
+INTF sel=1 w=0 r=1 M=16 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2244 nt=139 | slot_pre=12494 slot_base=12388
+INTF sel=0 w=0 r=1 M=64 ds=0 | t0=1892 t1=1078 t14=1013 t15=1013 MEAS=1156 nt=117 | slot_pre=14094 slot_base=12388
+INTF sel=1 w=0 r=1 M=64 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2112 nt=139 | slot_pre=12894 slot_base=12388
+INTF sel=0 w=0 r=1 M=256 ds=0 | t0=1926 t1=1078 t14=1013 t15=1013 MEAS=1189 nt=117 | slot_pre=19156 slot_base=12388
+INTF sel=1 w=0 r=1 M=256 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2101 nt=139 | slot_pre=14264 slot_base=12388
+INTF sel=0 w=0 r=1 M=1024 ds=0 | t0=1936 t1=1133 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=42146 slot_base=12388
+INTF sel=1 w=0 r=1 M=1024 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2116 nt=139 | slot_pre=19280 slot_base=12388
+INTF sel=0 w=0 r=1 M=4096 ds=0 | t0=1935 t1=1144 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=132616 slot_base=12388
+INTF sel=1 w=0 r=1 M=4096 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2117 nt=139 | slot_pre=39220 slot_base=12388
+INTF sel=0 w=0 r=1 M=16384 ds=0 | t0=1935 t1=1144 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=488389 slot_base=12388
+INTF sel=1 w=0 r=1 M=16384 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2117 nt=139 | slot_pre=118773 slot_base=12388
+INTF sel=0 w=0 r=8 M=16384 ds=0 | t0=1935 t1=1144 t14=1013 t15=1013 MEAS=1237 nt=117 | slot_pre=863627 slot_base=12388
+INTF sel=1 w=0 r=8 M=16384 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2123 nt=139 | slot_pre=863593 slot_base=12388
+INTF-none sel=0 w=0 r=0 M=1 ds=0 | t0=1935 t1=1144 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=12388 slot_base=12388
+INTF-none sel=1 w=0 r=0 M=1 ds=0 | t0=1365 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=12388 slot_base=12388
+INTF sel=0 w=0 r=1 M=16 ds=0 | t0=1870 t1=1078 t14=1013 t15=1013 MEAS=1046 nt=117 | slot_pre=12512 slot_base=12388
+INTF sel=1 w=0 r=1 M=16 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2244 nt=139 | slot_pre=12494 slot_base=12388
+INTF sel=0 w=0 r=1 M=64 ds=0 | t0=1892 t1=1078 t14=1013 t15=1013 MEAS=1156 nt=117 | slot_pre=12915 slot_base=12388
+INTF sel=1 w=0 r=1 M=64 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2112 nt=139 | slot_pre=12894 slot_base=12388
+INTF sel=0 w=0 r=1 M=256 ds=0 | t0=1926 t1=1078 t14=1013 t15=1013 MEAS=1189 nt=117 | slot_pre=14286 slot_base=12388
+INTF sel=1 w=0 r=1 M=256 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2101 nt=139 | slot_pre=14264 slot_base=12388
+INTF sel=0 w=0 r=1 M=1024 ds=0 | t0=1936 t1=1133 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=19301 slot_base=12388
+INTF sel=1 w=0 r=1 M=1024 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2116 nt=139 | slot_pre=19280 slot_base=12388
+INTF sel=0 w=0 r=1 M=4096 ds=0 | t0=1935 t1=1144 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=39241 slot_base=12388
+INTF sel=1 w=0 r=1 M=4096 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2117 nt=139 | slot_pre=39220 slot_base=12388
+INTF sel=0 w=0 r=1 M=16384 ds=0 | t0=1935 t1=1144 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=118794 slot_base=12388
+INTF sel=1 w=0 r=1 M=16384 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2117 nt=139 | slot_pre=118773 slot_base=12388
+INTF sel=0 w=0 r=8 M=16384 ds=0 | t0=1935 t1=1144 t14=1013 t15=1013 MEAS=1237 nt=117 | slot_pre=863603 slot_base=12388
+INTF sel=1 w=0 r=8 M=16384 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2123 nt=139 | slot_pre=863585 slot_base=12388
+
+===== RUN 9  label=intf_bias_rvc_rw  target=alpha  gem5_rc=0  wall=45s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+WAITN=4096 mode=3
+INTF sel=0 w=0 r=1 M=256 ds=1 | t0=6249 t1=1453 t14=1013 t15=1013 MEAS=1189 nt=117 | slot_pre=21568 slot_base=12388
+INTF sel=1 w=0 r=1 M=256 ds=1 | t0=1529 t1=1078 t14=1013 t15=1013 MEAS=2101 nt=139 | slot_pre=12943 slot_base=12388
+INTF sel=0 w=0 r=1 M=4096 ds=1 | t0=1881 t1=1210 t14=1013 t15=1013 MEAS=1237 nt=117 | slot_pre=153031 slot_base=12388
+INTF sel=1 w=0 r=1 M=4096 ds=1 | t0=1496 t1=1078 t14=1013 t15=1013 MEAS=2123 nt=139 | slot_pre=27788 slot_base=12388
+INTF sel=0 w=0 r=1 M=16384 ds=1 | t0=1880 t1=1210 t14=1013 t15=1013 MEAS=1237 nt=117 | slot_pre=474640 slot_base=12388
+INTF sel=1 w=0 r=1 M=16384 ds=1 | t0=1496 t1=1078 t14=1013 t15=1013 MEAS=2123 nt=139 | slot_pre=73868 slot_base=12388
+INTF sel=0 w=0 r=1000 M=1 ds=1 | t0=1880 t1=1210 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=16461 slot_base=12388
+INTF sel=1 w=0 r=1000 M=1 ds=1 | t0=1398 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=16398 slot_base=12388
+INTF sel=0 w=0 r=30000 M=1 ds=1 | t0=1881 t1=1078 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=132398 slot_base=12388
+INTF sel=1 w=0 r=30000 M=1 ds=1 | t0=1397 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=132398 slot_base=12388
+INTF sel=0 w=0 r=1 M=256 ds=2 | t0=1881 t1=1078 t14=1013 t15=1013 MEAS=1189 nt=117 | slot_pre=15810 slot_base=12388
+INTF sel=1 w=0 r=1 M=256 ds=2 | t0=1386 t1=1078 t14=1013 t15=1013 MEAS=2101 nt=139 | slot_pre=15464 slot_base=12388
+INTF sel=0 w=0 r=1 M=4096 ds=2 | t0=1936 t1=1089 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=66646 slot_base=12388
+INTF sel=1 w=0 r=1 M=4096 ds=2 | t0=1386 t1=1078 t14=1013 t15=1013 MEAS=2116 nt=139 | slot_pre=61544 slot_base=12388
+INTF sel=0 w=0 r=1 M=16384 ds=2 | t0=1935 t1=1089 t14=1013 t15=1013 MEAS=1228 nt=117 | slot_pre=227750 slot_base=12388
+INTF sel=1 w=0 r=1 M=16384 ds=2 | t0=1386 t1=1078 t14=1013 t15=1013 MEAS=2116 nt=139 | slot_pre=209000 slot_base=12388
+INTF sel=0 w=0 r=1000 M=1 ds=2 | t0=1935 t1=1089 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=16473 slot_base=12388
+INTF sel=1 w=0 r=1000 M=1 ds=2 | t0=1398 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=16420 slot_base=12388
+INTF sel=0 w=0 r=30000 M=1 ds=2 | t0=1881 t1=1078 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=132420 slot_base=12388
+INTF sel=1 w=0 r=30000 M=1 ds=2 | t0=1397 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=132420 slot_base=12388
+INTF sel=0 w=0 r=1000 M=1 ds=0 | t0=1881 t1=1078 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=16398 slot_base=12388
+INTF sel=1 w=0 r=1000 M=1 ds=0 | t0=1386 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=16398 slot_base=12388
+INTF sel=0 w=0 r=30000 M=1 ds=0 | t0=1881 t1=1078 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=132398 slot_base=12388
+INTF sel=1 w=0 r=30000 M=1 ds=0 | t0=1386 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=132398 slot_base=12388
+INTF-none sel=0 w=0 r=0 M=1 ds=0 | t0=1881 t1=1067 t14=1013 t15=1013 MEAS=1013 nt=117 | slot_pre=12388 slot_base=12388
+INTF-none sel=1 w=0 r=0 M=1 ds=0 | t0=1375 t1=1078 t14=1013 t15=1013 MEAS=2310 nt=139 | slot_pre=12388 slot_base=12388
+
+runs=9
