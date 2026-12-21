@@ -1,0 +1,10 @@
+sw_alpha_s1 alpha ras sweep 1 1 72
+ret_alpha_s1 alpha ras ret 1 100
+sw_alpha_s2 alpha ras sweep 2 1 72
+ret_alpha_s2 alpha ras ret 2 100
+ret48_alpha alpha ras ret 3 48
+sw_beta_s1 beta ras sweep 1 1 72
+ret_beta_s1 beta ras ret 1 100
+sw_beta_s2 beta ras sweep 2 1 72
+ret_beta_s2 beta ras ret 2 100
+ret48_beta beta ras ret 3 48
