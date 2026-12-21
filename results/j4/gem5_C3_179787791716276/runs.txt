@@ -1,0 +1,4 @@
+irepl32k alpha jit irepl 32768
+irepl8k alpha jit irepl 8192
+drepl16k alpha jit drepl 16384
+drepl64k alpha jit drepl 65536

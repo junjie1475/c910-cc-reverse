@@ -1,0 +1,233 @@
+===== RUN 1  label=irepl32k  target=alpha  gem5_rc=0  wall=93s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+irepl T=32768 r=0 seq=ABCD L=4 cyc/period=17.00 cyc/visit=4.250
+irepl T=32768 r=0 seq=ABCDE L=5 cyc/period=165.00 cyc/visit=33.000
+irepl T=32768 r=0 seq=ABCDEF L=6 cyc/period=103.00 cyc/visit=17.167
+irepl T=32768 r=0 seq=ABCDEFGH L=8 cyc/period=137.00 cyc/visit=17.125
+irepl T=32768 r=0 seq=ABCDAE L=6 cyc/period=154.00 cyc/visit=25.667
+irepl T=32768 r=0 seq=ABCDAEAF L=8 cyc/period=140.00 cyc/visit=17.500
+irepl T=32768 r=0 seq=ABCDABCE L=8 cyc/period=162.00 cyc/visit=20.250
+irepl T=32768 r=0 seq=AAAABCDE L=8 cyc/period=165.00 cyc/visit=20.625
+irepl T=32768 r=0 seq=ABACADAE L=8 cyc/period=78.00 cyc/visit=9.750
+irepl T=32768 r=0 seq=ABCDEDCB L=8 cyc/period=87.00 cyc/visit=10.875
+irepl T=32768 r=0 seq=ABCDEABCDF L=10 cyc/period=266.00 cyc/visit=26.600
+irepl T=32768 r=0 seq=ABCADBCE L=8 cyc/period=161.00 cyc/visit=20.125
+irepl T=32768 r=0 seq=ABCDBE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=32768 r=0 seq=ABCDCE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=32768 r=0 seq=ABCDDE L=6 cyc/period=165.00 cyc/visit=27.500
+irepl T=32768 r=0 seq=ABCDEAB L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=32768 r=0 seq=ABCDEBA L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=32768 r=0 seq=ABACABADE L=9 cyc/period=57.00 cyc/visit=6.334
+irepl T=32768 r=0 seq=A L=1 cyc/period=2.00 cyc/visit=2.000
+irepl T=32768 r=0 seq=AB L=2 cyc/period=9.00 cyc/visit=4.500
+irepl T=32768 r=0 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=273.00 cyc/visit=17.063
+irepl T=32768 r=0 seq=ABCDEFG L=7 cyc/period=120.00 cyc/visit=17.143
+irepl T=32768 r=0 seq=ABCDEFGHI L=9 cyc/period=154.00 cyc/visit=17.111
+irepl T=32768 r=0 seq=ABCDEFGHIJKL L=12 cyc/period=205.00 cyc/visit=17.083
+irepl T=32768 r=0 seq=ABCDEDCBA L=9 cyc/period=63.00 cyc/visit=7.000
+irepl T=32768 r=0 seq=ABCDEEDCBA L=10 cyc/period=63.00 cyc/visit=6.300
+irepl T=32768 r=0 seq=AABBCCDDEE L=10 cyc/period=165.00 cyc/visit=16.500
+irepl T=32768 r=0 seq=ABCDEEEE L=8 cyc/period=165.00 cyc/visit=20.625
+irepl T=32768 r=1 seq=ABCD L=4 cyc/period=17.00 cyc/visit=4.250
+irepl T=32768 r=1 seq=ABCDE L=5 cyc/period=165.00 cyc/visit=33.000
+irepl T=32768 r=1 seq=ABCDEF L=6 cyc/period=103.00 cyc/visit=17.167
+irepl T=32768 r=1 seq=ABCDEFGH L=8 cyc/period=137.00 cyc/visit=17.125
+irepl T=32768 r=1 seq=ABCDAE L=6 cyc/period=154.00 cyc/visit=25.667
+irepl T=32768 r=1 seq=ABCDAEAF L=8 cyc/period=140.00 cyc/visit=17.500
+irepl T=32768 r=1 seq=ABCDABCE L=8 cyc/period=162.00 cyc/visit=20.250
+irepl T=32768 r=1 seq=AAAABCDE L=8 cyc/period=165.00 cyc/visit=20.625
+irepl T=32768 r=1 seq=ABACADAE L=8 cyc/period=78.00 cyc/visit=9.750
+irepl T=32768 r=1 seq=ABCDEDCB L=8 cyc/period=87.00 cyc/visit=10.875
+irepl T=32768 r=1 seq=ABCDEABCDF L=10 cyc/period=266.00 cyc/visit=26.600
+irepl T=32768 r=1 seq=ABCADBCE L=8 cyc/period=161.00 cyc/visit=20.125
+irepl T=32768 r=1 seq=ABCDBE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=32768 r=1 seq=ABCDCE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=32768 r=1 seq=ABCDDE L=6 cyc/period=165.00 cyc/visit=27.500
+irepl T=32768 r=1 seq=ABCDEAB L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=32768 r=1 seq=ABCDEBA L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=32768 r=1 seq=ABACABADE L=9 cyc/period=57.00 cyc/visit=6.334
+irepl T=32768 r=1 seq=A L=1 cyc/period=2.00 cyc/visit=2.000
+irepl T=32768 r=1 seq=AB L=2 cyc/period=9.00 cyc/visit=4.500
+irepl T=32768 r=1 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=273.00 cyc/visit=17.063
+irepl T=32768 r=1 seq=ABCDEFG L=7 cyc/period=120.00 cyc/visit=17.143
+irepl T=32768 r=1 seq=ABCDEFGHI L=9 cyc/period=154.00 cyc/visit=17.111
+irepl T=32768 r=1 seq=ABCDEFGHIJKL L=12 cyc/period=205.00 cyc/visit=17.083
+irepl T=32768 r=1 seq=ABCDEDCBA L=9 cyc/period=63.00 cyc/visit=7.000
+irepl T=32768 r=1 seq=ABCDEEDCBA L=10 cyc/period=63.00 cyc/visit=6.300
+irepl T=32768 r=1 seq=AABBCCDDEE L=10 cyc/period=165.00 cyc/visit=16.500
+irepl T=32768 r=1 seq=ABCDEEEE L=8 cyc/period=165.00 cyc/visit=20.625
+
+===== RUN 2  label=irepl8k  target=alpha  gem5_rc=0  wall=85s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+irepl T=8192 r=0 seq=ABCD L=4 cyc/period=17.00 cyc/visit=4.250
+irepl T=8192 r=0 seq=ABCDE L=5 cyc/period=165.00 cyc/visit=33.000
+irepl T=8192 r=0 seq=ABCDEF L=6 cyc/period=103.00 cyc/visit=17.167
+irepl T=8192 r=0 seq=ABCDEFGH L=8 cyc/period=137.00 cyc/visit=17.125
+irepl T=8192 r=0 seq=ABCDAE L=6 cyc/period=154.00 cyc/visit=25.667
+irepl T=8192 r=0 seq=ABCDAEAF L=8 cyc/period=140.00 cyc/visit=17.500
+irepl T=8192 r=0 seq=ABCDABCE L=8 cyc/period=162.00 cyc/visit=20.250
+irepl T=8192 r=0 seq=AAAABCDE L=8 cyc/period=165.00 cyc/visit=20.625
+irepl T=8192 r=0 seq=ABACADAE L=8 cyc/period=78.00 cyc/visit=9.750
+irepl T=8192 r=0 seq=ABCDEDCB L=8 cyc/period=87.00 cyc/visit=10.875
+irepl T=8192 r=0 seq=ABCDEABCDF L=10 cyc/period=266.00 cyc/visit=26.600
+irepl T=8192 r=0 seq=ABCADBCE L=8 cyc/period=161.00 cyc/visit=20.125
+irepl T=8192 r=0 seq=ABCDBE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=8192 r=0 seq=ABCDCE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=8192 r=0 seq=ABCDDE L=6 cyc/period=165.00 cyc/visit=27.500
+irepl T=8192 r=0 seq=ABCDEAB L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=8192 r=0 seq=ABCDEBA L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=8192 r=0 seq=ABACABADE L=9 cyc/period=57.00 cyc/visit=6.334
+irepl T=8192 r=0 seq=A L=1 cyc/period=2.00 cyc/visit=2.000
+irepl T=8192 r=0 seq=AB L=2 cyc/period=9.00 cyc/visit=4.500
+irepl T=8192 r=0 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=273.00 cyc/visit=17.063
+irepl T=8192 r=0 seq=ABCDEFG L=7 cyc/period=120.00 cyc/visit=17.143
+irepl T=8192 r=0 seq=ABCDEFGHI L=9 cyc/period=154.00 cyc/visit=17.111
+irepl T=8192 r=0 seq=ABCDEFGHIJKL L=12 cyc/period=205.00 cyc/visit=17.083
+irepl T=8192 r=0 seq=ABCDEDCBA L=9 cyc/period=63.00 cyc/visit=7.000
+irepl T=8192 r=0 seq=ABCDEEDCBA L=10 cyc/period=63.00 cyc/visit=6.300
+irepl T=8192 r=0 seq=AABBCCDDEE L=10 cyc/period=165.00 cyc/visit=16.500
+irepl T=8192 r=0 seq=ABCDEEEE L=8 cyc/period=165.00 cyc/visit=20.625
+irepl T=8192 r=1 seq=ABCD L=4 cyc/period=17.00 cyc/visit=4.250
+irepl T=8192 r=1 seq=ABCDE L=5 cyc/period=165.00 cyc/visit=33.000
+irepl T=8192 r=1 seq=ABCDEF L=6 cyc/period=103.00 cyc/visit=17.167
+irepl T=8192 r=1 seq=ABCDEFGH L=8 cyc/period=137.00 cyc/visit=17.125
+irepl T=8192 r=1 seq=ABCDAE L=6 cyc/period=154.00 cyc/visit=25.667
+irepl T=8192 r=1 seq=ABCDAEAF L=8 cyc/period=140.00 cyc/visit=17.500
+irepl T=8192 r=1 seq=ABCDABCE L=8 cyc/period=162.00 cyc/visit=20.250
+irepl T=8192 r=1 seq=AAAABCDE L=8 cyc/period=165.00 cyc/visit=20.625
+irepl T=8192 r=1 seq=ABACADAE L=8 cyc/period=78.00 cyc/visit=9.750
+irepl T=8192 r=1 seq=ABCDEDCB L=8 cyc/period=87.00 cyc/visit=10.875
+irepl T=8192 r=1 seq=ABCDEABCDF L=10 cyc/period=266.00 cyc/visit=26.600
+irepl T=8192 r=1 seq=ABCADBCE L=8 cyc/period=161.00 cyc/visit=20.125
+irepl T=8192 r=1 seq=ABCDBE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=8192 r=1 seq=ABCDCE L=6 cyc/period=89.00 cyc/visit=14.833
+irepl T=8192 r=1 seq=ABCDDE L=6 cyc/period=165.00 cyc/visit=27.500
+irepl T=8192 r=1 seq=ABCDEAB L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=8192 r=1 seq=ABCDEBA L=7 cyc/period=125.00 cyc/visit=17.857
+irepl T=8192 r=1 seq=ABACABADE L=9 cyc/period=57.00 cyc/visit=6.334
+irepl T=8192 r=1 seq=A L=1 cyc/period=2.00 cyc/visit=2.000
+irepl T=8192 r=1 seq=AB L=2 cyc/period=9.00 cyc/visit=4.500
+irepl T=8192 r=1 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=273.00 cyc/visit=17.063
+irepl T=8192 r=1 seq=ABCDEFG L=7 cyc/period=120.00 cyc/visit=17.143
+irepl T=8192 r=1 seq=ABCDEFGHI L=9 cyc/period=154.00 cyc/visit=17.111
+irepl T=8192 r=1 seq=ABCDEFGHIJKL L=12 cyc/period=205.00 cyc/visit=17.083
+irepl T=8192 r=1 seq=ABCDEDCBA L=9 cyc/period=63.00 cyc/visit=7.000
+irepl T=8192 r=1 seq=ABCDEEDCBA L=10 cyc/period=63.00 cyc/visit=6.300
+irepl T=8192 r=1 seq=AABBCCDDEE L=10 cyc/period=165.00 cyc/visit=16.500
+irepl T=8192 r=1 seq=ABCDEEEE L=8 cyc/period=165.00 cyc/visit=20.625
+
+===== RUN 3  label=drepl16k  target=alpha  gem5_rc=0  wall=95s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+drepl T=16384 r=0 seq=ABCD L=4 cyc/period=12.00 cyc/load=3.000
+drepl T=16384 r=0 seq=ABCDE L=5 cyc/period=170.00 cyc/load=34.000
+drepl T=16384 r=0 seq=ABCDEF L=6 cyc/period=102.00 cyc/load=17.000
+drepl T=16384 r=0 seq=ABCDEFG L=7 cyc/period=119.00 cyc/load=17.000
+drepl T=16384 r=0 seq=ABCDEFGH L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=16384 r=0 seq=ABCDAE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=16384 r=0 seq=ABCDAEAF L=8 cyc/period=94.00 cyc/load=11.750
+drepl T=16384 r=0 seq=ABCDABCE L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=16384 r=0 seq=AAAABCDE L=8 cyc/period=162.00 cyc/load=20.250
+drepl T=16384 r=0 seq=ABACADAE L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=16384 r=0 seq=ABCDEDCB L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=16384 r=0 seq=ABCDEABCDF L=10 cyc/period=306.00 cyc/load=30.600
+drepl T=16384 r=0 seq=ABCADBCE L=8 cyc/period=83.00 cyc/load=10.375
+drepl T=16384 r=0 seq=ABCDBE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=16384 r=0 seq=ABCDCE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=16384 r=0 seq=ABCDDE L=6 cyc/period=170.00 cyc/load=28.333
+drepl T=16384 r=0 seq=ABCDEAB L=7 cyc/period=159.00 cyc/load=22.714
+drepl T=16384 r=0 seq=ABCDEBA L=7 cyc/period=125.00 cyc/load=17.857
+drepl T=16384 r=0 seq=ABACABADE L=9 cyc/period=86.00 cyc/load=9.556
+drepl T=16384 r=0 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=272.00 cyc/load=17.000
+drepl T=16384 r=0 seq=ABCDEDCBA L=9 cyc/period=55.00 cyc/load=6.111
+drepl T=16384 r=0 seq=AABBCCDDEE L=10 cyc/period=170.00 cyc/load=17.000
+drepl T=16384 r=0 seq=ABCDEEEE L=8 cyc/period=162.00 cyc/load=20.250
+drepl T=16384 r=1 seq=ABCD L=4 cyc/period=12.00 cyc/load=3.000
+drepl T=16384 r=1 seq=ABCDE L=5 cyc/period=170.00 cyc/load=34.000
+drepl T=16384 r=1 seq=ABCDEF L=6 cyc/period=102.00 cyc/load=17.000
+drepl T=16384 r=1 seq=ABCDEFG L=7 cyc/period=119.00 cyc/load=17.000
+drepl T=16384 r=1 seq=ABCDEFGH L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=16384 r=1 seq=ABCDAE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=16384 r=1 seq=ABCDAEAF L=8 cyc/period=94.00 cyc/load=11.750
+drepl T=16384 r=1 seq=ABCDABCE L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=16384 r=1 seq=AAAABCDE L=8 cyc/period=162.00 cyc/load=20.250
+drepl T=16384 r=1 seq=ABACADAE L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=16384 r=1 seq=ABCDEDCB L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=16384 r=1 seq=ABCDEABCDF L=10 cyc/period=306.00 cyc/load=30.600
+drepl T=16384 r=1 seq=ABCADBCE L=8 cyc/period=83.00 cyc/load=10.375
+drepl T=16384 r=1 seq=ABCDBE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=16384 r=1 seq=ABCDCE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=16384 r=1 seq=ABCDDE L=6 cyc/period=170.00 cyc/load=28.333
+drepl T=16384 r=1 seq=ABCDEAB L=7 cyc/period=159.00 cyc/load=22.714
+drepl T=16384 r=1 seq=ABCDEBA L=7 cyc/period=125.00 cyc/load=17.857
+drepl T=16384 r=1 seq=ABACABADE L=9 cyc/period=86.00 cyc/load=9.556
+drepl T=16384 r=1 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=272.00 cyc/load=17.000
+drepl T=16384 r=1 seq=ABCDEDCBA L=9 cyc/period=55.00 cyc/load=6.111
+drepl T=16384 r=1 seq=AABBCCDDEE L=10 cyc/period=170.00 cyc/load=17.000
+drepl T=16384 r=1 seq=ABCDEEEE L=8 cyc/period=162.00 cyc/load=20.250
+
+===== RUN 4  label=drepl64k  target=alpha  gem5_rc=0  wall=109s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+drepl T=65536 r=0 seq=ABCD L=4 cyc/period=12.00 cyc/load=3.000
+drepl T=65536 r=0 seq=ABCDE L=5 cyc/period=170.00 cyc/load=34.000
+drepl T=65536 r=0 seq=ABCDEF L=6 cyc/period=102.00 cyc/load=17.000
+drepl T=65536 r=0 seq=ABCDEFG L=7 cyc/period=119.00 cyc/load=17.000
+drepl T=65536 r=0 seq=ABCDEFGH L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=65536 r=0 seq=ABCDAE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=65536 r=0 seq=ABCDAEAF L=8 cyc/period=94.00 cyc/load=11.750
+drepl T=65536 r=0 seq=ABCDABCE L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=65536 r=0 seq=AAAABCDE L=8 cyc/period=162.00 cyc/load=20.250
+drepl T=65536 r=0 seq=ABACADAE L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=65536 r=0 seq=ABCDEDCB L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=65536 r=0 seq=ABCDEABCDF L=10 cyc/period=306.00 cyc/load=30.600
+drepl T=65536 r=0 seq=ABCADBCE L=8 cyc/period=83.00 cyc/load=10.375
+drepl T=65536 r=0 seq=ABCDBE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=65536 r=0 seq=ABCDCE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=65536 r=0 seq=ABCDDE L=6 cyc/period=170.00 cyc/load=28.333
+drepl T=65536 r=0 seq=ABCDEAB L=7 cyc/period=159.00 cyc/load=22.714
+drepl T=65536 r=0 seq=ABCDEBA L=7 cyc/period=125.00 cyc/load=17.857
+drepl T=65536 r=0 seq=ABACABADE L=9 cyc/period=86.00 cyc/load=9.556
+drepl T=65536 r=0 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=272.00 cyc/load=17.000
+drepl T=65536 r=0 seq=ABCDEDCBA L=9 cyc/period=55.00 cyc/load=6.111
+drepl T=65536 r=0 seq=AABBCCDDEE L=10 cyc/period=170.00 cyc/load=17.000
+drepl T=65536 r=0 seq=ABCDEEEE L=8 cyc/period=162.00 cyc/load=20.250
+drepl T=65536 r=1 seq=ABCD L=4 cyc/period=12.00 cyc/load=3.000
+drepl T=65536 r=1 seq=ABCDE L=5 cyc/period=170.00 cyc/load=34.000
+drepl T=65536 r=1 seq=ABCDEF L=6 cyc/period=102.00 cyc/load=17.000
+drepl T=65536 r=1 seq=ABCDEFG L=7 cyc/period=119.00 cyc/load=17.000
+drepl T=65536 r=1 seq=ABCDEFGH L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=65536 r=1 seq=ABCDAE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=65536 r=1 seq=ABCDAEAF L=8 cyc/period=94.00 cyc/load=11.750
+drepl T=65536 r=1 seq=ABCDABCE L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=65536 r=1 seq=AAAABCDE L=8 cyc/period=162.00 cyc/load=20.250
+drepl T=65536 r=1 seq=ABACADAE L=8 cyc/period=136.00 cyc/load=17.000
+drepl T=65536 r=1 seq=ABCDEDCB L=8 cyc/period=52.00 cyc/load=6.500
+drepl T=65536 r=1 seq=ABCDEABCDF L=10 cyc/period=306.00 cyc/load=30.600
+drepl T=65536 r=1 seq=ABCADBCE L=8 cyc/period=83.00 cyc/load=10.375
+drepl T=65536 r=1 seq=ABCDBE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=65536 r=1 seq=ABCDCE L=6 cyc/period=136.00 cyc/load=22.667
+drepl T=65536 r=1 seq=ABCDDE L=6 cyc/period=170.00 cyc/load=28.333
+drepl T=65536 r=1 seq=ABCDEAB L=7 cyc/period=159.00 cyc/load=22.714
+drepl T=65536 r=1 seq=ABCDEBA L=7 cyc/period=125.00 cyc/load=17.857
+drepl T=65536 r=1 seq=ABACABADE L=9 cyc/period=86.00 cyc/load=9.556
+drepl T=65536 r=1 seq=ABCDEFGHIJKLMNOP L=16 cyc/period=272.00 cyc/load=17.000
+drepl T=65536 r=1 seq=ABCDEDCBA L=9 cyc/period=55.00 cyc/load=6.111
+drepl T=65536 r=1 seq=AABBCCDDEE L=10 cyc/period=170.00 cyc/load=17.000
+drepl T=65536 r=1 seq=ABCDEEEE L=8 cyc/period=162.00 cyc/load=20.250
+
+runs=4
