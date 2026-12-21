@@ -1,0 +1,36 @@
+name: build-gem5
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    container: ghcr.io/gem5/ubuntu-24.04_all-dependencies:v25-1
+    steps:
+      - name: Fetch gem5 v25.1.0.1
+        run: git clone --depth 1 --branch v25.1.0.1 https://github.com/gem5/gem5.git /gem5
+
+      - name: Build RISCV gem5.fast
+        working-directory: /gem5
+        run: |
+          nproc; free -g
+          scons build/RISCV/gem5.fast -j"$(nproc)" --ignore-style 2>&1 | tail -40
+          strip build/RISCV/gem5.fast
+          ls -la build/RISCV/gem5.fast
+          ./build/RISCV/gem5.fast --version 2>&1 | head -5 || true
+
+      - name: Publish as release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          apt-get update -qq && apt-get install -y -qq gh >/dev/null 2>&1 || true
+          cd /gem5/build/RISCV && tar czf /tmp/gem5-riscv-fast-v25.1.0.1.tar.gz gem5.fast
+          cd "$GITHUB_WORKSPACE" 2>/dev/null || cd /tmp
+          gh release create gem5-v25.1.0.1 /tmp/gem5-riscv-fast-v25.1.0.1.tar.gz \
+            --repo "$GITHUB_REPOSITORY" --title "gem5 v25.1.0.1 RISCV gem5.fast" \
+            --notes "Unmodified gem5 v25.1.0.1, built with scons build/RISCV/gem5.fast in ghcr.io/gem5/ubuntu-24.04_all-dependencies:v25-1."
