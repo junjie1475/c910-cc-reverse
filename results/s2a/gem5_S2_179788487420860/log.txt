@@ -1,0 +1,531 @@
+===== RUN 1  label=probe_cycle  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer0 n=25000 (4n dep adds=100000) delta=100030
+timer0 n=50000 (4n dep adds=200000) delta=200024
+timer0 n=100000 (4n dep adds=400000) delta=400018
+timer0 n=25000 (4n dep adds=100000) delta=100012
+timer0 n=50000 (4n dep adds=200000) delta=200012
+timer0 n=100000 (4n dep adds=400000) delta=400012
+
+===== RUN 2  label=probe_instret  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer1 n=25000 (4n dep adds=100000) delta=150006
+timer1 n=50000 (4n dep adds=200000) delta=300006
+timer1 n=100000 (4n dep adds=400000) delta=600006
+timer1 n=25000 (4n dep adds=100000) delta=150006
+timer1 n=50000 (4n dep adds=200000) delta=300006
+timer1 n=100000 (4n dep adds=400000) delta=600006
+
+===== RUN 3  label=probe_time  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer2 n=25000 (4n dep adds=100000) delta=500
+timer2 n=50000 (4n dep adds=200000) delta=1000
+timer2 n=100000 (4n dep adds=400000) delta=2000
+timer2 n=25000 (4n dep adds=100000) delta=500
+timer2 n=50000 (4n dep adds=200000) delta=1000
+timer2 n=100000 (4n dep adds=400000) delta=2001
+
+===== RUN 4  label=probe_clock  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer3 n=25000 (4n dep adds=100000) delta=50030
+timer3 n=50000 (4n dep adds=200000) delta=100027
+timer3 n=100000 (4n dep adds=400000) delta=200024
+timer3 n=25000 (4n dep adds=100000) delta=50016
+timer3 n=50000 (4n dep adds=200000) delta=100016
+timer3 n=100000 (4n dep adds=400000) delta=200017
+
+===== RUN 5  label=dir_mid  target=alpha  gem5_rc=0  wall=64s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+ones in first 1024: 510
+COLDPASS 0 cyc=30404
+COLDPASS 1 cyc=7068
+COLDPASS 2 cyc=7059
+COLDPASS 3 cyc=7059
+RAW r0 none             tm=0 same 7067
+RAW r0 none             tm=0 opp  7013
+RAW r0 none             tm=1 same 7021
+RAW r0 none             tm=1 opp  7059
+RAW r0 fencei_x1        tm=0 same 7067
+RAW r0 fencei_x1        tm=0 opp  7013
+RAW r0 fencei_x1        tm=1 same 7021
+RAW r0 fencei_x1        tm=1 opp  7059
+RAW r0 fencei_x8        tm=0 same 7067
+RAW r0 fencei_x8        tm=0 opp  7013
+RAW r0 fencei_x8        tm=1 same 7021
+RAW r0 fencei_x8        tm=1 opp  7059
+RAW r0 fencei_x64       tm=0 same 7067
+RAW r0 fencei_x64       tm=0 opp  7013
+RAW r0 fencei_x64       tm=1 same 7021
+RAW r0 fencei_x64       tm=1 opp  7059
+RAW r0 fence_rw_x1      tm=0 same 7067
+RAW r0 fence_rw_x1      tm=0 opp  7013
+RAW r0 fence_rw_x1      tm=1 same 7021
+RAW r0 fence_rw_x1      tm=1 opp  7059
+RAW r0 fence_rw_x64     tm=0 same 7067
+RAW r0 fence_rw_x64     tm=0 opp  7014
+RAW r0 fence_rw_x64     tm=1 same 7021
+RAW r0 fence_rw_x64     tm=1 opp  7060
+RAW r0 nop_x64          tm=0 same 7067
+RAW r0 nop_x64          tm=0 opp  7013
+RAW r0 nop_x64          tm=1 same 7021
+RAW r0 nop_x64          tm=1 opp  7059
+RAW r0 nop_x4096        tm=0 same 7076
+RAW r0 nop_x4096        tm=0 opp  7017
+RAW r0 nop_x4096        tm=1 same 7027
+RAW r0 nop_x4096        tm=1 opp  7063
+RAW r0 getpid_x1        tm=0 same 7067
+RAW r0 getpid_x1        tm=0 opp  7013
+RAW r0 getpid_x1        tm=1 same 7021
+RAW r0 getpid_x1        tm=1 opp  7059
+RAW r0 getpid_x16       tm=0 same 7067
+RAW r0 getpid_x16       tm=0 opp  7013
+RAW r0 getpid_x16       tm=1 same 7013
+RAW r0 getpid_x16       tm=1 opp  7059
+RAW r0 sched_yield_x1   tm=0 same 7067
+RAW r0 sched_yield_x1   tm=0 opp  7013
+RAW r0 sched_yield_x1   tm=1 same 7021
+RAW r0 sched_yield_x1   tm=1 opp  7059
+RAW r0 write0_x1        tm=0 same 7067
+RAW r0 write0_x1        tm=0 opp  7013
+RAW r0 write0_x1        tm=1 same 7021
+RAW r0 write0_x1        tm=1 opp  7059
+RAW r0 brk0_x1          tm=0 same 7067
+RAW r0 brk0_x1          tm=0 opp  7013
+RAW r0 brk0_x1          tm=1 same 7021
+RAW r0 brk0_x1          tm=1 opp  7059
+RAW r0 jchain64         tm=0 same 7067
+RAW r0 jchain64         tm=0 opp  7013
+RAW r0 jchain64         tm=1 same 7013
+RAW r0 jchain64         tm=1 opp  7059
+RAW r0 pollute_dir16k   tm=0 same 7110
+RAW r0 pollute_dir16k   tm=0 opp  7045
+RAW r0 pollute_dir16k   tm=1 same 7045
+RAW r0 pollute_dir16k   tm=1 opp  7102
+RAW r0 ras_garbage32    tm=0 same 7067
+RAW r0 ras_garbage32    tm=0 opp  7013
+RAW r0 ras_garbage32    tm=1 same 7013
+RAW r0 ras_garbage32    tm=1 opp  7059
+SUMMARY test=mid R=3 TRAIN=16
+action              same_mean      min      max   opp_mean      min      max   opp-same
+none                   7038.7     7013     7067     7036.2     7013     7059       -2.5
+fencei_x1              7040.0     7013     7067     7036.0     7013     7059       -4.0
+fencei_x8              7038.7     7013     7067     7036.0     7013     7059       -2.7
+fencei_x64             7038.7     7013     7067     7036.0     7013     7059       -2.7
+fence_rw_x1            7040.0     7013     7067     7036.0     7013     7059       -4.0
+fence_rw_x64           7038.7     7013     7067     7037.0     7014     7060       -1.7
+nop_x64                7040.0     7013     7067     7036.0     7013     7059       -4.0
+nop_x4096              7047.7     7020     7076     7040.3     7017     7063       -7.3
+getpid_x1              7040.0     7013     7067     7036.0     7013     7059       -4.0
+getpid_x16             7037.3     7013     7067     7036.0     7013     7059       -1.3
+sched_yield_x1         7038.7     7013     7067     7036.0     7013     7059       -2.7
+write0_x1              7038.7     7013     7067     7036.0     7013     7059       -2.7
+brk0_x1                7040.0     7013     7067     7036.0     7013     7059       -4.0
+jchain64               7037.3     7013     7067     7036.0     7013     7059       -1.3
+pollute_dir16k         7075.2     7045     7110     7073.8     7045     7102       -1.3
+ras_garbage32          7037.3     7013     7067     7036.0     7013     7059       -1.3
+
+===== RUN 6  label=dir_small  target=alpha  gem5_rc=0  wall=21s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+ones in first 1024: 510
+COLDPASS 0 cyc=7373
+COLDPASS 1 cyc=1868
+COLDPASS 2 cyc=1860
+COLDPASS 3 cyc=1860
+RAW r0 none             tm=0 same 1868
+RAW r0 none             tm=0 opp  1686
+RAW r0 none             tm=1 same 1694
+RAW r0 none             tm=1 opp  1860
+RAW r0 fencei_x1        tm=0 same 1868
+RAW r0 fencei_x1        tm=0 opp  1686
+RAW r0 fencei_x1        tm=1 same 1694
+RAW r0 fencei_x1        tm=1 opp  1860
+RAW r0 fencei_x8        tm=0 same 1868
+RAW r0 fencei_x8        tm=0 opp  1686
+RAW r0 fencei_x8        tm=1 same 1694
+RAW r0 fencei_x8        tm=1 opp  1860
+RAW r0 fencei_x64       tm=0 same 1868
+RAW r0 fencei_x64       tm=0 opp  1686
+RAW r0 fencei_x64       tm=1 same 1694
+RAW r0 fencei_x64       tm=1 opp  1860
+RAW r0 fence_rw_x1      tm=0 same 1868
+RAW r0 fence_rw_x1      tm=0 opp  1686
+RAW r0 fence_rw_x1      tm=1 same 1694
+RAW r0 fence_rw_x1      tm=1 opp  1860
+RAW r0 fence_rw_x64     tm=0 same 1868
+RAW r0 fence_rw_x64     tm=0 opp  1687
+RAW r0 fence_rw_x64     tm=1 same 1694
+RAW r0 fence_rw_x64     tm=1 opp  1861
+RAW r0 nop_x64          tm=0 same 1868
+RAW r0 nop_x64          tm=0 opp  1686
+RAW r0 nop_x64          tm=1 same 1694
+RAW r0 nop_x64          tm=1 opp  1860
+RAW r0 nop_x4096        tm=0 same 1868
+RAW r0 nop_x4096        tm=0 opp  1686
+RAW r0 nop_x4096        tm=1 same 1694
+RAW r0 nop_x4096        tm=1 opp  1860
+RAW r0 getpid_x1        tm=0 same 1868
+RAW r0 getpid_x1        tm=0 opp  1686
+RAW r0 getpid_x1        tm=1 same 1694
+RAW r0 getpid_x1        tm=1 opp  1860
+RAW r0 getpid_x16       tm=0 same 1868
+RAW r0 getpid_x16       tm=0 opp  1686
+RAW r0 getpid_x16       tm=1 same 1686
+RAW r0 getpid_x16       tm=1 opp  1860
+RAW r0 sched_yield_x1   tm=0 same 1868
+RAW r0 sched_yield_x1   tm=0 opp  1686
+RAW r0 sched_yield_x1   tm=1 same 1694
+RAW r0 sched_yield_x1   tm=1 opp  1860
+RAW r0 write0_x1        tm=0 same 1868
+RAW r0 write0_x1        tm=0 opp  1686
+RAW r0 write0_x1        tm=1 same 1694
+RAW r0 write0_x1        tm=1 opp  1860
+RAW r0 brk0_x1          tm=0 same 1868
+RAW r0 brk0_x1          tm=0 opp  1686
+RAW r0 brk0_x1          tm=1 same 1694
+RAW r0 brk0_x1          tm=1 opp  1860
+RAW r0 jchain64         tm=0 same 1860
+RAW r0 jchain64         tm=0 opp  1686
+RAW r0 jchain64         tm=1 same 1686
+RAW r0 jchain64         tm=1 opp  1860
+RAW r0 pollute_dir16k   tm=0 same 1882
+RAW r0 pollute_dir16k   tm=0 opp  1689
+RAW r0 pollute_dir16k   tm=1 same 1689
+RAW r0 pollute_dir16k   tm=1 opp  1874
+RAW r0 ras_garbage32    tm=0 same 1868
+RAW r0 ras_garbage32    tm=0 opp  1686
+RAW r0 ras_garbage32    tm=1 same 1686
+RAW r0 ras_garbage32    tm=1 opp  1860
+SUMMARY test=small R=3 TRAIN=16
+action              same_mean      min      max   opp_mean      min      max   opp-same
+none                   1775.7     1686     1868     1773.0     1686     1860       -2.7
+fencei_x1              1775.7     1686     1868     1773.0     1686     1860       -2.7
+fencei_x8              1777.0     1686     1868     1773.0     1686     1860       -4.0
+fencei_x64             1775.7     1686     1868     1773.0     1686     1860       -2.7
+fence_rw_x1            1775.7     1686     1868     1773.0     1686     1860       -2.7
+fence_rw_x64           1775.7     1686     1868     1774.0     1687     1861       -1.7
+nop_x64                1775.7     1686     1868     1773.0     1686     1860       -2.7
+nop_x4096              1777.0     1686     1868     1773.0     1686     1860       -4.0
+getpid_x1              1775.7     1686     1868     1773.0     1686     1860       -2.7
+getpid_x16             1774.3     1686     1868     1773.0     1686     1860       -1.3
+sched_yield_x1         1775.7     1686     1868     1773.0     1686     1860       -2.7
+write0_x1              1775.7     1686     1868     1773.0     1686     1860       -2.7
+brk0_x1                1775.7     1686     1868     1773.0     1686     1860       -2.7
+jchain64               1773.0     1686     1860     1773.0     1686     1860        0.0
+pollute_dir16k         1784.2     1689     1882     1781.5     1689     1874       -2.7
+ras_garbage32          1774.3     1686     1868     1773.0     1686     1860       -1.3
+
+===== RUN 7  label=ind  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+ones in first 1024: 510
+COLDPASS 0 cyc=3781
+COLDPASS 1 cyc=232
+COLDPASS 2 cyc=135
+COLDPASS 3 cyc=135
+RAW r0 none             tm=0 same 181
+RAW r0 none             tm=0 opp  1554
+RAW r0 none             tm=1 same 170
+RAW r0 none             tm=1 opp  401
+RAW r0 fencei_x1        tm=0 same 203
+RAW r0 fencei_x1        tm=0 opp  357
+RAW r0 fencei_x1        tm=1 same 181
+RAW r0 fencei_x1        tm=1 opp  324
+RAW r0 fencei_x8        tm=0 same 214
+RAW r0 fencei_x8        tm=0 opp  247
+RAW r0 fencei_x8        tm=1 same 159
+RAW r0 fencei_x8        tm=1 opp  291
+RAW r0 fencei_x64       tm=0 same 192
+RAW r0 fencei_x64       tm=0 opp  302
+RAW r0 fencei_x64       tm=1 same 181
+RAW r0 fencei_x64       tm=1 opp  214
+RAW r0 fence_rw_x1      tm=0 same 181
+RAW r0 fence_rw_x1      tm=0 opp  236
+RAW r0 fence_rw_x1      tm=1 same 159
+RAW r0 fence_rw_x1      tm=1 opp  225
+RAW r0 fence_rw_x64     tm=0 same 181
+RAW r0 fence_rw_x64     tm=0 opp  192
+RAW r0 fence_rw_x64     tm=1 same 170
+RAW r0 fence_rw_x64     tm=1 opp  214
+RAW r0 nop_x64          tm=0 same 181
+RAW r0 nop_x64          tm=0 opp  214
+RAW r0 nop_x64          tm=1 same 170
+RAW r0 nop_x64          tm=1 opp  214
+RAW r0 nop_x4096        tm=0 same 181
+RAW r0 nop_x4096        tm=0 opp  214
+RAW r0 nop_x4096        tm=1 same 159
+RAW r0 nop_x4096        tm=1 opp  203
+RAW r0 getpid_x1        tm=0 same 192
+RAW r0 getpid_x1        tm=0 opp  225
+RAW r0 getpid_x1        tm=1 same 170
+RAW r0 getpid_x1        tm=1 opp  245
+RAW r0 getpid_x16       tm=0 same 214
+RAW r0 getpid_x16       tm=0 opp  269
+RAW r0 getpid_x16       tm=1 same 181
+RAW r0 getpid_x16       tm=1 opp  225
+RAW r0 sched_yield_x1   tm=0 same 181
+RAW r0 sched_yield_x1   tm=0 opp  225
+RAW r0 sched_yield_x1   tm=1 same 170
+RAW r0 sched_yield_x1   tm=1 opp  192
+RAW r0 write0_x1        tm=0 same 181
+RAW r0 write0_x1        tm=0 opp  214
+RAW r0 write0_x1        tm=1 same 170
+RAW r0 write0_x1        tm=1 opp  225
+RAW r0 brk0_x1          tm=0 same 181
+RAW r0 brk0_x1          tm=0 opp  247
+RAW r0 brk0_x1          tm=1 same 170
+RAW r0 brk0_x1          tm=1 opp  214
+RAW r0 jchain64         tm=0 same 236
+RAW r0 jchain64         tm=0 opp  291
+RAW r0 jchain64         tm=1 same 170
+RAW r0 jchain64         tm=1 opp  269
+RAW r0 pollute_dir16k   tm=0 same 530
+RAW r0 pollute_dir16k   tm=0 opp  529
+RAW r0 pollute_dir16k   tm=1 same 522
+RAW r0 pollute_dir16k   tm=1 opp  524
+RAW r0 ras_garbage32    tm=0 same 203
+RAW r0 ras_garbage32    tm=0 opp  357
+RAW r0 ras_garbage32    tm=1 same 180
+RAW r0 ras_garbage32    tm=1 opp  247
+SUMMARY test=ind R=3 TRAIN=16
+action              same_mean      min      max   opp_mean      min      max   opp-same
+none                    171.8      159      181      485.0      225     1554      313.2
+fencei_x1               181.0      159      203      263.5      214      357       82.5
+fencei_x8               179.2      159      214      241.5      214      291       62.3
+fencei_x64              171.8      159      192      223.2      181      302       51.3
+fence_rw_x1             164.5      159      181      210.3      192      236       45.8
+fence_rw_x64            164.5      159      181      201.2      192      214       36.7
+nop_x64                 166.3      159      181      204.8      192      214       38.5
+nop_x4096               173.7      159      181      217.7      203      236       44.0
+getpid_x1               179.2      159      192      230.2      214      247       51.0
+getpid_x16              188.3      159      214      234.2      192      269       45.8
+sched_yield_x1          188.3      170      203      217.7      192      247       29.3
+write0_x1               171.8      159      181      217.7      192      236       45.8
+brk0_x1                 168.2      159      181      206.7      181      247       38.5
+jchain64                184.7      159      236      237.8      192      291       53.2
+pollute_dir16k          522.3      519      530      522.5      518      529        0.2
+ras_garbage32           172.8      158      203      267.2      225      357       94.3
+
+===== RUN 8  label=ras  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+ones in first 1024: 510
+RAW r0 none             tm=0 same 19
+RAW r0 none             tm=0 opp  27
+RAW r0 none             tm=1 same 20
+RAW r0 none             tm=1 opp  19
+RAW r0 fencei_x1        tm=0 same 19
+RAW r0 fencei_x1        tm=0 opp  23
+RAW r0 fencei_x1        tm=1 same 20
+RAW r0 fencei_x1        tm=1 opp  19
+RAW r0 fencei_x8        tm=0 same 19
+RAW r0 fencei_x8        tm=0 opp  23
+RAW r0 fencei_x8        tm=1 same 20
+RAW r0 fencei_x8        tm=1 opp  19
+RAW r0 fencei_x64       tm=0 same 19
+RAW r0 fencei_x64       tm=0 opp  23
+RAW r0 fencei_x64       tm=1 same 20
+RAW r0 fencei_x64       tm=1 opp  19
+RAW r0 fence_rw_x1      tm=0 same 19
+RAW r0 fence_rw_x1      tm=0 opp  23
+RAW r0 fence_rw_x1      tm=1 same 20
+RAW r0 fence_rw_x1      tm=1 opp  19
+RAW r0 fence_rw_x64     tm=0 same 19
+RAW r0 fence_rw_x64     tm=0 opp  23
+RAW r0 fence_rw_x64     tm=1 same 20
+RAW r0 fence_rw_x64     tm=1 opp  19
+RAW r0 nop_x64          tm=0 same 19
+RAW r0 nop_x64          tm=0 opp  23
+RAW r0 nop_x64          tm=1 same 20
+RAW r0 nop_x64          tm=1 opp  19
+RAW r0 nop_x4096        tm=0 same 19
+RAW r0 nop_x4096        tm=0 opp  23
+RAW r0 nop_x4096        tm=1 same 20
+RAW r0 nop_x4096        tm=1 opp  19
+RAW r0 getpid_x1        tm=0 same 19
+RAW r0 getpid_x1        tm=0 opp  23
+RAW r0 getpid_x1        tm=1 same 20
+RAW r0 getpid_x1        tm=1 opp  19
+RAW r0 getpid_x16       tm=0 same 19
+RAW r0 getpid_x16       tm=0 opp  23
+RAW r0 getpid_x16       tm=1 same 20
+RAW r0 getpid_x16       tm=1 opp  19
+RAW r0 sched_yield_x1   tm=0 same 19
+RAW r0 sched_yield_x1   tm=0 opp  23
+RAW r0 sched_yield_x1   tm=1 same 20
+RAW r0 sched_yield_x1   tm=1 opp  19
+RAW r0 write0_x1        tm=0 same 19
+RAW r0 write0_x1        tm=0 opp  23
+RAW r0 write0_x1        tm=1 same 20
+RAW r0 write0_x1        tm=1 opp  19
+RAW r0 brk0_x1          tm=0 same 19
+RAW r0 brk0_x1          tm=0 opp  23
+RAW r0 brk0_x1          tm=1 same 20
+RAW r0 brk0_x1          tm=1 opp  19
+RAW r0 jchain64         tm=0 same 19
+RAW r0 jchain64         tm=0 opp  23
+RAW r0 jchain64         tm=1 same 21
+RAW r0 jchain64         tm=1 opp  19
+RAW r0 pollute_dir16k   tm=0 same 19
+RAW r0 pollute_dir16k   tm=0 opp  40
+RAW r0 pollute_dir16k   tm=1 same 38
+RAW r0 pollute_dir16k   tm=1 opp  19
+RAW r0 ras_garbage32    tm=0 same 53
+RAW r0 ras_garbage32    tm=0 opp  65
+RAW r0 ras_garbage32    tm=1 same 60
+RAW r0 ras_garbage32    tm=1 opp  53
+SUMMARY test=ras R=3 TRAIN=16
+action              same_mean      min      max   opp_mean      min      max   opp-same
+none                     19.5       19       20       21.2       19       27        1.7
+fencei_x1                19.5       19       20       20.0       19       23        0.5
+fencei_x8                19.5       19       20       20.0       19       23        0.5
+fencei_x64               19.5       19       20       20.0       19       23        0.5
+fence_rw_x1              19.5       19       20       20.0       19       23        0.5
+fence_rw_x64             19.5       19       20       20.0       19       23        0.5
+nop_x64                  19.5       19       20       20.0       19       23        0.5
+nop_x4096                19.5       19       20       20.0       19       23        0.5
+getpid_x1                19.5       19       20       20.0       19       23        0.5
+getpid_x16               19.5       19       20       20.0       19       23        0.5
+sched_yield_x1           19.5       19       20       20.0       19       23        0.5
+write0_x1                19.5       19       20       20.0       19       23        0.5
+brk0_x1                  19.5       19       20       20.0       19       23        0.5
+jchain64                 20.0       19       21       20.3       19       23        0.3
+pollute_dir16k           28.5       19       38       29.2       19       40        0.7
+ras_garbage32            56.5       53       60       57.3       53       65        0.8
+
+===== RUN 9  label=dir_mid_rev  target=alpha  gem5_rc=0  wall=63s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+----- program output
+ones in first 1024: 510
+COLDPASS 0 cyc=30457
+COLDPASS 1 cyc=7068
+COLDPASS 2 cyc=7059
+COLDPASS 3 cyc=7059
+RAW r0 ras_garbage32    tm=0 same 7067
+RAW r0 ras_garbage32    tm=0 opp  7013
+RAW r0 ras_garbage32    tm=1 same 7013
+RAW r0 ras_garbage32    tm=1 opp  7059
+RAW r0 pollute_dir16k   tm=0 same 7120
+RAW r0 pollute_dir16k   tm=0 opp  7048
+RAW r0 pollute_dir16k   tm=1 same 7048
+RAW r0 pollute_dir16k   tm=1 opp  7103
+RAW r0 jchain64         tm=0 same 7067
+RAW r0 jchain64         tm=0 opp  7013
+RAW r0 jchain64         tm=1 same 7013
+RAW r0 jchain64         tm=1 opp  7059
+RAW r0 brk0_x1          tm=0 same 7067
+RAW r0 brk0_x1          tm=0 opp  7013
+RAW r0 brk0_x1          tm=1 same 7021
+RAW r0 brk0_x1          tm=1 opp  7059
+RAW r0 write0_x1        tm=0 same 7067
+RAW r0 write0_x1        tm=0 opp  7013
+RAW r0 write0_x1        tm=1 same 7021
+RAW r0 write0_x1        tm=1 opp  7059
+RAW r0 sched_yield_x1   tm=0 same 7067
+RAW r0 sched_yield_x1   tm=0 opp  7013
+RAW r0 sched_yield_x1   tm=1 same 7021
+RAW r0 sched_yield_x1   tm=1 opp  7059
+RAW r0 getpid_x16       tm=0 same 7067
+RAW r0 getpid_x16       tm=0 opp  7013
+RAW r0 getpid_x16       tm=1 same 7013
+RAW r0 getpid_x16       tm=1 opp  7059
+RAW r0 getpid_x1        tm=0 same 7067
+RAW r0 getpid_x1        tm=0 opp  7013
+RAW r0 getpid_x1        tm=1 same 7021
+RAW r0 getpid_x1        tm=1 opp  7059
+RAW r0 nop_x4096        tm=0 same 7072
+RAW r0 nop_x4096        tm=0 opp  7017
+RAW r0 nop_x4096        tm=1 same 7025
+RAW r0 nop_x4096        tm=1 opp  7063
+RAW r0 nop_x64          tm=0 same 7067
+RAW r0 nop_x64          tm=0 opp  7013
+RAW r0 nop_x64          tm=1 same 7021
+RAW r0 nop_x64          tm=1 opp  7059
+RAW r0 fence_rw_x64     tm=0 same 7067
+RAW r0 fence_rw_x64     tm=0 opp  7014
+RAW r0 fence_rw_x64     tm=1 same 7021
+RAW r0 fence_rw_x64     tm=1 opp  7060
+RAW r0 fence_rw_x1      tm=0 same 7067
+RAW r0 fence_rw_x1      tm=0 opp  7013
+RAW r0 fence_rw_x1      tm=1 same 7021
+RAW r0 fence_rw_x1      tm=1 opp  7059
+RAW r0 fencei_x64       tm=0 same 7067
+RAW r0 fencei_x64       tm=0 opp  7013
+RAW r0 fencei_x64       tm=1 same 7021
+RAW r0 fencei_x64       tm=1 opp  7059
+RAW r0 fencei_x8        tm=0 same 7067
+RAW r0 fencei_x8        tm=0 opp  7013
+RAW r0 fencei_x8        tm=1 same 7021
+RAW r0 fencei_x8        tm=1 opp  7059
+RAW r0 fencei_x1        tm=0 same 7067
+RAW r0 fencei_x1        tm=0 opp  7013
+RAW r0 fencei_x1        tm=1 same 7021
+RAW r0 fencei_x1        tm=1 opp  7059
+RAW r0 none             tm=0 same 7067
+RAW r0 none             tm=0 opp  7013
+RAW r0 none             tm=1 same 7021
+RAW r0 none             tm=1 opp  7059
+SUMMARY test=mid R=3 TRAIN=16
+action              same_mean      min      max   opp_mean      min      max   opp-same
+ras_garbage32          7037.3     7013     7067     7036.0     7013     7059       -1.3
+pollute_dir16k         7077.0     7045     7120     7074.2     7045     7103       -2.8
+jchain64               7037.3     7013     7067     7036.0     7013     7059       -1.3
+brk0_x1                7038.7     7013     7067     7036.0     7013     7059       -2.7
+write0_x1              7038.7     7013     7067     7036.0     7013     7059       -2.7
+sched_yield_x1         7040.0     7013     7067     7036.0     7013     7059       -4.0
+getpid_x16             7037.3     7013     7067     7036.0     7013     7059       -1.3
+getpid_x1              7040.0     7013     7067     7036.0     7013     7059       -4.0
+nop_x4096              7045.8     7017     7072     7040.0     7017     7063       -5.8
+nop_x64                7038.7     7013     7067     7036.0     7013     7059       -2.7
+fence_rw_x64           7041.3     7013     7067     7037.0     7014     7060       -4.3
+fence_rw_x1            7038.7     7013     7067     7036.0     7013     7059       -2.7
+fencei_x64             7038.7     7013     7067     7036.0     7013     7059       -2.7
+fencei_x8              7038.7     7013     7067     7036.0     7013     7059       -2.7
+fencei_x1              7038.7     7013     7067     7036.0     7013     7059       -2.7
+none                   7038.7     7013     7067     7036.0     7013     7059       -2.7
+
+===== RUN 10  label=dir_mid_flushsys  target=alpha  gem5_rc=1  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_desc.hh:211: fatal: Syscall 259 out of range
+----- program output
+
+runs=10

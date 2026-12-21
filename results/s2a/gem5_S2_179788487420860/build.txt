@@ -1,0 +1,5 @@
+0000000000010b04 <do_action>:
+   10b04:	47c1                	li	a5,16
+   10b06:	02a7e263          	bltu	a5,a0,10b2a <do_action+0x26>
+   10b0a:	0006c717          	auipc	a4,0x6c
+build_rc=0

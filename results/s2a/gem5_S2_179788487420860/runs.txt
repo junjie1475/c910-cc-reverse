@@ -1,0 +1,10 @@
+probe_cycle alpha probe 0
+probe_instret alpha probe 1
+probe_time alpha probe 2
+probe_clock alpha probe 3
+dir_mid alpha main 3 16 mid 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+dir_small alpha main 3 16 small 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+ind alpha main 3 16 ind 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+ras alpha main 3 16 ras 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+dir_mid_rev alpha main 3 16 mid 15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0
+dir_mid_flushsys alpha main 3 16 mid 0,16,0
