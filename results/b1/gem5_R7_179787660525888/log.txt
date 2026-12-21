@@ -1,0 +1,43 @@
+===== RUN 1  label=c4  target=alpha  gem5_rc=1  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_desc.hh:211: fatal: Syscall 259 out of range
+----- program output
+
+===== RUN 2  label=t4  target=alpha  gem5_rc=1  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_desc.hh:211: fatal: Syscall 259 out of range
+----- program output
+
+===== RUN 3  label=c2  target=alpha  gem5_rc=1  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_desc.hh:211: fatal: Syscall 259 out of range
+----- program output
+
+===== RUN 4  label=c8  target=alpha  gem5_rc=1  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_desc.hh:211: fatal: Syscall 259 out of range
+----- program output
+
+===== RUN 5  label=c16  target=alpha  gem5_rc=1  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_desc.hh:211: fatal: Syscall 259 out of range
+----- program output
+
+===== RUN 6  label=c32  target=alpha  gem5_rc=1  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_desc.hh:211: fatal: Syscall 259 out of range
+----- program output
+
+runs=6

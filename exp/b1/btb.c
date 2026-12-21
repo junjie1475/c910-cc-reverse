@@ -48,7 +48,6 @@ static uint8_t *build(int N,int isz,int stride,int G,void **entry){
     put(b+from,isz,(int32_t)((long)to-(long)from)); }
   uint32_t t[4]={0xfff50513u, enc_beq_a0_x0(8), 0x00058067u /*jalr x0,0(a1)*/, 0x00008067u};
   memcpy(b+tail,t,16);
-  __builtin___clear_cache((char*)b,(char*)b+pg);
   asm volatile("fence.i":::"memory");
   *entry=b+(size_t)ord[0]*stride; free(ord); return b;
 }
@@ -64,6 +63,7 @@ static void calib(void){
 static int cmpd(const void*a,const void*b){double x=*(double*)a,y=*(double*)b;return x<y?-1:x>y;}
 
 int main(int argc,char**argv){
+  setvbuf(stdout,NULL,_IONBF,0);
   if(argc<7){fprintf(stderr,"usage\n");return 1;}
   timer=argv[1][0]; int isz=atoi(argv[2]), stride=atoi(argv[3]), G=atoi(argv[4]), reps=atoi(argv[5]);
   if(timer=='c'){ calib(); calib(); }
