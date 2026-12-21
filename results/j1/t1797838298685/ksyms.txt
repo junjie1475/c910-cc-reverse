@@ -1,0 +1,16 @@
+ffffffe000200000 T _stext
+ffffffe000201d24 T handle_exception
+ffffffe000201e0a t handle_syscall
+ffffffe000201e1c t check_syscall_nr
+ffffffe000201e3e t ret_from_syscall
+ffffffe000201e40 t ret_from_syscall_rejected
+ffffffe000201e4c T ret_from_exception
+ffffffe000201f50 T __switch_to
+ffffffe000203ef6 T do_trap_ecall_u
+ffffffe0002320f0 T sys_getpid
+ffffffe000240f14 T sys_ni_syscall
+ffffffe00024caf4 T sys_sched_yield
+ffffffe0003fd5da T sys_pread64
+ffffffe0003fdc04 T ksys_pread64
+ffffffe000fede58 T _etext
+ffffffe00240ed68 D sys_call_table

@@ -1,0 +1,475 @@
++ uname -a
+Linux riscv-runner-43 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
++ nproc
+4
++ id
+uid=1001(runner) gid=1001(runner) groups=1001(runner),108(docker)
++ sudo -n true
++ echo SUDO_OK
+SUDO_OK
++ gcc --version
++ head -1
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
++ which objdump python3
+/usr/bin/objdump
+/usr/bin/python3
++ gcc -O2 -o probe probe.c
++ ./probe
+cycle          ok  delta=1529813
+time           ok  delta=2449
+instret        ok  delta=519258
+hpm3           ok  delta=1541144
+hpm4           ok  delta=146
+hpm5           ok  delta=1
+hpm6           ok  delta=288
+hpm7           ok  delta=1253
+hpm8           ok  delta=5
+hpm9           ok  delta=100001
+hpm10          ok  delta=0
+bpf prog load fd=3
+test_run r=0 retval=0 duration=345
+info r=0 jited_len=0 ksym=0
++ sudo ./probe
++ tail -3
+bpf prog load fd=3
+test_run r=0 retval=0 duration=383
+info r=0 jited_len=0 ksym=ffffffe000327e6c
++ cat /proc/sys/net/core/bpf_jit_enable /proc/sys/kernel/unprivileged_bpf_disabled /proc/sys/kernel/kptr_restrict
+0
+0
+1
++ sudo grep -E ' (handle_exception|ret_from_exception|ret_from_syscall|ret_from_syscall_rejected|handle_syscall|check_syscall_nr|sys_getpid|__riscv_sys_getpid|__sys_getpid|sys_ni_syscall|do_trap_ecall_u|sys_call_table|_stext|_etext|__switch_to|sys_sched_yield|__arm64_sys_getpid|ksys_pread64|sys_pread64)$' /proc/kallsyms
++ tee /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/ksyms.txt
+ffffffe000200000 T _stext
+ffffffe000201d24 T handle_exception
+ffffffe000201e0a t handle_syscall
+ffffffe000201e1c t check_syscall_nr
+ffffffe000201e3e t ret_from_syscall
+ffffffe000201e40 t ret_from_syscall_rejected
+ffffffe000201e4c T ret_from_exception
+ffffffe000201f50 T __switch_to
+ffffffe000203ef6 T do_trap_ecall_u
+ffffffe0002320f0 T sys_getpid
+ffffffe000240f14 T sys_ni_syscall
+ffffffe00024caf4 T sys_sched_yield
+ffffffe0003fd5da T sys_pread64
+ffffffe0003fdc04 T ksys_pread64
+ffffffe000fede58 T _etext
+ffffffe00240ed68 D sys_call_table
+++ awk '/ handle_exception$/{print $1}' /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/ksyms.txt
++ HE=ffffffe000201d24
+++ awk '/ sys_getpid$/{print $1}' /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/ksyms.txt
++ GP=ffffffe0002320f0
++ for A in $HE $GP
++ sudo python3 kdump.py ffffffe000201d24 1536 /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/k_ffffffe000201d24.bin
+Traceback (most recent call last):
+  File "/home/runner/work/c910-cc-reverse/c910-cc-reverse/exp/j1/kdump.py", line 4, in <module>
+    f=open('/proc/kcore','rb'); h=f.read(64)
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/proc/kcore'
++ for A in $HE $GP
++ sudo python3 kdump.py ffffffe0002320f0 1536 /home/runner/work/c910-cc-reverse/c910-cc-reverse/out/k_ffffffe0002320f0.bin
+Traceback (most recent call last):
+  File "/home/runner/work/c910-cc-reverse/c910-cc-reverse/exp/j1/kdump.py", line 4, in <module>
+    f=open('/proc/kcore','rb'); h=f.read(64)
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/proc/kcore'
++ gcc -O2 -o bench bench.c bench_asm.S
++ ./bench 1
+=== pass 0: RAS return cascade (cycles from t_mid to after top return) ===
+ras n=4 none                                 med     41 p10     41 p90     41
+ras n=4 spin300                              med     41 p10     41 p90     41
+ras n=4 spin3000                             med     41 p10     41 p90     41
+ras n=4 nopsled128K                          med    198 p10    195 p90    233
+ras n=4 upush1                               med     94 p10     94 p90     94
+ras n=4 upop1                                med     94 p10     91 p90     94
+ras n=4 upush1pop1                           med     41 p10     41 p90     41
+ras n=4 upush2                               med     94 p10     94 p90     94
+ras n=4 udeep2                               med     41 p10     41 p90     41
+ras n=4 udeep4                               med     41 p10     41 p90     41
+ras n=4 udeep6                               med     44 p10     44 p90     44
+ras n=4 udeep8                               med     94 p10     62 p90     94
+ras n=4 udeep10                              med     94 p10     94 p90     94
+ras n=4 udeep12                              med     94 p10     94 p90     94
+ras n=4 udeep14                              med     94 p10     94 p90     94
+ras n=4 udeep16                              med     94 p10     94 p90     94
+ras n=4 udeep20                              med     94 p10     94 p90     94
+ras n=4 udeep24                              med     94 p10     94 p90     94
+ras n=4 udeep32                              med     94 p10     94 p90     94
+ras n=4 sys_getpid_k0                        med     41 p10     41 p90     41
+ras n=4 sys_getpid_k1                        med     94 p10     94 p90     94
+ras n=4 sys_getpid_k2                        med     94 p10     94 p90     94
+ras n=4 sys_enosys_k0                        med     41 p10     41 p90     41
+ras n=4 sys_enosys_k1                        med     94 p10     94 p90     94
+ras n=4 sys_enosys_k2                        med     94 p10     94 p90     94
+ras n=4 sys_sched_yield_k0                   med    107 p10    103 p90    107
+ras n=4 sys_sched_yield_k1                   med    107 p10    103 p90    107
+ras n=4 sys_sched_yield_k2                   med    107 p10    107 p90    107
+ras n=4 sys_clock_gettime_k0                 med     98 p10     98 p90     98
+ras n=4 sys_clock_gettime_k1                 med     94 p10     94 p90     94
+ras n=4 sys_clock_gettime_k2                 med     94 p10     94 p90     94
+ras n=4 sys_uname_k0                         med     85 p10     85 p90     85
+ras n=4 sys_uname_k1                         med     94 p10     94 p90     94
+ras n=4 sys_uname_k2                         med     94 p10     85 p90     94
+ras n=4 sys_pread_zero4K_k0                  med    103 p10    102 p90    107
+ras n=4 sys_pread_zero4K_k1                  med    103 p10     98 p90    103
+ras n=4 sys_pread_zero4K_k2                  med    103 p10    103 p90    103
+ras n=4 sys_pread_status_k0                  med    107 p10    107 p90    107
+ras n=4 sys_pread_status_k1                  med    107 p10    107 p90    139
+ras n=4 sys_pread_status_k2                  med    139 p10    139 p90    297
+ras n=8 none                                 med     53 p10     53 p90     53
+ras n=8 spin300                              med     53 p10     53 p90     53
+ras n=8 spin3000                             med     53 p10     53 p90     53
+ras n=8 nopsled128K                          med    417 p10    288 p90    717
+ras n=8 upush1                               med    142 p10    142 p90    142
+ras n=8 upop1                                med    142 p10    142 p90    142
+ras n=8 upush1pop1                           med     53 p10     53 p90     53
+ras n=8 upush2                               med    142 p10    142 p90    142
+ras n=8 udeep2                               med     65 p10     65 p90     65
+ras n=8 udeep4                               med    142 p10    142 p90    142
+ras n=8 udeep6                               med    142 p10    142 p90    142
+ras n=8 udeep8                               med    142 p10    142 p90    142
+ras n=8 udeep10                              med    142 p10    142 p90    221
+ras n=8 udeep12                              med    142 p10    142 p90    142
+ras n=8 udeep14                              med    142 p10    142 p90    142
+ras n=8 udeep16                              med    142 p10    142 p90    142
+ras n=8 udeep20                              med    142 p10    142 p90    142
+ras n=8 udeep24                              med    142 p10    142 p90    142
+ras n=8 udeep32                              med    142 p10    142 p90    142
+ras n=8 sys_getpid_k0                        med    142 p10    142 p90    142
+ras n=8 sys_getpid_k1                        med    142 p10    142 p90    142
+ras n=8 sys_getpid_k2                        med    142 p10    142 p90    142
+ras n=8 sys_enosys_k0                        med     56 p10     56 p90     56
+ras n=8 sys_enosys_k1                        med    142 p10    142 p90    142
+ras n=8 sys_enosys_k2                        med    142 p10    142 p90    142
+ras n=8 sys_sched_yield_k0                   med    155 p10    155 p90    155
+ras n=8 sys_sched_yield_k1                   med    151 p10    151 p90    155
+ras n=8 sys_sched_yield_k2                   med    155 p10    155 p90    155
+ras n=8 sys_clock_gettime_k0                 med    142 p10    142 p90    142
+ras n=8 sys_clock_gettime_k1                 med    142 p10    142 p90    142
+ras n=8 sys_clock_gettime_k2                 med    142 p10    142 p90    142
+ras n=8 sys_uname_k0                         med    142 p10    133 p90    142
+ras n=8 sys_uname_k1                         med    142 p10    142 p90    142
+ras n=8 sys_uname_k2                         med    142 p10    142 p90    142
+ras n=8 sys_pread_zero4K_k0                  med    151 p10    147 p90    151
+ras n=8 sys_pread_zero4K_k1                  med    151 p10    150 p90    155
+ras n=8 sys_pread_zero4K_k2                  med    151 p10    146 p90    155
+ras n=8 sys_pread_status_k0                  med    155 p10    155 p90    187
+ras n=8 sys_pread_status_k1                  med    155 p10    155 p90    155
+ras n=8 sys_pread_status_k2                  med    155 p10    155 p90    155
+ras n=16 none                                med    216 p10    143 p90    227
+ras n=16 spin300                             med    216 p10    143 p90    227
+ras n=16 spin3000                            med    227 p10    143 p90    227
+ras n=16 nopsled128K                         med    709 p10    532 p90    984
+ras n=16 upush1                              med    238 p10    238 p90    238
+ras n=16 upop1                               med    238 p10    238 p90    238
+ras n=16 upush1pop1                          med    206 p10    143 p90    238
+ras n=16 upush2                              med    238 p10    238 p90    238
+ras n=16 udeep2                              med    206 p10    161 p90    206
+ras n=16 udeep4                              med    197 p10    170 p90    197
+ras n=16 udeep6                              med    238 p10    238 p90    238
+ras n=16 udeep8                              med    238 p10    238 p90    238
+ras n=16 udeep10                             med    238 p10    238 p90    238
+ras n=16 udeep12                             med    238 p10    238 p90    238
+ras n=16 udeep14                             med    238 p10    238 p90    238
+ras n=16 udeep16                             med    238 p10    238 p90    238
+ras n=16 udeep20                             med    238 p10    238 p90    238
+ras n=16 udeep24                             med    238 p10    238 p90    238
+ras n=16 udeep32                             med    238 p10    238 p90    238
+ras n=16 sys_getpid_k0                       med    238 p10    197 p90    238
+ras n=16 sys_getpid_k1                       med    238 p10    238 p90    238
+ras n=16 sys_getpid_k2                       med    238 p10    238 p90    238
+ras n=16 sys_enosys_k0                       med    152 p10    152 p90    238
+ras n=16 sys_enosys_k1                       med    238 p10    238 p90    238
+ras n=16 sys_enosys_k2                       med    238 p10    238 p90    238
+ras n=16 sys_sched_yield_k0                  med    251 p10    251 p90    251
+ras n=16 sys_sched_yield_k1                  med    251 p10    251 p90    251
+ras n=16 sys_sched_yield_k2                  med    251 p10    247 p90    251
+ras n=16 sys_clock_gettime_k0                med    238 p10    238 p90    238
+ras n=16 sys_clock_gettime_k1                med    238 p10    238 p90    238
+ras n=16 sys_clock_gettime_k2                med    238 p10    238 p90    238
+ras n=16 sys_uname_k0                        med    238 p10    238 p90    238
+ras n=16 sys_uname_k1                        med    238 p10    238 p90    238
+ras n=16 sys_uname_k2                        med    238 p10    238 p90    238
+ras n=16 sys_pread_zero4K_k0                 med    251 p10    247 p90    251
+ras n=16 sys_pread_zero4K_k1                 med    251 p10    247 p90    251
+ras n=16 sys_pread_zero4K_k2                 med    249 p10    247 p90    251
+ras n=16 sys_pread_status_k0                 med    283 p10    251 p90    474
+ras n=16 sys_pread_status_k1                 med    283 p10    283 p90    453
+ras n=16 sys_pread_status_k2                 med    251 p10    251 p90    251
+=== pass 0: indirect chain M=64 (cycles) ===
+ind none                                     med    871 p10    871 p90    871
+ind spin300                                  med    871 p10    871 p90    871
+ind spin3000                                 med    871 p10    871 p90    871
+ind nopsled128K                              med   2978 p10   2954 p90   3540
+ind upush1                                   med    871 p10    871 p90    874
+ind upop1                                    med    871 p10    871 p90    871
+ind upush1pop1                               med    871 p10    871 p90    871
+ind upush2                                   med    871 p10    871 p90    874
+ind udeep8                                   med    872 p10    871 p90    872
+ind udeep32                                  med    875 p10    875 p90    875
+ind sys_getpid_k0                            med    919 p10    919 p90    920
+ind sys_getpid_k1                            med    919 p10    919 p90    922
+ind sys_getpid_k2                            med    920 p10    919 p90    924
+ind sys_enosys_k0                            med    872 p10    872 p90    872
+ind sys_enosys_k1                            med    872 p10    872 p90    876
+ind sys_enosys_k2                            med    872 p10    872 p90    876
+ind sys_sched_yield_k0                       med    876 p10    876 p90    876
+ind sys_sched_yield_k1                       med    876 p10    876 p90    879
+ind sys_sched_yield_k2                       med    879 p10    876 p90    879
+ind sys_clock_gettime_k0                     med    872 p10    872 p90    872
+ind sys_clock_gettime_k1                     med    872 p10    872 p90    875
+ind sys_clock_gettime_k2                     med    872 p10    872 p90    879
+ind sys_uname_k0                             med    872 p10    872 p90    872
+ind sys_uname_k1                             med    872 p10    872 p90    875
+ind sys_uname_k2                             med    872 p10    872 p90    875
+ind sys_pread_zero4K_k0                      med    876 p10    876 p90    876
+ind sys_pread_zero4K_k1                      med    876 p10    876 p90    879
+ind sys_pread_zero4K_k2                      med    879 p10    876 p90    879
+ind sys_pread_status_k0                      med   1335 p10   1300 p90   1761
+ind sys_pread_status_k1                      med   1569 p10   1343 p90   2108
+ind sys_pread_status_k2                      med   1366 p10   1331 p90   1771
+ind CTRL alternate-tables(all mispredict)    med    874 p10    871 p90    874
+ind CTRL user-polluter 1024 indirect         med    872 p10    872 p90    872
+=== pass 0: cond branch blocks N=512 (cycles) ===
+bht rand none                                med    794 p10    794 p90    794
+bht rand spin300                             med    801 p10    801 p90    801
+bht rand spin3000                            med    801 p10    800 p90    801
+bht rand nopsled128K                         med   1651 p10   1479 p90   2095
+bht rand udeep8                              med    819 p10    817 p90    819
+bht rand udeep32                             med    834 p10    834 p90    836
+bht rand sys_getpid_k0                       med    808 p10    808 p90    808
+bht rand sys_enosys_k0                       med    808 p10    801 p90    808
+bht rand sys_sched_yield_k0                  med    898 p10    867 p90    911
+bht rand sys_clock_gettime_k0                med    828 p10    806 p90    830
+bht rand sys_uname_k0                        med    821 p10    821 p90    821
+bht rand sys_pread_zero4K_k0                 med    912 p10    895 p90    941
+bht rand sys_pread_status_k0                 med   1313 p10   1262 p90   1536
+bht rand CTRL user-polluter 4096 cond        med   1206 p10   1195 p90   1216
+bht T none                                   med   1070 p10   1070 p90   1070
+bht T spin300                                med   1070 p10   1070 p90   1070
+bht T spin3000                               med   1070 p10   1070 p90   1070
+bht T nopsled128K                            med   2205 p10   1919 p90   2696
+bht T udeep8                                 med   1069 p10   1069 p90   1069
+bht T udeep32                                med   1089 p10   1089 p90   1089
+bht T sys_getpid_k0                          med   1077 p10   1077 p90   1077
+bht T sys_enosys_k0                          med   1077 p10   1077 p90   1077
+bht T sys_sched_yield_k0                     med   1086 p10   1082 p90   1086
+bht T sys_clock_gettime_k0                   med   1123 p10   1123 p90   1126
+bht T sys_uname_k0                           med   1119 p10   1119 p90   1125
+bht T sys_pread_zero4K_k0                    med   1084 p10   1084 p90   1088
+bht T sys_pread_status_k0                    med   1809 p10   1733 p90   2114
+bht T CTRL user-polluter 4096 cond           med   1636 p10   1628 p90   1639
+bht NT none                                  med    547 p10    547 p90    547
+bht NT spin300                               med    547 p10    547 p90    547
+bht NT spin3000                              med    547 p10    547 p90    547
+bht NT nopsled128K                           med   1383 p10   1195 p90   1819
+bht NT udeep8                                med    547 p10    547 p90    547
+bht NT udeep32                               med    550 p10    550 p90    550
+bht NT sys_getpid_k0                         med    547 p10    547 p90    547
+bht NT sys_enosys_k0                         med    547 p10    547 p90    547
+bht NT sys_sched_yield_k0                    med    554 p10    554 p90    554
+bht NT sys_clock_gettime_k0                  med    550 p10    550 p90    550
+bht NT sys_uname_k0                          med    550 p10    550 p90    550
+bht NT sys_pread_zero4K_k0                   med    554 p10    554 p90    554
+bht NT sys_pread_status_k0                   med    674 p10    649 p90    875
+bht NT CTRL user-polluter 4096 cond          med    613 p10    548 p90    630
+=== pass 1: RAS return cascade (cycles from t_mid to after top return) ===
+ras n=4 none                                 med     41 p10     41 p90     41
+ras n=4 spin300                              med     41 p10     41 p90     41
+ras n=4 spin3000                             med     41 p10     41 p90     41
+ras n=4 nopsled128K                          med    206 p10    195 p90    405
+ras n=4 upush1                               med     94 p10     94 p90     94
+ras n=4 upop1                                med     94 p10     91 p90     94
+ras n=4 upush1pop1                           med     41 p10     41 p90     41
+ras n=4 upush2                               med     94 p10     94 p90     94
+ras n=4 udeep2                               med     41 p10     41 p90     41
+ras n=4 udeep4                               med     41 p10     41 p90     41
+ras n=4 udeep6                               med     44 p10     44 p90     44
+ras n=4 udeep8                               med     94 p10     62 p90     94
+ras n=4 udeep10                              med     94 p10     94 p90     94
+ras n=4 udeep12                              med     94 p10     94 p90     94
+ras n=4 udeep14                              med     94 p10     94 p90     94
+ras n=4 udeep16                              med     94 p10     94 p90     94
+ras n=4 udeep20                              med     94 p10     94 p90     94
+ras n=4 udeep24                              med     94 p10     94 p90     94
+ras n=4 udeep32                              med     94 p10     94 p90     94
+ras n=4 sys_getpid_k0                        med     41 p10     41 p90     41
+ras n=4 sys_getpid_k1                        med     94 p10     94 p90     94
+ras n=4 sys_getpid_k2                        med     94 p10     94 p90     94
+ras n=4 sys_enosys_k0                        med     41 p10     41 p90     41
+ras n=4 sys_enosys_k1                        med     94 p10     94 p90     94
+ras n=4 sys_enosys_k2                        med     94 p10     94 p90     94
+ras n=4 sys_sched_yield_k0                   med    107 p10    107 p90    107
+ras n=4 sys_sched_yield_k1                   med    107 p10    107 p90    107
+ras n=4 sys_sched_yield_k2                   med    107 p10    107 p90    107
+ras n=4 sys_clock_gettime_k0                 med     98 p10     94 p90     98
+ras n=4 sys_clock_gettime_k1                 med     94 p10     94 p90     94
+ras n=4 sys_clock_gettime_k2                 med     94 p10     94 p90     98
+ras n=4 sys_uname_k0                         med     85 p10     85 p90     85
+ras n=4 sys_uname_k1                         med     94 p10     94 p90     94
+ras n=4 sys_uname_k2                         med     94 p10     85 p90     99
+ras n=4 sys_pread_zero4K_k0                  med    103 p10    103 p90    107
+ras n=4 sys_pread_zero4K_k1                  med    103 p10    102 p90    107
+ras n=4 sys_pread_zero4K_k2                  med    107 p10    103 p90    107
+ras n=4 sys_pread_status_k0                  med    107 p10    107 p90    109
+ras n=4 sys_pread_status_k1                  med    107 p10    107 p90    110
+ras n=4 sys_pread_status_k2                  med    107 p10    107 p90    112
+ras n=8 none                                 med     53 p10     53 p90     53
+ras n=8 spin300                              med     53 p10     53 p90     53
+ras n=8 spin3000                             med     53 p10     53 p90     53
+ras n=8 nopsled128K                          med    308 p10    288 p90    543
+ras n=8 upush1                               med    142 p10    142 p90    142
+ras n=8 upop1                                med    142 p10    142 p90    142
+ras n=8 upush1pop1                           med     53 p10     53 p90     53
+ras n=8 upush2                               med    142 p10    142 p90    142
+ras n=8 udeep2                               med     65 p10     65 p90     65
+ras n=8 udeep4                               med    142 p10    142 p90    142
+ras n=8 udeep6                               med    142 p10    142 p90    142
+ras n=8 udeep8                               med    142 p10    142 p90    142
+ras n=8 udeep10                              med    142 p10    142 p90    142
+ras n=8 udeep12                              med    142 p10    142 p90    142
+ras n=8 udeep14                              med    142 p10    142 p90    142
+ras n=8 udeep16                              med    142 p10    142 p90    142
+ras n=8 udeep20                              med    142 p10    142 p90    142
+ras n=8 udeep24                              med    142 p10    142 p90    142
+ras n=8 udeep32                              med    142 p10    142 p90    142
+ras n=8 sys_getpid_k0                        med    142 p10    142 p90    142
+ras n=8 sys_getpid_k1                        med    142 p10    142 p90    142
+ras n=8 sys_getpid_k2                        med    142 p10    142 p90    142
+ras n=8 sys_enosys_k0                        med     56 p10     56 p90     56
+ras n=8 sys_enosys_k1                        med    142 p10    142 p90    142
+ras n=8 sys_enosys_k2                        med    142 p10    142 p90    142
+ras n=8 sys_sched_yield_k0                   med    155 p10    150 p90    155
+ras n=8 sys_sched_yield_k1                   med    155 p10    155 p90    155
+ras n=8 sys_sched_yield_k2                   med    151 p10    151 p90    155
+ras n=8 sys_clock_gettime_k0                 med    142 p10    142 p90    142
+ras n=8 sys_clock_gettime_k1                 med    142 p10    142 p90    146
+ras n=8 sys_clock_gettime_k2                 med    142 p10    142 p90    142
+ras n=8 sys_uname_k0                         med    142 p10    133 p90    142
+ras n=8 sys_uname_k1                         med    142 p10    142 p90    142
+ras n=8 sys_uname_k2                         med    142 p10    142 p90    142
+ras n=8 sys_pread_zero4K_k0                  med    151 p10    151 p90    155
+ras n=8 sys_pread_zero4K_k1                  med    151 p10    146 p90    155
+ras n=8 sys_pread_zero4K_k2                  med    150 p10    150 p90    153
+ras n=8 sys_pread_status_k0                  med    155 p10    155 p90    158
+ras n=8 sys_pread_status_k1                  med    155 p10    155 p90    195
+ras n=8 sys_pread_status_k2                  med    187 p10    187 p90    380
+ras n=16 none                                med    216 p10    143 p90    227
+ras n=16 spin300                             med    216 p10    143 p90    227
+ras n=16 spin3000                            med    227 p10    143 p90    227
+ras n=16 nopsled128K                         med    712 p10    531 p90   1057
+ras n=16 upush1                              med    238 p10    238 p90    238
+ras n=16 upop1                               med    238 p10    238 p90    238
+ras n=16 upush1pop1                          med    206 p10    143 p90    238
+ras n=16 upush2                              med    238 p10    238 p90    238
+ras n=16 udeep2                              med    197 p10    161 p90    206
+ras n=16 udeep4                              med    197 p10    170 p90    197
+ras n=16 udeep6                              med    238 p10    238 p90    238
+ras n=16 udeep8                              med    238 p10    238 p90    238
+ras n=16 udeep10                             med    238 p10    238 p90    238
+ras n=16 udeep12                             med    238 p10    238 p90    238
+ras n=16 udeep14                             med    238 p10    238 p90    238
+ras n=16 udeep16                             med    238 p10    238 p90    238
+ras n=16 udeep20                             med    238 p10    238 p90    238
+ras n=16 udeep24                             med    238 p10    238 p90    238
+ras n=16 udeep32                             med    238 p10    238 p90    238
+ras n=16 sys_getpid_k0                       med    238 p10    170 p90    238
+ras n=16 sys_getpid_k1                       med    238 p10    238 p90    238
+ras n=16 sys_getpid_k2                       med    238 p10    238 p90    238
+ras n=16 sys_enosys_k0                       med    152 p10    152 p90    238
+ras n=16 sys_enosys_k1                       med    238 p10    238 p90    238
+ras n=16 sys_enosys_k2                       med    238 p10    238 p90    238
+ras n=16 sys_sched_yield_k0                  med    251 p10    251 p90    251
+ras n=16 sys_sched_yield_k1                  med    251 p10    251 p90    251
+ras n=16 sys_sched_yield_k2                  med    251 p10    247 p90    251
+ras n=16 sys_clock_gettime_k0                med    238 p10    238 p90    238
+ras n=16 sys_clock_gettime_k1                med    238 p10    238 p90    242
+ras n=16 sys_clock_gettime_k2                med    238 p10    238 p90    238
+ras n=16 sys_uname_k0                        med    238 p10    238 p90    238
+ras n=16 sys_uname_k1                        med    238 p10    238 p90    238
+ras n=16 sys_uname_k2                        med    238 p10    238 p90    238
+ras n=16 sys_pread_zero4K_k0                 med    247 p10    247 p90    251
+ras n=16 sys_pread_zero4K_k1                 med    251 p10    247 p90    251
+ras n=16 sys_pread_zero4K_k2                 med    251 p10    246 p90    251
+ras n=16 sys_pread_status_k0                 med    251 p10    251 p90    476
+ras n=16 sys_pread_status_k1                 med    251 p10    251 p90    477
+ras n=16 sys_pread_status_k2                 med    251 p10    251 p90    254
+=== pass 1: indirect chain M=64 (cycles) ===
+ind none                                     med    871 p10    871 p90    871
+ind spin300                                  med    871 p10    871 p90    871
+ind spin3000                                 med    871 p10    871 p90    871
+ind nopsled128K                              med   3364 p10   2988 p90   4305
+ind upush1                                   med    871 p10    871 p90    874
+ind upop1                                    med    871 p10    871 p90    871
+ind upush1pop1                               med    871 p10    871 p90    871
+ind upush2                                   med    871 p10    871 p90    874
+ind udeep8                                   med    872 p10    872 p90    872
+ind udeep32                                  med    876 p10    876 p90    876
+ind sys_getpid_k0                            med    921 p10    920 p90    939
+ind sys_getpid_k1                            med    921 p10    876 p90    938
+ind sys_getpid_k2                            med    922 p10    919 p90    935
+ind sys_enosys_k0                            med    872 p10    872 p90    872
+ind sys_enosys_k1                            med    872 p10    872 p90    875
+ind sys_enosys_k2                            med    872 p10    872 p90    876
+ind sys_sched_yield_k0                       med    876 p10    876 p90    876
+ind sys_sched_yield_k1                       med    876 p10    876 p90    879
+ind sys_sched_yield_k2                       med    879 p10    876 p90    879
+ind sys_clock_gettime_k0                     med    872 p10    872 p90    872
+ind sys_clock_gettime_k1                     med    876 p10    872 p90    879
+ind sys_clock_gettime_k2                     med    872 p10    872 p90    879
+ind sys_uname_k0                             med    872 p10    872 p90    872
+ind sys_uname_k1                             med    872 p10    872 p90    875
+ind sys_uname_k2                             med    872 p10    872 p90    875
+ind sys_pread_zero4K_k0                      med    876 p10    876 p90    876
+ind sys_pread_zero4K_k1                      med    876 p10    876 p90    879
+ind sys_pread_zero4K_k2                      med    879 p10    876 p90    879
+ind sys_pread_status_k0                      med   1347 p10   1331 p90   1717
+ind sys_pread_status_k1                      med   1369 p10   1332 p90   1739
+ind sys_pread_status_k2                      med   1350 p10   1329 p90   1739
+ind CTRL alternate-tables(all mispredict)    med    874 p10    871 p90    874
+ind CTRL user-polluter 1024 indirect         med    872 p10    871 p90    872
+=== pass 1: cond branch blocks N=512 (cycles) ===
+bht rand none                                med    801 p10    801 p90    801
+bht rand spin300                             med    794 p10    794 p90    794
+bht rand spin3000                            med    801 p10    794 p90    801
+bht rand nopsled128K                         med   1686 p10   1480 p90   2210
+bht rand udeep8                              med    807 p10    807 p90    807
+bht rand udeep32                             med    826 p10    824 p90    828
+bht rand sys_getpid_k0                       med    801 p10    801 p90    801
+bht rand sys_enosys_k0                       med    801 p10    801 p90    801
+bht rand sys_sched_yield_k0                  med    890 p10    863 p90    901
+bht rand sys_clock_gettime_k0                med    813 p10    813 p90    813
+bht rand sys_uname_k0                        med    828 p10    828 p90    828
+bht rand sys_pread_zero4K_k0                 med    924 p10    889 p90    930
+bht rand sys_pread_status_k0                 med   1314 p10   1254 p90   1665
+bht rand CTRL user-polluter 4096 cond        med   1205 p10   1173 p90   1219
+bht T none                                   med   1070 p10   1070 p90   1070
+bht T spin300                                med   1070 p10   1070 p90   1070
+bht T spin3000                               med   1070 p10   1070 p90   1070
+bht T nopsled128K                            med   1917 p10   1902 p90   2493
+bht T udeep8                                 med   1069 p10   1069 p90   1069
+bht T udeep32                                med   1092 p10   1092 p90   1092
+bht T sys_getpid_k0                          med   1077 p10   1077 p90   1077
+bht T sys_enosys_k0                          med   1079 p10   1079 p90   1079
+bht T sys_sched_yield_k0                     med   1086 p10   1086 p90   1086
+bht T sys_clock_gettime_k0                   med   1127 p10   1125 p90   1127
+bht T sys_uname_k0                           med   1086 p10   1086 p90   1119
+bht T sys_pread_zero4K_k0                    med   1086 p10   1086 p90   1086
+bht T sys_pread_status_k0                    med   1848 p10   1746 p90   2287
+bht T CTRL user-polluter 4096 cond           med   1627 p10   1620 p90   1628
+bht NT none                                  med    547 p10    547 p90    547
+bht NT spin300                               med    588 p10    588 p90    612
+bht NT spin3000                              med    547 p10    547 p90    572
+bht NT nopsled128K                           med   1437 p10   1198 p90   2139
+bht NT udeep8                                med    547 p10    547 p90    547
+bht NT udeep32                               med    550 p10    550 p90    550
+bht NT sys_getpid_k0                         med    547 p10    547 p90    547
+bht NT sys_enosys_k0                         med    547 p10    547 p90    547
+bht NT sys_sched_yield_k0                    med    555 p10    555 p90    555
+bht NT sys_clock_gettime_k0                  med    550 p10    550 p90    550
+bht NT sys_uname_k0                          med    550 p10    550 p90    550
+bht NT sys_pread_zero4K_k0                   med    555 p10    555 p90    555
+bht NT sys_pread_status_k0                   med    687 p10    660 p90    873
+bht NT CTRL user-polluter 4096 cond          med    581 p10    548 p90    605
+exit=0
