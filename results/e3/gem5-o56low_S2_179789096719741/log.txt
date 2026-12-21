@@ -1,0 +1,883 @@
+===== RUN 1  label=cost  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD DT K=8: 310 126 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36
+COST none 21 13 21
+COST none2 158 21 21
+COST fencei1 142 34 34
+COST fencei8 233 125 125
+COST fencei64 1623 853 853
+COST fencei1024 14150 13333 13333
+COST fence1 160 23 23
+COST fence8 525 65 65
+COST fence64 569 401 401
+COST nop8 130 22 22
+COST nop64 569 31 31
+COST nop1024 7285 191 191
+COST csr64 1331 533 533
+COST pause64 569 401 401
+COST getpid1 159 51 51
+COST getpid8 411 263 263
+COST getpid64 2427 1953 1953
+COST yield1 188 51 51
+COST yield64 2393 1953 1953
+COST getuid64 2393 1953 1953
+COST smc 360 70 70
+COST corr4 135 27 22
+COST corr64 466 37 32
+COST floodT 166393 61547 61503
+COST floodN 165722 61547 61503
+COST floodT8 342422 294985 294962
+COST delay 100058 100031 100031
+COST libc 18508 9017 8833
+COST mmap 572 118 118
+COST write0 248 62 62
+COST thread 14219 2501 1700
+
+===== RUN 2  label=HT_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD HT K=8: 33 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 3  label=HT_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD HT K=64: 89 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82 82
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 4  label=HA_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD HA K=8: 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 5  label=HA_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD HA K=64: 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432 432
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 6  label=H4_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD H4 K=8: 72 51 51 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 7  label=H4_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD H4 K=64: 324 303 303 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 8  label=H8_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD H8 K=8: 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79 79
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 9  label=H8_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD H8 K=64: 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520 520
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 10  label=Hr_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Hr K=8: 67 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58 58
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 11  label=Hr_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Hr K=64: 471 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486 486
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 12  label=XT_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XT K=8: 918 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 13  label=XT_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XT K=64: 1804 1148 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 14  label=XA_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=8: 278 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 15  label=XA_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD XA K=64: 1164 1148 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 16  label=X4_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X4 K=8: 278 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 17  label=X4_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X4 K=64: 1165 1148 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 18  label=X8_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=8: 278 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 19  label=X8_cold64  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD X8 K=64: 1164 1148 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 20  label=Xr_cold8  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Xr K=8: 278 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 21  label=Xr_cold64  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+COLD Xr K=64: 1164 1148 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256 1256
+clk cyc 40067 inst 50007
+getpid=100
+
+===== RUN 22  label=DT_m8  target=alpha  gem5_rc=0  wall=12s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD DT K=8: 310 126 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36
+DT none       |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT none2      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT fencei1    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT fencei8    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT fencei64   |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT fencei1024 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT fence1     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT fence8     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT fence64    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT nop8       |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT nop64      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT nop1024    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT csr64      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT pause64    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT getpid1    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT getpid8    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT getpid64   |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT yield1     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT yield64    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT getuid64   |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT smc        |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT corr4      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT corr64     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT floodT     |    36    36    36 |   126   126   126 |   126   126   126 |    36    36    36 |    36    36    36
+DT floodN     |    36    36    36 |   126   126   126 |   126   126   126 |    36    36    36 |    36    36    36
+DT floodT8    |    36    36    36 |   101   101   101 |    36    36    36 |    36    36    36 |    36    36    36
+DT delay      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT libc       |    36    36    36 |    93    93    93 |    47    47    47 |    36    36    36 |    36    36    36
+DT mmap       |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT write0     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DT thread     |    36    36    36 |    71    79    79 |    36    36    36 |    36    36    36 |    36    36    36
+DT flip1      |    36    36    36 |    53    53    53 |    53    53    53 |    35    35    35 |    35    35    35
+DT flip4      |    36    36    36 |    84    84    84 |    84    84    84 |    37    37    37 |    37    37    37
+DT flip16     |    36    36    36 |   128   128   128 |   128   128   128 |    36    36    36 |    36    36    36
+DT flip64     |    36    36    36 |   128   128   128 |   128   128   128 |    36    36    36 |    36    36    36
+DT flip128    |    36    36    36 |   128   128   128 |   128   128   128 |    36    36    36 |    36    36    36
+
+===== RUN 23  label=DN_m8  target=alpha  gem5_rc=0  wall=12s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD DN K=8: 280 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36 36
+DN none       |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN none2      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN fencei1    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN fencei8    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN fencei64   |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN fencei1024 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN fence1     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN fence8     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN fence64    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN nop8       |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN nop64      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN nop1024    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN csr64      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN pause64    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN getpid1    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN getpid8    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN getpid64   |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN yield1     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN yield64    |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN getuid64   |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN smc        |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN corr4      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN corr64     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN floodT     |    36    36    36 |    53    53    53 |    36    36    36 |    36    36    36 |    36    36    36
+DN floodN     |    36    36    36 |    53    53    53 |    36    36    36 |    36    36    36 |    36    36    36
+DN floodT8    |    36    36    36 |    74    74    74 |    36    36    36 |    36    36    36 |    36    36    36
+DN delay      |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN libc       |    36    36    36 |    54    57    57 |    52    52    52 |    36    36    36 |    36    36    36
+DN mmap       |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN write0     |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36 |    36    36    36
+DN thread     |    36    36    36 |    47    47    50 |    36    36    36 |    36    36    36 |    36    36    36
+DN flip1      |    36    36    36 |    50    50    50 |    50    50    50 |    36    36    36 |    36    36    36
+DN flip4      |    36    36    36 |    81    81    81 |    81    81    81 |    36    36    36 |    36    36    36
+DN flip16     |    36    36    36 |   126   126   126 |   126   126   126 |    36    36    36 |    36    36    36
+DN flip64     |    36    36    36 |   126   126   126 |   126   126   126 |    36    36    36 |    36    36    36
+DN flip128    |    36    36    36 |   126   126   126 |   126   126   126 |    36    36    36 |    36    36    36
+
+===== RUN 24  label=DR_m8  target=alpha  gem5_rc=0  wall=12s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD DR K=8: 303 95 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35 35
+DR none       |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR none2      |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR fencei1    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR fencei8    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR fencei64   |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR fencei1024 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR fence1     |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR fence8     |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR fence64    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR nop8       |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR nop64      |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR nop1024    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR csr64      |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR pause64    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR getpid1    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR getpid8    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR getpid64   |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR yield1     |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR yield64    |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR getuid64   |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR smc        |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR corr4      |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR corr64     |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR floodT     |    35    35    35 |    95    95    95 |    95    95    95 |    35    35    35 |    35    35    35
+DR floodN     |    35    35    35 |    95    95    95 |    95    95    95 |    35    35    35 |    35    35    35
+DR floodT8    |    35    35    35 |    84    84    84 |    35    35    35 |    35    35    35 |    35    35    35
+DR delay      |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR libc       |    35    35    35 |    77    77    78 |    47    47    47 |    35    35    35 |    35    35    35
+DR mmap       |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR write0     |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+DR thread     |    35    35    35 |    65    71    71 |    35    35    35 |    35    35    35 |    35    35    35
+DR flip1      |    35    35    35 |    53    53    53 |    53    53    53 |    36    36    36 |    36    36    36
+DR flip4      |    35    35    35 |    84    84    84 |    84    84    84 |    37    37    37 |    37    37    37
+DR flip16     |    35    35    35 |   128   128   128 |   128   128   128 |    36    36    36 |    36    36    36
+DR flip64     |    35    35    35 |   128   128   128 |   128   128   128 |    36    36    36 |    36    36    36
+DR flip128    |    35    35    35 |   128   128   128 |   128   128   128 |    36    36    36 |    36    36    36
+
+===== RUN 25  label=Jx_m8  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD Jx K=8: 318 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30
+Jx none       |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx none2      |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx fencei1    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx fencei8    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx fencei64   |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx fencei1024 |    30    30    30 |    39    39    39 |    30    30    30 |    30    30    30 |    30    30    30
+Jx fence1     |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx fence8     |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx fence64    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx nop8       |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx nop64      |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx nop1024    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx csr64      |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx pause64    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx getpid1    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx getpid8    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx getpid64   |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx yield1     |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx yield64    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx getuid64   |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx smc        |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx corr4      |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx corr64     |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx floodT     |    30    30    30 |    52    52    52 |    30    30    30 |    30    30    30 |    30    30    30
+Jx floodN     |    30    30    30 |    52    52    52 |    30    30    30 |    30    30    30 |    30    30    30
+Jx floodT8    |    30    30    30 |    85    85    85 |    30    30    30 |    30    30    30 |    30    30    30
+Jx delay      |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx libc       |    30    30    30 |    79    81    81 |    30    30    30 |    30    30    30 |    30    30    30
+Jx mmap       |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx write0     |    30    30    30 |    38    38    48 |    30    30    30 |    30    30    30 |    30    30    30
+Jx thread     |    30    30    30 |    54    54    60 |    30    30    30 |    30    30    30 |    30    30    30
+Jx flip1      |    30    30    30 |    40    40    40 |    30    30    30 |    30    30    30 |    30    30    30
+Jx flip4      |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx flip16     |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx flip64     |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+Jx flip128    |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30 |    30    30    30
+
+===== RUN 26  label=Rx_m8  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD Rx K=8: 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39 39
+Rx none       |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx none2      |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx fencei1    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx fencei8    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx fencei64   |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx fencei1024 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx fence1     |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx fence8     |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx fence64    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx nop8       |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx nop64      |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx nop1024    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx csr64      |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx pause64    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx getpid1    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx getpid8    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx getpid64   |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx yield1     |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx yield64    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx getuid64   |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx smc        |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx corr4      |    39    39    39 |   113   113   113 |    39    39    39 |    39    39    39 |    39    39   113
+Rx corr64     |    39    39    39 |   113   113   113 |    39    39    39 |    39    39    50 |    39    39    39
+Rx floodT     |    39    39    39 |   116   116   116 |    39    39    39 |    39    39    39 |    39    39    39
+Rx floodN     |    39    39    39 |   116   116   116 |    39    39    39 |    39    39    39 |    39    39    39
+Rx floodT8    |    39    39    39 |    65    65    65 |    39    39    39 |    39    39    39 |    39    39    39
+Rx delay      |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx libc       |    39    39    39 |   113   126   126 |    39    39    39 |    39    39    50 |    39    39    39
+Rx mmap       |    39    39    39 |    50    50    50 |    39    39    39 |    39    39    39 |    39    39    39
+Rx write0     |    39    39    39 |    61    61    61 |    39    39    39 |    39    39    51 |    39    39    61
+Rx thread     |    39    39    39 |    94    94   104 |    39    39    39 |    39    39    50 |    39    39    50
+Rx flip1      |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx flip4      |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx flip16     |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx flip64     |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+Rx flip128    |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39 |    39    39    39
+
+===== RUN 27  label=XT_m8  target=alpha  gem5_rc=0  wall=9s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD XT K=8: 918 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+XT none       |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   138
+XT none2      |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT fencei1    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XT fencei8    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT fencei64   |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT fencei1024 |   137   137   137 |   137   137   137 |   137   138   138 |   137   137   137 |   137   137   137
+XT fence1     |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT fence8     |   137   137   137 |   133   137   137 |   132   137   137 |   137   137   137 |   136   137   137
+XT fence64    |   137   137   137 |   135   137   137 |   133   133   135 |   136   137   137 |   136   136   137
+XT nop8       |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XT nop64      |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT nop1024    |   137   137   137 |   137   137   137 |   136   136   137 |   137   137   137 |   137   137   137
+XT csr64      |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT pause64    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XT getpid1    |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT getpid8    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XT getpid64   |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT yield1     |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT yield64    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT getuid64   |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT smc        |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT corr4      |   137   137   137 |   131   136   136 |   134   136   137 |   136   136   137 |   133   137   137
+XT corr64     |   137   137   137 |   130   134   136 |   131   135   135 |   135   136   136 |   136   136   137
+XT floodT     |   137   137   137 |   167   168   170 |   133   137   138 |   137   137   138 |   137   137   137
+XT floodN     |   137   137   137 |   167   168   170 |   136   137   138 |   137   137   137 |   137   137   137
+XT floodT8    |   137   137   137 |   153   153   155 |   136   137   137 |   137   137   137 |   137   137   137
+XT delay      |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT libc       |   137   137   137 |   146   146   146 |   137   137   137 |   137   137   137 |   137   137   137
+XT mmap       |   137   137   137 |   135   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XT write0     |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XT thread     |   137   137   137 |   136   137   140 |   136   137   137 |   137   137   137 |   137   137   137
+XT flip1      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XT flip4      |   137   137   137 |   138   138   139 |   136   136   137 |   137   137   137 |   136   136   137
+XT flip16     |   137   137   137 |   137   138   140 |   136   136   137 |   136   136   137 |   136   136   137
+XT flip64     |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XT flip128    |   137   137   137 |   137   137   140 |   137   137   137 |   137   137   137 |   137   137   138
+
+===== RUN 28  label=XA_m8  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD XA K=8: 278 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+XA none       |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   138
+XA none2      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA fencei1    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA fencei8    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA fencei64   |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA fencei1024 |   137   137   137 |   137   137   137 |   137   138   138 |   137   137   137 |   137   137   137
+XA fence1     |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA fence8     |   137   137   137 |   134   136   137 |   135   137   137 |   137   137   137 |   137   137   137
+XA fence64    |   137   137   137 |   137   137   137 |   131   135   137 |   137   137   137 |   137   137   137
+XA nop8       |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA nop64      |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA nop1024    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA csr64      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA pause64    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA getpid1    |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA getpid8    |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA getpid64   |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA yield1     |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA yield64    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA getuid64   |   137   137   137 |   136   137   137 |   136   136   137 |   137   137   137 |   137   137   137
+XA smc        |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA corr4      |   137   137   137 |   131   136   137 |   135   137   137 |   136   137   137 |   137   137   137
+XA corr64     |   137   137   137 |   131   134   135 |   131   136   137 |   132   137   137 |   137   137   137
+XA floodT     |   137   137   137 |   168   168   170 |   137   137   138 |   137   137   137 |   137   137   137
+XA floodN     |   137   137   137 |   168   168   170 |   137   137   137 |   137   137   137 |   137   137   137
+XA floodT8    |   137   137   137 |   156   156   158 |   136   137   137 |   137   137   137 |   137   137   137
+XA delay      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA libc       |   137   137   137 |   146   146   149 |   137   137   137 |   137   137   137 |   137   137   137
+XA mmap       |   137   137   137 |   135   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA write0     |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+XA thread     |   137   137   137 |   140   140   143 |   137   137   137 |   137   137   137 |   137   137   137
+XA flip1      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA flip4      |   137   137   137 |   136   136   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA flip16     |   137   137   137 |   134   135   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA flip64     |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+XA flip128    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   138
+
+===== RUN 29  label=X4_m8  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD X4 K=8: 278 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137 137
+X4 none       |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   138
+X4 none2      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 fencei1    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 fencei8    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 fencei64   |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 fencei1024 |   137   137   137 |   137   137   137 |   137   138   138 |   137   137   137 |   137   137   137
+X4 fence1     |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 fence8     |   137   137   137 |   134   136   137 |   135   137   137 |   137   137   137 |   137   137   137
+X4 fence64    |   137   137   137 |   134   137   137 |   131   135   137 |   137   137   137 |   137   137   137
+X4 nop8       |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 nop64      |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 nop1024    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 csr64      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 pause64    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 getpid1    |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 getpid8    |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 getpid64   |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 yield1     |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 yield64    |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 getuid64   |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 smc        |   137   137   137 |   137   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 corr4      |   137   137   137 |   131   137   137 |   134   137   137 |   136   136   137 |   137   137   137
+X4 corr64     |   137   137   137 |   131   135   135 |   131   136   137 |   132   137   137 |   137   137   137
+X4 floodT     |   137   137   137 |   168   168   170 |   137   137   138 |   137   137   137 |   137   137   137
+X4 floodN     |   137   137   137 |   168   168   170 |   137   137   137 |   137   137   137 |   137   137   137
+X4 floodT8    |   137   137   137 |   153   153   155 |   136   137   137 |   137   137   137 |   137   137   137
+X4 delay      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 libc       |   137   137   137 |   146   146   149 |   137   137   137 |   137   137   137 |   137   137   137
+X4 mmap       |   137   137   137 |   135   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 write0     |   137   137   137 |   136   137   137 |   136   137   137 |   137   137   137 |   137   137   137
+X4 thread     |   137   137   137 |   140   140   143 |   137   137   137 |   137   137   137 |   137   137   137
+X4 flip1      |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 flip4      |   137   137   137 |   135   136   136 |   137   137   137 |   137   137   137 |   137   137   137
+X4 flip16     |   137   137   137 |   135   136   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 flip64     |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137
+X4 flip128    |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   137 |   137   137   138
+
+===== RUN 30  label=HT_m8  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD HT K=8: 33 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26 26
+HT none       |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT none2      |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT fencei1    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT fencei8    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT fencei64   |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT fencei1024 |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT fence1     |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT fence8     |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT fence64    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT nop8       |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT nop64      |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT nop1024    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT csr64      |    25    25    25 |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26
+HT pause64    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT getpid1    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT getpid8    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT getpid64   |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT yield1     |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT yield64    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT getuid64   |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT smc        |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT corr4      |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT corr64     |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT floodT     |    25    25    25 |    51    51    51 |    26    26    26 |    26    26    26 |    26    26    26
+HT floodN     |    25    25    25 |    51    51    51 |    26    26    26 |    26    26    26 |    26    26    26
+HT floodT8    |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT delay      |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT libc       |    25    25    25 |    33    33    33 |    26    26    26 |    26    26    26 |    26    26    26
+HT mmap       |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT write0     |    25    25    25 |    26    26    26 |    26    26    26 |    26    26    26 |    26    26    26
+HT thread     |    25    25    25 |    32    34    34 |    26    26    26 |    26    26    26 |    26    26    26
+HT flip1      |    25    25    25 |    35    35    35 |    35    35    35 |    35    35    35 |    35    35    35
+HT flip4      |    25    25    25 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HT flip16     |    25    25    25 |    52    52    52 |    26    26    26 |    26    26    26 |    26    26    26
+HT flip64     |    25    25    25 |    52    52    52 |    26    26    26 |    26    26    26 |    26    26    26
+HT flip128    |    25    25    25 |    52    52    52 |    26    26    26 |    26    26    26 |    26    26    26
+
+===== RUN 31  label=HA_m8  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD HA K=8: 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68
+HA none       |    71    71    71 |    72    72    72 |    71    71    71 |    71    71    71 |    71    71    71
+HA none2      |    71    71    71 |    72    72    72 |    71    71    71 |    71    71    72 |    71    71    71
+HA fencei1    |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA fencei8    |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA fencei64   |    71    71   112 |    72    72   112 |    71    71   112 |    71    71   112 |    71    71   112
+HA fencei1024 |    71    71    71 |    72    72    72 |    71    71    72 |    71    72    72 |    71    71    71
+HA fence1     |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA fence8     |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA fence64    |    71    71   112 |    72    72   112 |    72    72   112 |    72    72   112 |    71    71   112
+HA nop8       |   112   112   112 |   112   112   112 |   112   112   112 |   112   112   112 |   112   112   112
+HA nop64      |    68   112   112 |    68   112   112 |    68   112   112 |    68   112   112 |    68   112   112
+HA nop1024    |    71    71    71 |    72    72    72 |    71    71    71 |    71    71    71 |    71    71    71
+HA csr64      |    71    71    71 |    71    71    71 |    71    71    72 |    71    71    72 |    71    71    71
+HA pause64    |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA getpid1    |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA getpid8    |    71    71   112 |    72    72   112 |    71    71   112 |    71    71   112 |    71    71   112
+HA getpid64   |    71    71    71 |    72    72    72 |    71    71    71 |    71    71    72 |    71    71    71
+HA yield1     |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA yield64    |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA getuid64   |    71    71   112 |    72    72   112 |    71    71   112 |    71    71   112 |    71    71   112
+HA smc        |    68   112   112 |    68   112   112 |    68   112   112 |    68   112   112 |    68   112   112
+HA corr4      |    71    71    71 |    72    72    72 |    72    72    72 |    71    71    71 |    71    71    71
+HA corr64     |    71    71    71 |    72    72    72 |    72    72    72 |    71    71    72 |    71    71    71
+HA floodT     |    68    68    68 |    87    87    87 |    68    68    68 |    68    68    68 |    68    68    68
+HA floodN     |    68    68    68 |    87    87    87 |    68    68    68 |    68    68    68 |    68    68    68
+HA floodT8    |    71    71   112 |    82    82    82 |    72    72    72 |    71    71    71 |    72    72    72
+HA delay      |    71    71    71 |    72    72    72 |    71    71    72 |    71    71    72 |    71    71    71
+HA libc       |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA mmap       |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68 |    68    68    68
+HA write0     |    71    71   112 |    71    71   112 |    71    71   112 |    71    71   112 |    71    71   112
+HA thread     |   112   112   112 |    82    83    83 |    72    72    72 |    71    71    72 |    71    71    71
+HA flip1      |    68   112   112 |    58    58    58 |    58    58    58 |    58    58    58 |    58    58    58
+HA flip4      |    71    71    71 |    35    35    35 |    26    26    26 |    26    26    26 |    26    26    26
+HA flip16     |    71    71   112 |    69   113   113 |    69   113   113 |    69   113   113 |    69   113   113
+HA flip64     |    68    68    68 |    69    69    69 |    69    69    69 |    69    69    69 |    69    69    69
+HA flip128    |    68    68    68 |    69    69    69 |    69    69    69 |    69    69    69 |    69    69    69
+
+===== RUN 32  label=H4_m8  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD H4 K=8: 72 51 51 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50 50
+H4 none       |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    50 |    50    50    50
+H4 none2      |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    51 |    50    50    50
+H4 fencei1    |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    51 |    50    50    50
+H4 fencei8    |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    51 |    50    50    50
+H4 fencei64   |    49    49    49 |    51    51    51 |    50    50    51 |    50    50    51 |    50    50    50
+H4 fencei1024 |    49    49    49 |    51    51    51 |    50    50    51 |    50    50    51 |    50    50    50
+H4 fence1     |    49    49    49 |    51    51    51 |    50    50    51 |    51    51    51 |    50    50    50
+H4 fence8     |    49    49    49 |    51    51    51 |    50    50    51 |    51    51    51 |    50    50    50
+H4 fence64    |    49    49    49 |    51    51    51 |    50    51    51 |    51    51    51 |    50    50    50
+H4 nop8       |    49    49    49 |    51    51    51 |    50    50    51 |    51    51    51 |    50    50    50
+H4 nop64      |    49    49    49 |    51    51    51 |    50    50    51 |    51    51    51 |    50    50    51
+H4 nop1024    |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    50 |    50    50    50
+H4 csr64      |    49    49    49 |    49    49    49 |    50    50    51 |    50    50    51 |    50    50    50
+H4 pause64    |    49    49    49 |    51    51    51 |    50    50    51 |    50    51    51 |    50    50    50
+H4 getpid1    |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    51 |    50    50    50
+H4 getpid8    |    49    49    49 |    51    51    51 |    50    50    51 |    50    50    50 |    50    50    50
+H4 getpid64   |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    51 |    50    50    50
+H4 yield1     |    49    49    49 |    51    51    51 |    50    50    51 |    50    50    51 |    50    50    50
+H4 yield64    |    49    49    49 |    51    51    51 |    50    50    51 |    50    50    51 |    50    50    50
+H4 getuid64   |    49    49    49 |    51    51    51 |    50    50    50 |    50    50    50 |    50    50    50
+H4 smc        |    49    49    49 |    51    51    51 |    50    50    51 |    50    50    51 |    50    50    50
+H4 corr4      |    49    49    49 |    51    51    51 |    51    51    51 |    50    50    50 |    50    50    50
+H4 corr64     |    49    49    49 |    51    51    51 |    51    51    51 |    50    50    51 |    50    50    50
+H4 floodT     |    49    49    49 |    91    91    91 |    51    51    51 |    50    50    51 |    50    51    51
+H4 floodN     |    49    49    49 |    91    91    91 |    51    51    51 |    50    50    50 |    51    51    51
+H4 floodT8    |    49    49    49 |    62    62    62 |    51    51    51 |    50    50    50 |    51    51    51
+H4 delay      |    49    49    49 |    51    51    51 |    50    50    51 |    50    50    51 |    50    50    50
+H4 libc       |    49    49    49 |    60    60    60 |    51    51    51 |    50    50    51 |    50    50    50
+H4 mmap       |    49    49    49 |    51    51    51 |    50    50    51 |    50    51    51 |    50    50    50
+H4 write0     |    49    49    49 |    50    50    51 |    50    50    51 |    50    50    51 |    50    50    50
+H4 thread     |    49    49    49 |    62    63    63 |    51    51    51 |    50    50    51 |    50    50    50
+H4 flip1      |    49    49    49 |    72    72    72 |    72    72    72 |    72    72    72 |    72    72    72
+H4 flip4      |    49    49    49 |    68    68    68 |    46    46    46 |    46    46    46 |    46    46    46
+H4 flip16     |    49    49    49 |    58    58    58 |    48    48    48 |    48    48    48 |    48    48    48
+H4 flip64     |    49    49    49 |    58    58    58 |    48    48    48 |    48    48    48 |    48    48    48
+H4 flip128    |    49    49    49 |    58    58    58 |    48    48    48 |    48    48    48 |    48    48    48
+
+===== RUN 33  label=DT_m32  target=alpha  gem5_rc=0  wall=13s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall sched_yield(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+COLD DT K=32: 772 383 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132 132
+DT none       |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT none2      |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT fencei1    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT fencei8    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT fencei64   |   143   143   143 |   143   143   154 |   132   132   132 |   132   132   132 |   132   132   132
+DT fencei1024 |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT fence1     |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT fence8     |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT fence64    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT nop8       |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT nop64      |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT nop1024    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT csr64      |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT pause64    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT getpid1    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT getpid8    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT getpid64   |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT yield1     |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT yield64    |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT getuid64   |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT smc        |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT corr4      |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT corr64     |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT floodT     |   143   143   143 |   471   471   471 |   461   461   461 |   132   132   132 |   132   132   132
+DT floodN     |   143   143   143 |   471   471   471 |   461   461   461 |   132   132   132 |   132   132   132
+DT floodT8    |   143   143   143 |   344   344   344 |   132   132   132 |   132   132   132 |   132   132   132
+DT delay      |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT libc       |   143   143   143 |   361   361   361 |   143   143   143 |   132   132   132 |   132   132   132
+DT mmap       |   143   143   143 |   143   143   143 |   132   132   132 |   132   132   132 |   132   132   132
+DT write0     |   143   143   143 |   170   170   170 |   132   132   132 |   132   132   132 |   132   132   132
+DT thread     |   143   143   143 |   278   297   297 |   132   132   132 |   132   132   132 |   132   132   132
+DT flip1      |   143   143   143 |   155   155   155 |   130   130   130 |   130   130   130 |   130   130   130
+DT flip4      |   143   143   143 |   188   188   188 |   163   163   163 |   127   127   127 |   127   127   127
+DT flip16     |   143   143   143 |   301   301   301 |   287   287   287 |   126   126   126 |   126   126   126
+DT flip64     |   143   143   143 |   418   418   418 |   418   418   418 |   116   116   116 |   116   116   116
+DT flip128    |   143   143   143 |   418   418   418 |   418   418   418 |   116   116   116 |   116   116   116
+
+runs=33
