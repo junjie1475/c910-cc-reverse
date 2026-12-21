@@ -1,0 +1,294 @@
+Linux riscv-runner-30 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
+4
+      4 isa		: rv64imafdcsu
+      4 mmu		: sv39
+      1 processor	: 0
+      1 processor	: 1
+      1 processor	: 2
+      1 processor	: 3
+cat: /sys/kernel/mm/transparent_hugepage/enabled: No such file or directory
+cat: /sys/kernel/mm/transparent_hugepage/defrag: No such file or directory
+0
+16
+cpu0 gov=ondemand cur=1404000
+cpu1 gov=ondemand cur=1848000
+cpu2 gov=ondemand cur=1200000
+cpu3 gov=ondemand cur=1200000
+300000 400000 500000 600000 702000 800000 900000 1000000 1104000 1200000 1296000 1404000 1500000 1608000 1704000 1848000 
+cpu0 gov=performance cur=1848000
+cpu1 gov=performance cur=1848000
+cpu2 gov=performance cur=1848000
+cpu3 gov=performance cur=1848000
+kprobe
+light_ddr0
+software
+thead_xt_pmu
+tracepoint
+uprobe
+2
+ 07:13:22 up 6 days,  9:03,  0 user,  load average: 1.79, 1.15, 1.41
+rdcycle freq = 1848.0 MHz, IPC of add loop = 0.47
+perf hw_cycles: ok value=10088353 (1M-iter loop)
+perf hw_instr: ok value=5015437 (1M-iter loop)
+perf L1D_read_miss: ok value=590 (1M-iter loop)
+perf L1D_read_access: ok value=2682938 (1M-iter loop)
+perf L1I_read_miss: open failed (No such file or directory)
+perf L1I_read_access: open failed (No such file or directory)
+pagemap: va 0x3fd3a00000 -> pa 10ce8d000 ; va+2MB-4K -> pa 12c342000 (THP contiguous if diff = 0x1ff000)
+MAP_HUGETLB: failed
+# dsize hp=0 stride=64 random chase: KB cyc/access
+dsize hp=0      4 KB     3.06
+dsize hp=0      8 KB     3.10
+dsize hp=0     12 KB     3.08
+dsize hp=0     16 KB     3.09
+dsize hp=0     20 KB     3.10
+dsize hp=0     24 KB     3.12
+dsize hp=0     28 KB     3.17
+dsize hp=0     30 KB     3.08
+dsize hp=0     32 KB     3.14
+dsize hp=0     34 KB     3.28
+dsize hp=0     36 KB     3.12
+dsize hp=0     40 KB     3.13
+dsize hp=0     44 KB     3.21
+dsize hp=0     48 KB     3.26
+dsize hp=0     52 KB     3.30
+dsize hp=0     56 KB     3.23
+dsize hp=0     60 KB     3.26
+dsize hp=0     62 KB     3.15
+dsize hp=0     64 KB     3.29
+dsize hp=0     66 KB     7.46
+dsize hp=0     68 KB    11.41
+dsize hp=0     72 KB    19.07
+dsize hp=0     80 KB    31.43
+dsize hp=0     96 KB    50.86
+dsize hp=0    112 KB    59.30
+dsize hp=0    128 KB    62.14
+dsize hp=0    160 KB    68.14
+dsize hp=0    192 KB    54.98
+dsize hp=0    256 KB    56.02
+dsize hp=0    384 KB   160.04
+dsize hp=0    512 KB   131.79
+dsize hp=0    768 KB   237.96
+dsize hp=0   1024 KB   251.99
+dsize hp=0   1536 KB   246.84
+dsize hp=0   2048 KB   250.29
+dsize hp=0   4096 KB   249.11
+dsize hp=0   8192 KB   272.42
+# dsize hp=1 stride=64 random chase: KB cyc/access
+dsize hp=1      4 KB     3.02
+dsize hp=1      8 KB     3.07
+dsize hp=1     12 KB     3.02
+dsize hp=1     16 KB     3.01
+dsize hp=1     20 KB     3.02
+dsize hp=1     24 KB     3.00
+dsize hp=1     28 KB     3.00
+dsize hp=1     30 KB     3.02
+dsize hp=1     32 KB     3.01
+dsize hp=1     34 KB     3.00
+dsize hp=1     36 KB     3.02
+dsize hp=1     40 KB     3.02
+dsize hp=1     44 KB     3.00
+dsize hp=1     48 KB     3.00
+dsize hp=1     52 KB     3.02
+dsize hp=1     56 KB     3.01
+dsize hp=1     60 KB    11.45
+dsize hp=1     62 KB    11.14
+dsize hp=1     64 KB    10.70
+dsize hp=1     66 KB    11.16
+dsize hp=1     68 KB    10.89
+dsize hp=1     72 KB    17.55
+dsize hp=1     80 KB    29.09
+dsize hp=1     96 KB    45.00
+dsize hp=1    112 KB    50.56
+dsize hp=1    128 KB    52.50
+dsize hp=1    160 KB    53.56
+dsize hp=1    192 KB    53.99
+dsize hp=1    256 KB    57.19
+dsize hp=1    384 KB    70.42
+dsize hp=1    512 KB    88.42
+dsize hp=1    768 KB   200.38
+dsize hp=1   1024 KB   253.25
+dsize hp=1   1536 KB   247.31
+dsize hp=1   2048 KB   248.53
+dsize hp=1   4096 KB   249.30
+dsize hp=1   8192 KB   271.98
+# dline: 4MB THP, random blocks of 1KB, per step: load b+0 then b+d (fwd) or b+d then b+0 (rev); cyc/step
+dline d=   0 rev=0   246.24
+dline d=   0 rev=1   247.58
+dline d=   8 rev=0   250.98
+dline d=   8 rev=1   250.19
+dline d=  16 rev=0   250.80
+dline d=  16 rev=1   253.15
+dline d=  24 rev=0   250.18
+dline d=  24 rev=1   250.10
+dline d=  32 rev=0   250.57
+dline d=  32 rev=1   250.01
+dline d=  40 rev=0   250.51
+dline d=  40 rev=1   253.48
+dline d=  48 rev=0   256.95
+dline d=  48 rev=1   258.95
+dline d=  56 rev=0   256.21
+dline d=  56 rev=1   278.10
+dline d=  64 rev=0   499.73
+dline d=  64 rev=1   499.59
+dline d=  72 rev=0   501.81
+dline d=  72 rev=1   500.20
+dline d=  96 rev=0   501.62
+dline d=  96 rev=1   487.51
+dline d= 120 rev=0   486.61
+dline d= 120 rev=1   490.43
+dline d= 128 rev=0   488.33
+dline d= 128 rev=1   485.95
+dline d= 136 rev=0   485.85
+dline d= 136 rev=1   486.25
+dline d= 192 rev=0   485.40
+dline d= 192 rev=1   486.15
+dline d= 248 rev=0   485.43
+dline d= 248 rev=1   486.66
+dline d= 256 rev=0   487.94
+dline d= 256 rev=1   488.37
+dline d= 264 rev=0   488.84
+dline d= 264 rev=1   487.73
+dline d= 384 rev=0   488.13
+dline d= 384 rev=1   501.45
+dline d= 512 rev=0   501.15
+dline d= 512 rev=1   500.98
+# isize spacing=64 hp=0 random jump chain: KB nblocks cyc/jump
+isize sp=64 hp=0      4 KB     64     2.03
+isize sp=64 hp=0      8 KB    128     2.02
+isize sp=64 hp=0     16 KB    256     3.23
+isize sp=64 hp=0     24 KB    384     4.01
+isize sp=64 hp=0     32 KB    512     4.25
+isize sp=64 hp=0     40 KB    640     4.50
+isize sp=64 hp=0     48 KB    768     4.56
+isize sp=64 hp=0     56 KB    896     4.66
+isize sp=64 hp=0     60 KB    960     4.72
+isize sp=64 hp=0     64 KB   1024     4.70
+isize sp=64 hp=0     68 KB   1088    11.59
+isize sp=64 hp=0     72 KB   1152    17.69
+isize sp=64 hp=0     80 KB   1280    28.15
+isize sp=64 hp=0     96 KB   1536    43.07
+isize sp=64 hp=0    128 KB   2048    42.58
+isize sp=64 hp=0    192 KB   3072    47.09
+isize sp=64 hp=0    256 KB   4096    50.80
+isize sp=64 hp=0    512 KB   8192    69.11
+isize sp=64 hp=0   1024 KB  16384    98.53
+# isize spacing=64 hp=1 random jump chain: KB nblocks cyc/jump
+isize sp=64 hp=1      4 KB     64     2.00
+isize sp=64 hp=1      8 KB    128     2.01
+isize sp=64 hp=1     16 KB    256     3.21
+isize sp=64 hp=1     24 KB    384     3.99
+isize sp=64 hp=1     32 KB    512     4.24
+isize sp=64 hp=1     40 KB    640     4.44
+isize sp=64 hp=1     48 KB    768     4.56
+isize sp=64 hp=1     56 KB    896     4.65
+isize sp=64 hp=1     60 KB    960     4.64
+isize sp=64 hp=1     64 KB   1024     4.70
+isize sp=64 hp=1     68 KB   1088    10.43
+isize sp=64 hp=1     72 KB   1152    15.54
+isize sp=64 hp=1     80 KB   1280    24.42
+isize sp=64 hp=1     96 KB   1536    37.45
+isize sp=64 hp=1    128 KB   2048    37.59
+isize sp=64 hp=1    192 KB   3072    40.78
+isize sp=64 hp=1    256 KB   4096    42.96
+isize sp=64 hp=1    512 KB   8192    48.68
+isize sp=64 hp=1   1024 KB  16384   103.61
+# isize spacing=32 hp=1 random jump chain: KB nblocks cyc/jump
+isize sp=32 hp=1      4 KB    128     2.01
+isize sp=32 hp=1      8 KB    256     2.00
+isize sp=32 hp=1     16 KB    512     3.38
+isize sp=32 hp=1     24 KB    768     4.00
+isize sp=32 hp=1     32 KB   1024     4.25
+isize sp=32 hp=1     40 KB   1280     4.43
+isize sp=32 hp=1     48 KB   1536     4.55
+isize sp=32 hp=1     56 KB   1792     4.62
+isize sp=32 hp=1     60 KB   1920     4.65
+isize sp=32 hp=1     64 KB   2048     4.69
+isize sp=32 hp=1     68 KB   2176     7.86
+isize sp=32 hp=1     72 KB   2304    10.83
+isize sp=32 hp=1     80 KB   2560    15.55
+isize sp=32 hp=1     96 KB   3072    22.77
+isize sp=32 hp=1    128 KB   4096    26.26
+isize sp=32 hp=1    192 KB   6144    33.40
+isize sp=32 hp=1    256 KB   8192    37.24
+isize sp=32 hp=1    512 KB  16384    43.79
+isize sp=32 hp=1   1024 KB  32768    77.65
+# isize spacing=128 hp=1 random jump chain: KB nblocks cyc/jump
+isize sp=128 hp=1      4 KB     32     2.01
+isize sp=128 hp=1      8 KB     64     2.00
+isize sp=128 hp=1     16 KB    128     3.35
+isize sp=128 hp=1     24 KB    192     3.98
+isize sp=128 hp=1     32 KB    256     4.23
+isize sp=128 hp=1     40 KB    320     4.44
+isize sp=128 hp=1     48 KB    384     4.56
+isize sp=128 hp=1     56 KB    448     4.66
+isize sp=128 hp=1     60 KB    480     4.65
+isize sp=128 hp=1     64 KB    512     4.70
+isize sp=128 hp=1     68 KB    544    10.50
+isize sp=128 hp=1     72 KB    576    15.55
+isize sp=128 hp=1     80 KB    640    24.17
+isize sp=128 hp=1     96 KB    768    37.53
+isize sp=128 hp=1    128 KB   1024    37.48
+isize sp=128 hp=1    192 KB   1536    41.55
+isize sp=128 hp=1    256 KB   2048    43.19
+isize sp=128 hp=1    512 KB   4096    48.78
+isize sp=128 hp=1   1024 KB   8192   120.94
+# isize spacing=256 hp=1 random jump chain: KB nblocks cyc/jump
+isize sp=256 hp=1      4 KB     16     2.00
+isize sp=256 hp=1      8 KB     32     2.01
+isize sp=256 hp=1     16 KB     64     3.42
+isize sp=256 hp=1     24 KB     96     4.00
+isize sp=256 hp=1     32 KB    128     4.26
+isize sp=256 hp=1     40 KB    160     4.45
+isize sp=256 hp=1     48 KB    192     4.54
+isize sp=256 hp=1     56 KB    224     4.68
+isize sp=256 hp=1     60 KB    240     4.65
+isize sp=256 hp=1     64 KB    256     4.68
+isize sp=256 hp=1     68 KB    272    10.42
+isize sp=256 hp=1     72 KB    288    15.59
+isize sp=256 hp=1     80 KB    320    24.22
+isize sp=256 hp=1     96 KB    384    37.80
+isize sp=256 hp=1    128 KB    512    38.09
+isize sp=256 hp=1    192 KB    768    43.57
+isize sp=256 hp=1    256 KB   1024    45.55
+isize sp=256 hp=1    512 KB   2048    55.65
+isize sp=256 hp=1   1024 KB   4096   223.94
+# iline: 512KB THP code, 1024 blocks @512B random order, block = k nops + jal; cyc/block
+iline nops=  0 bytes_exec=   4    58.88
+iline nops=  2 bytes_exec=  12    63.60
+iline nops=  4 bytes_exec=  20    47.46
+iline nops=  6 bytes_exec=  28    48.92
+iline nops=  8 bytes_exec=  36    47.07
+iline nops= 10 bytes_exec=  44    43.15
+iline nops= 12 bytes_exec=  52    46.60
+iline nops= 14 bytes_exec=  60    46.79
+iline nops= 16 bytes_exec=  68    61.53
+iline nops= 18 bytes_exec=  76    63.71
+iline nops= 20 bytes_exec=  84    54.59
+iline nops= 22 bytes_exec=  92    51.86
+iline nops= 24 bytes_exec= 100    52.45
+iline nops= 26 bytes_exec= 108    51.72
+iline nops= 28 bytes_exec= 116    71.45
+iline nops= 30 bytes_exec= 124    73.12
+iline nops= 32 bytes_exec= 132    99.74
+iline nops= 34 bytes_exec= 140    99.11
+iline nops= 36 bytes_exec= 148    92.26
+iline nops= 38 bytes_exec= 156    89.93
+iline nops= 40 bytes_exec= 164    90.61
+iline nops= 42 bytes_exec= 172    89.99
+iline nops= 44 bytes_exec= 180    95.78
+iline nops= 46 bytes_exec= 188   110.36
+iline nops= 48 bytes_exec= 196   142.17
+iline nops= 50 bytes_exec= 204   138.71
+iline nops= 52 bytes_exec= 212   126.50
+iline nops= 54 bytes_exec= 220   110.40
+iline nops= 56 bytes_exec= 228   100.00
+iline nops= 58 bytes_exec= 236    99.39
+iline nops= 60 bytes_exec= 244   117.78
+iline nops= 62 bytes_exec= 252   116.74
+iline nops= 64 bytes_exec= 260   146.50
+iline nops= 66 bytes_exec= 268   148.99
+iline nops= 68 bytes_exec= 276   140.85
+iline nops= 70 bytes_exec= 284   138.31
+iline nops= 72 bytes_exec= 292   137.88
+exit=0
