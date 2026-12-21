@@ -1,0 +1,5 @@
+h_n0 gamma h_n0 1 2000
+h_n5 gamma h_n5 6 2000
+h_t0 gamma h_t0 1 2000
+h_t5 gamma h_t5 6 2000
+h_p0 gamma h_p0 3 10

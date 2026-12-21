@@ -1,0 +1,459 @@
+===== RUN 1  label=h_n0  target=gamma  gem5_rc=0  wall=120s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timers cyc 40202 time 201 inst 50008
+N 0 M 64 const 98.58 indep 110.89 corr 95.87 miss -0.110
+N 1 M 64 const 94.78 indep 109.49 corr 95.67 miss 0.030
+N 2 M 64 const 94.81 indep 108.83 corr 95.87 miss 0.038
+N 3 M 64 const 95.04 indep 108.96 corr 96.07 miss 0.037
+N 4 M 64 const 95.01 indep 108.93 corr 96.08 miss 0.038
+N 5 M 64 const 95.19 indep 109.21 corr 96.28 miss 0.039
+N 6 M 64 const 95.36 indep 109.40 corr 96.49 miss 0.040
+N 7 M 64 const 95.33 indep 109.88 corr 96.48 miss 0.040
+N 8 M 64 const 95.50 indep 109.58 corr 96.70 miss 0.043
+N 9 M 64 const 95.64 indep 109.74 corr 96.90 miss 0.045
+N 10 M 64 const 95.68 indep 109.76 corr 96.90 miss 0.043
+N 11 M 64 const 95.72 indep 109.85 corr 97.12 miss 0.049
+N 12 M 64 const 95.93 indep 109.41 corr 100.59 miss 0.173
+N 13 M 64 const 95.93 indep 109.50 corr 104.78 miss 0.326
+N 14 M 64 const 96.02 indep 109.94 corr 105.25 miss 0.332
+N 15 M 64 const 96.18 indep 110.72 corr 105.77 miss 0.330
+N 16 M 64 const 96.18 indep 110.15 corr 105.51 miss 0.334
+N 17 M 64 const 96.34 indep 110.32 corr 105.67 miss 0.334
+N 18 M 64 const 96.48 indep 110.45 corr 105.93 miss 0.338
+N 19 M 64 const 96.51 indep 110.43 corr 105.92 miss 0.338
+N 20 M 64 const 96.68 indep 110.49 corr 106.07 miss 0.340
+N 21 M 64 const 96.77 indep 110.70 corr 106.33 miss 0.343
+N 22 M 64 const 96.80 indep 110.69 corr 106.33 miss 0.343
+N 23 M 64 const 96.91 indep 111.32 corr 106.72 miss 0.340
+N 24 M 64 const 97.10 indep 110.98 corr 106.69 miss 0.346
+N 25 M 64 const 97.11 indep 111.02 corr 106.72 miss 0.345
+N 26 M 64 const 97.23 indep 111.20 corr 106.84 miss 0.344
+N 27 M 64 const 97.37 indep 111.34 corr 107.11 miss 0.348
+N 28 M 64 const 97.39 indep 111.35 corr 107.11 miss 0.348
+N 29 M 64 const 97.47 indep 111.49 corr 107.25 miss 0.349
+N 30 M 64 const 97.64 indep 111.66 corr 107.48 miss 0.351
+N 31 M 64 const 97.67 indep 112.12 corr 107.78 miss 0.350
+N 32 M 64 const 97.80 indep 111.75 corr 107.66 miss 0.353
+N 33 M 65 const 97.97 indep 112.02 corr 107.93 miss 0.354
+N 34 M 66 const 97.93 indep 112.37 corr 108.19 miss 0.355
+N 35 M 67 const 98.09 indep 112.57 corr 108.31 miss 0.353
+N 36 M 68 const 98.29 indep 112.79 corr 108.57 miss 0.354
+N 37 M 69 const 98.20 indep 113.28 corr 108.83 miss 0.352
+N 38 M 70 const 98.23 indep 113.11 corr 108.74 miss 0.353
+N 39 M 71 const 98.16 indep 113.81 corr 109.17 miss 0.352
+N 40 M 72 const 98.24 indep 113.60 corr 109.12 miss 0.354
+local N 40 period 2 miss 0.000 (z 92.01 ind 106.91)
+local N 40 period 3 miss 0.000 (z 92.01 ind 103.63)
+local N 40 period 4 miss 0.000 (z 92.01 ind 101.04)
+local N 40 period 5 miss 0.000 (z 92.01 ind 101.09)
+local N 40 period 6 miss 0.000 (z 92.01 ind 101.14)
+local N 40 period 7 miss 0.000 (z 92.01 ind 101.10)
+local N 40 period 8 miss 0.000 (z 92.01 ind 101.20)
+local N 40 period 9 miss 0.000 (z 92.01 ind 101.04)
+local N 40 period 10 miss 0.000 (z 92.01 ind 101.12)
+local N 40 period 11 miss 0.000 (z 92.01 ind 101.18)
+local N 40 period 12 miss 0.000 (z 92.01 ind 101.14)
+local N 40 period 13 miss 0.000 (z 92.01 ind 101.19)
+local N 40 period 14 miss 0.000 (z 92.01 ind 101.00)
+local N 40 period 15 miss 0.000 (z 92.01 ind 101.04)
+local N 40 period 16 miss 0.000 (z 92.01 ind 101.01)
+local N 40 period 17 miss 0.000 (z 92.01 ind 101.01)
+local N 40 period 18 miss 0.000 (z 92.01 ind 101.10)
+local N 40 period 19 miss 0.000 (z 92.01 ind 101.15)
+local N 40 period 20 miss 0.000 (z 92.01 ind 101.17)
+local N 40 period 40 miss 0.000 (z 92.01 ind 101.17)
+local N 40 period 80 miss 0.000 (z 92.01 ind 101.16)
+local N 40 period 160 miss 0.031 (z 92.01 ind 101.83)
+N 48 M 80 const 103.83 indep 116.34 corr 113.22 miss 0.375
+N 64 M 96 const 107.32 indep 124.05 corr 119.77 miss 0.372
+N 96 M 128 const 126.45 indep 142.16 corr 138.89 miss 0.396
+N 128 M 160 const 155.83 indep 170.94 corr 167.10 miss 0.373
+N 192 M 224 const 199.26 indep 211.82 corr 208.34 miss 0.361
+N 256 M 288 const 242.66 indep 259.21 corr 257.17 miss 0.439
+N 384 M 416 const 327.00 indep 344.65 corr 345.29 miss 0.518
+N 512 M 544 const 412.62 indep 429.82 corr 427.82 miss 0.442
+N 768 M 800 const 582.99 indep 600.03 corr 597.43 miss 0.424
+N 1024 M 1056 const 753.11 indep 770.61 corr 767.85 miss 0.421
+N -1 M 0 const 95.35 indep 99.18 corr 95.58 miss 0.029
+local N -1 period 2 miss 0.000 (z 92.01 ind 96.28)
+local N -1 period 3 miss 0.001 (z 92.01 ind 95.16)
+local N -1 period 4 miss 0.000 (z 92.01 ind 94.49)
+local N -1 period 5 miss 0.000 (z 92.01 ind 94.41)
+local N -1 period 6 miss 0.000 (z 92.01 ind 94.44)
+local N -1 period 7 miss 0.000 (z 92.01 ind 94.41)
+local N -1 period 8 miss 0.000 (z 92.01 ind 94.40)
+local N -1 period 9 miss 0.000 (z 92.01 ind 94.41)
+local N -1 period 10 miss 0.000 (z 92.01 ind 94.39)
+local N -1 period 11 miss 0.000 (z 92.01 ind 94.42)
+local N -1 period 12 miss 0.000 (z 92.01 ind 94.41)
+local N -1 period 13 miss 0.000 (z 92.01 ind 94.42)
+local N -1 period 14 miss 0.000 (z 92.01 ind 94.40)
+local N -1 period 15 miss 0.000 (z 92.01 ind 94.41)
+local N -1 period 16 miss 0.000 (z 92.01 ind 94.37)
+local N -1 period 17 miss 0.001 (z 92.01 ind 94.39)
+local N -1 period 18 miss 0.000 (z 92.01 ind 94.42)
+local N -1 period 19 miss 0.000 (z 92.01 ind 94.41)
+local N -1 period 20 miss 0.000 (z 92.01 ind 94.38)
+local N -1 period 40 miss 0.000 (z 92.01 ind 94.45)
+local N -1 period 80 miss 0.000 (z 92.01 ind 94.51)
+local N -1 period 160 miss 0.030 (z 92.01 ind 94.59)
+
+===== RUN 2  label=h_n5  target=gamma  gem5_rc=0  wall=119s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timers cyc 40900 time 205 inst 50008
+N 0 M 64 const 98.48 indep 110.89 corr 96.02 miss -0.099
+N 1 M 64 const 95.20 indep 110.42 corr 96.26 miss 0.035
+N 2 M 64 const 95.06 indep 109.27 corr 96.26 miss 0.042
+N 3 M 64 const 95.09 indep 109.25 corr 96.25 miss 0.041
+N 4 M 64 const 95.39 indep 110.16 corr 96.67 miss 0.043
+N 5 M 64 const 95.41 indep 109.63 corr 96.68 miss 0.045
+N 6 M 64 const 95.44 indep 109.54 corr 96.68 miss 0.044
+N 7 M 64 const 95.72 indep 109.85 corr 97.11 miss 0.049
+N 8 M 64 const 95.68 indep 109.91 corr 97.11 miss 0.050
+N 9 M 64 const 95.67 indep 110.11 corr 97.11 miss 0.050
+N 10 M 64 const 96.00 indep 110.27 corr 97.53 miss 0.054
+N 11 M 64 const 96.02 indep 110.23 corr 97.52 miss 0.053
+N 12 M 64 const 95.94 indep 109.89 corr 101.22 miss 0.189
+N 13 M 64 const 96.32 indep 110.08 corr 105.92 miss 0.349
+N 14 M 64 const 96.35 indep 110.45 corr 106.20 miss 0.349
+N 15 M 64 const 96.32 indep 110.48 corr 106.15 miss 0.347
+N 16 M 64 const 96.61 indep 110.82 corr 106.58 miss 0.351
+N 17 M 64 const 96.66 indep 110.98 corr 106.72 miss 0.351
+N 18 M 64 const 96.66 indep 110.77 corr 106.64 miss 0.354
+N 19 M 64 const 96.96 indep 111.17 corr 107.04 miss 0.355
+N 20 M 64 const 96.91 indep 111.66 corr 107.31 miss 0.352
+N 21 M 64 const 96.92 indep 111.24 corr 107.16 miss 0.358
+N 22 M 64 const 97.18 indep 111.50 corr 107.51 miss 0.361
+N 23 M 64 const 97.23 indep 111.49 corr 107.48 miss 0.359
+N 24 M 64 const 97.27 indep 111.44 corr 107.46 miss 0.360
+N 25 M 64 const 97.48 indep 111.92 corr 108.02 miss 0.365
+N 26 M 64 const 97.58 indep 111.83 corr 107.90 miss 0.362
+N 27 M 64 const 97.57 indep 111.80 corr 107.90 miss 0.363
+N 28 M 64 const 97.88 indep 112.62 corr 108.58 miss 0.363
+N 29 M 64 const 97.91 indep 112.32 corr 108.44 miss 0.365
+N 30 M 64 const 97.86 indep 112.09 corr 108.38 miss 0.370
+N 31 M 64 const 98.20 indep 112.48 corr 108.82 miss 0.372
+N 32 M 64 const 98.22 indep 112.38 corr 108.85 miss 0.375
+N 33 M 65 const 98.24 indep 112.53 corr 109.00 miss 0.376
+N 34 M 66 const 98.51 indep 113.29 corr 109.47 miss 0.371
+N 35 M 67 const 98.51 indep 113.25 corr 109.53 miss 0.374
+N 36 M 68 const 98.49 indep 113.78 corr 109.79 miss 0.369
+N 37 M 69 const 98.83 indep 113.81 corr 110.19 miss 0.379
+N 38 M 70 const 98.80 indep 113.56 corr 109.94 miss 0.377
+N 39 M 71 const 98.77 indep 113.49 corr 109.89 miss 0.378
+N 40 M 72 const 98.79 indep 113.97 corr 110.27 miss 0.378
+local N 40 period 2 miss 0.000 (z 92.01 ind 106.63)
+local N 40 period 3 miss 0.000 (z 92.01 ind 104.17)
+local N 40 period 4 miss 0.000 (z 92.01 ind 101.40)
+local N 40 period 5 miss 0.000 (z 92.01 ind 101.34)
+local N 40 period 6 miss 0.000 (z 92.01 ind 101.34)
+local N 40 period 7 miss 0.000 (z 92.01 ind 101.42)
+local N 40 period 8 miss 0.000 (z 92.01 ind 101.45)
+local N 40 period 9 miss 0.000 (z 92.01 ind 101.37)
+local N 40 period 10 miss 0.000 (z 92.01 ind 101.41)
+local N 40 period 11 miss 0.000 (z 92.01 ind 101.47)
+local N 40 period 12 miss 0.000 (z 92.01 ind 101.50)
+local N 40 period 13 miss 0.000 (z 92.01 ind 101.58)
+local N 40 period 14 miss 0.000 (z 92.01 ind 101.57)
+local N 40 period 15 miss 0.000 (z 92.01 ind 101.53)
+local N 40 period 16 miss 0.000 (z 92.01 ind 101.50)
+local N 40 period 17 miss 0.000 (z 92.01 ind 101.45)
+local N 40 period 18 miss 0.000 (z 92.01 ind 101.54)
+local N 40 period 19 miss 0.000 (z 92.01 ind 101.54)
+local N 40 period 20 miss 0.000 (z 92.01 ind 101.53)
+local N 40 period 40 miss 0.000 (z 92.01 ind 101.73)
+local N 40 period 80 miss 0.000 (z 92.01 ind 102.11)
+local N 40 period 160 miss 0.031 (z 92.01 ind 102.01)
+N 48 M 80 const 103.31 indep 116.75 corr 114.70 miss 0.424
+N 64 M 96 const 108.22 indep 124.65 corr 121.37 miss 0.400
+N 96 M 128 const 127.66 indep 143.92 corr 141.14 miss 0.415
+N 128 M 160 const 157.07 indep 171.21 corr 169.04 miss 0.424
+N 192 M 224 const 199.47 indep 212.01 corr 208.48 miss 0.359
+N 256 M 288 const 241.82 indep 258.17 corr 255.95 miss 0.432
+N 384 M 416 const 327.27 indep 343.49 corr 344.65 miss 0.536
+N 512 M 544 const 412.79 indep 428.41 corr 426.96 miss 0.454
+N 768 M 800 const 582.90 indep 599.08 corr 596.53 miss 0.421
+N 1024 M 1056 const 753.86 indep 770.02 corr 767.45 miss 0.421
+N -1 M 0 const 95.37 indep 99.15 corr 95.59 miss 0.028
+local N -1 period 2 miss 0.000 (z 92.01 ind 95.92)
+local N -1 period 3 miss 0.001 (z 92.01 ind 95.23)
+local N -1 period 4 miss 0.000 (z 92.01 ind 94.53)
+local N -1 period 5 miss 0.001 (z 92.01 ind 94.49)
+local N -1 period 6 miss 0.001 (z 92.01 ind 94.48)
+local N -1 period 7 miss 0.001 (z 92.01 ind 94.47)
+local N -1 period 8 miss 0.000 (z 92.01 ind 94.46)
+local N -1 period 9 miss 0.000 (z 92.01 ind 94.48)
+local N -1 period 10 miss 0.000 (z 92.01 ind 94.45)
+local N -1 period 11 miss 0.000 (z 92.01 ind 94.46)
+local N -1 period 12 miss 0.001 (z 92.01 ind 94.49)
+local N -1 period 13 miss 0.000 (z 92.01 ind 94.48)
+local N -1 period 14 miss 0.001 (z 92.01 ind 94.49)
+local N -1 period 15 miss 0.001 (z 92.01 ind 94.47)
+local N -1 period 16 miss 0.000 (z 92.01 ind 94.48)
+local N -1 period 17 miss 0.000 (z 92.01 ind 94.49)
+local N -1 period 18 miss 0.000 (z 92.01 ind 94.50)
+local N -1 period 19 miss 0.000 (z 92.01 ind 94.50)
+local N -1 period 20 miss 0.001 (z 92.01 ind 94.49)
+local N -1 period 40 miss 0.001 (z 92.01 ind 94.50)
+local N -1 period 80 miss 0.001 (z 92.01 ind 94.57)
+local N -1 period 160 miss 0.041 (z 92.01 ind 94.64)
+
+===== RUN 3  label=h_t0  target=gamma  gem5_rc=0  wall=288s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timers cyc 40202 time 201 inst 50008
+N 0 M 64 const 98.58 indep 110.89 corr 95.87 miss -0.110
+N 1 M 64 const 95.09 indep 109.81 corr 96.08 miss 0.033
+N 2 M 64 const 95.24 indep 109.24 corr 96.48 miss 0.044
+N 3 M 64 const 95.92 indep 109.92 corr 97.28 miss 0.049
+N 4 M 64 const 95.90 indep 109.86 corr 97.30 miss 0.050
+N 5 M 64 const 96.19 indep 110.21 corr 97.71 miss 0.054
+N 6 M 64 const 96.52 indep 110.57 corr 98.11 miss 0.057
+N 7 M 64 const 96.77 indep 111.34 corr 98.52 miss 0.060
+N 8 M 64 const 97.11 indep 111.27 corr 98.92 miss 0.064
+N 9 M 64 const 97.48 indep 111.55 corr 99.33 miss 0.066
+N 10 M 64 const 97.74 indep 111.86 corr 99.74 miss 0.071
+N 11 M 64 const 98.31 indep 112.15 corr 104.22 miss 0.213
+N 12 M 64 const 98.29 indep 112.31 corr 107.64 miss 0.333
+N 13 M 64 const 98.62 indep 112.13 corr 108.15 miss 0.353
+N 14 M 64 const 98.79 indep 112.53 corr 108.47 miss 0.352
+N 15 M 64 const 99.13 indep 113.29 corr 109.15 miss 0.354
+N 16 M 64 const 99.50 indep 113.22 corr 109.27 miss 0.356
+N 17 M 64 const 99.72 indep 113.41 corr 109.71 miss 0.365
+N 18 M 64 const 99.98 indep 113.71 corr 110.11 miss 0.369
+N 19 M 64 const 100.55 indep 114.36 corr 110.92 miss 0.376
+N 20 M 64 const 100.52 indep 114.38 corr 110.91 miss 0.375
+N 21 M 64 const 100.88 indep 114.62 corr 111.33 miss 0.380
+N 22 M 64 const 101.10 indep 114.93 corr 111.73 miss 0.384
+N 23 M 64 const 101.53 indep 115.76 corr 112.35 miss 0.380
+N 24 M 64 const 101.90 indep 115.64 corr 112.56 miss 0.388
+N 25 M 64 const 102.09 indep 115.92 corr 112.97 miss 0.393
+N 26 M 64 const 102.28 indep 116.16 corr 113.38 miss 0.400
+N 27 M 64 const 102.89 indep 116.84 corr 114.18 miss 0.405
+N 28 M 64 const 102.85 indep 116.75 corr 114.16 miss 0.407
+N 29 M 64 const 103.28 indep 117.12 corr 114.59 miss 0.409
+N 30 M 64 const 103.50 indep 117.41 corr 114.99 miss 0.413
+N 31 M 64 const 103.77 indep 118.11 corr 115.56 miss 0.411
+N 32 M 64 const 104.07 indep 117.97 corr 115.62 miss 0.416
+N 33 M 65 const 104.42 indep 118.38 corr 116.20 miss 0.422
+N 34 M 66 const 104.70 indep 119.07 corr 116.84 miss 0.422
+N 35 M 67 const 105.27 indep 119.63 corr 117.62 miss 0.430
+N 36 M 68 const 105.29 indep 119.66 corr 117.59 miss 0.428
+N 37 M 69 const 105.58 indep 120.41 corr 118.24 miss 0.427
+N 38 M 70 const 105.78 indep 120.82 corr 118.68 miss 0.429
+N 39 M 71 const 106.25 indep 121.74 corr 119.39 miss 0.424
+N 40 M 72 const 106.52 indep 121.89 corr 119.80 miss 0.432
+local N 40 period 2 miss 0.000 (z 92.01 ind 106.33)
+local N 40 period 3 miss 0.000 (z 92.01 ind 102.75)
+local N 40 period 4 miss 0.000 (z 92.01 ind 100.36)
+local N 40 period 5 miss 0.000 (z 92.01 ind 100.25)
+local N 40 period 6 miss 0.000 (z 92.01 ind 100.28)
+local N 40 period 7 miss 0.000 (z 92.01 ind 100.31)
+local N 40 period 8 miss 0.000 (z 92.01 ind 100.30)
+local N 40 period 9 miss 0.000 (z 92.01 ind 100.23)
+local N 40 period 10 miss 0.000 (z 92.01 ind 100.30)
+local N 40 period 11 miss 0.000 (z 92.01 ind 100.33)
+local N 40 period 12 miss 0.000 (z 92.01 ind 100.34)
+local N 40 period 13 miss 0.000 (z 92.01 ind 100.30)
+local N 40 period 14 miss 0.000 (z 92.01 ind 100.25)
+local N 40 period 15 miss 0.000 (z 92.01 ind 100.23)
+local N 40 period 16 miss 0.000 (z 92.01 ind 100.26)
+local N 40 period 17 miss 0.000 (z 92.01 ind 100.26)
+local N 40 period 18 miss 0.000 (z 92.01 ind 100.28)
+local N 40 period 19 miss 0.000 (z 92.01 ind 100.26)
+local N 40 period 20 miss 0.000 (z 92.01 ind 100.30)
+local N 40 period 40 miss 0.000 (z 92.01 ind 100.39)
+local N 40 period 80 miss 0.000 (z 92.01 ind 100.36)
+local N 40 period 160 miss 0.034 (z 92.01 ind 100.86)
+N 48 M 80 const 119.72 indep 128.28 corr 126.78 miss 0.412
+N 64 M 96 const 184.34 indep 161.85 corr 161.51 miss 0.507
+N 96 M 128 const 720.34 indep 700.30 corr 699.89 miss 0.510
+N 128 M 160 const 1263.60 indep 1247.40 corr 1247.69 miss 0.491
+N 192 M 224 const 1860.60 indep 1844.65 corr 1844.92 miss 0.492
+N 256 M 288 const 2458.10 indep 2441.91 corr 2442.17 miss 0.492
+N 384 M 416 const 3652.60 indep 3636.65 corr 3636.92 miss 0.492
+N 512 M 544 const 4847.60 indep 4831.39 corr 4831.68 miss 0.491
+N 768 M 800 const 7236.60 indep 7220.65 corr 7220.92 miss 0.492
+N 1024 M 1056 const 9626.11 indep 9609.91 corr 9610.17 miss 0.492
+N -1 M 0 const 95.52 indep 99.21 corr 95.59 miss 0.009
+local N -1 period 2 miss 0.000 (z 92.01 ind 96.30)
+local N -1 period 3 miss 0.001 (z 92.01 ind 95.14)
+local N -1 period 4 miss 0.000 (z 92.01 ind 94.49)
+local N -1 period 5 miss 0.001 (z 92.01 ind 94.44)
+local N -1 period 6 miss 0.000 (z 92.01 ind 94.43)
+local N -1 period 7 miss 0.000 (z 92.01 ind 94.45)
+local N -1 period 8 miss 0.001 (z 92.01 ind 94.43)
+local N -1 period 9 miss 0.000 (z 92.01 ind 94.47)
+local N -1 period 10 miss 0.001 (z 92.01 ind 94.43)
+local N -1 period 11 miss 0.000 (z 92.01 ind 94.45)
+local N -1 period 12 miss 0.000 (z 92.01 ind 94.43)
+local N -1 period 13 miss 0.000 (z 92.01 ind 94.39)
+local N -1 period 14 miss 0.000 (z 92.01 ind 94.41)
+local N -1 period 15 miss 0.000 (z 92.01 ind 94.42)
+local N -1 period 16 miss 0.000 (z 92.01 ind 94.39)
+local N -1 period 17 miss 0.002 (z 92.01 ind 94.39)
+local N -1 period 18 miss 0.000 (z 92.01 ind 94.47)
+local N -1 period 19 miss 0.000 (z 92.01 ind 94.43)
+local N -1 period 20 miss 0.001 (z 92.01 ind 94.38)
+local N -1 period 40 miss 0.000 (z 92.01 ind 94.44)
+local N -1 period 80 miss 0.000 (z 92.01 ind 94.50)
+local N -1 period 160 miss 0.030 (z 92.01 ind 94.58)
+
+===== RUN 4  label=h_t5  target=gamma  gem5_rc=0  wall=292s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timers cyc 40900 time 205 inst 50008
+N 0 M 64 const 98.48 indep 110.89 corr 96.02 miss -0.099
+N 1 M 64 const 95.20 indep 110.40 corr 96.26 miss 0.035
+N 2 M 64 const 95.39 indep 109.65 corr 96.68 miss 0.045
+N 3 M 64 const 95.73 indep 109.87 corr 97.11 miss 0.049
+N 4 M 64 const 95.98 indep 110.80 corr 97.53 miss 0.052
+N 5 M 64 const 96.27 indep 110.81 corr 97.96 miss 0.058
+N 6 M 64 const 96.59 indep 111.00 corr 98.38 miss 0.062
+N 7 M 64 const 96.96 indep 111.28 corr 98.82 miss 0.065
+N 8 M 64 const 97.27 indep 111.66 corr 99.23 miss 0.068
+N 9 M 64 const 97.59 indep 112.21 corr 99.65 miss 0.071
+N 10 M 64 const 97.87 indep 112.32 corr 100.08 miss 0.076
+N 11 M 64 const 98.15 indep 112.12 corr 104.20 miss 0.217
+N 12 M 64 const 98.46 indep 112.86 corr 108.30 miss 0.342
+N 13 M 64 const 98.71 indep 112.46 corr 108.62 miss 0.360
+N 14 M 64 const 99.20 indep 112.53 corr 108.89 miss 0.363
+N 15 M 64 const 99.42 indep 112.92 corr 109.27 miss 0.365
+N 16 M 64 const 99.66 indep 113.15 corr 109.73 miss 0.373
+N 17 M 64 const 99.92 indep 113.73 corr 110.30 miss 0.376
+N 18 M 64 const 100.23 indep 113.84 corr 110.57 miss 0.380
+N 19 M 64 const 100.47 indep 114.10 corr 110.97 miss 0.385
+N 20 M 64 const 100.96 indep 114.86 corr 111.65 miss 0.385
+N 21 M 64 const 101.18 indep 115.02 corr 111.97 miss 0.390
+N 22 M 64 const 101.48 indep 115.12 corr 112.26 miss 0.395
+N 23 M 64 const 101.88 indep 115.50 corr 112.67 miss 0.396
+N 24 M 64 const 102.08 indep 115.73 corr 113.11 miss 0.404
+N 25 M 64 const 102.57 indep 116.37 corr 113.64 miss 0.401
+N 26 M 64 const 102.79 indep 116.44 corr 113.96 miss 0.409
+N 27 M 64 const 103.10 indep 116.75 corr 114.38 miss 0.413
+N 28 M 64 const 103.39 indep 117.61 corr 115.05 miss 0.410
+N 29 M 64 const 103.66 indep 117.64 corr 115.38 miss 0.419
+N 30 M 64 const 104.00 indep 117.64 corr 115.58 miss 0.425
+N 31 M 64 const 104.35 indep 118.09 corr 115.98 miss 0.423
+N 32 M 64 const 104.64 indep 118.44 corr 116.48 miss 0.429
+N 33 M 65 const 104.93 indep 118.82 corr 116.88 miss 0.430
+N 34 M 66 const 105.32 indep 119.41 corr 117.56 miss 0.434
+N 35 M 67 const 105.54 indep 119.62 corr 117.98 miss 0.442
+N 36 M 68 const 105.94 indep 120.59 corr 118.67 miss 0.435
+N 37 M 69 const 106.09 indep 121.07 corr 119.19 miss 0.437
+N 38 M 70 const 106.42 indep 121.25 corr 119.48 miss 0.440
+N 39 M 71 const 106.82 indep 121.60 corr 120.01 miss 0.446
+N 40 M 72 const 107.08 indep 122.18 corr 120.72 miss 0.452
+local N 40 period 2 miss 0.000 (z 92.01 ind 106.47)
+local N 40 period 3 miss 0.000 (z 92.01 ind 103.25)
+local N 40 period 4 miss 0.000 (z 92.01 ind 100.76)
+local N 40 period 5 miss 0.000 (z 92.01 ind 100.66)
+local N 40 period 6 miss 0.000 (z 92.01 ind 100.61)
+local N 40 period 7 miss 0.000 (z 92.01 ind 100.68)
+local N 40 period 8 miss 0.000 (z 92.01 ind 100.68)
+local N 40 period 9 miss 0.000 (z 92.01 ind 100.68)
+local N 40 period 10 miss 0.000 (z 92.01 ind 100.69)
+local N 40 period 11 miss 0.000 (z 92.01 ind 100.78)
+local N 40 period 12 miss 0.000 (z 92.01 ind 100.78)
+local N 40 period 13 miss 0.000 (z 92.01 ind 100.87)
+local N 40 period 14 miss 0.000 (z 92.01 ind 100.84)
+local N 40 period 15 miss 0.000 (z 92.01 ind 100.87)
+local N 40 period 16 miss 0.000 (z 92.01 ind 100.97)
+local N 40 period 17 miss 0.000 (z 92.01 ind 100.94)
+local N 40 period 18 miss 0.000 (z 92.01 ind 100.99)
+local N 40 period 19 miss 0.000 (z 92.01 ind 100.97)
+local N 40 period 20 miss 0.000 (z 92.01 ind 100.97)
+local N 40 period 40 miss 0.000 (z 92.01 ind 101.19)
+local N 40 period 80 miss 0.000 (z 92.01 ind 101.45)
+local N 40 period 160 miss 0.034 (z 92.01 ind 101.47)
+N 48 M 80 const 119.21 indep 128.26 corr 128.20 miss 0.497
+N 64 M 96 const 184.92 indep 161.03 corr 161.43 miss 0.491
+N 96 M 128 const 720.99 indep 699.63 corr 700.19 miss 0.487
+N 128 M 160 const 1263.64 indep 1246.33 corr 1247.65 miss 0.462
+N 192 M 224 const 1861.14 indep 1843.58 corr 1844.91 miss 0.462
+N 256 M 288 const 2458.64 indep 2441.03 corr 2442.38 miss 0.462
+N 384 M 416 const 3653.14 indep 3635.58 corr 3636.91 miss 0.462
+N 512 M 544 const 4847.64 indep 4830.32 corr 4831.64 miss 0.462
+N 768 M 800 const 7237.15 indep 7219.58 corr 7220.91 miss 0.462
+N 1024 M 1056 const 9626.64 indep 9609.05 corr 9610.38 miss 0.462
+N -1 M 0 const 95.66 indep 99.34 corr 95.63 miss -0.004
+local N -1 period 2 miss -0.000 (z 92.01 ind 96.02)
+local N -1 period 3 miss 0.001 (z 92.01 ind 95.29)
+local N -1 period 4 miss 0.000 (z 92.01 ind 94.54)
+local N -1 period 5 miss 0.001 (z 92.01 ind 94.55)
+local N -1 period 6 miss 0.001 (z 92.01 ind 94.56)
+local N -1 period 7 miss 0.001 (z 92.01 ind 94.53)
+local N -1 period 8 miss 0.000 (z 92.01 ind 94.50)
+local N -1 period 9 miss 0.001 (z 92.01 ind 94.51)
+local N -1 period 10 miss 0.000 (z 92.01 ind 94.51)
+local N -1 period 11 miss 0.000 (z 92.01 ind 94.48)
+local N -1 period 12 miss 0.001 (z 92.01 ind 94.48)
+local N -1 period 13 miss 0.000 (z 92.01 ind 94.51)
+local N -1 period 14 miss 0.001 (z 92.01 ind 94.52)
+local N -1 period 15 miss 0.001 (z 92.01 ind 94.52)
+local N -1 period 16 miss 0.000 (z 92.01 ind 94.53)
+local N -1 period 17 miss 0.000 (z 92.01 ind 94.53)
+local N -1 period 18 miss 0.000 (z 92.01 ind 94.56)
+local N -1 period 19 miss 0.000 (z 92.01 ind 94.58)
+local N -1 period 20 miss 0.001 (z 92.01 ind 94.56)
+local N -1 period 40 miss 0.001 (z 92.01 ind 94.56)
+local N -1 period 80 miss 0.001 (z 92.01 ind 94.61)
+local N -1 period 160 miss 0.040 (z 92.01 ind 94.67)
+
+===== RUN 5  label=h_p0  target=gamma  gem5_rc=0  wall=21s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timers cyc 40064 time 200 inst 50008
+N 0 M 64 const 98.45 indep 110.73 corr 95.64 miss -0.114
+N 1 M 64 const 94.69 indep 108.97 corr 95.50 miss 0.028
+N 2 M 64 const 94.70 indep 108.66 corr 95.70 miss 0.036
+N 3 M 64 const 94.87 indep 108.69 corr 95.88 miss 0.037
+N 4 M 64 const 94.91 indep 108.76 corr 95.88 miss 0.035
+N 5 M 64 const 95.01 indep 108.81 corr 96.09 miss 0.039
+N 6 M 64 const 95.15 indep 108.90 corr 96.27 miss 0.041
+N 7 M 64 const 95.15 indep 109.43 corr 96.27 miss 0.039
+N 8 M 64 const 95.26 indep 109.14 corr 96.48 miss 0.044
+N 9 M 64 const 95.46 indep 109.29 corr 96.66 miss 0.044
+N 10 M 64 const 95.43 indep 109.26 corr 96.66 miss 0.045
+N -1 M 0 const 94.37 indep 98.56 corr 95.21 miss 0.100
+local N -1 period 2 miss 0.000 (z 92.01 ind 95.99)
+local N -1 period 3 miss 0.000 (z 92.01 ind 95.08)
+local N -1 period 4 miss 0.000 (z 92.01 ind 94.32)
+local N -1 period 5 miss 0.001 (z 92.01 ind 94.33)
+local N -1 period 6 miss 0.000 (z 92.01 ind 94.32)
+local N -1 period 7 miss 0.000 (z 92.01 ind 94.31)
+local N -1 period 8 miss 0.000 (z 92.01 ind 94.33)
+local N -1 period 9 miss 0.000 (z 92.01 ind 94.34)
+local N -1 period 10 miss 0.000 (z 92.01 ind 94.34)
+local N -1 period 11 miss 0.000 (z 92.01 ind 94.35)
+local N -1 period 12 miss 0.000 (z 92.01 ind 94.34)
+local N -1 period 13 miss 0.000 (z 92.01 ind 94.33)
+local N -1 period 14 miss 0.001 (z 92.01 ind 94.33)
+local N -1 period 15 miss 0.001 (z 92.01 ind 94.33)
+local N -1 period 16 miss 0.001 (z 92.01 ind 94.33)
+local N -1 period 17 miss 0.000 (z 92.01 ind 94.35)
+local N -1 period 18 miss 0.000 (z 92.01 ind 94.34)
+local N -1 period 19 miss 0.001 (z 92.01 ind 94.33)
+local N -1 period 20 miss 0.000 (z 92.01 ind 94.34)
+local N -1 period 40 miss 0.048 (z 92.01 ind 94.36)
+local N -1 period 80 miss 0.000 (z 92.01 ind 94.47)
+local N -1 period 160 miss 0.021 (z 92.01 ind 94.64)
+
+runs=5
