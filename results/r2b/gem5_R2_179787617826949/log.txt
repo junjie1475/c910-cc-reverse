@@ -1,0 +1,4 @@
+===== RUN 1  label=ras  target=alpha  gem5_rc=1  wall=1s
+----- program output
+
+runs=1
