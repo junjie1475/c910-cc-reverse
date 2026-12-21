@@ -1,0 +1,128 @@
+===== RUN 1  label=timers  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+n=1000 cyc=1051 instret=3006 time=5 ns=559
+n=10000 cyc=10033 instret=30006 time=50 ns=5050
+n=100000 cyc=100033 instret=300006 time=500 ns=50049
+
+===== RUN 2  label=ras  target=alpha  gem5_rc=0  wall=37s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+=== pass 0
+E1 D=2 total=47.5 callphase=17.5 retphase=30.0 | per-return cost, innermost(ret from f_D) first: 15 15
+E1 D=4 total=81.0 callphase=21.0 retphase=60.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15
+E1 D=8 total=145.0 callphase=25.0 retphase=120.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15
+E1 D=12 total=228.0 callphase=28.0 retphase=200.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20
+E1 D=14 total=272.0 callphase=30.0 retphase=242.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20
+E1 D=15 total=291.0 callphase=31.0 retphase=260.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20
+E1 D=16 total=314.0 callphase=34.0 retphase=280.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20
+E1 D=17 total=333.0 callphase=33.0 retphase=300.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20
+E1 D=18 total=356.0 callphase=34.0 retphase=322.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20
+E1 D=20 total=398.0 callphase=38.0 retphase=360.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=24 total=482.0 callphase=42.0 retphase=440.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=28 total=566.0 callphase=46.0 retphase=520.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=30 total=608.0 callphase=46.0 retphase=562.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=31 total=628.0 callphase=48.0 retphase=580.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=32 total=651.0 callphase=51.0 retphase=600.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=33 total=670.0 callphase=50.0 retphase=620.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=34 total=697.0 callphase=55.0 retphase=642.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=36 total=758.9 callphase=78.9 retphase=680.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=40 total=865.9 callphase=105.9 retphase=760.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=48 total=1079.9 callphase=159.9 retphase=920.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=63 total=1478.0 callphase=258.0 retphase=1220.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=64 total=1507.9 callphase=267.9 retphase=1240.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=65 total=1544.0 callphase=274.0 retphase=1270.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=66 total=1557.0 callphase=275.0 retphase=1282.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=72 total=1714.9 callphase=304.9 retphase=1410.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=96 total=2290.9 callphase=400.9 retphase=1890.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=128 total=3058.9 callphase=528.9 retphase=2530.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=160 total=3826.9 callphase=656.9 retphase=3170.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=200 total=4786.9 callphase=816.9 retphase=3970.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=240 total=5734.9 callphase=974.9 retphase=4760.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+U A:unwind-via-X     fill=rec1(X) F=300 m=4 avg=25.0 min=25 max=25 per-ret=6.25
+U B:unwind-via-X     fill=rec2(Y) F=300 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U B:unwind-via-X     fill=none F=1 m=4 avg=47.0 min=36 max=58 per-ret=11.75
+U C:ladder-fallthru  fill=rec1(X) F=300 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U D:ladder-perm      fill=rec1(X) F=300 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U E:ladder-random    fill=rec1(X) F=300 m=4 avg=64.6 min=58 max=65 per-ret=16.14
+U C:ladder-fallthru  fill=none F=1 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U D:ladder-perm      fill=none F=1 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U A:unwind-via-X     fill=rec1(X) F=300 m=8 avg=29.0 min=29 max=29 per-ret=3.62
+U B:unwind-via-X     fill=rec2(Y) F=300 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U B:unwind-via-X     fill=none F=1 m=8 avg=40.0 min=40 max=40 per-ret=5.00
+U C:ladder-fallthru  fill=rec1(X) F=300 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U D:ladder-perm      fill=rec1(X) F=300 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U E:ladder-random    fill=rec1(X) F=300 m=8 avg=112.6 min=106 max=113 per-ret=14.08
+U C:ladder-fallthru  fill=none F=1 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U D:ladder-perm      fill=none F=1 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U A:unwind-via-X     fill=rec1(X) F=300 m=16 avg=37.0 min=37 max=37 per-ret=2.31
+U B:unwind-via-X     fill=rec2(Y) F=300 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U B:unwind-via-X     fill=none F=1 m=16 avg=70.0 min=70 max=70 per-ret=4.38
+U C:ladder-fallthru  fill=rec1(X) F=300 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U D:ladder-perm      fill=rec1(X) F=300 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U E:ladder-random    fill=rec1(X) F=300 m=16 avg=208.4 min=202 max=209 per-ret=13.03
+U C:ladder-fallthru  fill=none F=1 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U D:ladder-perm      fill=none F=1 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+=== pass 1
+E1 D=2 total=48.0 callphase=18.0 retphase=30.0 | per-return cost, innermost(ret from f_D) first: 15 15
+E1 D=4 total=81.0 callphase=21.0 retphase=60.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15
+E1 D=8 total=145.0 callphase=25.0 retphase=120.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15
+E1 D=12 total=228.0 callphase=28.0 retphase=200.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20
+E1 D=14 total=272.0 callphase=30.0 retphase=242.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20
+E1 D=15 total=291.0 callphase=31.0 retphase=260.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20
+E1 D=16 total=314.0 callphase=34.0 retphase=280.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20
+E1 D=17 total=333.0 callphase=33.0 retphase=300.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20
+E1 D=18 total=356.0 callphase=34.0 retphase=322.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20
+E1 D=20 total=398.0 callphase=38.0 retphase=360.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=24 total=482.0 callphase=42.0 retphase=440.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=28 total=566.0 callphase=46.0 retphase=520.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=30 total=608.0 callphase=46.0 retphase=562.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=31 total=628.0 callphase=48.0 retphase=580.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=32 total=651.0 callphase=51.0 retphase=600.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=33 total=670.0 callphase=50.0 retphase=620.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=34 total=697.0 callphase=55.0 retphase=642.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=36 total=758.9 callphase=78.9 retphase=680.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=40 total=865.9 callphase=105.9 retphase=760.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=48 total=1079.9 callphase=159.9 retphase=920.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=63 total=1478.0 callphase=258.0 retphase=1220.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=64 total=1507.9 callphase=267.9 retphase=1240.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=65 total=1544.0 callphase=274.0 retphase=1270.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=66 total=1557.0 callphase=275.0 retphase=1282.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 22 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=72 total=1714.9 callphase=304.9 retphase=1410.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=96 total=2290.9 callphase=400.9 retphase=1890.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=128 total=3058.9 callphase=528.9 retphase=2530.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=160 total=3826.9 callphase=656.9 retphase=3170.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=200 total=4786.9 callphase=816.9 retphase=3970.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+E1 D=240 total=5734.9 callphase=974.9 retphase=4760.0 | per-return cost, innermost(ret from f_D) first: 15 15 15 15 15 15 15 15 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+U A:unwind-via-X     fill=rec1(X) F=300 m=4 avg=25.0 min=25 max=25 per-ret=6.25
+U B:unwind-via-X     fill=rec2(Y) F=300 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U B:unwind-via-X     fill=none F=1 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U C:ladder-fallthru  fill=rec1(X) F=300 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U D:ladder-perm      fill=rec1(X) F=300 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U E:ladder-random    fill=rec1(X) F=300 m=4 avg=64.6 min=58 max=65 per-ret=16.14
+U C:ladder-fallthru  fill=none F=1 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U D:ladder-perm      fill=none F=1 m=4 avg=58.0 min=58 max=58 per-ret=14.50
+U A:unwind-via-X     fill=rec1(X) F=300 m=8 avg=29.0 min=29 max=29 per-ret=3.62
+U B:unwind-via-X     fill=rec2(Y) F=300 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U B:unwind-via-X     fill=none F=1 m=8 avg=40.0 min=40 max=40 per-ret=5.00
+U C:ladder-fallthru  fill=rec1(X) F=300 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U D:ladder-perm      fill=rec1(X) F=300 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U E:ladder-random    fill=rec1(X) F=300 m=8 avg=112.5 min=106 max=113 per-ret=14.06
+U C:ladder-fallthru  fill=none F=1 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U D:ladder-perm      fill=none F=1 m=8 avg=106.0 min=106 max=106 per-ret=13.25
+U A:unwind-via-X     fill=rec1(X) F=300 m=16 avg=37.0 min=37 max=37 per-ret=2.31
+U B:unwind-via-X     fill=rec2(Y) F=300 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U B:unwind-via-X     fill=none F=1 m=16 avg=180.0 min=180 max=180 per-ret=11.25
+U C:ladder-fallthru  fill=rec1(X) F=300 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U D:ladder-perm      fill=rec1(X) F=300 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U E:ladder-random    fill=rec1(X) F=300 m=16 avg=208.4 min=202 max=209 per-ret=13.03
+U C:ladder-fallthru  fill=none F=1 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+U D:ladder-perm      fill=none F=1 m=16 avg=202.0 min=202 max=202 per-ret=12.62
+
+runs=2
