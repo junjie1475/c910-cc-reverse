@@ -1,0 +1,7 @@
+k0 alpha t0 8000 3
+k1 alpha t1 8000 3
+k2 alpha t2 8000 3
+k4 alpha t4 8000 3
+k8 alpha t8 8000 3
+k16 alpha t16 8000 3
+k32 alpha t32 8000 3
