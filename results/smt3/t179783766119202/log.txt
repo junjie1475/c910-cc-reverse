@@ -1,0 +1,47 @@
+ 07:22:55 up 6 days, 10:00,  0 user,  load average: 2.22, 1.32, 1.51
+== control: single-thread latency at combined size 2S, 12 fresh allocations each (cpu0, cpu2) ==
+cpu0 48K alone: min 3.23 med 15.02 max 52.99
+cpu0 64K alone: min 3.43 med 30.92 max 43.49
+cpu0 80K alone: min 32.60 med 36.81 max 55.83
+cpu2 48K alone: min 3.31 med 27.63 max 50.15
+cpu2 64K alone: min 27.78 med 38.61 max 46.17
+cpu2 80K alone: min 32.38 med 49.39 max 55.15
+== pairs with verified-L1-resident private buffers ==
+S=24K pair 0,1 :  cpu0 alone 3.38 (tries 1) co-run med 3.48 [3.31..7.02] alone-after 3.39 |  cpu1 alone 3.25 (tries 1) co-run med 3.31 [3.20..10.59] alone-after 3.26 |
+S=24K pair 0,2 :  cpu0 alone 3.24 (tries 1) co-run med 3.31 [3.16..3.41] alone-after 3.17 |  cpu2 alone 3.21 (tries 1) co-run med 3.27 [3.22..3.30] alone-after 3.40 |
+S=24K pair 0,3 :  cpu0 alone 3.29 (tries 1) co-run med 3.25 [3.07..7.69] alone-after 3.31 |  cpu3 alone 3.05 (tries 1) co-run med 3.29 [3.10..4.86] alone-after 3.30 |
+S=24K pair 1,2 :  cpu1 alone 3.27 (tries 1) co-run med 3.21 [3.18..4.35] alone-after 3.30 |  cpu2 alone 3.15 (tries 1) co-run med 3.23 [3.20..3.39] alone-after 3.18 |
+S=24K pair 1,3 :  cpu1 alone 3.11 (tries 1) co-run med 3.08 [3.06..3.12] alone-after 3.05 |  cpu3 alone 3.15 (tries 1) co-run med 3.27 [3.08..5.29] alone-after 3.12 |
+S=24K pair 2,3 :  cpu2 alone 3.14 (tries 1) co-run med 3.26 [3.19..7.04] alone-after 3.23 |  cpu3 alone 3.06 (tries 1) co-run med 3.35 [3.15..6.11] alone-after 3.11 |
+S=32K pair 0,1 :  cpu0 alone 3.41 (tries 4) co-run med 3.43 [3.21..5.83] alone-after 3.11 |  cpu1 alone 3.55 (tries 1) co-run med 3.21 [3.09..4.14] alone-after 3.15 |
+S=32K pair 0,2 :  cpu0 alone 3.35 (tries 1) co-run med 3.11 [3.09..3.16] alone-after 3.08 |  cpu2 alone 3.67 (tries 2) co-run med 3.12 [3.11..3.16] alone-after 3.13 |
+S=32K pair 0,3 :  cpu0 alone 3.34 (tries 2) co-run med 3.12 [3.10..3.21] alone-after 4.73 |  cpu3 alone 3.12 (tries 3) co-run med 3.11 [3.09..5.81] alone-after 3.09 |
+S=32K pair 1,2 :  cpu1 alone 3.09 (tries 2) co-run med 3.15 [3.07..3.70] alone-after 3.17 |  cpu2 alone 3.08 (tries 1) co-run med 3.19 [3.09..6.45] alone-after 3.48 |
+S=32K pair 1,3 :  cpu1 alone 3.07 (tries 1) co-run med 3.10 [3.09..3.12] alone-after 3.26 |  cpu3 alone 3.13 (tries 1) co-run med 3.09 [3.09..6.78] alone-after 3.08 |
+S=32K pair 2,3 :  cpu2 alone 3.31 (tries 1) co-run med 3.12 [3.10..3.22] alone-after 3.19 |  cpu3 alone 3.10 (tries 3) co-run med 3.16 [3.11..3.22] alone-after 3.08 |
+S=40K pair 0,1 :  cpu0 alone 3.21 (tries 7) co-run med 3.08 [3.03..3.19] alone-after 3.04 |  cpu1 alone 3.16 (tries 1) co-run med 3.03 [3.02..3.21] alone-after 3.03 |
+S=40K pair 0,2 :  cpu0 alone 3.06 (tries 1) co-run med 3.06 [3.02..3.33] alone-after 3.04 |  cpu2 alone 3.01 (tries 2) co-run med 3.07 [3.02..4.43] alone-after 3.20 |
+S=40K pair 0,3 :  cpu0 alone 3.13 (tries 3) co-run med 3.03 [3.02..3.09] alone-after 3.19 |  cpu3 alone 3.03 (tries 3) co-run med 3.03 [3.02..3.07] alone-after 3.02 |
+S=40K pair 1,2 :  cpu1 alone 3.03 (tries 1) co-run med 3.20 [3.03..8.13] alone-after 3.03 |  cpu2 alone 3.21 (tries 1) co-run med 3.30 [3.03..4.06] alone-after 3.35 |
+S=40K pair 1,3 :  cpu1 alone 3.01 (tries 2) co-run med 3.02 [3.02..3.69] alone-after 3.01 |  cpu3 alone 3.02 (tries 1) co-run med 3.03 [3.01..3.36] alone-after 3.01 |
+S=40K pair 2,3 :  cpu2 alone 3.19 (tries 2) co-run med 3.24 [3.02..3.67] alone-after 3.05 |  cpu3 alone 3.21 (tries 1) co-run med 3.21 [3.01..3.27] alone-after 3.03 |
+S=24K pair 0,1 :  cpu0 alone 3.05 (tries 1) co-run med 3.01 [3.01..3.01] alone-after 3.06 |  cpu1 alone 3.05 (tries 1) co-run med 3.01 [3.01..3.03] alone-after 3.04 |
+S=24K pair 0,2 :  cpu0 alone 3.04 (tries 1) co-run med 3.14 [3.03..3.85] alone-after 3.02 |  cpu2 alone 3.04 (tries 1) co-run med 3.03 [3.01..4.33] alone-after 3.02 |
+S=24K pair 0,3 :  cpu0 alone 3.25 (tries 1) co-run med 3.04 [3.02..3.21] alone-after 3.02 |  cpu3 alone 3.02 (tries 1) co-run med 3.03 [3.03..3.05] alone-after 3.02 |
+S=24K pair 1,2 :  cpu1 alone 3.19 (tries 1) co-run med 3.03 [3.01..3.19] alone-after 3.01 |  cpu2 alone 3.09 (tries 1) co-run med 3.02 [3.01..3.33] alone-after 3.02 |
+S=24K pair 1,3 :  cpu1 alone 3.04 (tries 1) co-run med 3.07 [3.01..3.18] alone-after 3.10 |  cpu3 alone 3.02 (tries 1) co-run med 3.19 [3.01..8.28] alone-after 3.29 |
+S=24K pair 2,3 :  cpu2 alone 3.03 (tries 1) co-run med 3.03 [3.03..3.32] alone-after 3.02 |  cpu3 alone 3.28 (tries 1) co-run med 3.02 [3.02..3.03] alone-after 3.04 |
+S=32K pair 0,1 :  cpu0 alone 3.06 (tries 1) co-run med 3.03 [3.02..3.08] alone-after 3.02 |  cpu1 alone 3.20 (tries 1) co-run med 3.03 [3.02..3.12] alone-after 3.02 |
+S=32K pair 0,2 :  cpu0 alone 3.19 (tries 1) co-run med 3.05 [3.03..3.50] alone-after 3.29 |  cpu2 alone 3.15 (tries 1) co-run med 3.04 [3.03..3.81] alone-after 3.06 |
+S=32K pair 0,3 :  cpu0 alone 3.07 (tries 1) co-run med 3.05 [3.03..3.11] alone-after 3.06 |  cpu3 alone 3.07 (tries 1) co-run med 3.03 [3.01..3.20] alone-after 3.02 |
+S=32K pair 1,2 :  cpu1 alone 3.17 (tries 1) co-run med 3.16 [3.10..3.21] alone-after 3.20 |  cpu2 alone 3.20 (tries 1) co-run med 3.16 [3.10..3.47] alone-after 3.18 |
+S=32K pair 1,3 :  cpu1 alone 3.12 (tries 1) co-run med 3.20 [3.16..3.24] alone-after 3.17 |  cpu3 alone 3.14 (tries 1) co-run med 3.22 [3.15..3.37] alone-after 3.15 |
+S=32K pair 2,3 :  cpu2 alone 3.16 (tries 1) co-run med 3.14 [3.12..3.16] alone-after 3.49 |  cpu3 alone 3.16 (tries 1) co-run med 3.13 [3.10..3.16] alone-after 3.18 |
+S=40K pair 0,1 :  cpu0 alone 3.15 (tries 1) co-run med 3.24 [3.22..3.33] alone-after 3.13 |  cpu1 alone 3.13 (tries 1) co-run med 3.22 [3.20..3.25] alone-after 3.18 |
+S=40K pair 0,2 :  cpu0 alone 3.33 (tries 4) co-run med 3.13 [3.01..3.18] alone-after 3.16 |  cpu2 alone 3.01 (tries 4) co-run med 3.03 [3.01..3.08] alone-after 3.30 |
+S=40K pair 0,3 :  cpu0 alone 3.28 (tries 1) co-run med 3.05 [3.02..3.62] alone-after 3.54 |  cpu3 alone 3.02 (tries 9) co-run med 3.19 [3.03..3.20] alone-after 3.03 |
+S=40K pair 1,2 :  cpu1 alone 3.02 (tries 2) co-run med 3.47 [3.34..3.79] alone-after 3.55 |  cpu2 alone 3.39 (tries 8) co-run med 3.49 [3.35..3.67] alone-after 3.54 |
+S=40K pair 1,3 :  cpu1 alone 3.01 (tries 2) co-run med 3.03 [3.01..3.04] alone-after 3.02 |  cpu3 alone 3.02 (tries 2) co-run med 3.03 [3.01..3.25] alone-after 3.02 |
+S=40K pair 2,3 :  cpu2 alone 3.36 (tries 6) co-run med 3.14 [3.10..3.39] alone-after 3.71 |  cpu3 alone 3.19 (tries 1) co-run med 3.12 [3.10..3.23] alone-after 3.12 |
+ 07:23:09 up 6 days, 10:00,  0 user,  load average: 2.32, 1.39, 1.53
+exit=0
