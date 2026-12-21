@@ -1,0 +1,12 @@
+ctl_none alpha probe ctl_none
+ctl_mcycle alpha probe ctl_mcycle
+cyc alpha probe cyc
+tim alpha probe tim
+ins alpha probe ins
+clk alpha probe clk
+x alpha probe x
+hpm3_31 alpha probe hpm 3 31
+hpm3 alpha probe hpm 3 3
+hpm4 alpha probe hpm 4 4
+hpm17 alpha probe hpm 17 17
+hpm31 alpha probe hpm 31 31
