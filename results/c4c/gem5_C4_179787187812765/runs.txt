@@ -1,0 +1,21 @@
+sweep alpha smt sweep 4 8 16 24 32 40 48 64 96 128 192 256 384 512 1024 2048 4096
+alive2 alpha smt alive2 8
+pp alpha smt pp 2000
+pp2 alpha smt pp 5000
+m2ilp alpha smt matrix 2 ilp 50000
+m2div alpha smt matrix 2 div 3000
+m2fdiv alpha smt matrix 2 fdiv 8000
+c_mem16 alpha smt solo2x mem 50000 16
+c_mem24 alpha smt solo2x mem 50000 24
+c_mem32 alpha smt solo2x mem 50000 32
+c_mem48 alpha smt solo2x mem 50000 48
+c_mem64 alpha smt solo2x mem 50000 64
+c_mem128 alpha smt solo2x mem 50000 128
+c_mem256 alpha smt solo2x mem 50000 256
+m2mem16 alpha smt matrix 2 mem 50000 16
+m2mem24 alpha smt matrix 2 mem 50000 24
+m2mem32 alpha smt matrix 2 mem 50000 32
+m2mem48 alpha smt matrix 2 mem 50000 48
+m2mem64 alpha smt matrix 2 mem 50000 64
+m2mem128 alpha smt matrix 2 mem 50000 128
+m2mem256 alpha smt matrix 2 mem 50000 256
