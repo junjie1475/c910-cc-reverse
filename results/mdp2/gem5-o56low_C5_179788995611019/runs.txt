@@ -1,0 +1,7 @@
+foot1 alpha m f 1
+foot2 alpha m f 23
+ss1 alpha m s 1
+ss2 alpha m s 20
+forget1 alpha m g 1
+forget2 alpha m g 9
+loop1 alpha m l 1

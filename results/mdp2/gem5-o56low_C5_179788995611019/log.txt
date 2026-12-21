@@ -1,0 +1,153 @@
+===== RUN 1  label=foot1  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+ctl cold (untouched)       n=64 min=129 p10=158 med=158 p90=186 max=608 | first: 158 158 158 186 186 158 158 158 186 158 158 186
+ctl hot (noalias, arch.)   n=64 min=20 p10=20 med=20 p90=20 max=20 | first: 20 20 20 20 20 20 20 20 20 20 20 20
+ctl alias, forced wait     n=64 min=158 p10=158 med=158 p90=186 max=776 | first: 186 158 158 158 158 186 186 186 186 158 158 158
+alias encounter 1, 16 PCs: 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+alias encounter 2, 16 PCs: 801 158 158 158 158 20 158 158 158 158 186 158 158 186 158 158
+alias encounter 3, 16 PCs: 186 186 158 158 186 511 158 158 158 158 186 158 186 186 158 158
+alias encounter 4, 16 PCs: 186 186 158 186 186 158 186 186 129 617 158 186 158 186 158 158
+alias encounter 5, 16 PCs: 158 158 158 186 158 158 158 158 158 186 158 186 158 675 158 158
+alias encounter 6, 16 PCs: 158 158 158 158 186 186 186 158 186 158 158 158 186 186 186 158
+
+===== RUN 2  label=foot2  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+ctl cold (untouched)       n=64 min=158 p10=158 med=158 p90=186 max=599 | first: 414 158 158 158 158 158 186 186 158 186 186 158
+ctl hot (noalias, arch.)   n=64 min=20 p10=20 med=20 p90=20 max=20 | first: 20 20 20 20 20 20 20 20 20 20 20 20
+ctl alias, forced wait     n=64 min=129 p10=158 med=158 p90=186 max=833 | first: 186 158 158 158 158 158 186 186 158 186 186 186
+alias encounter 1, 16 PCs: 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
+alias encounter 2, 16 PCs: 832 158 158 158 158 20 186 186 158 158 158 158 186 158 158 186
+alias encounter 3, 16 PCs: 186 186 158 158 158 482 158 158 186 158 158 158 158 186 186 186
+alias encounter 4, 16 PCs: 186 158 158 186 186 186 186 158 186 588 158 158 158 158 158 158
+alias encounter 5, 16 PCs: 186 158 158 186 186 158 158 186 158 158 158 186 158 676 158 158
+alias encounter 6, 16 PCs: 158 186 186 158 158 158 186 158 158 186 158 186 158 158 158 158
+
+===== RUN 3  label=ss1  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+== K=36 untrained
+noalias before             n=51 min=265 p10=265 med=265 p90=266 max=606 | first: 606 265 265 265 265 265 265 266 265 265 265 265
+noalias after              n=50 min=265 p10=265 med=265 p90=266 max=266 | first: 265 265 265 265 265 266 265 265 265 266 265 265
+== K=36 trained on S1
+noalias before             n=51 min=265 p10=265 med=265 p90=266 max=362 | first: 362 265 265 265 265 265 265 266 265 265 265 265
+alias S1                   n=50 min=295 p10=295 med=295 p90=295 max=304 | first: 304 295 295 295 295 295 295 295 295 295 295 295
+noalias after              n=50 min=296 p10=296 med=296 p90=297 max=297 | first: 296 296 296 296 296 297 296 296 296 297 296 296
+== K=36 trained on S2
+noalias before             n=51 min=265 p10=265 med=265 p90=266 max=521 | first: 521 265 265 265 265 265 265 266 265 265 265 265
+alias S2                   n=50 min=376 p10=376 med=376 p90=376 max=385 | first: 385 376 376 376 376 376 376 376 376 376 376 376
+noalias after              n=50 min=377 p10=377 med=377 p90=378 max=378 | first: 377 377 377 377 378 377 377 377 378 377 377 377
+== K=48 untrained
+noalias before             n=51 min=266 p10=266 med=266 p90=267 max=460 | first: 460 266 266 266 266 266 266 267 266 266 266 266
+noalias after              n=50 min=266 p10=266 med=266 p90=267 max=267 | first: 266 266 266 266 266 267 266 266 266 267 266 266
+== K=48 trained on S1
+noalias before             n=51 min=266 p10=266 med=266 p90=267 max=460 | first: 460 266 266 266 266 266 266 267 266 266 266 266
+alias S1                   n=50 min=331 p10=331 med=331 p90=331 max=340 | first: 340 331 331 331 331 331 331 331 331 331 331 331
+noalias after              n=50 min=332 p10=332 med=332 p90=333 max=333 | first: 332 332 332 332 332 333 332 332 332 333 332 332
+== K=48 trained on S2
+noalias before             n=51 min=266 p10=266 med=266 p90=267 max=584 | first: 584 266 266 266 266 266 266 267 266 266 266 266
+alias S2                   n=50 min=412 p10=412 med=412 p90=412 max=421 | first: 421 412 412 412 412 412 412 412 412 412 412 412
+noalias after              n=50 min=413 p10=413 med=413 p90=414 max=414 | first: 413 413 413 413 413 414 413 413 413 414 413 413
+
+===== RUN 4  label=ss2  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+== K=36 untrained
+noalias before             n=70 min=265 p10=265 med=265 p90=266 max=606 | first: 606 265 265 265 265 265 265 266 265 265 265 265
+noalias after              n=50 min=265 p10=265 med=265 p90=266 max=266 | first: 265 265 265 265 265 266 265 265 265 266 265 265
+== K=36 trained on S1
+noalias before             n=70 min=265 p10=265 med=265 p90=266 max=1114 | first: 1114 265 265 265 265 265 265 266 265 265 265 265
+alias S1                   n=50 min=295 p10=295 med=295 p90=295 max=304 | first: 304 295 295 295 295 295 295 295 295 295 295 295
+noalias after              n=50 min=296 p10=296 med=296 p90=297 max=297 | first: 296 296 296 296 296 297 296 296 296 297 296 296
+== K=36 trained on S2
+noalias before             n=70 min=265 p10=265 med=265 p90=266 max=486 | first: 486 265 265 265 265 265 265 266 265 265 265 265
+alias S2                   n=50 min=376 p10=376 med=376 p90=376 max=385 | first: 385 376 376 376 376 376 376 376 376 376 376 376
+noalias after              n=50 min=377 p10=377 med=377 p90=378 max=378 | first: 377 377 377 377 378 377 377 377 378 377 377 377
+== K=48 untrained
+noalias before             n=70 min=266 p10=266 med=266 p90=267 max=460 | first: 460 266 266 266 266 266 266 267 266 266 266 266
+noalias after              n=50 min=266 p10=266 med=266 p90=267 max=267 | first: 266 266 266 266 266 267 266 266 266 267 266 266
+== K=48 trained on S1
+noalias before             n=70 min=266 p10=266 med=266 p90=267 max=460 | first: 460 266 266 266 266 266 266 267 266 266 266 266
+alias S1                   n=50 min=331 p10=331 med=331 p90=331 max=340 | first: 340 331 331 331 331 331 331 331 331 331 331 331
+noalias after              n=50 min=332 p10=332 med=332 p90=333 max=333 | first: 332 332 332 332 332 333 332 332 332 333 332 332
+== K=48 trained on S2
+noalias before             n=70 min=266 p10=266 med=266 p90=267 max=619 | first: 619 266 266 266 266 266 266 267 266 266 266 266
+alias S2                   n=50 min=412 p10=412 med=412 p90=412 max=421 | first: 421 412 412 412 412 412 412 412 412 412 412 412
+noalias after              n=50 min=413 p10=413 med=413 p90=414 max=414 | first: 413 413 413 413 413 414 413 413 413 414 413 413
+
+===== RUN 5  label=forget1  target=alpha  gem5_rc=0  wall=19s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+untrained noalias=184
+after 0 filler mem ops: noalias=260
+after 8000 filler mem ops: noalias=260
+after 24000 filler mem ops: noalias=260
+after 56000 filler mem ops: noalias=260
+after 120000 filler mem ops: noalias=260
+after 248000 filler mem ops: noalias=260
+after 504000 filler mem ops: noalias=260
+after 1016000 filler mem ops: noalias=260
+after 2040000 filler mem ops: noalias=260
+after 4088000 filler mem ops: noalias=260
+after 8184000 filler mem ops: noalias=260
+after 16376000 filler mem ops: noalias=260
+after int printf: 260
+61.3 double printf
+after double printf: 260
+
+===== RUN 6  label=forget2  target=alpha  gem5_rc=0  wall=19s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+untrained noalias=184
+after 0 filler mem ops: noalias=260
+after 8000 filler mem ops: noalias=260
+after 24000 filler mem ops: noalias=260
+after 56000 filler mem ops: noalias=260
+after 120000 filler mem ops: noalias=260
+after 248000 filler mem ops: noalias=260
+after 504000 filler mem ops: noalias=260
+after 1016000 filler mem ops: noalias=260
+after 2040000 filler mem ops: noalias=260
+after 4088000 filler mem ops: noalias=260
+after 8184000 filler mem ops: noalias=260
+after 16376000 filler mem ops: noalias=260
+after int printf: 260
+61.3 double printf
+after double printf: 260
+
+===== RUN 7  label=loop1  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+loop D4 rep0 cyc/iter: noalias=83.6 alias=158.1 noalias-after=159.1 dep-noalias=160.5 dep-alias=159.1
+loop D4 rep1 cyc/iter: noalias=159.1 alias=158.1 noalias-after=159.1 dep-noalias=160.0 dep-alias=159.0
+loop D4 rep2 cyc/iter: noalias=159.1 alias=158.1 noalias-after=159.1 dep-noalias=160.0 dep-alias=159.0
+loop D8 rep0 cyc/iter: noalias=163.5 alias=238.1 noalias-after=239.1 dep-noalias=240.7 dep-alias=239.1
+loop D8 rep1 cyc/iter: noalias=239.1 alias=238.0 noalias-after=239.0 dep-noalias=240.1 dep-alias=239.0
+loop D8 rep2 cyc/iter: noalias=239.0 alias=238.0 noalias-after=239.0 dep-noalias=240.1 dep-alias=239.0
+loop D12 rep0 cyc/iter: noalias=243.3 alias=318.1 noalias-after=319.1 dep-noalias=320.4 dep-alias=319.1
+loop D12 rep1 cyc/iter: noalias=319.1 alias=318.0 noalias-after=319.0 dep-noalias=320.0 dep-alias=319.0
+loop D12 rep2 cyc/iter: noalias=319.0 alias=318.0 noalias-after=319.0 dep-noalias=320.0 dep-alias=319.0
+
+runs=7
