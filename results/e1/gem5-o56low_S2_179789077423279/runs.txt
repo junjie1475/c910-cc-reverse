@@ -1,0 +1,16 @@
+DT_cold alpha t D T 0
+DT_main alpha t D T 7
+DN_cold alpha t D N 0
+DN_main alpha t D N 7
+DR_cold alpha t D R 0
+DR_main alpha t D R 7
+Jx_cold alpha t J x 0
+Jx_main alpha t J x 7
+Ix_cold alpha t I x 0
+Ix_main alpha t I x 7
+Nx_cold alpha t N x 0
+Nx_main alpha t N x 7
+Hx_cold alpha t H x 0
+Hx_main alpha t H x 7
+Rx_cold alpha t R x 0
+Rx_main alpha t R x 7
