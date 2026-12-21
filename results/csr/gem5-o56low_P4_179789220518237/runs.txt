@@ -1,0 +1,10 @@
+none_l0   alpha gadget_0 42 180 60 90 20 0 0
+fcsr_l0   alpha gadget_1 42 180 60 90 20 0 0
+fflags_l0 alpha gadget_2 42 180 60 90 20 0 0
+frm_l0    alpha gadget_3 42 180 60 90 20 0 0
+cycle_l0  alpha gadget_4 42 180 60 90 20 0 0
+none_l200   alpha gadget_0 42 180 60 90 20 200 0
+fcsr_l200   alpha gadget_1 42 180 60 90 20 200 0
+fflags_l200 alpha gadget_2 42 180 60 90 20 200 0
+frm_l200    alpha gadget_3 42 180 60 90 20 200 0
+cycle_l200  alpha gadget_4 42 180 60 90 20 200 0
