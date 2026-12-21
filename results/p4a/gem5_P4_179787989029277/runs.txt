@@ -1,0 +1,13 @@
+timers alpha probe timers
+cbotest alpha probe cbotest
+evcal alpha probe evcal
+none alpha probe none 90 8
+noload alpha probe noload 90 8
+arch alpha probe arch 90 8
+fcsr alpha probe fcsr 90 8
+fflags alpha probe fflags 90 8
+frm alpha probe frm 90 8
+nop alpha probe nop 90 8
+after alpha probe after 90 8
+cycle alpha probe cycle 90 8
+fence alpha probe fence 90 8
