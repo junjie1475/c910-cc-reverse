@@ -1,0 +1,22 @@
+probe alpha md probe
+A0_al0 alpha md A 0 0 32768 64 cyc
+A0_al1 alpha md A 0 1 32768 64 cyc
+A8_al0 alpha md A 8 0 32768 64 cyc
+A8_al1 alpha md A 8 1 32768 64 cyc
+A32_al0 alpha md A 32 0 32768 64 cyc
+A32_al1 alpha md A 32 1 32768 64 cyc
+B0_al0 alpha md B 0 0 32768 64 cyc
+C0_al0 alpha md C 0 0 32768 64 cyc
+B8_al0 alpha md B 8 0 32768 64 cyc
+C8_al0 alpha md C 8 0 32768 64 cyc
+B32_al0 alpha md B 32 0 32768 64 cyc
+C32_al0 alpha md C 32 0 32768 64 cyc
+A32_al2 alpha md A 32 2 32768 64 cyc
+A32_al16 alpha md A 32 16 32768 64 cyc
+A32_al256 alpha md A 32 256 32768 64 cyc
+A32_al4096 alpha md A 32 4096 32768 64 cyc
+A8_al256 alpha md A 8 256 32768 64 cyc
+A32_al0_ns alpha md A 32 0 32768 64 ns
+A32_al1_ns alpha md A 32 1 32768 64 ns
+A32_al0_rep alpha md A 32 0 32768 64 cyc
+A32_al1_rep alpha md A 32 1 32768 64 cyc
