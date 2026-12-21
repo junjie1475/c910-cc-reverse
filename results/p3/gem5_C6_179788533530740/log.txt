@@ -1,0 +1,61 @@
+===== RUN 1  label=probe_indep_asc  target=alpha  gem5_rc=0  wall=347s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+probe tm=0 dir=+1 stride=64 T=16 : d+0=10.0/10.1 d+1=153.3/155.0 d+4=156.1/155.5 d+8=153.3/154.8 d-2=152.3/155.7
+probe tm=0 dir=+1 stride=128 T=16 : d+0=10.3/10.3 d+1=163.9/158.0 d+4=165.8/160.4 d+8=160.8/160.9 d-2=156.1/156.0
+probe tm=0 dir=+1 stride=256 T=16 : d+0=11.5/11.9 d+1=158.8/159.8 d+4=158.8/158.1 d+8=157.3/156.1 d-2=161.8/155.2
+probe tm=0 dir=+1 stride=1024 T=16 : d+0=10.2/10.2 d+1=153.9/154.6 d+4=156.6/154.1 d+8=159.2/155.1 d-2=156.4/149.1
+probe tm=0 dir=+1 stride=4096 T=16 : d+0=10.2/10.2 d+1=158.7/158.6 d+4=164.4/164.3 d+8=159.9/160.3 d-2=154.6/154.0
+probeT tm=0 dir=+1 stride=64 T=0 : d+0=NA d+1=143.6/131.6 d+4=143.5/138.2 d+8=141.9/133.4
+probeT tm=0 dir=+1 stride=64 T=1 : d+0=3.2/3.2 d+1=142.8/135.5 d+4=154.3/144.1 d+8=148.7/149.7
+probeT tm=0 dir=+1 stride=64 T=32 : d+0=13.7/13.7 d+1=159.0/160.3 d+4=165.6/164.6 d+8=160.7/163.1
+
+===== RUN 2  label=probe_indep_desc  target=alpha  gem5_rc=0  wall=343s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+probe tm=0 dir=-1 stride=64 T=16 : d+0=10.0/9.9 d+1=162.2/156.1 d+4=163.4/162.1 d+8=164.5/162.8 d-2=155.2/160.1
+probe tm=0 dir=-1 stride=128 T=16 : d+0=10.6/10.3 d+1=163.6/158.8 d+4=156.5/156.6 d+8=155.4/156.3 d-2=160.6/163.8
+probe tm=0 dir=-1 stride=256 T=16 : d+0=11.2/11.6 d+1=157.2/155.9 d+4=154.6/154.7 d+8=154.4/160.1 d-2=165.9/159.0
+probe tm=0 dir=-1 stride=1024 T=16 : d+0=10.3/10.2 d+1=157.5/153.4 d+4=153.0/155.5 d+8=151.0/157.4 d-2=149.2/149.4
+probe tm=0 dir=-1 stride=4096 T=16 : d+0=10.2/10.2 d+1=154.9/160.2 d+4=153.9/154.3 d+8=159.0/157.9 d-2=159.3/158.1
+probeT tm=0 dir=-1 stride=64 T=0 : d+0=NA d+1=149.4/136.2 d+4=135.0/133.7 d+8=143.9/130.5
+probeT tm=0 dir=-1 stride=64 T=1 : d+0=3.2/3.2 d+1=145.2/140.8 d+4=146.9/144.2 d+8=144.6/143.8
+probeT tm=0 dir=-1 stride=64 T=32 : d+0=13.7/13.9 d+1=157.4/163.3 d+4=157.3/162.8 d+8=156.6/157.4
+
+===== RUN 3  label=probe_chase_asc  target=alpha  gem5_rc=0  wall=380s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+probe tm=1 dir=+1 stride=64 T=16 : d+0=10.6/10.4 d+1=155.8/154.0 d+4=161.2/155.5 d+8=155.3/158.2 d-2=154.7/156.3
+probe tm=1 dir=+1 stride=128 T=16 : d+0=10.4/9.9 d+1=156.3/158.3 d+4=164.6/165.4 d+8=161.0/162.4 d-2=158.0/158.9
+probe tm=1 dir=+1 stride=256 T=16 : d+0=9.9/11.6 d+1=157.9/157.5 d+4=158.6/156.6 d+8=157.1/155.5 d-2=156.9/155.1
+probe tm=1 dir=+1 stride=1024 T=16 : d+0=10.2/10.2 d+1=154.4/153.5 d+4=154.8/154.5 d+8=153.4/154.7 d-2=148.9/155.2
+probe tm=1 dir=+1 stride=4096 T=16 : d+0=10.2/10.2 d+1=159.7/156.4 d+4=157.6/160.1 d+8=158.4/163.0 d-2=158.9/157.4
+probeT tm=1 dir=+1 stride=64 T=0 : d+0=NA d+1=150.8/132.1 d+4=141.2/140.2 d+8=141.9/132.5
+probeT tm=1 dir=+1 stride=64 T=1 : d+0=3.2/3.2 d+1=143.7/134.4 d+4=149.1/142.1 d+8=146.9/146.8
+probeT tm=1 dir=+1 stride=64 T=32 : d+0=13.3/13.6 d+1=163.4/163.0 d+4=160.5/161.1 d+8=161.4/165.9
+
+===== RUN 4  label=probe_chase_desc  target=alpha  gem5_rc=0  wall=378s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+probe tm=1 dir=-1 stride=64 T=16 : d+0=10.7/10.4 d+1=155.9/157.0 d+4=157.6/157.4 d+8=157.4/155.2 d-2=155.9/154.8
+probe tm=1 dir=-1 stride=128 T=16 : d+0=10.2/10.7 d+1=164.5/163.8 d+4=156.5/158.2 d+8=158.5/161.4 d-2=159.1/159.6
+probe tm=1 dir=-1 stride=256 T=16 : d+0=11.3/11.6 d+1=157.3/157.1 d+4=154.0/154.4 d+8=156.0/154.8 d-2=160.0/159.4
+probe tm=1 dir=-1 stride=1024 T=16 : d+0=10.2/10.2 d+1=151.1/154.7 d+4=150.5/150.7 d+8=149.8/160.2 d-2=150.7/156.1
+probe tm=1 dir=-1 stride=4096 T=16 : d+0=10.2/10.2 d+1=155.0/153.8 d+4=154.4/152.9 d+8=153.3/152.2 d-2=155.7/161.6
+probeT tm=1 dir=-1 stride=64 T=0 : d+0=NA d+1=143.2/136.4 d+4=135.8/137.5 d+8=148.6/136.3
+probeT tm=1 dir=-1 stride=64 T=1 : d+0=3.2/3.2 d+1=149.1/139.5 d+4=142.8/142.2 d+8=144.5/143.0
+probeT tm=1 dir=-1 stride=64 T=32 : d+0=13.6/14.0 d+1=164.7/163.5 d+4=156.2/158.6 d+8=156.8/157.9
+
+runs=4
