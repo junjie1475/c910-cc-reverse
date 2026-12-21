@@ -1,0 +1,1056 @@
+===== RUN 1  label=cal  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+arena 0x4000000000000000
+n=0 cyc 36 inst 6 time 0
+n=500 cyc 2055 inst 2506 time 10
+n=1000 cyc 4035 inst 5006 time 20
+beq T off8: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off8: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off8: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off8: 17 12 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off10: 17 12 12 12 12 14 12 12 12 12 14 12 12 14
+beq T off10: 17 17 12 12 12 14 12 12 12 12 14 12 12 14
+beq T off10: 17 12 12 12 12 14 12 12 12 12 14 12 12 14
+beq T off10: 17 17 12 12 12 14 12 12 12 12 14 12 12 14
+beq T off24: 17 12 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+beq T off40: 18 13 13 13 13 13 13 13 13 13 13 13 13 13
+beq T off40: 18 13 13 13 13 13 13 13 13 13 13 13 13 13
+beq T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+beq T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+j T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off10: 12 12 12 12 12 14 12 12 12 12 14 12 12 14
+j T off10: 12 12 12 12 12 14 12 12 12 12 14 12 12 14
+j T off10: 12 12 12 12 12 14 12 12 12 12 14 12 12 14
+j T off10: 12 12 12 12 12 14 12 12 12 12 14 12 12 14
+j T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+j T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+j T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+j T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+j T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+jr T off8: 17 17 12 12 14 12 14 12 14 12 14 12 14 12
+jr T off8: 17 17 12 12 14 12 14 12 14 12 14 12 14 12
+jr T off8: 17 17 12 12 14 12 14 12 14 12 14 12 14 12
+jr T off8: 17 17 12 12 14 12 14 12 14 12 14 12 14 12
+jr T off10: 17 17 12 12 12 12 12 14 12 12 14 12 12 12
+jr T off10: 17 17 12 12 12 12 12 14 12 12 14 12 12 12
+jr T off10: 17 17 12 12 12 12 12 14 12 12 14 12 12 12
+jr T off10: 17 17 12 12 12 12 12 14 12 12 14 12 12 12
+jr T off24: 17 16 12 12 12 12 12 12 12 12 12 12 12 12
+jr T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jr T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jr T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jr T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+jr T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+jr T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+jr T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+jalr_ra T off8: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off8: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off8: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off8: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off10: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off10: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off10: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off10: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off24: 17 16 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off24: 17 17 12 12 12 12 12 12 12 12 12 12 12 12
+jalr_ra T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+jalr_ra T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+jalr_ra T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+jalr_ra T off40: 18 18 13 13 13 13 13 13 13 13 13 13 13 13
+nop T off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+nop T off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+nop T off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+nop T off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+nop T off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+nop T off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+jal_t0 T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off8: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off10: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off10: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off10: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off10: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off24: 12 12 12 12 12 12 12 12 12 12 12 12 12 12
+jal_t0 T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+jal_t0 T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+jal_t0 T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+jal_t0 T off40: 13 13 13 13 13 13 13 13 13 13 13 13 13 13
+beq NT off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off8: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+beq NT off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+beq NT off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+beq NT off10: 13 13 13 13 15 13 13 15 15 13 13 15 15 13
+beq NT off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off24: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+beq NT off40: 13 13 13 13 13 13 15 13 13 15 13 13 13 13
+
+===== RUN 2  label=stride_beq24  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+arena 0x4000000000000000
+s6 N1 avg 12.0 min 12 max 12 slow 0
+s6 N2 avg 12.0 min 12 max 12 slow 0
+s6 N3 avg 12.0 min 12 max 12 slow 0
+s6 N4 avg 12.0 min 12 max 12 slow 0
+s6 N5 avg 12.0 min 12 max 12 slow 0
+s6 N6 avg 12.0 min 12 max 12 slow 0
+s6 N8 avg 12.0 min 12 max 12 slow 0
+s6 N9 avg 13.0 min 12 max 17 slow 2
+s6 N12 avg 15.2 min 12 max 17 slow 8
+s6 N16 avg 17.0 min 17 max 17 slow 0
+s6 N17 avg 17.0 min 17 max 17 slow 0
+s6 N24 avg 17.0 min 17 max 17 slow 0
+s6 N32 avg 17.0 min 16 max 17 slow 0
+s6 N48 avg 17.0 min 17 max 17 slow 0
+s6 N64 avg 17.0 min 17 max 17 slow 0
+s7 N1 avg 12.0 min 12 max 12 slow 0
+s7 N2 avg 12.0 min 12 max 12 slow 0
+s7 N3 avg 12.0 min 12 max 12 slow 0
+s7 N4 avg 12.0 min 12 max 12 slow 0
+s7 N5 avg 14.0 min 12 max 17 slow 2
+s7 N6 avg 15.2 min 12 max 17 slow 4
+s7 N8 avg 17.0 min 17 max 17 slow 0
+s7 N9 avg 16.9 min 16 max 17 slow 0
+s7 N12 avg 17.0 min 17 max 17 slow 0
+s7 N16 avg 16.9 min 16 max 17 slow 0
+s7 N17 avg 17.0 min 17 max 17 slow 0
+s7 N24 avg 17.0 min 17 max 17 slow 0
+s7 N32 avg 17.0 min 17 max 17 slow 0
+s7 N48 avg 17.0 min 17 max 17 slow 0
+s7 N64 avg 17.0 min 17 max 17 slow 0
+s8 N1 avg 12.0 min 12 max 12 slow 0
+s8 N2 avg 12.0 min 12 max 12 slow 0
+s8 N3 avg 15.0 min 12 max 17 slow 2
+s8 N4 avg 16.8 min 16 max 17 slow 0
+s8 N5 avg 16.8 min 16 max 17 slow 0
+s8 N6 avg 17.0 min 17 max 17 slow 0
+s8 N8 avg 17.0 min 17 max 17 slow 0
+s8 N9 avg 17.0 min 17 max 17 slow 0
+s8 N12 avg 17.0 min 17 max 17 slow 0
+s8 N16 avg 17.0 min 17 max 17 slow 0
+s8 N17 avg 17.0 min 17 max 17 slow 0
+s8 N24 avg 17.0 min 17 max 17 slow 0
+s8 N32 avg 17.0 min 17 max 17 slow 0
+s8 N48 avg 17.0 min 17 max 17 slow 0
+s8 N64 avg 17.0 min 17 max 17 slow 0
+s9 N1 avg 12.0 min 12 max 12 slow 0
+s9 N2 avg 17.0 min 17 max 17 slow 0
+s9 N3 avg 17.0 min 17 max 17 slow 0
+s9 N4 avg 17.0 min 17 max 17 slow 0
+s9 N5 avg 17.0 min 17 max 17 slow 0
+s9 N6 avg 17.0 min 17 max 17 slow 0
+s9 N8 avg 17.0 min 17 max 17 slow 0
+s9 N9 avg 17.0 min 17 max 17 slow 0
+s9 N12 avg 17.0 min 17 max 17 slow 0
+s9 N16 avg 17.0 min 17 max 17 slow 0
+s9 N17 avg 17.0 min 17 max 17 slow 0
+s9 N24 avg 17.0 min 17 max 17 slow 0
+s9 N32 avg 17.0 min 17 max 17 slow 0
+s9 N48 avg 17.0 min 17 max 17 slow 0
+s9 N64 avg 17.0 min 17 max 17 slow 0
+s10 N1 avg 12.0 min 12 max 12 slow 0
+s10 N2 avg 17.0 min 17 max 17 slow 0
+s10 N3 avg 17.0 min 17 max 17 slow 0
+s10 N4 avg 17.0 min 17 max 17 slow 0
+s10 N5 avg 16.8 min 16 max 17 slow 0
+s10 N6 avg 16.5 min 16 max 17 slow 0
+s10 N8 avg 16.5 min 16 max 17 slow 0
+s10 N9 avg 16.6 min 16 max 17 slow 0
+s10 N12 avg 16.5 min 16 max 17 slow 0
+s10 N16 avg 16.5 min 16 max 17 slow 0
+s10 N17 avg 16.5 min 16 max 17 slow 0
+s10 N24 avg 16.5 min 16 max 17 slow 0
+s10 N32 avg 16.5 min 16 max 17 slow 0
+s10 N48 avg 16.5 min 16 max 17 slow 0
+s10 N64 avg 16.5 min 16 max 17 slow 0
+s11 N1 avg 12.0 min 12 max 12 slow 0
+s11 N2 avg 17.0 min 17 max 17 slow 0
+s11 N3 avg 17.0 min 17 max 17 slow 0
+s11 N4 avg 17.0 min 17 max 17 slow 0
+s11 N5 avg 17.0 min 17 max 17 slow 0
+s11 N6 avg 17.0 min 17 max 17 slow 0
+s11 N8 avg 17.0 min 17 max 17 slow 0
+s11 N9 avg 17.0 min 17 max 17 slow 0
+s11 N12 avg 17.0 min 17 max 17 slow 0
+s11 N16 avg 17.0 min 17 max 17 slow 0
+s11 N17 avg 17.0 min 17 max 17 slow 0
+s11 N24 avg 17.0 min 17 max 17 slow 0
+s11 N32 avg 17.0 min 17 max 17 slow 0
+s11 N48 avg 17.0 min 17 max 17 slow 0
+s11 N64 avg 17.0 min 17 max 17 slow 0
+s12 N1 avg 12.0 min 12 max 12 slow 0
+s12 N2 avg 17.0 min 17 max 17 slow 0
+s12 N3 avg 17.0 min 17 max 17 slow 0
+s12 N4 avg 17.0 min 17 max 17 slow 0
+s12 N5 avg 17.0 min 17 max 17 slow 0
+s12 N6 avg 17.0 min 17 max 17 slow 0
+s12 N8 avg 17.0 min 17 max 17 slow 0
+s12 N9 avg 17.0 min 17 max 17 slow 0
+s12 N12 avg 17.0 min 17 max 17 slow 0
+s12 N16 avg 17.0 min 17 max 17 slow 0
+s12 N17 avg 17.0 min 17 max 17 slow 0
+s12 N24 avg 17.0 min 17 max 17 slow 0
+s12 N32 avg 17.0 min 17 max 17 slow 0
+s12 N48 avg 17.0 min 17 max 17 slow 0
+s12 N64 avg 17.0 min 17 max 17 slow 0
+s13 N1 avg 12.0 min 12 max 12 slow 0
+s13 N2 avg 17.0 min 17 max 17 slow 0
+s13 N3 avg 17.0 min 17 max 17 slow 0
+s13 N4 avg 17.0 min 17 max 17 slow 0
+s13 N5 avg 17.0 min 17 max 17 slow 0
+s13 N6 avg 17.0 min 17 max 17 slow 0
+s13 N8 avg 17.0 min 17 max 17 slow 0
+s13 N9 avg 17.0 min 17 max 17 slow 0
+s13 N12 avg 17.0 min 17 max 17 slow 0
+s13 N16 avg 17.0 min 17 max 17 slow 0
+s13 N17 avg 17.0 min 17 max 17 slow 0
+s13 N24 avg 17.0 min 17 max 17 slow 0
+s13 N32 avg 17.0 min 17 max 17 slow 0
+s13 N48 avg 17.0 min 17 max 17 slow 0
+s13 N64 avg 17.0 min 17 max 17 slow 0
+s14 N1 avg 12.0 min 12 max 12 slow 0
+s14 N2 avg 17.0 min 17 max 17 slow 0
+s14 N3 avg 17.0 min 17 max 17 slow 0
+s14 N4 avg 17.0 min 17 max 17 slow 0
+s14 N5 avg 17.0 min 17 max 17 slow 0
+s14 N6 avg 17.0 min 17 max 17 slow 0
+s14 N8 avg 17.0 min 17 max 17 slow 0
+s14 N9 avg 17.0 min 17 max 17 slow 0
+s14 N12 avg 17.0 min 17 max 17 slow 0
+s14 N16 avg 17.0 min 17 max 17 slow 0
+s14 N17 avg 17.0 min 17 max 17 slow 0
+s14 N24 avg 17.0 min 17 max 17 slow 0
+s14 N32 avg 17.0 min 17 max 17 slow 0
+s14 N48 avg 17.0 min 17 max 17 slow 0
+s14 N64 avg 17.0 min 17 max 17 slow 0
+s15 N1 avg 12.0 min 12 max 12 slow 0
+s15 N2 avg 17.0 min 17 max 17 slow 0
+s15 N3 avg 17.0 min 17 max 17 slow 0
+s15 N4 avg 17.0 min 17 max 17 slow 0
+s15 N5 avg 17.0 min 17 max 17 slow 0
+s15 N6 avg 17.0 min 17 max 17 slow 0
+s15 N8 avg 17.0 min 17 max 17 slow 0
+s15 N9 avg 17.0 min 17 max 17 slow 0
+s15 N12 avg 17.0 min 17 max 17 slow 0
+s15 N16 avg 17.0 min 17 max 17 slow 0
+s15 N17 avg 17.0 min 17 max 17 slow 0
+s15 N24 avg 17.0 min 17 max 17 slow 0
+s15 N32 avg 17.0 min 17 max 17 slow 0
+s15 N48 avg 17.0 min 17 max 17 slow 0
+s15 N64 avg 17.0 min 17 max 17 slow 0
+s16 N1 avg 12.0 min 12 max 12 slow 0
+s16 N2 avg 17.0 min 17 max 17 slow 0
+s16 N3 avg 17.0 min 17 max 17 slow 0
+s16 N4 avg 17.0 min 17 max 17 slow 0
+s16 N5 avg 17.0 min 17 max 17 slow 0
+s16 N6 avg 17.0 min 17 max 17 slow 0
+s16 N8 avg 17.0 min 17 max 17 slow 0
+s16 N9 avg 17.0 min 17 max 17 slow 0
+s16 N12 avg 17.0 min 17 max 17 slow 0
+s16 N16 avg 17.0 min 17 max 17 slow 0
+s16 N17 avg 17.0 min 17 max 17 slow 0
+s16 N24 avg 17.0 min 17 max 17 slow 0
+s16 N32 avg 17.0 min 17 max 17 slow 0
+s16 N48 avg 17.0 min 17 max 17 slow 0
+s16 N64 avg 17.0 min 17 max 17 slow 0
+s17 N1 avg 12.0 min 12 max 12 slow 0
+s17 N2 avg 17.0 min 17 max 17 slow 0
+s17 N3 avg 17.0 min 17 max 17 slow 0
+s17 N4 avg 17.0 min 17 max 17 slow 0
+s17 N5 avg 17.0 min 17 max 17 slow 0
+s17 N6 avg 17.0 min 17 max 17 slow 0
+s17 N8 avg 17.0 min 17 max 17 slow 0
+s17 N9 avg 17.0 min 17 max 17 slow 0
+s17 N12 avg 17.0 min 17 max 17 slow 0
+s17 N16 avg 17.0 min 17 max 17 slow 0
+s17 N17 avg 17.0 min 17 max 17 slow 0
+s17 N24 avg 17.0 min 17 max 17 slow 0
+s17 N32 avg 17.0 min 17 max 17 slow 0
+s17 N48 avg 17.0 min 17 max 17 slow 0
+s17 N64 avg 17.0 min 17 max 17 slow 0
+s18 N1 avg 12.0 min 12 max 12 slow 0
+s18 N2 avg 17.0 min 17 max 17 slow 0
+s18 N3 avg 17.0 min 17 max 17 slow 0
+s18 N4 avg 17.0 min 17 max 17 slow 0
+s18 N5 avg 17.0 min 17 max 17 slow 0
+s18 N6 avg 17.0 min 17 max 17 slow 0
+s18 N8 avg 17.0 min 17 max 17 slow 0
+s18 N9 avg 17.0 min 17 max 17 slow 0
+s18 N12 avg 17.0 min 17 max 17 slow 0
+s18 N16 avg 17.0 min 17 max 17 slow 0
+s18 N17 avg 17.0 min 17 max 17 slow 0
+s18 N24 avg 17.0 min 17 max 17 slow 0
+s18 N32 avg 17.0 min 17 max 17 slow 0
+s18 N48 avg 17.0 min 17 max 17 slow 0
+s18 N64 avg 17.0 min 17 max 17 slow 0
+s19 N1 avg 12.0 min 12 max 12 slow 0
+s19 N2 avg 17.0 min 17 max 17 slow 0
+s19 N3 avg 17.0 min 17 max 17 slow 0
+s19 N4 avg 17.0 min 17 max 17 slow 0
+s19 N5 avg 17.0 min 17 max 17 slow 0
+s19 N6 avg 17.0 min 17 max 17 slow 0
+s19 N8 avg 17.0 min 17 max 17 slow 0
+s19 N9 avg 17.0 min 17 max 17 slow 0
+s19 N12 avg 17.0 min 17 max 17 slow 0
+s19 N16 avg 17.0 min 17 max 17 slow 0
+s19 N17 avg 17.0 min 17 max 17 slow 0
+s19 N24 avg 17.0 min 17 max 17 slow 0
+s19 N32 avg 17.0 min 17 max 17 slow 0
+s19 N48 avg 17.0 min 17 max 17 slow 0
+s19 N64 avg 17.0 min 17 max 17 slow 0
+s20 N1 avg 12.0 min 12 max 12 slow 0
+s20 N2 avg 17.0 min 17 max 17 slow 0
+s20 N3 avg 17.0 min 17 max 17 slow 0
+s20 N4 avg 17.0 min 17 max 17 slow 0
+s20 N5 avg 17.0 min 17 max 17 slow 0
+s20 N6 avg 17.0 min 17 max 17 slow 0
+s20 N8 avg 17.0 min 17 max 17 slow 0
+s20 N9 avg 17.0 min 17 max 17 slow 0
+s20 N12 avg 17.0 min 17 max 17 slow 0
+s20 N16 avg 17.0 min 17 max 17 slow 0
+s20 N17 avg 17.0 min 17 max 17 slow 0
+s20 N24 avg 17.0 min 17 max 17 slow 0
+s20 N32 avg 17.0 min 17 max 17 slow 0
+s20 N48 avg 17.0 min 17 max 17 slow 0
+s20 N64 avg 17.0 min 17 max 17 slow 0
+
+===== RUN 3  label=stride_beq8  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+arena 0x4000000000000000
+s6 N1 avg 12.0 min 12 max 12 slow 0
+s6 N2 avg 12.0 min 12 max 12 slow 0
+s6 N3 avg 12.0 min 12 max 12 slow 0
+s6 N4 avg 12.0 min 12 max 12 slow 0
+s6 N5 avg 12.0 min 12 max 12 slow 0
+s6 N6 avg 12.3 min 12 max 14 slow 0
+s6 N8 avg 12.2 min 12 max 14 slow 0
+s6 N9 avg 13.2 min 12 max 17 slow 2
+s6 N12 avg 15.4 min 12 max 19 slow 8
+s6 N16 avg 17.0 min 17 max 17 slow 0
+s6 N17 avg 17.0 min 17 max 17 slow 0
+s6 N24 avg 17.0 min 17 max 17 slow 0
+s6 N32 avg 17.0 min 16 max 17 slow 0
+s6 N48 avg 17.0 min 17 max 17 slow 0
+s6 N64 avg 17.0 min 17 max 17 slow 0
+s7 N1 avg 12.0 min 12 max 12 slow 0
+s7 N2 avg 12.0 min 12 max 12 slow 0
+s7 N3 avg 12.0 min 12 max 12 slow 0
+s7 N4 avg 12.0 min 12 max 12 slow 0
+s7 N5 avg 14.0 min 12 max 17 slow 2
+s7 N6 avg 15.2 min 12 max 17 slow 4
+s7 N8 avg 17.0 min 17 max 17 slow 0
+s7 N9 avg 16.9 min 16 max 17 slow 0
+s7 N12 avg 17.0 min 17 max 17 slow 0
+s7 N16 avg 16.9 min 16 max 17 slow 0
+s7 N17 avg 17.0 min 17 max 17 slow 0
+s7 N24 avg 17.0 min 17 max 17 slow 0
+s7 N32 avg 17.0 min 17 max 17 slow 0
+s7 N48 avg 17.0 min 17 max 17 slow 0
+s7 N64 avg 17.0 min 17 max 17 slow 0
+s8 N1 avg 12.0 min 12 max 12 slow 0
+s8 N2 avg 12.0 min 12 max 12 slow 0
+s8 N3 avg 15.0 min 12 max 17 slow 2
+s8 N4 avg 16.8 min 16 max 17 slow 0
+s8 N5 avg 16.8 min 16 max 17 slow 0
+s8 N6 avg 17.0 min 17 max 17 slow 0
+s8 N8 avg 17.0 min 17 max 17 slow 0
+s8 N9 avg 17.0 min 17 max 17 slow 0
+s8 N12 avg 17.0 min 17 max 17 slow 0
+s8 N16 avg 17.0 min 17 max 17 slow 0
+s8 N17 avg 17.0 min 17 max 17 slow 0
+s8 N24 avg 17.0 min 17 max 17 slow 0
+s8 N32 avg 17.0 min 17 max 17 slow 0
+s8 N48 avg 17.0 min 17 max 17 slow 0
+s8 N64 avg 17.0 min 17 max 17 slow 0
+s9 N1 avg 12.0 min 12 max 12 slow 0
+s9 N2 avg 17.0 min 17 max 17 slow 0
+s9 N3 avg 17.0 min 17 max 17 slow 0
+s9 N4 avg 17.0 min 17 max 17 slow 0
+s9 N5 avg 17.0 min 17 max 17 slow 0
+s9 N6 avg 17.0 min 17 max 17 slow 0
+s9 N8 avg 17.0 min 17 max 17 slow 0
+s9 N9 avg 17.0 min 17 max 17 slow 0
+s9 N12 avg 17.0 min 17 max 17 slow 0
+s9 N16 avg 17.0 min 17 max 17 slow 0
+s9 N17 avg 17.0 min 17 max 17 slow 0
+s9 N24 avg 17.0 min 17 max 17 slow 0
+s9 N32 avg 17.0 min 17 max 17 slow 0
+s9 N48 avg 17.0 min 17 max 17 slow 0
+s9 N64 avg 17.0 min 17 max 17 slow 0
+s10 N1 avg 12.0 min 12 max 12 slow 0
+s10 N2 avg 17.0 min 17 max 17 slow 0
+s10 N3 avg 17.0 min 17 max 17 slow 0
+s10 N4 avg 17.0 min 17 max 17 slow 0
+s10 N5 avg 16.8 min 16 max 17 slow 0
+s10 N6 avg 16.5 min 16 max 17 slow 0
+s10 N8 avg 16.5 min 16 max 17 slow 0
+s10 N9 avg 16.6 min 16 max 17 slow 0
+s10 N12 avg 16.5 min 16 max 17 slow 0
+s10 N16 avg 16.5 min 16 max 17 slow 0
+s10 N17 avg 16.5 min 16 max 17 slow 0
+s10 N24 avg 16.5 min 16 max 17 slow 0
+s10 N32 avg 16.5 min 16 max 17 slow 0
+s10 N48 avg 16.5 min 16 max 17 slow 0
+s10 N64 avg 16.5 min 16 max 17 slow 0
+s11 N1 avg 12.0 min 12 max 12 slow 0
+s11 N2 avg 17.0 min 17 max 17 slow 0
+s11 N3 avg 17.0 min 17 max 17 slow 0
+s11 N4 avg 17.0 min 17 max 17 slow 0
+s11 N5 avg 17.0 min 17 max 17 slow 0
+s11 N6 avg 17.0 min 17 max 17 slow 0
+s11 N8 avg 17.0 min 17 max 17 slow 0
+s11 N9 avg 17.0 min 17 max 17 slow 0
+s11 N12 avg 17.0 min 17 max 17 slow 0
+s11 N16 avg 17.0 min 17 max 17 slow 0
+s11 N17 avg 17.0 min 17 max 17 slow 0
+s11 N24 avg 17.0 min 17 max 17 slow 0
+s11 N32 avg 17.0 min 17 max 17 slow 0
+s11 N48 avg 17.0 min 17 max 17 slow 0
+s11 N64 avg 17.0 min 17 max 17 slow 0
+s12 N1 avg 12.0 min 12 max 12 slow 0
+s12 N2 avg 17.0 min 17 max 17 slow 0
+s12 N3 avg 17.0 min 17 max 17 slow 0
+s12 N4 avg 17.0 min 17 max 17 slow 0
+s12 N5 avg 17.0 min 17 max 17 slow 0
+s12 N6 avg 17.0 min 17 max 17 slow 0
+s12 N8 avg 17.0 min 17 max 17 slow 0
+s12 N9 avg 17.0 min 17 max 17 slow 0
+s12 N12 avg 17.0 min 17 max 17 slow 0
+s12 N16 avg 17.0 min 17 max 17 slow 0
+s12 N17 avg 17.0 min 17 max 17 slow 0
+s12 N24 avg 17.0 min 17 max 17 slow 0
+s12 N32 avg 17.0 min 17 max 17 slow 0
+s12 N48 avg 17.0 min 17 max 17 slow 0
+s12 N64 avg 17.0 min 17 max 17 slow 0
+s13 N1 avg 12.0 min 12 max 12 slow 0
+s13 N2 avg 17.0 min 17 max 17 slow 0
+s13 N3 avg 17.0 min 17 max 17 slow 0
+s13 N4 avg 17.0 min 17 max 17 slow 0
+s13 N5 avg 17.0 min 17 max 17 slow 0
+s13 N6 avg 17.0 min 17 max 17 slow 0
+s13 N8 avg 17.0 min 17 max 17 slow 0
+s13 N9 avg 17.0 min 17 max 17 slow 0
+s13 N12 avg 17.0 min 17 max 17 slow 0
+s13 N16 avg 17.0 min 17 max 17 slow 0
+s13 N17 avg 17.0 min 17 max 17 slow 0
+s13 N24 avg 17.0 min 17 max 17 slow 0
+s13 N32 avg 17.0 min 17 max 17 slow 0
+s13 N48 avg 17.0 min 17 max 17 slow 0
+s13 N64 avg 17.0 min 17 max 17 slow 0
+s14 N1 avg 12.0 min 12 max 12 slow 0
+s14 N2 avg 17.0 min 17 max 17 slow 0
+s14 N3 avg 17.0 min 17 max 17 slow 0
+s14 N4 avg 17.0 min 17 max 17 slow 0
+s14 N5 avg 17.0 min 17 max 17 slow 0
+s14 N6 avg 17.0 min 17 max 17 slow 0
+s14 N8 avg 17.0 min 17 max 17 slow 0
+s14 N9 avg 17.0 min 17 max 17 slow 0
+s14 N12 avg 17.0 min 17 max 17 slow 0
+s14 N16 avg 17.0 min 17 max 17 slow 0
+s14 N17 avg 17.0 min 17 max 17 slow 0
+s14 N24 avg 17.0 min 17 max 17 slow 0
+s14 N32 avg 17.0 min 17 max 17 slow 0
+s14 N48 avg 17.0 min 17 max 17 slow 0
+s14 N64 avg 17.0 min 17 max 17 slow 0
+s15 N1 avg 12.0 min 12 max 12 slow 0
+s15 N2 avg 17.0 min 17 max 17 slow 0
+s15 N3 avg 17.0 min 17 max 17 slow 0
+s15 N4 avg 17.0 min 17 max 17 slow 0
+s15 N5 avg 17.0 min 17 max 17 slow 0
+s15 N6 avg 17.0 min 17 max 17 slow 0
+s15 N8 avg 17.0 min 17 max 17 slow 0
+s15 N9 avg 17.0 min 17 max 17 slow 0
+s15 N12 avg 17.0 min 17 max 17 slow 0
+s15 N16 avg 17.0 min 17 max 17 slow 0
+s15 N17 avg 17.0 min 17 max 17 slow 0
+s15 N24 avg 17.0 min 17 max 17 slow 0
+s15 N32 avg 17.0 min 17 max 17 slow 0
+s15 N48 avg 17.0 min 17 max 17 slow 0
+s15 N64 avg 17.0 min 17 max 17 slow 0
+s16 N1 avg 12.0 min 12 max 12 slow 0
+s16 N2 avg 17.0 min 17 max 17 slow 0
+s16 N3 avg 17.0 min 17 max 17 slow 0
+s16 N4 avg 17.0 min 17 max 17 slow 0
+s16 N5 avg 17.0 min 17 max 17 slow 0
+s16 N6 avg 17.0 min 17 max 17 slow 0
+s16 N8 avg 17.0 min 17 max 17 slow 0
+s16 N9 avg 17.0 min 17 max 17 slow 0
+s16 N12 avg 17.0 min 17 max 17 slow 0
+s16 N16 avg 17.0 min 17 max 17 slow 0
+s16 N17 avg 17.0 min 17 max 17 slow 0
+s16 N24 avg 17.0 min 17 max 17 slow 0
+s16 N32 avg 17.0 min 17 max 17 slow 0
+s16 N48 avg 17.0 min 17 max 17 slow 0
+s16 N64 avg 17.0 min 17 max 17 slow 0
+s17 N1 avg 12.0 min 12 max 12 slow 0
+s17 N2 avg 17.0 min 17 max 17 slow 0
+s17 N3 avg 17.0 min 17 max 17 slow 0
+s17 N4 avg 17.0 min 17 max 17 slow 0
+s17 N5 avg 17.0 min 17 max 17 slow 0
+s17 N6 avg 17.0 min 17 max 17 slow 0
+s17 N8 avg 17.0 min 17 max 17 slow 0
+s17 N9 avg 17.0 min 17 max 17 slow 0
+s17 N12 avg 17.0 min 17 max 17 slow 0
+s17 N16 avg 17.0 min 17 max 17 slow 0
+s17 N17 avg 17.0 min 17 max 17 slow 0
+s17 N24 avg 17.0 min 17 max 17 slow 0
+s17 N32 avg 17.0 min 17 max 17 slow 0
+s17 N48 avg 17.0 min 17 max 17 slow 0
+s17 N64 avg 17.0 min 17 max 17 slow 0
+s18 N1 avg 12.0 min 12 max 12 slow 0
+s18 N2 avg 17.0 min 17 max 17 slow 0
+s18 N3 avg 17.0 min 17 max 17 slow 0
+s18 N4 avg 17.0 min 17 max 17 slow 0
+s18 N5 avg 17.0 min 17 max 17 slow 0
+s18 N6 avg 17.0 min 17 max 17 slow 0
+s18 N8 avg 17.0 min 17 max 17 slow 0
+s18 N9 avg 17.0 min 17 max 17 slow 0
+s18 N12 avg 17.0 min 17 max 17 slow 0
+s18 N16 avg 17.0 min 17 max 17 slow 0
+s18 N17 avg 17.0 min 17 max 17 slow 0
+s18 N24 avg 17.0 min 17 max 17 slow 0
+s18 N32 avg 17.0 min 17 max 17 slow 0
+s18 N48 avg 17.0 min 17 max 17 slow 0
+s18 N64 avg 17.0 min 17 max 17 slow 0
+s19 N1 avg 12.0 min 12 max 12 slow 0
+s19 N2 avg 17.0 min 17 max 17 slow 0
+s19 N3 avg 17.0 min 17 max 17 slow 0
+s19 N4 avg 17.0 min 17 max 17 slow 0
+s19 N5 avg 17.0 min 17 max 17 slow 0
+s19 N6 avg 17.0 min 17 max 17 slow 0
+s19 N8 avg 17.0 min 17 max 17 slow 0
+s19 N9 avg 17.0 min 17 max 17 slow 0
+s19 N12 avg 17.0 min 17 max 17 slow 0
+s19 N16 avg 17.0 min 17 max 17 slow 0
+s19 N17 avg 17.0 min 17 max 17 slow 0
+s19 N24 avg 17.0 min 17 max 17 slow 0
+s19 N32 avg 17.0 min 17 max 17 slow 0
+s19 N48 avg 17.0 min 17 max 17 slow 0
+s19 N64 avg 17.0 min 17 max 17 slow 0
+s20 N1 avg 12.0 min 12 max 12 slow 0
+s20 N2 avg 17.0 min 17 max 17 slow 0
+s20 N3 avg 17.0 min 17 max 17 slow 0
+s20 N4 avg 17.0 min 17 max 17 slow 0
+s20 N5 avg 17.0 min 17 max 17 slow 0
+s20 N6 avg 17.0 min 17 max 17 slow 0
+s20 N8 avg 17.0 min 17 max 17 slow 0
+s20 N9 avg 17.0 min 17 max 17 slow 0
+s20 N12 avg 17.0 min 17 max 17 slow 0
+s20 N16 avg 17.0 min 17 max 17 slow 0
+s20 N17 avg 17.0 min 17 max 17 slow 0
+s20 N24 avg 17.0 min 17 max 17 slow 0
+s20 N32 avg 17.0 min 17 max 17 slow 0
+s20 N48 avg 17.0 min 17 max 17 slow 0
+s20 N64 avg 17.0 min 17 max 17 slow 0
+
+===== RUN 4  label=stride_j40  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+arena 0x4000000000000000
+s6 N1 avg 13.0 min 13 max 13 slow 0
+s6 N2 avg 13.0 min 13 max 13 slow 0
+s6 N3 avg 13.7 min 13 max 15 slow 0
+s6 N4 avg 13.5 min 13 max 15 slow 0
+s6 N5 avg 13.4 min 13 max 15 slow 0
+s6 N6 avg 13.7 min 13 max 15 slow 0
+s6 N8 avg 13.5 min 13 max 15 slow 0
+s6 N9 avg 13.1 min 13 max 14 slow 0
+s6 N12 avg 13.5 min 13 max 15 slow 0
+s6 N16 avg 13.6 min 13 max 15 slow 0
+s6 N17 avg 13.5 min 13 max 14 slow 0
+s6 N24 avg 13.5 min 13 max 15 slow 0
+s6 N32 avg 13.4 min 13 max 14 slow 0
+s6 N48 avg 13.5 min 13 max 14 slow 0
+s6 N64 avg 13.5 min 13 max 14 slow 0
+s7 N1 avg 13.0 min 13 max 13 slow 0
+s7 N2 avg 13.0 min 13 max 13 slow 0
+s7 N3 avg 13.7 min 13 max 15 slow 0
+s7 N4 avg 13.5 min 13 max 15 slow 0
+s7 N5 avg 13.2 min 13 max 14 slow 0
+s7 N6 avg 13.5 min 13 max 15 slow 0
+s7 N8 avg 13.5 min 13 max 14 slow 0
+s7 N9 avg 13.4 min 13 max 14 slow 0
+s7 N12 avg 13.6 min 13 max 15 slow 0
+s7 N16 avg 13.5 min 13 max 14 slow 0
+s7 N17 avg 13.5 min 13 max 14 slow 0
+s7 N24 avg 13.5 min 13 max 14 slow 0
+s7 N32 avg 13.5 min 13 max 14 slow 0
+s7 N48 avg 13.2 min 13 max 15 slow 0
+s7 N64 avg 13.0 min 13 max 14 slow 0
+s8 N1 avg 13.0 min 13 max 13 slow 0
+s8 N2 avg 13.0 min 13 max 13 slow 0
+s8 N3 avg 13.3 min 13 max 14 slow 0
+s8 N4 avg 13.5 min 13 max 14 slow 0
+s8 N5 avg 13.2 min 13 max 14 slow 0
+s8 N6 avg 13.5 min 13 max 15 slow 0
+s8 N8 avg 13.4 min 13 max 14 slow 0
+s8 N9 avg 13.4 min 13 max 14 slow 0
+s8 N12 avg 13.5 min 13 max 14 slow 0
+s8 N16 avg 13.4 min 13 max 14 slow 0
+s8 N17 avg 13.4 min 13 max 14 slow 0
+s8 N24 avg 13.2 min 13 max 15 slow 0
+s8 N32 avg 13.0 min 13 max 14 slow 0
+s8 N48 avg 13.0 min 13 max 13 slow 0
+s8 N64 avg 13.0 min 13 max 13 slow 0
+s9 N1 avg 13.0 min 13 max 13 slow 0
+s9 N2 avg 13.0 min 13 max 13 slow 0
+s9 N3 avg 13.3 min 13 max 14 slow 0
+s9 N4 avg 13.5 min 13 max 14 slow 0
+s9 N5 avg 13.2 min 13 max 14 slow 0
+s9 N6 avg 13.5 min 13 max 14 slow 0
+s9 N8 avg 13.5 min 13 max 14 slow 0
+s9 N9 avg 13.3 min 13 max 14 slow 0
+s9 N12 avg 13.3 min 13 max 15 slow 0
+s9 N16 avg 13.1 min 13 max 14 slow 0
+s9 N17 avg 13.0 min 13 max 13 slow 0
+s9 N24 avg 13.0 min 13 max 13 slow 0
+s9 N32 avg 13.0 min 13 max 13 slow 0
+s9 N48 avg 13.0 min 13 max 13 slow 0
+s9 N64 avg 13.0 min 13 max 13 slow 0
+s10 N1 avg 13.0 min 13 max 13 slow 0
+s10 N2 avg 13.0 min 13 max 13 slow 0
+s10 N3 avg 13.3 min 13 max 14 slow 0
+s10 N4 avg 13.5 min 13 max 14 slow 0
+s10 N5 avg 13.2 min 13 max 14 slow 0
+s10 N6 avg 13.5 min 13 max 15 slow 0
+s10 N8 avg 13.1 min 13 max 14 slow 0
+s10 N9 avg 13.0 min 13 max 13 slow 0
+s10 N12 avg 13.0 min 13 max 13 slow 0
+s10 N16 avg 13.0 min 13 max 13 slow 0
+s10 N17 avg 13.0 min 13 max 13 slow 0
+s10 N24 avg 13.0 min 13 max 13 slow 0
+s10 N32 avg 13.0 min 13 max 13 slow 0
+s10 N48 avg 13.0 min 13 max 13 slow 0
+s10 N64 avg 13.0 min 13 max 13 slow 0
+s11 N1 avg 13.0 min 13 max 13 slow 0
+s11 N2 avg 13.0 min 13 max 13 slow 0
+s11 N3 avg 13.0 min 13 max 13 slow 0
+s11 N4 avg 13.2 min 13 max 14 slow 0
+s11 N5 avg 13.0 min 13 max 13 slow 0
+s11 N6 avg 13.0 min 13 max 13 slow 0
+s11 N8 avg 13.0 min 13 max 13 slow 0
+s11 N9 avg 13.0 min 13 max 13 slow 0
+s11 N12 avg 13.0 min 13 max 13 slow 0
+s11 N16 avg 13.0 min 13 max 13 slow 0
+s11 N17 avg 13.0 min 13 max 13 slow 0
+s11 N24 avg 13.0 min 13 max 13 slow 0
+s11 N32 avg 13.0 min 13 max 13 slow 0
+s11 N48 avg 13.0 min 13 max 13 slow 0
+s11 N64 avg 13.0 min 13 max 13 slow 0
+s12 N1 avg 13.0 min 13 max 13 slow 0
+s12 N2 avg 13.0 min 13 max 13 slow 0
+s12 N3 avg 13.0 min 13 max 13 slow 0
+s12 N4 avg 13.0 min 13 max 13 slow 0
+s12 N5 avg 13.0 min 13 max 13 slow 0
+s12 N6 avg 13.0 min 13 max 13 slow 0
+s12 N8 avg 13.0 min 13 max 13 slow 0
+s12 N9 avg 13.0 min 13 max 13 slow 0
+s12 N12 avg 13.0 min 13 max 13 slow 0
+s12 N16 avg 13.0 min 13 max 13 slow 0
+s12 N17 avg 13.0 min 13 max 13 slow 0
+s12 N24 avg 13.0 min 13 max 13 slow 0
+s12 N32 avg 13.0 min 13 max 13 slow 0
+s12 N48 avg 13.0 min 13 max 13 slow 0
+s12 N64 avg 13.0 min 13 max 13 slow 0
+s13 N1 avg 13.0 min 13 max 13 slow 0
+s13 N2 avg 13.0 min 13 max 13 slow 0
+s13 N3 avg 13.0 min 13 max 13 slow 0
+s13 N4 avg 13.0 min 13 max 13 slow 0
+s13 N5 avg 13.0 min 13 max 13 slow 0
+s13 N6 avg 13.0 min 13 max 13 slow 0
+s13 N8 avg 13.0 min 13 max 13 slow 0
+s13 N9 avg 13.0 min 13 max 13 slow 0
+s13 N12 avg 13.0 min 13 max 13 slow 0
+s13 N16 avg 13.0 min 13 max 13 slow 0
+s13 N17 avg 13.0 min 13 max 13 slow 0
+s13 N24 avg 13.0 min 13 max 13 slow 0
+s13 N32 avg 13.0 min 13 max 13 slow 0
+s13 N48 avg 13.0 min 13 max 13 slow 0
+s13 N64 avg 13.0 min 13 max 13 slow 0
+s14 N1 avg 13.0 min 13 max 13 slow 0
+s14 N2 avg 13.0 min 13 max 13 slow 0
+s14 N3 avg 13.0 min 13 max 13 slow 0
+s14 N4 avg 13.0 min 13 max 13 slow 0
+s14 N5 avg 13.0 min 13 max 13 slow 0
+s14 N6 avg 13.0 min 13 max 13 slow 0
+s14 N8 avg 13.0 min 13 max 13 slow 0
+s14 N9 avg 13.0 min 13 max 13 slow 0
+s14 N12 avg 13.0 min 13 max 13 slow 0
+s14 N16 avg 13.0 min 13 max 13 slow 0
+s14 N17 avg 13.0 min 13 max 13 slow 0
+s14 N24 avg 13.0 min 13 max 13 slow 0
+s14 N32 avg 13.0 min 13 max 13 slow 0
+s14 N48 avg 13.0 min 13 max 13 slow 0
+s14 N64 avg 13.0 min 13 max 13 slow 0
+s15 N1 avg 13.0 min 13 max 13 slow 0
+s15 N2 avg 13.0 min 13 max 13 slow 0
+s15 N3 avg 13.0 min 13 max 13 slow 0
+s15 N4 avg 13.0 min 13 max 13 slow 0
+s15 N5 avg 13.0 min 13 max 13 slow 0
+s15 N6 avg 13.0 min 13 max 13 slow 0
+s15 N8 avg 13.0 min 13 max 13 slow 0
+s15 N9 avg 13.0 min 13 max 13 slow 0
+s15 N12 avg 13.0 min 13 max 13 slow 0
+s15 N16 avg 13.0 min 13 max 13 slow 0
+s15 N17 avg 13.0 min 13 max 13 slow 0
+s15 N24 avg 13.0 min 13 max 13 slow 0
+s15 N32 avg 13.0 min 13 max 13 slow 0
+s15 N48 avg 13.0 min 13 max 13 slow 0
+s15 N64 avg 13.0 min 13 max 13 slow 0
+s16 N1 avg 13.0 min 13 max 13 slow 0
+s16 N2 avg 13.0 min 13 max 13 slow 0
+s16 N3 avg 13.0 min 13 max 13 slow 0
+s16 N4 avg 13.0 min 13 max 13 slow 0
+s16 N5 avg 13.0 min 13 max 13 slow 0
+s16 N6 avg 13.0 min 13 max 13 slow 0
+s16 N8 avg 13.0 min 13 max 13 slow 0
+s16 N9 avg 13.0 min 13 max 13 slow 0
+s16 N12 avg 13.0 min 13 max 13 slow 0
+s16 N16 avg 13.0 min 13 max 13 slow 0
+s16 N17 avg 13.0 min 13 max 13 slow 0
+s16 N24 avg 13.0 min 13 max 13 slow 0
+s16 N32 avg 13.0 min 13 max 13 slow 0
+s16 N48 avg 13.0 min 13 max 13 slow 0
+s16 N64 avg 13.0 min 13 max 13 slow 0
+s17 N1 avg 13.0 min 13 max 13 slow 0
+s17 N2 avg 13.0 min 13 max 13 slow 0
+s17 N3 avg 13.0 min 13 max 13 slow 0
+s17 N4 avg 13.0 min 13 max 13 slow 0
+s17 N5 avg 13.0 min 13 max 13 slow 0
+s17 N6 avg 13.0 min 13 max 13 slow 0
+s17 N8 avg 13.0 min 13 max 13 slow 0
+s17 N9 avg 13.0 min 13 max 13 slow 0
+s17 N12 avg 13.0 min 13 max 13 slow 0
+s17 N16 avg 13.0 min 13 max 13 slow 0
+s17 N17 avg 13.0 min 13 max 13 slow 0
+s17 N24 avg 13.0 min 13 max 13 slow 0
+s17 N32 avg 13.0 min 13 max 13 slow 0
+s17 N48 avg 13.0 min 13 max 13 slow 0
+s17 N64 avg 13.0 min 13 max 13 slow 0
+s18 N1 avg 13.0 min 13 max 13 slow 0
+s18 N2 avg 13.0 min 13 max 13 slow 0
+s18 N3 avg 13.0 min 13 max 13 slow 0
+s18 N4 avg 13.0 min 13 max 13 slow 0
+s18 N5 avg 13.0 min 13 max 13 slow 0
+s18 N6 avg 13.0 min 13 max 13 slow 0
+s18 N8 avg 13.0 min 13 max 13 slow 0
+s18 N9 avg 13.0 min 13 max 13 slow 0
+s18 N12 avg 13.0 min 13 max 13 slow 0
+s18 N16 avg 13.0 min 13 max 13 slow 0
+s18 N17 avg 13.0 min 13 max 13 slow 0
+s18 N24 avg 13.0 min 13 max 13 slow 0
+s18 N32 avg 13.0 min 13 max 13 slow 0
+s18 N48 avg 13.0 min 13 max 13 slow 0
+s18 N64 avg 13.0 min 13 max 13 slow 0
+s19 N1 avg 13.0 min 13 max 13 slow 0
+s19 N2 avg 13.0 min 13 max 13 slow 0
+s19 N3 avg 13.0 min 13 max 13 slow 0
+s19 N4 avg 13.0 min 13 max 13 slow 0
+s19 N5 avg 13.0 min 13 max 13 slow 0
+s19 N6 avg 13.0 min 13 max 13 slow 0
+s19 N8 avg 13.0 min 13 max 13 slow 0
+s19 N9 avg 13.0 min 13 max 13 slow 0
+s19 N12 avg 13.0 min 13 max 13 slow 0
+s19 N16 avg 13.0 min 13 max 13 slow 0
+s19 N17 avg 13.0 min 13 max 13 slow 0
+s19 N24 avg 13.0 min 13 max 13 slow 0
+s19 N32 avg 13.0 min 13 max 13 slow 0
+s19 N48 avg 13.0 min 13 max 13 slow 0
+s19 N64 avg 13.0 min 13 max 13 slow 0
+s20 N1 avg 13.0 min 13 max 13 slow 0
+s20 N2 avg 13.0 min 13 max 13 slow 0
+s20 N3 avg 13.0 min 13 max 13 slow 0
+s20 N4 avg 13.0 min 13 max 13 slow 0
+s20 N5 avg 13.0 min 13 max 13 slow 0
+s20 N6 avg 13.0 min 13 max 13 slow 0
+s20 N8 avg 13.0 min 13 max 13 slow 0
+s20 N9 avg 13.0 min 13 max 13 slow 0
+s20 N12 avg 13.0 min 13 max 13 slow 0
+s20 N16 avg 13.0 min 13 max 13 slow 0
+s20 N17 avg 13.0 min 13 max 13 slow 0
+s20 N24 avg 13.0 min 13 max 13 slow 0
+s20 N32 avg 13.0 min 13 max 13 slow 0
+s20 N48 avg 13.0 min 13 max 13 slow 0
+s20 N64 avg 13.0 min 13 max 13 slow 0
+
+===== RUN 5  label=stride_nop  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+arena 0x4000000000000000
+s6 N1 avg 13.0 min 13 max 13 slow 0
+s6 N2 avg 13.0 min 13 max 13 slow 0
+s6 N3 avg 13.0 min 13 max 13 slow 0
+s6 N4 avg 13.0 min 13 max 13 slow 0
+s6 N5 avg 13.0 min 13 max 13 slow 0
+s6 N6 avg 13.7 min 13 max 15 slow 0
+s6 N8 avg 13.5 min 13 max 15 slow 0
+s6 N9 avg 13.4 min 13 max 15 slow 0
+s6 N12 avg 13.3 min 13 max 15 slow 0
+s6 N16 avg 13.5 min 13 max 15 slow 0
+s6 N17 avg 13.5 min 13 max 15 slow 0
+s6 N24 avg 13.3 min 13 max 15 slow 0
+s6 N32 avg 13.4 min 13 max 15 slow 0
+s6 N48 avg 13.5 min 13 max 15 slow 0
+s6 N64 avg 13.5 min 13 max 15 slow 0
+s7 N1 avg 13.0 min 13 max 13 slow 0
+s7 N2 avg 13.0 min 13 max 13 slow 0
+s7 N3 avg 13.0 min 13 max 13 slow 0
+s7 N4 avg 13.0 min 13 max 13 slow 0
+s7 N5 avg 13.4 min 13 max 15 slow 0
+s7 N6 avg 13.7 min 13 max 15 slow 0
+s7 N8 avg 13.5 min 13 max 15 slow 0
+s7 N9 avg 13.4 min 13 max 15 slow 0
+s7 N12 avg 13.3 min 13 max 15 slow 0
+s7 N16 avg 13.5 min 13 max 15 slow 0
+s7 N17 avg 13.5 min 13 max 15 slow 0
+s7 N24 avg 13.5 min 13 max 15 slow 0
+s7 N32 avg 13.5 min 13 max 15 slow 0
+s7 N48 avg 13.2 min 13 max 15 slow 0
+s7 N64 avg 13.0 min 13 max 13 slow 0
+s8 N1 avg 13.0 min 13 max 13 slow 0
+s8 N2 avg 13.0 min 13 max 13 slow 0
+s8 N3 avg 13.0 min 13 max 13 slow 0
+s8 N4 avg 13.0 min 13 max 13 slow 0
+s8 N5 avg 13.0 min 13 max 13 slow 0
+s8 N6 avg 13.3 min 13 max 15 slow 0
+s8 N8 avg 13.2 min 13 max 15 slow 0
+s8 N9 avg 13.4 min 13 max 15 slow 0
+s8 N12 avg 13.3 min 13 max 15 slow 0
+s8 N16 avg 13.4 min 13 max 15 slow 0
+s8 N17 avg 13.4 min 13 max 15 slow 0
+s8 N24 avg 13.2 min 13 max 15 slow 0
+s8 N32 avg 13.0 min 13 max 13 slow 0
+s8 N48 avg 13.0 min 13 max 13 slow 0
+s8 N64 avg 13.0 min 13 max 13 slow 0
+s9 N1 avg 13.0 min 13 max 13 slow 0
+s9 N2 avg 13.0 min 13 max 13 slow 0
+s9 N3 avg 13.0 min 13 max 13 slow 0
+s9 N4 avg 13.0 min 13 max 13 slow 0
+s9 N5 avg 13.0 min 13 max 13 slow 0
+s9 N6 avg 13.7 min 13 max 15 slow 0
+s9 N8 avg 13.5 min 13 max 15 slow 0
+s9 N9 avg 13.2 min 13 max 15 slow 0
+s9 N12 avg 13.0 min 13 max 13 slow 0
+s9 N16 avg 13.0 min 13 max 13 slow 0
+s9 N17 avg 13.0 min 13 max 13 slow 0
+s9 N24 avg 13.0 min 13 max 13 slow 0
+s9 N32 avg 13.0 min 13 max 13 slow 0
+s9 N48 avg 13.0 min 13 max 13 slow 0
+s9 N64 avg 13.0 min 13 max 13 slow 0
+s10 N1 avg 13.0 min 13 max 13 slow 0
+s10 N2 avg 13.0 min 13 max 13 slow 0
+s10 N3 avg 13.0 min 13 max 13 slow 0
+s10 N4 avg 13.0 min 13 max 13 slow 0
+s10 N5 avg 13.0 min 13 max 13 slow 0
+s10 N6 avg 13.0 min 13 max 13 slow 0
+s10 N8 avg 13.0 min 13 max 13 slow 0
+s10 N9 avg 13.0 min 13 max 13 slow 0
+s10 N12 avg 13.0 min 13 max 13 slow 0
+s10 N16 avg 13.0 min 13 max 13 slow 0
+s10 N17 avg 13.0 min 13 max 13 slow 0
+s10 N24 avg 13.0 min 13 max 13 slow 0
+s10 N32 avg 13.0 min 13 max 13 slow 0
+s10 N48 avg 13.0 min 13 max 13 slow 0
+s10 N64 avg 13.0 min 13 max 13 slow 0
+s11 N1 avg 13.0 min 13 max 13 slow 0
+s11 N2 avg 13.0 min 13 max 13 slow 0
+s11 N3 avg 13.0 min 13 max 13 slow 0
+s11 N4 avg 13.0 min 13 max 13 slow 0
+s11 N5 avg 13.0 min 13 max 13 slow 0
+s11 N6 avg 13.0 min 13 max 13 slow 0
+s11 N8 avg 13.0 min 13 max 13 slow 0
+s11 N9 avg 13.0 min 13 max 13 slow 0
+s11 N12 avg 13.0 min 13 max 13 slow 0
+s11 N16 avg 13.0 min 13 max 13 slow 0
+s11 N17 avg 13.0 min 13 max 13 slow 0
+s11 N24 avg 13.0 min 13 max 13 slow 0
+s11 N32 avg 13.0 min 13 max 13 slow 0
+s11 N48 avg 13.0 min 13 max 13 slow 0
+s11 N64 avg 13.0 min 13 max 13 slow 0
+s12 N1 avg 13.0 min 13 max 13 slow 0
+s12 N2 avg 13.0 min 13 max 13 slow 0
+s12 N3 avg 13.0 min 13 max 13 slow 0
+s12 N4 avg 13.0 min 13 max 13 slow 0
+s12 N5 avg 13.0 min 13 max 13 slow 0
+s12 N6 avg 13.0 min 13 max 13 slow 0
+s12 N8 avg 13.0 min 13 max 13 slow 0
+s12 N9 avg 13.0 min 13 max 13 slow 0
+s12 N12 avg 13.0 min 13 max 13 slow 0
+s12 N16 avg 13.0 min 13 max 13 slow 0
+s12 N17 avg 13.0 min 13 max 13 slow 0
+s12 N24 avg 13.0 min 13 max 13 slow 0
+s12 N32 avg 13.0 min 13 max 13 slow 0
+s12 N48 avg 13.0 min 13 max 13 slow 0
+s12 N64 avg 13.0 min 13 max 13 slow 0
+s13 N1 avg 13.0 min 13 max 13 slow 0
+s13 N2 avg 13.0 min 13 max 13 slow 0
+s13 N3 avg 13.0 min 13 max 13 slow 0
+s13 N4 avg 13.0 min 13 max 13 slow 0
+s13 N5 avg 13.0 min 13 max 13 slow 0
+s13 N6 avg 13.0 min 13 max 13 slow 0
+s13 N8 avg 13.0 min 13 max 13 slow 0
+s13 N9 avg 13.0 min 13 max 13 slow 0
+s13 N12 avg 13.0 min 13 max 13 slow 0
+s13 N16 avg 13.0 min 13 max 13 slow 0
+s13 N17 avg 13.0 min 13 max 13 slow 0
+s13 N24 avg 13.0 min 13 max 13 slow 0
+s13 N32 avg 13.0 min 13 max 13 slow 0
+s13 N48 avg 13.0 min 13 max 13 slow 0
+s13 N64 avg 13.0 min 13 max 13 slow 0
+s14 N1 avg 13.0 min 13 max 13 slow 0
+s14 N2 avg 13.0 min 13 max 13 slow 0
+s14 N3 avg 13.0 min 13 max 13 slow 0
+s14 N4 avg 13.0 min 13 max 13 slow 0
+s14 N5 avg 13.0 min 13 max 13 slow 0
+s14 N6 avg 13.0 min 13 max 13 slow 0
+s14 N8 avg 13.0 min 13 max 13 slow 0
+s14 N9 avg 13.0 min 13 max 13 slow 0
+s14 N12 avg 13.0 min 13 max 13 slow 0
+s14 N16 avg 13.0 min 13 max 13 slow 0
+s14 N17 avg 13.0 min 13 max 13 slow 0
+s14 N24 avg 13.0 min 13 max 13 slow 0
+s14 N32 avg 13.0 min 13 max 13 slow 0
+s14 N48 avg 13.0 min 13 max 13 slow 0
+s14 N64 avg 13.0 min 13 max 13 slow 0
+s15 N1 avg 13.0 min 13 max 13 slow 0
+s15 N2 avg 13.0 min 13 max 13 slow 0
+s15 N3 avg 13.0 min 13 max 13 slow 0
+s15 N4 avg 13.0 min 13 max 13 slow 0
+s15 N5 avg 13.0 min 13 max 13 slow 0
+s15 N6 avg 13.0 min 13 max 13 slow 0
+s15 N8 avg 13.0 min 13 max 13 slow 0
+s15 N9 avg 13.0 min 13 max 13 slow 0
+s15 N12 avg 13.0 min 13 max 13 slow 0
+s15 N16 avg 13.0 min 13 max 13 slow 0
+s15 N17 avg 13.0 min 13 max 13 slow 0
+s15 N24 avg 13.0 min 13 max 13 slow 0
+s15 N32 avg 13.0 min 13 max 13 slow 0
+s15 N48 avg 13.0 min 13 max 13 slow 0
+s15 N64 avg 13.0 min 13 max 13 slow 0
+s16 N1 avg 13.0 min 13 max 13 slow 0
+s16 N2 avg 13.0 min 13 max 13 slow 0
+s16 N3 avg 13.0 min 13 max 13 slow 0
+s16 N4 avg 13.0 min 13 max 13 slow 0
+s16 N5 avg 13.0 min 13 max 13 slow 0
+s16 N6 avg 13.0 min 13 max 13 slow 0
+s16 N8 avg 13.0 min 13 max 13 slow 0
+s16 N9 avg 13.0 min 13 max 13 slow 0
+s16 N12 avg 13.0 min 13 max 13 slow 0
+s16 N16 avg 13.0 min 13 max 13 slow 0
+s16 N17 avg 13.0 min 13 max 13 slow 0
+s16 N24 avg 13.0 min 13 max 13 slow 0
+s16 N32 avg 13.0 min 13 max 13 slow 0
+s16 N48 avg 13.0 min 13 max 13 slow 0
+s16 N64 avg 13.0 min 13 max 13 slow 0
+s17 N1 avg 13.0 min 13 max 13 slow 0
+s17 N2 avg 13.0 min 13 max 13 slow 0
+s17 N3 avg 13.0 min 13 max 13 slow 0
+s17 N4 avg 13.0 min 13 max 13 slow 0
+s17 N5 avg 13.0 min 13 max 13 slow 0
+s17 N6 avg 13.0 min 13 max 13 slow 0
+s17 N8 avg 13.0 min 13 max 13 slow 0
+s17 N9 avg 13.0 min 13 max 13 slow 0
+s17 N12 avg 13.0 min 13 max 13 slow 0
+s17 N16 avg 13.0 min 13 max 13 slow 0
+s17 N17 avg 13.0 min 13 max 13 slow 0
+s17 N24 avg 13.0 min 13 max 13 slow 0
+s17 N32 avg 13.0 min 13 max 13 slow 0
+s17 N48 avg 13.0 min 13 max 13 slow 0
+s17 N64 avg 13.0 min 13 max 13 slow 0
+s18 N1 avg 13.0 min 13 max 13 slow 0
+s18 N2 avg 13.0 min 13 max 13 slow 0
+s18 N3 avg 13.0 min 13 max 13 slow 0
+s18 N4 avg 13.0 min 13 max 13 slow 0
+s18 N5 avg 13.0 min 13 max 13 slow 0
+s18 N6 avg 13.0 min 13 max 13 slow 0
+s18 N8 avg 13.0 min 13 max 13 slow 0
+s18 N9 avg 13.0 min 13 max 13 slow 0
+s18 N12 avg 13.0 min 13 max 13 slow 0
+s18 N16 avg 13.0 min 13 max 13 slow 0
+s18 N17 avg 13.0 min 13 max 13 slow 0
+s18 N24 avg 13.0 min 13 max 13 slow 0
+s18 N32 avg 13.0 min 13 max 13 slow 0
+s18 N48 avg 13.0 min 13 max 13 slow 0
+s18 N64 avg 13.0 min 13 max 13 slow 0
+s19 N1 avg 13.0 min 13 max 13 slow 0
+s19 N2 avg 13.0 min 13 max 13 slow 0
+s19 N3 avg 13.0 min 13 max 13 slow 0
+s19 N4 avg 13.0 min 13 max 13 slow 0
+s19 N5 avg 13.0 min 13 max 13 slow 0
+s19 N6 avg 13.0 min 13 max 13 slow 0
+s19 N8 avg 13.0 min 13 max 13 slow 0
+s19 N9 avg 13.0 min 13 max 13 slow 0
+s19 N12 avg 13.0 min 13 max 13 slow 0
+s19 N16 avg 13.0 min 13 max 13 slow 0
+s19 N17 avg 13.0 min 13 max 13 slow 0
+s19 N24 avg 13.0 min 13 max 13 slow 0
+s19 N32 avg 13.0 min 13 max 13 slow 0
+s19 N48 avg 13.0 min 13 max 13 slow 0
+s19 N64 avg 13.0 min 13 max 13 slow 0
+s20 N1 avg 13.0 min 13 max 13 slow 0
+s20 N2 avg 13.0 min 13 max 13 slow 0
+s20 N3 avg 13.0 min 13 max 13 slow 0
+s20 N4 avg 13.0 min 13 max 13 slow 0
+s20 N5 avg 13.0 min 13 max 13 slow 0
+s20 N6 avg 13.0 min 13 max 13 slow 0
+s20 N8 avg 13.0 min 13 max 13 slow 0
+s20 N9 avg 13.0 min 13 max 13 slow 0
+s20 N12 avg 13.0 min 13 max 13 slow 0
+s20 N16 avg 13.0 min 13 max 13 slow 0
+s20 N17 avg 13.0 min 13 max 13 slow 0
+s20 N24 avg 13.0 min 13 max 13 slow 0
+s20 N32 avg 13.0 min 13 max 13 slow 0
+s20 N48 avg 13.0 min 13 max 13 slow 0
+s20 N64 avg 13.0 min 13 max 13 slow 0
+
+runs=5

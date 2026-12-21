@@ -1,0 +1,4 @@
+evict alpha ins 1
+wrongpath alpha ins 2
+bits alpha ins 3
+tags alpha ins 4
