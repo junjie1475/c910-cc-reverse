@@ -1,0 +1,109 @@
+===== RUN 1  label=gran  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[gran] gcd of 800 MONOTONIC deltas = 1 ns; abs_ns mod128 first=60, #differing=790
+[gran] hist delta/128: 0:112 1:128 2:128 3:128 4:128 5:128 6:48
+[gran] n=0 cyc=21 dns=38
+[gran] n=16 cyc=150 dns=100
+[gran] n=32 cyc=268 dns=161
+[gran] n=48 cyc=396 dns=225
+[gran] n=64 cyc=524 dns=289
+[gran] n=80 cyc=652 dns=353
+[gran] n=96 cyc=780 dns=417
+[gran] n=112 cyc=908 dns=481
+[gran] n=128 cyc=1036 dns=545
+[gran] n=144 cyc=1164 dns=609
+[gran] n=160 cyc=1292 dns=673
+[gran] n=176 cyc=1420 dns=737
+[gran] n=192 cyc=1548 dns=801
+[gran] gcd REALTIME deltas = 1 ns
+[gran] gcd PROCESS_CPUTIME deltas = 1 ns
+[gran] 100x clock_gettime: cyc=3945 inst=1403
+[gran] 100x clock_gettime: cyc=3945 inst=1403
+[gran] 100x clock_gettime: cyc=3945 inst=1403
+[gran] 100x getpid: cyc=3646 inst=2104 time=18
+[gran] 100x getpid: cyc=3645 inst=2104 time=19
+[gran] 100x getpid: cyc=3645 inst=2104 time=18
+DONE gran
+
+===== RUN 2  label=burst  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[burst] cyc=137828 time=689 RT=1000000000000068995 MONO=1000000000000069024 RAW=1000000000000069044 PCPU=1000000000000069065 TCPU=1000000000000069085 BOOT=1000000000000069106 RTC=1000000000000069126 MONC=1000000000000069147
+[burst] cyc=959601 time=4798 RT=1000000000000479826 MONO=1000000000000479850 RAW=1000000000000479871 PCPU=1000000000000479891 TCPU=1000000000000479912 BOOT=1000000000000479932 RTC=1000000000000479953 MONC=1000000000000479973
+[burst] cyc=1769571 time=8847 RT=1000000000000884809 MONO=1000000000000884830 RAW=1000000000000884850 PCPU=1000000000000884871 TCPU=1000000000000884891 BOOT=1000000000000884912 RTC=1000000000000884932 MONC=1000000000000884953
+[burst] clock_gettime(99) rc=0
+DONE burst
+
+===== RUN 3  label=edges  target=alpha  gem5_rc=0  wall=10s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[edges] cyc between consecutive time edges: 400/2 196/1 196/1 208/1 196/1 196/1 208/1 197/1 196/1 208/1 196/1
+[edges] long: cyc=16000024 time=80001 ratio=199.9978
+[edges] abs: cyc=16157802 time=80789 abs_ratio=200.0000
+DONE edges
+
+===== RUN 4  label=b2b  target=alpha  gem5_rc=0  wall=1s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[b2b pass0] cyc deltas: 30 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15
+[b2b pass1] cyc deltas: 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15
+[b2b pass2] cyc deltas: 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15
+[b2b reg] 8 8
+[b2b reg] 8 8
+[b2b reg] 8 8
+[b2b reg] 8 8
+[b2b reg] 8 8
+[b2b reg instret] 1 1
+[b2b reg instret] 1 1
+[b2b reg instret] 1 1
+[b2b reg instret] 1 1
+[b2b reg instret] 1 1
+[b2b reg 8nop] 13
+[b2b reg 8nop] 13
+[b2b reg 8nop] 13
+[b2b reg 8nop] 13
+[b2b reg 8nop] 13
+DONE b2b
+
+===== RUN 5  label=thr  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+[thr] nprocs_onln=2
+[thr] main before: cyc=153197 inst=134247 time=766
+[thr] create rc=0
+[thr] child: start cyc=167604 inst=938 time=838 | d cyc=8000170 inst=10000009 time=40000
+[thr] main after join: d cyc=8020653 inst=5394 time=40103 pcpu_ns=4010274 mono_ns=4010269
+DONE thr
+
+===== RUN 6  label=sleep  target=alpha  gem5_rc=0  wall=0s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall nanosleep(...)
+----- program output
+[sleep] calling SYS_nanosleep
+[sleep] rc=0 dns=3204 dcyc=6592
+DONE sleep
+
+runs=6
