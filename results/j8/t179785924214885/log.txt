@@ -1,0 +1,10 @@
+2
+kernel.perf_event_paranoid = -1
+# timer: rdcycle
+
+## E8 train-then-probe, only test PC differs (shared filler routine). A's misses per probe (5000 trials, R=4)
+# cols: S | v0 after B=T | v0 after B=jal(uncond) | v0 after B=NT (ctl) | v1 after B=NT | v1 after B=T (ctl) | steady alt A1B0 A0B1 (misses/iter)
+E8 S=      0 | 1.298 | -1.000 | 0.029 | 1.070 | 0.121 | 1.000 1.220
+timeout: the monitored command dumped core
+./run.sh: line 5:   429 Illegal instruction     timeout 1000 ./pred 8 40
+exit=132
