@@ -1,0 +1,242 @@
++ uname -a
+Linux riscv-runner-25 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
++ nproc
+4
++ grep -E 'processor|hart|isa|uarch|mmu' /proc/cpuinfo
+processor	: 0
+hart		: 0
+isa		: rv64imafdcsu
+mmu		: sv39
+processor	: 1
+hart		: 1
+isa		: rv64imafdcsu
+mmu		: sv39
+processor	: 2
+hart		: 2
+isa		: rv64imafdcsu
+mmu		: sv39
+processor	: 3
+hart		: 3
+isa		: rv64imafdcsu
+mmu		: sv39
++ for c in /sys/devices/system/cpu/cpu[0-9]*
+++ cat /sys/devices/system/cpu/cpu0/topology/core_id
+++ cat /sys/devices/system/cpu/cpu0/topology/physical_package_id
+++ cat /sys/devices/system/cpu/cpu0/topology/thread_siblings_list
+++ cat /sys/devices/system/cpu/cpu0/online
++ echo '/sys/devices/system/cpu/cpu0 core_id=-1 pkg=-1 siblings=0-3 online=1'
+/sys/devices/system/cpu/cpu0 core_id=-1 pkg=-1 siblings=0-3 online=1
++ for c in /sys/devices/system/cpu/cpu[0-9]*
+++ cat /sys/devices/system/cpu/cpu1/topology/core_id
+++ cat /sys/devices/system/cpu/cpu1/topology/physical_package_id
+++ cat /sys/devices/system/cpu/cpu1/topology/thread_siblings_list
+++ cat /sys/devices/system/cpu/cpu1/online
++ echo '/sys/devices/system/cpu/cpu1 core_id=-1 pkg=-1 siblings=0-3 online=1'
+/sys/devices/system/cpu/cpu1 core_id=-1 pkg=-1 siblings=0-3 online=1
++ for c in /sys/devices/system/cpu/cpu[0-9]*
+++ cat /sys/devices/system/cpu/cpu2/topology/core_id
+++ cat /sys/devices/system/cpu/cpu2/topology/physical_package_id
+++ cat /sys/devices/system/cpu/cpu2/topology/thread_siblings_list
+++ cat /sys/devices/system/cpu/cpu2/online
++ echo '/sys/devices/system/cpu/cpu2 core_id=-1 pkg=-1 siblings=0-3 online=1'
+/sys/devices/system/cpu/cpu2 core_id=-1 pkg=-1 siblings=0-3 online=1
++ for c in /sys/devices/system/cpu/cpu[0-9]*
+++ cat /sys/devices/system/cpu/cpu3/topology/core_id
+++ cat /sys/devices/system/cpu/cpu3/topology/physical_package_id
+++ cat /sys/devices/system/cpu/cpu3/topology/thread_siblings_list
+++ cat /sys/devices/system/cpu/cpu3/online
++ echo '/sys/devices/system/cpu/cpu3 core_id=-1 pkg=-1 siblings=0-3 online=1'
+/sys/devices/system/cpu/cpu3 core_id=-1 pkg=-1 siblings=0-3 online=1
++ cat /sys/devices/system/cpu/possible /sys/devices/system/cpu/present /sys/devices/system/cpu/online
+0-3
+0-3
+0-3
++ cat /sys/devices/system/cpu/smt/control
+notimplemented
++ cat /sys/devices/system/cpu/smt/active
+0
++ for c in /sys/devices/system/cpu/cpu[0-9]*/cpufreq
+++ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+++ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
+++ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq
+++ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq
++ echo '/sys/devices/system/cpu/cpu0/cpufreq gov=ondemand cur=1848000 min=300000 max=1848000'
+/sys/devices/system/cpu/cpu0/cpufreq gov=ondemand cur=1848000 min=300000 max=1848000
++ for c in /sys/devices/system/cpu/cpu[0-9]*/cpufreq
+++ cat /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor
+++ cat /sys/devices/system/cpu/cpu1/cpufreq/scaling_cur_freq
+++ cat /sys/devices/system/cpu/cpu1/cpufreq/scaling_min_freq
+++ cat /sys/devices/system/cpu/cpu1/cpufreq/scaling_max_freq
++ echo '/sys/devices/system/cpu/cpu1/cpufreq gov=ondemand cur=1704000 min=300000 max=1848000'
+/sys/devices/system/cpu/cpu1/cpufreq gov=ondemand cur=1704000 min=300000 max=1848000
++ for c in /sys/devices/system/cpu/cpu[0-9]*/cpufreq
+++ cat /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor
+++ cat /sys/devices/system/cpu/cpu2/cpufreq/scaling_cur_freq
+++ cat /sys/devices/system/cpu/cpu2/cpufreq/scaling_min_freq
+++ cat /sys/devices/system/cpu/cpu2/cpufreq/scaling_max_freq
++ echo '/sys/devices/system/cpu/cpu2/cpufreq gov=ondemand cur=1500000 min=300000 max=1848000'
+/sys/devices/system/cpu/cpu2/cpufreq gov=ondemand cur=1500000 min=300000 max=1848000
++ for c in /sys/devices/system/cpu/cpu[0-9]*/cpufreq
+++ cat /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor
+++ cat /sys/devices/system/cpu/cpu3/cpufreq/scaling_cur_freq
+++ cat /sys/devices/system/cpu/cpu3/cpufreq/scaling_min_freq
+++ cat /sys/devices/system/cpu/cpu3/cpufreq/scaling_max_freq
++ echo '/sys/devices/system/cpu/cpu3/cpufreq gov=ondemand cur=1200000 min=300000 max=1848000'
+/sys/devices/system/cpu/cpu3/cpufreq gov=ondemand cur=1200000 min=300000 max=1848000
++ sudo sh -c 'for c in /sys/devices/system/cpu/cpu[0-9]*/cpufreq; do echo performance > $c/scaling_governor; done'
++ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+performance
++ uptime
+ 07:11:24 up 6 days, 11:04,  0 user,  load average: 1.95, 1.91, 1.84
++ set +x
+rdcycle ok
+online cpus 4
+=== round 0 ===
+alu8x     cpus=0       | cpu0 ns/op med 0.3019 [min 0.2988 max 0.3135] cyc/op med 0.5579 GHz 1.848
+alu8x     cpus=1       | cpu1 ns/op med 0.3019 [min 0.2949 max 0.3124] cyc/op med 0.5578 GHz 1.848
+alu8x     cpus=2       | cpu2 ns/op med 0.2954 [min 0.2898 max 0.3025] cyc/op med 0.5458 GHz 1.848
+alu8x     cpus=3       | cpu3 ns/op med 0.3005 [min 0.2894 max 0.3087] cyc/op med 0.5553 GHz 1.848
+alu8x     cpus=0,1     | cpu0 ns/op med 0.3033 [min 0.2969 max 0.3308] cyc/op med 0.5605 GHz 1.848 | cpu1 ns/op med 0.3005 [min 0.2978 max 0.3347] cyc/op med 0.5553 GHz 1.848
+alu8x     cpus=0,2     | cpu0 ns/op med 0.3022 [min 0.3002 max 0.3042] cyc/op med 0.5585 GHz 1.848 | cpu2 ns/op med 0.2987 [min 0.2972 max 0.3121] cyc/op med 0.5519 GHz 1.848
+alu8x     cpus=0,3     | cpu0 ns/op med 0.2956 [min 0.2920 max 0.3038] cyc/op med 0.5463 GHz 1.848 | cpu3 ns/op med 0.2904 [min 0.2888 max 0.3009] cyc/op med 0.5367 GHz 1.848
+alu8x     cpus=1,2     | cpu1 ns/op med 0.2920 [min 0.2900 max 0.2990] cyc/op med 0.5395 GHz 1.848 | cpu2 ns/op med 0.2927 [min 0.2900 max 0.2944] cyc/op med 0.5409 GHz 1.848
+alu8x     cpus=1,3     | cpu1 ns/op med 0.2921 [min 0.2897 max 0.3050] cyc/op med 0.5398 GHz 1.848 | cpu3 ns/op med 0.2924 [min 0.2901 max 0.3201] cyc/op med 0.5404 GHz 1.848
+alu8x     cpus=2,3     | cpu2 ns/op med 0.2974 [min 0.2913 max 0.3126] cyc/op med 0.5495 GHz 1.848 | cpu3 ns/op med 0.2900 [min 0.2895 max 0.2926] cyc/op med 0.5359 GHz 1.848
+alu8x     cpus=0,1,2,3 | cpu0 ns/op med 0.3010 [min 0.2940 max 0.6211] cyc/op med 0.5561 GHz 1.848 | cpu1 ns/op med 0.3148 [min 0.2934 max 0.5189] cyc/op med 0.5818 GHz 1.848 | cpu2 ns/op med 0.3950 [min 0.2932 max 0.4026] cyc/op med 0.7300 GHz 1.848 | cpu3 ns/op med 0.3431 [min 0.3006 max 0.5225] cyc/op med 0.6341 GHz 1.848
+dep       cpus=0       | cpu0 ns/op med 0.5520 [min 0.5463 max 0.5564] cyc/op med 1.0201 GHz 1.848
+dep       cpus=1       | cpu1 ns/op med 0.5519 [min 0.5474 max 0.5564] cyc/op med 1.0199 GHz 1.848
+dep       cpus=2       | cpu2 ns/op med 0.5485 [min 0.5464 max 0.5652] cyc/op med 1.0136 GHz 1.848
+dep       cpus=3       | cpu3 ns/op med 0.5500 [min 0.5470 max 0.5810] cyc/op med 1.0163 GHz 1.848
+dep       cpus=0,1     | cpu0 ns/op med 0.5437 [min 0.5435 max 0.5471] cyc/op med 1.0046 GHz 1.848 | cpu1 ns/op med 0.5479 [min 0.5466 max 0.5522] cyc/op med 1.0125 GHz 1.848
+dep       cpus=0,2     | cpu0 ns/op med 0.5460 [min 0.5436 max 0.5461] cyc/op med 1.0090 GHz 1.848 | cpu2 ns/op med 0.5486 [min 0.5452 max 0.5522] cyc/op med 1.0137 GHz 1.848
+dep       cpus=0,3     | cpu0 ns/op med 0.5443 [min 0.5436 max 0.5449] cyc/op med 1.0057 GHz 1.848 | cpu3 ns/op med 0.5494 [min 0.5483 max 0.5515] cyc/op med 1.0152 GHz 1.848
+dep       cpus=1,2     | cpu1 ns/op med 0.5479 [min 0.5440 max 0.5636] cyc/op med 1.0125 GHz 1.848 | cpu2 ns/op med 0.5518 [min 0.5441 max 0.5908] cyc/op med 1.0196 GHz 1.848
+dep       cpus=1,3     | cpu1 ns/op med 0.5473 [min 0.5449 max 0.6630] cyc/op med 1.0113 GHz 1.848 | cpu3 ns/op med 0.5578 [min 0.5522 max 0.5664] cyc/op med 1.0308 GHz 1.848
+dep       cpus=2,3     | cpu2 ns/op med 0.5504 [min 0.5463 max 0.5638] cyc/op med 1.0171 GHz 1.848 | cpu3 ns/op med 0.5527 [min 0.5488 max 0.6159] cyc/op med 1.0214 GHz 1.848
+dep       cpus=0,1,2,3 | cpu0 ns/op med 0.7578 [min 0.5585 max 0.9036] cyc/op med 1.4004 GHz 1.848 | cpu1 ns/op med 0.5783 [min 0.5525 max 0.7201] cyc/op med 1.0686 GHz 1.848 | cpu2 ns/op med 0.6168 [min 0.5764 max 0.9026] cyc/op med 1.1398 GHz 1.848 | cpu3 ns/op med 0.6325 [min 0.5570 max 0.9660] cyc/op med 1.1689 GHz 1.848
+mul8x     cpus=0       | cpu0 ns/op med 0.5487 [min 0.5434 max 0.6774] cyc/op med 1.0139 GHz 1.848
+mul8x     cpus=1       | cpu1 ns/op med 0.5482 [min 0.5434 max 0.5504] cyc/op med 1.0130 GHz 1.848
+mul8x     cpus=2       | cpu2 ns/op med 0.5493 [min 0.5434 max 0.5512] cyc/op med 1.0150 GHz 1.848
+mul8x     cpus=3       | cpu3 ns/op med 0.5440 [min 0.5435 max 0.5454] cyc/op med 1.0054 GHz 1.848
+mul8x     cpus=0,1     | cpu0 ns/op med 0.5485 [min 0.5483 max 0.5514] cyc/op med 1.0136 GHz 1.848 | cpu1 ns/op med 0.5567 [min 0.5445 max 0.5669] cyc/op med 1.0288 GHz 1.848
+mul8x     cpus=0,2     | cpu0 ns/op med 0.5460 [min 0.5435 max 0.5507] cyc/op med 1.0090 GHz 1.848 | cpu2 ns/op med 0.5443 [min 0.5437 max 0.5465] cyc/op med 1.0058 GHz 1.848
+mul8x     cpus=0,3     | cpu0 ns/op med 0.5478 [min 0.5439 max 0.5531] cyc/op med 1.0124 GHz 1.848 | cpu3 ns/op med 0.5514 [min 0.5439 max 0.5547] cyc/op med 1.0189 GHz 1.848
+mul8x     cpus=1,2     | cpu1 ns/op med 0.5507 [min 0.5460 max 0.5533] cyc/op med 1.0176 GHz 1.848 | cpu2 ns/op med 0.5448 [min 0.5435 max 0.5701] cyc/op med 1.0067 GHz 1.848
+mul8x     cpus=1,3     | cpu1 ns/op med 0.5557 [min 0.5437 max 0.5658] cyc/op med 1.0268 GHz 1.848 | cpu3 ns/op med 0.5454 [min 0.5434 max 0.5566] cyc/op med 1.0078 GHz 1.848
+mul8x     cpus=2,3     | cpu2 ns/op med 0.5496 [min 0.5446 max 0.5658] cyc/op med 1.0156 GHz 1.848 | cpu3 ns/op med 0.5456 [min 0.5445 max 0.5496] cyc/op med 1.0082 GHz 1.848
+mul8x     cpus=0,1,2,3 | cpu0 ns/op med 0.5543 [min 0.5500 max 0.6593] cyc/op med 1.0242 GHz 1.848 | cpu1 ns/op med 0.5467 [min 0.5445 max 0.6127] cyc/op med 1.0102 GHz 1.848 | cpu2 ns/op med 0.5440 [min 0.5436 max 0.7056] cyc/op med 1.0052 GHz 1.848 | cpu3 ns/op med 0.5504 [min 0.5471 max 0.7215] cyc/op med 1.0171 GHz 1.848
+fma8x     cpus=0       | cpu0 ns/op med 0.3670 [min 0.3623 max 0.4292] cyc/op med 0.6781 GHz 1.848
+fma8x     cpus=1       | cpu1 ns/op med 0.3684 [min 0.3655 max 0.3804] cyc/op med 0.6807 GHz 1.848
+fma8x     cpus=2       | cpu2 ns/op med 0.3660 [min 0.3626 max 0.3702] cyc/op med 0.6764 GHz 1.848
+fma8x     cpus=3       | cpu3 ns/op med 0.3629 [min 0.3622 max 0.3733] cyc/op med 0.6706 GHz 1.848
+fma8x     cpus=0,1     | cpu0 ns/op med 0.3707 [min 0.3628 max 0.5335] cyc/op med 0.6849 GHz 1.848 | cpu1 ns/op med 0.3633 [min 0.3625 max 0.3694] cyc/op med 0.6714 GHz 1.848
+fma8x     cpus=0,2     | cpu0 ns/op med 0.3678 [min 0.3651 max 0.3685] cyc/op med 0.6797 GHz 1.848 | cpu2 ns/op med 0.3665 [min 0.3633 max 0.4341] cyc/op med 0.6773 GHz 1.848
+fma8x     cpus=0,3     | cpu0 ns/op med 0.3719 [min 0.3710 max 0.3799] cyc/op med 0.6873 GHz 1.848 | cpu3 ns/op med 0.3658 [min 0.3640 max 0.4779] cyc/op med 0.6760 GHz 1.848
+fma8x     cpus=1,2     | cpu1 ns/op med 0.3649 [min 0.3637 max 0.3734] cyc/op med 0.6743 GHz 1.848 | cpu2 ns/op med 0.3639 [min 0.3636 max 0.3756] cyc/op med 0.6725 GHz 1.848
+fma8x     cpus=1,3     | cpu1 ns/op med 0.3693 [min 0.3678 max 0.5516] cyc/op med 0.6824 GHz 1.848 | cpu3 ns/op med 0.3733 [min 0.3665 max 0.4985] cyc/op med 0.6897 GHz 1.848
+fma8x     cpus=2,3     | cpu2 ns/op med 0.3679 [min 0.3650 max 0.3924] cyc/op med 0.6798 GHz 1.848 | cpu3 ns/op med 0.3661 [min 0.3639 max 0.4658] cyc/op med 0.6764 GHz 1.848
+fma8x     cpus=0,1,2,3 | cpu0 ns/op med 0.3688 [min 0.3657 max 0.3771] cyc/op med 0.6814 GHz 1.848 | cpu1 ns/op med 0.3659 [min 0.3644 max 0.5384] cyc/op med 0.6761 GHz 1.848 | cpu2 ns/op med 0.4964 [min 0.3632 max 0.5862] cyc/op med 0.9174 GHz 1.848 | cpu3 ns/op med 0.3939 [min 0.3796 max 0.8734] cyc/op med 0.7278 GHz 1.848
+chase40K  cpus=0       | cpu0 ns/op med 8.8925 [min 8.6834 max 9.0379] cyc/op med 16.4328 GHz 1.848
+chase40K  cpus=1       | cpu1 ns/op med 9.2513 [min 8.9363 max 9.3231] cyc/op med 17.0957 GHz 1.848
+chase40K  cpus=2       | cpu2 ns/op med 9.0831 [min 8.7523 max 9.3833] cyc/op med 16.7850 GHz 1.848
+chase40K  cpus=3       | cpu3 ns/op med 8.7855 [min 8.5869 max 9.4201] cyc/op med 16.2350 GHz 1.848
+chase40K  cpus=0,1     | cpu0 ns/op med 9.7574 [min 9.2984 max 9.8844] cyc/op med 18.0311 GHz 1.848 | cpu1 ns/op med 9.3185 [min 9.1448 max 10.5230] cyc/op med 17.2200 GHz 1.848
+chase40K  cpus=0,2     | cpu0 ns/op med 9.4369 [min 8.9628 max 9.9803] cyc/op med 17.4389 GHz 1.848 | cpu2 ns/op med 9.5995 [min 8.8962 max 10.1978] cyc/op med 17.7392 GHz 1.848
+chase40K  cpus=0,3     | cpu0 ns/op med 9.2037 [min 8.9541 max 9.6236] cyc/op med 17.0077 GHz 1.848 | cpu3 ns/op med 8.7742 [min 8.6268 max 9.6121] cyc/op med 16.2141 GHz 1.848
+chase40K  cpus=1,2     | cpu1 ns/op med 9.6543 [min 9.4167 max 9.9232] cyc/op med 17.8404 GHz 1.848 | cpu2 ns/op med 9.3920 [min 9.0684 max 9.7216] cyc/op med 17.3559 GHz 1.848
+chase40K  cpus=1,3     | cpu1 ns/op med 9.5182 [min 9.2902 max 9.9493] cyc/op med 17.5890 GHz 1.848 | cpu3 ns/op med 9.1834 [min 8.9004 max 9.3588] cyc/op med 16.9703 GHz 1.848
+chase40K  cpus=2,3     | cpu2 ns/op med 10.0991 [min 9.8836 max 12.1088] cyc/op med 18.6624 GHz 1.848 | cpu3 ns/op med 9.6095 [min 9.2817 max 12.3790] cyc/op med 17.7576 GHz 1.848
+chase40K  cpus=0,1,2,3 | cpu0 ns/op med 11.2809 [min 10.5738 max 24.6118] cyc/op med 20.8464 GHz 1.848 | cpu1 ns/op med 20.6067 [min 9.9278 max 24.8696] cyc/op med 38.0799 GHz 1.848 | cpu2 ns/op med 20.5269 [min 10.8660 max 29.1000] cyc/op med 37.9324 GHz 1.848 | cpu3 ns/op med 10.2444 [min 9.6886 max 21.8627] cyc/op med 18.9310 GHz 1.848
+chase24K  cpus=0       | cpu0 ns/op med 13.6886 [min 13.4326 max 14.1565] cyc/op med 25.2956 GHz 1.848
+chase24K  cpus=1       | cpu1 ns/op med 14.2795 [min 13.6612 max 14.9393] cyc/op med 26.3875 GHz 1.848
+chase24K  cpus=2       | cpu2 ns/op med 13.9561 [min 13.5034 max 14.0007] cyc/op med 25.7900 GHz 1.848
+chase24K  cpus=3       | cpu3 ns/op med 14.1204 [min 13.9017 max 14.7569] cyc/op med 26.0936 GHz 1.848
+chase24K  cpus=0,1     | cpu0 ns/op med 13.7340 [min 13.5475 max 13.9202] cyc/op med 25.3796 GHz 1.848 | cpu1 ns/op med 1.6614 [min 1.6489 max 1.7076] cyc/op med 3.0700 GHz 1.848
+chase24K  cpus=0,2     | cpu0 ns/op med 13.6051 [min 13.2707 max 14.7549] cyc/op med 25.1413 GHz 1.848 | cpu2 ns/op med 1.6880 [min 1.6347 max 1.7630] cyc/op med 3.1192 GHz 1.848
+chase24K  cpus=0,3     | cpu0 ns/op med 13.5957 [min 1.6387 max 14.3455] cyc/op med 25.1239 GHz 1.848 | cpu3 ns/op med 1.6695 [min 1.6575 max 13.5333] cyc/op med 3.0849 GHz 1.848
+chase24K  cpus=1,2     | cpu1 ns/op med 13.7396 [min 1.6378 max 14.5844] cyc/op med 25.3899 GHz 1.848 | cpu2 ns/op med 1.6571 [min 1.6338 max 14.3282] cyc/op med 3.0622 GHz 1.848
+chase24K  cpus=1,3     | cpu1 ns/op med 13.7480 [min 1.6418 max 14.0311] cyc/op med 25.4054 GHz 1.848 | cpu3 ns/op med 1.6856 [min 1.6647 max 14.6169] cyc/op med 3.1147 GHz 1.848
+chase24K  cpus=2,3     | cpu2 ns/op med 14.0627 [min 1.6578 max 14.3324] cyc/op med 25.9870 GHz 1.848 | cpu3 ns/op med 1.6670 [min 1.6345 max 13.0321] cyc/op med 3.0805 GHz 1.848
+chase24K  cpus=0,1,2,3 | cpu0 ns/op med 14.6444 [min 1.6377 max 15.0019] cyc/op med 27.0619 GHz 1.848 | cpu1 ns/op med 14.6731 [min 1.6495 max 15.5183] cyc/op med 27.1149 GHz 1.848 | cpu2 ns/op med 14.0255 [min 1.6366 max 14.7809] cyc/op med 25.9182 GHz 1.848 | cpu3 ns/op med 1.6401 [min 1.6371 max 13.9728] cyc/op med 3.0307 GHz 1.848
+=== round 1 ===
+alu8x     cpus=0       | cpu0 ns/op med 0.2921 [min 0.2889 max 0.2928] cyc/op med 0.5398 GHz 1.848
+alu8x     cpus=1       | cpu1 ns/op med 0.2939 [min 0.2937 max 0.2956] cyc/op med 0.5431 GHz 1.848
+alu8x     cpus=2       | cpu2 ns/op med 0.2954 [min 0.2908 max 0.3151] cyc/op med 0.5460 GHz 1.848
+alu8x     cpus=3       | cpu3 ns/op med 0.2933 [min 0.2909 max 0.3161] cyc/op med 0.5421 GHz 1.848
+alu8x     cpus=0,1     | cpu0 ns/op med 0.2926 [min 0.2921 max 0.2943] cyc/op med 0.5407 GHz 1.848 | cpu1 ns/op med 0.2944 [min 0.2931 max 0.2978] cyc/op med 0.5440 GHz 1.848
+alu8x     cpus=0,2     | cpu0 ns/op med 0.2936 [min 0.2925 max 0.3205] cyc/op med 0.5425 GHz 1.848 | cpu2 ns/op med 0.2936 [min 0.2921 max 0.3052] cyc/op med 0.5426 GHz 1.848
+alu8x     cpus=0,3     | cpu0 ns/op med 0.2927 [min 0.2908 max 0.2948] cyc/op med 0.5409 GHz 1.848 | cpu3 ns/op med 0.2942 [min 0.2923 max 0.2980] cyc/op med 0.5437 GHz 1.848
+alu8x     cpus=1,2     | cpu1 ns/op med 0.2927 [min 0.2903 max 0.3026] cyc/op med 0.5408 GHz 1.848 | cpu2 ns/op med 0.2933 [min 0.2918 max 0.2995] cyc/op med 0.5419 GHz 1.848
+alu8x     cpus=1,3     | cpu1 ns/op med 0.2917 [min 0.2912 max 0.3035] cyc/op med 0.5390 GHz 1.848 | cpu3 ns/op med 0.2949 [min 0.2911 max 0.3060] cyc/op med 0.5450 GHz 1.848
+alu8x     cpus=2,3     | cpu2 ns/op med 0.2896 [min 0.2887 max 0.2954] cyc/op med 0.5352 GHz 1.848 | cpu3 ns/op med 0.2940 [min 0.2901 max 0.3050] cyc/op med 0.5433 GHz 1.848
+alu8x     cpus=0,1,2,3 | cpu0 ns/op med 0.2959 [min 0.2928 max 0.3437] cyc/op med 0.5469 GHz 1.848 | cpu1 ns/op med 0.2921 [min 0.2901 max 0.2934] cyc/op med 0.5397 GHz 1.848 | cpu2 ns/op med 0.2903 [min 0.2891 max 0.3257] cyc/op med 0.5365 GHz 1.848 | cpu3 ns/op med 0.2932 [min 0.2915 max 0.3371] cyc/op med 0.5418 GHz 1.848
+dep       cpus=0       | cpu0 ns/op med 0.5501 [min 0.5470 max 0.6190] cyc/op med 1.0166 GHz 1.848
+dep       cpus=1       | cpu1 ns/op med 0.5487 [min 0.5460 max 0.5796] cyc/op med 1.0139 GHz 1.848
+dep       cpus=2       | cpu2 ns/op med 0.5461 [min 0.5456 max 0.5541] cyc/op med 1.0091 GHz 1.848
+dep       cpus=3       | cpu3 ns/op med 0.5489 [min 0.5445 max 0.6142] cyc/op med 1.0143 GHz 1.848
+dep       cpus=0,1     | cpu0 ns/op med 0.5490 [min 0.5452 max 0.5577] cyc/op med 1.0145 GHz 1.848 | cpu1 ns/op med 0.5485 [min 0.5449 max 0.5647] cyc/op med 1.0135 GHz 1.848
+dep       cpus=0,2     | cpu0 ns/op med 0.5500 [min 0.5494 max 0.5691] cyc/op med 1.0164 GHz 1.848 | cpu2 ns/op med 0.5625 [min 0.5439 max 0.5647] cyc/op med 1.0394 GHz 1.848
+dep       cpus=0,3     | cpu0 ns/op med 0.5484 [min 0.5446 max 0.5525] cyc/op med 1.0134 GHz 1.848 | cpu3 ns/op med 0.5497 [min 0.5447 max 0.6002] cyc/op med 1.0159 GHz 1.848
+dep       cpus=1,2     | cpu1 ns/op med 0.5510 [min 0.5463 max 0.5547] cyc/op med 1.0183 GHz 1.848 | cpu2 ns/op med 0.5491 [min 0.5448 max 0.5550] cyc/op med 1.0146 GHz 1.848
+dep       cpus=1,3     | cpu1 ns/op med 0.5481 [min 0.5459 max 0.6015] cyc/op med 1.0128 GHz 1.848 | cpu3 ns/op med 0.5441 [min 0.5438 max 0.5600] cyc/op med 1.0054 GHz 1.848
+dep       cpus=2,3     | cpu2 ns/op med 0.5494 [min 0.5470 max 0.5520] cyc/op med 1.0153 GHz 1.848 | cpu3 ns/op med 0.5461 [min 0.5437 max 0.5545] cyc/op med 1.0091 GHz 1.848
+dep       cpus=0,1,2,3 | cpu0 ns/op med 0.5521 [min 0.5493 max 0.6343] cyc/op med 1.0203 GHz 1.848 | cpu1 ns/op med 0.5540 [min 0.5470 max 0.6827] cyc/op med 1.0238 GHz 1.848 | cpu2 ns/op med 0.5502 [min 0.5464 max 0.7313] cyc/op med 1.0167 GHz 1.848 | cpu3 ns/op med 0.5557 [min 0.5486 max 0.5881] cyc/op med 1.0268 GHz 1.848
+mul8x     cpus=0       | cpu0 ns/op med 0.5487 [min 0.5447 max 0.6044] cyc/op med 1.0139 GHz 1.848
+mul8x     cpus=1       | cpu1 ns/op med 0.5458 [min 0.5456 max 0.5500] cyc/op med 1.0086 GHz 1.848
+mul8x     cpus=2       | cpu2 ns/op med 0.5485 [min 0.5458 max 0.6232] cyc/op med 1.0136 GHz 1.848
+mul8x     cpus=3       | cpu3 ns/op med 0.5480 [min 0.5458 max 0.6773] cyc/op med 1.0126 GHz 1.848
+mul8x     cpus=0,1     | cpu0 ns/op med 0.5486 [min 0.5452 max 0.5526] cyc/op med 1.0137 GHz 1.848 | cpu1 ns/op med 0.5488 [min 0.5457 max 0.6657] cyc/op med 1.0141 GHz 1.848
+mul8x     cpus=0,2     | cpu0 ns/op med 0.5465 [min 0.5441 max 0.5549] cyc/op med 1.0099 GHz 1.848 | cpu2 ns/op med 0.5502 [min 0.5456 max 0.6550] cyc/op med 1.0166 GHz 1.848
+mul8x     cpus=0,3     | cpu0 ns/op med 0.5483 [min 0.5443 max 0.5831] cyc/op med 1.0132 GHz 1.848 | cpu3 ns/op med 0.5457 [min 0.5440 max 0.5769] cyc/op med 1.0084 GHz 1.848
+mul8x     cpus=1,2     | cpu1 ns/op med 0.5513 [min 0.5439 max 0.5989] cyc/op med 1.0187 GHz 1.848 | cpu2 ns/op med 0.5449 [min 0.5441 max 0.5694] cyc/op med 1.0069 GHz 1.848
+mul8x     cpus=1,3     | cpu1 ns/op med 0.5528 [min 0.5441 max 0.6116] cyc/op med 1.0216 GHz 1.848 | cpu3 ns/op med 0.5471 [min 0.5457 max 0.5626] cyc/op med 1.0111 GHz 1.848
+mul8x     cpus=2,3     | cpu2 ns/op med 0.5479 [min 0.5435 max 0.5504] cyc/op med 1.0125 GHz 1.848 | cpu3 ns/op med 0.5483 [min 0.5473 max 0.6330] cyc/op med 1.0132 GHz 1.848
+mul8x     cpus=0,1,2,3 | cpu0 ns/op med 0.5487 [min 0.5439 max 0.5540] cyc/op med 1.0140 GHz 1.848 | cpu1 ns/op med 0.5550 [min 0.5446 max 0.5563] cyc/op med 1.0255 GHz 1.848 | cpu2 ns/op med 0.5466 [min 0.5443 max 0.8031] cyc/op med 1.0101 GHz 1.848 | cpu3 ns/op med 0.5537 [min 0.5458 max 0.8339] cyc/op med 1.0231 GHz 1.848
+fma8x     cpus=0       | cpu0 ns/op med 0.3661 [min 0.3625 max 0.4062] cyc/op med 0.6765 GHz 1.848
+fma8x     cpus=1       | cpu1 ns/op med 0.3685 [min 0.3665 max 0.4009] cyc/op med 0.6809 GHz 1.848
+fma8x     cpus=2       | cpu2 ns/op med 0.3622 [min 0.3622 max 0.3636] cyc/op med 0.6693 GHz 1.848
+fma8x     cpus=3       | cpu3 ns/op med 0.3646 [min 0.3632 max 0.3659] cyc/op med 0.6738 GHz 1.848
+fma8x     cpus=0,1     | cpu0 ns/op med 0.3632 [min 0.3623 max 0.4140] cyc/op med 0.6711 GHz 1.848 | cpu1 ns/op med 0.3664 [min 0.3622 max 0.3726] cyc/op med 0.6770 GHz 1.848
+fma8x     cpus=0,2     | cpu0 ns/op med 0.3631 [min 0.3625 max 0.3646] cyc/op med 0.6709 GHz 1.848 | cpu2 ns/op med 0.3636 [min 0.3625 max 0.3696] cyc/op med 0.6718 GHz 1.848
+fma8x     cpus=0,3     | cpu0 ns/op med 0.3640 [min 0.3632 max 0.3917] cyc/op med 0.6726 GHz 1.848 | cpu3 ns/op med 0.3663 [min 0.3640 max 0.3930] cyc/op med 0.6768 GHz 1.848
+fma8x     cpus=1,2     | cpu1 ns/op med 0.3635 [min 0.3628 max 0.3722] cyc/op med 0.6717 GHz 1.848 | cpu2 ns/op med 0.3628 [min 0.3627 max 0.3652] cyc/op med 0.6705 GHz 1.848
+fma8x     cpus=1,3     | cpu1 ns/op med 0.3688 [min 0.3656 max 0.3979] cyc/op med 0.6816 GHz 1.848 | cpu3 ns/op med 0.3634 [min 0.3623 max 0.3646] cyc/op med 0.6715 GHz 1.848
+fma8x     cpus=2,3     | cpu2 ns/op med 0.3628 [min 0.3622 max 0.3636] cyc/op med 0.6704 GHz 1.848 | cpu3 ns/op med 0.3631 [min 0.3627 max 0.3634] cyc/op med 0.6710 GHz 1.848
+fma8x     cpus=0,1,2,3 | cpu0 ns/op med 0.3665 [min 0.3630 max 0.4470] cyc/op med 0.6773 GHz 1.848 | cpu1 ns/op med 0.3637 [min 0.3626 max 0.6712] cyc/op med 0.6721 GHz 1.848 | cpu2 ns/op med 0.3633 [min 0.3630 max 0.4091] cyc/op med 0.6713 GHz 1.848 | cpu3 ns/op med 0.3647 [min 0.3637 max 0.4995] cyc/op med 0.6739 GHz 1.848
+chase40K  cpus=0       | cpu0 ns/op med 23.4698 [min 22.2999 max 24.6048] cyc/op med 43.3709 GHz 1.848
+chase40K  cpus=1       | cpu1 ns/op med 22.3948 [min 22.2913 max 22.7999] cyc/op med 41.3842 GHz 1.848
+chase40K  cpus=2       | cpu2 ns/op med 23.2203 [min 22.3279 max 26.5704] cyc/op med 42.9097 GHz 1.848
+chase40K  cpus=3       | cpu3 ns/op med 22.2812 [min 22.2294 max 23.2739] cyc/op med 41.1744 GHz 1.848
+chase40K  cpus=0,1     | cpu0 ns/op med 23.5449 [min 9.1285 max 24.8619] cyc/op med 43.5095 GHz 1.848 | cpu1 ns/op med 9.3845 [min 9.2939 max 22.9242] cyc/op med 17.3419 GHz 1.848
+chase40K  cpus=0,2     | cpu0 ns/op med 22.5899 [min 9.0706 max 22.6900] cyc/op med 41.7448 GHz 1.848 | cpu2 ns/op med 9.4355 [min 9.2403 max 23.4362] cyc/op med 17.4362 GHz 1.848
+chase40K  cpus=0,3     | cpu0 ns/op med 22.7162 [min 22.4957 max 24.6183] cyc/op med 41.9783 GHz 1.848 | cpu3 ns/op med 9.3723 [min 9.1009 max 10.1551] cyc/op med 17.3194 GHz 1.848
+chase40K  cpus=1,2     | cpu1 ns/op med 23.0060 [min 22.4490 max 24.8966] cyc/op med 42.5137 GHz 1.848 | cpu2 ns/op med 9.5117 [min 9.4045 max 9.6490] cyc/op med 17.5769 GHz 1.848
+chase40K  cpus=1,3     | cpu1 ns/op med 22.6037 [min 22.5599 max 25.1943] cyc/op med 41.7703 GHz 1.848 | cpu3 ns/op med 9.2254 [min 8.8862 max 10.5104] cyc/op med 17.0478 GHz 1.848
+chase40K  cpus=2,3     | cpu2 ns/op med 23.3468 [min 9.5425 max 24.2552] cyc/op med 43.1434 GHz 1.848 | cpu3 ns/op med 9.3100 [min 9.2543 max 24.7711] cyc/op med 17.2042 GHz 1.848
+chase40K  cpus=0,1,2,3 | cpu0 ns/op med 24.0972 [min 21.1943 max 26.9811] cyc/op med 44.5303 GHz 1.848 | cpu1 ns/op med 10.4727 [min 9.9228 max 18.0779] cyc/op med 19.3528 GHz 1.848 | cpu2 ns/op med 21.2078 [min 20.4862 max 24.1188] cyc/op med 39.1907 GHz 1.848 | cpu3 ns/op med 10.3413 [min 9.6646 max 12.7484] cyc/op med 19.1100 GHz 1.848
+chase24K  cpus=0       | cpu0 ns/op med 13.8852 [min 13.5577 max 14.0976] cyc/op med 25.6590 GHz 1.848
+chase24K  cpus=1       | cpu1 ns/op med 13.5151 [min 13.4405 max 13.6552] cyc/op med 24.9751 GHz 1.848
+chase24K  cpus=2       | cpu2 ns/op med 13.8677 [min 13.5886 max 13.9171] cyc/op med 25.6266 GHz 1.848
+chase24K  cpus=3       | cpu3 ns/op med 13.7064 [min 12.9407 max 15.1725] cyc/op med 25.3286 GHz 1.848
+chase24K  cpus=0,1     | cpu0 ns/op med 13.4963 [min 1.6370 max 13.9460] cyc/op med 24.9403 GHz 1.848 | cpu1 ns/op med 1.6477 [min 1.6350 max 13.8402] cyc/op med 3.0448 GHz 1.848
+chase24K  cpus=0,2     | cpu0 ns/op med 13.5718 [min 1.6616 max 13.9795] cyc/op med 25.0798 GHz 1.848 | cpu2 ns/op med 1.6357 [min 1.6347 max 13.9658] cyc/op med 3.0226 GHz 1.848
+chase24K  cpus=0,3     | cpu0 ns/op med 13.8221 [min 13.2900 max 13.9212] cyc/op med 25.5423 GHz 1.848 | cpu3 ns/op med 1.6406 [min 1.6354 max 1.6760] cyc/op med 3.0318 GHz 1.848
+chase24K  cpus=1,2     | cpu1 ns/op med 13.6569 [min 1.6356 max 14.4973] cyc/op med 25.2371 GHz 1.848 | cpu2 ns/op med 1.7902 [min 1.6598 max 15.3419] cyc/op med 3.3081 GHz 1.848
+chase24K  cpus=1,3     | cpu1 ns/op med 13.8968 [min 1.6444 max 14.0589] cyc/op med 25.6803 GHz 1.848 | cpu3 ns/op med 1.6585 [min 1.6354 max 13.2496] cyc/op med 3.0646 GHz 1.848
+chase24K  cpus=2,3     | cpu2 ns/op med 14.0444 [min 13.5724 max 14.6365] cyc/op med 25.9531 GHz 1.848 | cpu3 ns/op med 1.6416 [min 1.6362 max 1.6694] cyc/op med 3.0335 GHz 1.848
+chase24K  cpus=0,1,2,3 | cpu0 ns/op med 14.2885 [min 1.6474 max 16.4589] cyc/op med 26.4043 GHz 1.848 | cpu1 ns/op med 14.5387 [min 1.9609 max 15.1318] cyc/op med 26.8667 GHz 1.848 | cpu2 ns/op med 1.6947 [min 1.6768 max 14.6985] cyc/op med 3.1316 GHz 1.848 | cpu3 ns/op med 2.1424 [min 1.6450 max 2.9272] cyc/op med 3.9590 GHz 1.848
+=== ping-pong round-trip ns (median of 5) ===
+pp 0<->1 med 139.5 min 119.9 max 201.2
+pp 0<->2 med 137.3 min 134.6 max 153.8
+pp 0<->3 med 141.4 min 137.3 max 152.4
+pp 1<->0 med 139.8 min 138.2 max 159.4
+pp 1<->2 med 134.5 min 133.8 max 179.3
+pp 1<->3 med 136.2 min 134.5 max 141.7
+pp 2<->0 med 135.2 min 133.9 max 139.0
+pp 2<->1 med 137.6 min 114.4 max 142.9
+pp 2<->3 med 135.2 min 133.2 max 147.0
+pp 3<->0 med 135.8 min 113.2 max 170.3
+pp 3<->1 med 136.9 min 133.2 max 151.1
+pp 3<->2 med 134.2 min 133.5 max 138.4
+ 07:14:50 up 6 days, 11:07,  0 user,  load average: 2.98, 2.54, 2.12
+exit=0
