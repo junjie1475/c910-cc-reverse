@@ -1,0 +1,4 @@
+/tmp/ccxvzw43.o: in function `ia65536_1_b0':
+(.text+0x1a0080): relocation truncated to fit: R_RISCV_JAL against symbol `ia65536_1' defined in .text section in /tmp/ccxvzw43.o
+collect2: error: ld returned 1 exit status
+build_rc=1

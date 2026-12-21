@@ -1,0 +1,9 @@
+timer alpha dside timer
+dsize alpha dside size 64
+dline alpha dside line
+dassoc alpha dside assoc
+tlb alpha dside tlb
+sled alpha iside sled
+chain alpha iside chain
+iline alpha iside iline
+iassoc alpha iside iassoc

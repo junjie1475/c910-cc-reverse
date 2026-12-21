@@ -1,0 +1,119 @@
+===== RUN 1  label=timer  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer: 1M dependent addi: cycles=1000082 instret=1200006 time=5000 ns=500079 x=1000000
+timer: 2M dependent addi: cycles=2000019 instret=2200004
+
+===== RUN 2  label=dsize  target=alpha  gem5_rc=0  wall=20s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+size E=64 S=1KB cyc/load=0.000 rep=0.000
+size E=64 S=2KB cyc/load=0.000 rep=0.000
+size E=64 S=4KB cyc/load=0.000 rep=0.000
+size E=64 S=6KB cyc/load=0.000 rep=0.000
+size E=64 S=8KB cyc/load=0.000 rep=0.000
+size E=64 S=12KB cyc/load=0.000 rep=0.000
+size E=64 S=16KB cyc/load=0.000 rep=0.000
+size E=64 S=20KB cyc/load=0.000 rep=0.000
+size E=64 S=24KB cyc/load=0.000 rep=0.000
+size E=64 S=28KB cyc/load=0.000 rep=0.000
+size E=64 S=32KB cyc/load=0.000 rep=0.000
+size E=64 S=36KB cyc/load=0.000 rep=0.000
+size E=64 S=40KB cyc/load=0.000 rep=0.000
+size E=64 S=48KB cyc/load=0.000 rep=0.000
+size E=64 S=56KB cyc/load=0.000 rep=0.000
+size E=64 S=64KB cyc/load=0.000 rep=0.000
+size E=64 S=80KB cyc/load=0.000 rep=0.000
+size E=64 S=96KB cyc/load=0.000 rep=0.000
+size E=64 S=112KB cyc/load=0.000 rep=0.000
+size E=64 S=128KB cyc/load=0.000 rep=0.000
+size E=64 S=160KB cyc/load=0.000 rep=0.000
+size E=64 S=192KB cyc/load=0.000 rep=0.000
+size E=64 S=256KB cyc/load=0.000 rep=0.000
+size E=64 S=384KB cyc/load=0.000 rep=0.000
+size E=64 S=512KB cyc/load=0.000 rep=0.000
+size E=64 S=768KB cyc/load=0.000 rep=0.000
+size E=64 S=1024KB cyc/load=0.000 rep=0.000
+size E=64 S=1536KB cyc/load=0.000 rep=0.000
+size E=64 S=2048KB cyc/load=0.000 rep=0.000
+size E=64 S=3072KB cyc/load=0.000 rep=0.000
+size E=64 S=4096KB cyc/load=0.000 rep=0.000
+size E=64 S=8192KB cyc/load=0.000 rep=0.000
+
+===== RUN 3  label=dline  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+line d=8 cyc/load=0.000 (avg of off0 + offd)
+line d=16 cyc/load=0.000 (avg of off0 + offd)
+line d=32 cyc/load=0.000 (avg of off0 + offd)
+line d=64 cyc/load=0.000 (avg of off0 + offd)
+line d=128 cyc/load=0.000 (avg of off0 + offd)
+line d=256 cyc/load=0.000 (avg of off0 + offd)
+line d=8 cyc/load=0.000 (avg of off0 + offd)
+line d=16 cyc/load=0.000 (avg of off0 + offd)
+line d=32 cyc/load=0.000 (avg of off0 + offd)
+line d=64 cyc/load=0.000 (avg of off0 + offd)
+line d=128 cyc/load=0.000 (avg of off0 + offd)
+line d=256 cyc/load=0.000 (avg of off0 + offd)
+line ctrl off0-only cyc/load=0.000
+
+===== RUN 4  label=dassoc  target=alpha  gem5_rc=0  wall=7s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+assoc T=1024: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=2048: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=4096: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=8192: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=16384: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=32768: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=65536: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=131072: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+assoc T=262144: 1:0.0 2:0.0 3:0.0 4:0.0 5:0.0 6:0.0 7:0.0 8:0.0 9:0.0 10:0.0 11:0.0 12:0.0 13:0.0 14:0.0 15:0.0 16:0.0 17:0.0 18:0.0 19:0.0 20:0.0 21:0.0 22:0.0 23:0.0 24:0.0 25:0.0 26:0.0 27:0.0 28:0.0 29:0.0 30:0.0 31:0.0 32:0.0 33:0.0 34:0.0 35:0.0 36:0.0 37:0.0 38:0.0 39:0.0 40:0.0
+
+===== RUN 5  label=tlb  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+tlb P=4 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=8 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=16 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=24 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=32 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=48 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=64 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=96 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=128 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=192 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=256 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=384 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=512 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=1024 pages(1 line each, spread offsets) cyc/load=0.000
+tlb P=2048 pages(1 line each, spread offsets) cyc/load=0.000
+
+===== RUN 6  label=sled  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 7  label=chain  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 8  label=iline  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+===== RUN 9  label=iassoc  target=alpha  gem5_rc=1  wall=0s
+----- program output
+
+runs=9
