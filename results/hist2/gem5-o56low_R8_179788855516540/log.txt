@@ -1,0 +1,288 @@
+===== RUN 1  label=o_nt  target=gamma  gem5_rc=0  wall=159s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+hist const: 52:4000
+hist const: 52:4000
+hist rand: 52:1968 57:1262 61:770
+thr 58
+one n 0 t 40 | const 0.000 0.000 indep 0.192 0.178 corr 0.227 0.000 inv 0.170 0.000 lag300 0.202 0.123
+one n 1 t 40 | const 0.000 0.000 indep 0.178 0.244 corr 0.212 0.000 inv 0.170 0.000 lag300 0.203 0.121
+one n 2 t 40 | const 0.000 0.000 indep 0.177 0.245 corr 0.212 0.000 inv 0.171 0.000 lag300 0.203 0.122
+one n 3 t 40 | const 0.000 0.000 indep 0.178 0.245 corr 0.212 0.000 inv 0.172 0.000 lag300 0.203 0.122
+one n 4 t 40 | const 0.000 0.000 indep 0.176 0.243 corr 0.213 0.000 inv 0.172 0.000 lag300 0.203 0.120
+one n 5 t 40 | const 0.000 0.000 indep 0.178 0.244 corr 0.212 0.000 inv 0.172 0.000 lag300 0.203 0.122
+one n 6 t 40 | const 0.000 0.000 indep 0.177 0.243 corr 0.213 0.000 inv 0.171 0.000 lag300 0.203 0.121
+one n 7 t 40 | const 0.000 0.000 indep 0.177 0.244 corr 0.211 0.000 inv 0.172 0.000 lag300 0.202 0.122
+one n 8 t 40 | const 0.000 0.000 indep 0.177 0.246 corr 0.213 0.000 inv 0.171 0.000 lag300 0.203 0.123
+one n 9 t 41 | const 0.000 0.000 indep 0.178 0.244 corr 0.214 0.000 inv 0.171 0.000 lag300 0.203 0.122
+one n 10 t 42 | const 0.000 0.000 indep 0.176 0.242 corr 0.213 0.000 inv 0.172 0.000 lag300 0.203 0.122
+one n 11 t 43 | const 0.000 0.000 indep 0.176 0.272 corr 0.212 0.000 inv 0.172 0.000 lag300 0.203 0.127
+one n 12 t 44 | const 0.000 0.000 indep 0.175 0.263 corr 0.213 0.114 inv 0.172 0.000 lag300 0.203 0.130
+one n 13 t 45 | const 0.000 0.000 indep 0.179 0.245 corr 0.215 0.127 inv 0.171 0.217 lag300 0.202 0.108
+one n 14 t 46 | const 0.000 0.000 indep 0.174 0.233 corr 0.212 0.116 inv 0.172 0.217 lag300 0.201 0.108
+one n 15 t 47 | const 0.000 0.000 indep 0.176 0.233 corr 0.215 0.116 inv 0.171 0.216 lag300 0.201 0.108
+one n 16 t 48 | const 0.000 0.000 indep 0.174 0.232 corr 0.214 0.115 inv 0.172 0.219 lag300 0.203 0.108
+one n 17 t 49 | const 0.000 0.000 indep 0.173 0.232 corr 0.212 0.116 inv 0.171 0.217 lag300 0.201 0.108
+one n 18 t 50 | const 0.000 0.000 indep 0.174 0.232 corr 0.214 0.116 inv 0.171 0.217 lag300 0.202 0.108
+one n 19 t 51 | const 0.000 0.000 indep 0.175 0.232 corr 0.213 0.116 inv 0.171 0.217 lag300 0.200 0.108
+one n 20 t 52 | const 0.000 0.000 indep 0.176 0.233 corr 0.212 0.115 inv 0.172 0.220 lag300 0.202 0.109
+one n 24 t 56 | const 0.000 0.000 indep 0.177 0.234 corr 0.212 0.109 inv 0.171 0.217 lag300 0.201 0.108
+one n 32 t 64 | const 0.000 0.000 indep 0.173 0.234 corr 0.212 0.109 inv 0.172 0.218 lag300 0.202 0.108
+one n 48 t 80 | const 0.000 0.000 indep 0.176 0.234 corr 0.211 0.108 inv 0.170 0.220 lag300 0.203 0.108
+one n 64 t 96 | const 0.000 0.000 indep 0.174 0.234 corr 0.211 0.109 inv 0.169 0.219 lag300 0.202 0.109
+one n 128 t 160 | const 0.000 0.000 indep 0.176 0.231 corr 0.212 0.108 inv 0.172 0.221 lag300 0.204 0.110
+one n 256 t 288 | const 0.000 0.000 indep 0.178 0.237 corr 0.217 0.113 inv 0.177 0.223 lag300 0.207 0.115
+
+===== RUN 2  label=o_tn  target=gamma  gem5_rc=0  wall=136s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+hist const: 52:4000
+hist const: 52:4000
+hist rand: 52:1965 57:1266 61:769
+thr 58
+one t 0 n 40 | const 0.000 0.000 indep 0.192 0.178 corr 0.226 0.000 inv 0.169 0.000 lag300 0.202 0.121
+one t 1 n 40 | const 0.000 0.000 indep 0.177 0.243 corr 0.212 0.000 inv 0.170 0.000 lag300 0.203 0.122
+one t 2 n 40 | const 0.000 0.000 indep 0.175 0.243 corr 0.213 0.000 inv 0.170 0.000 lag300 0.202 0.122
+one t 3 n 40 | const 0.000 0.000 indep 0.175 0.243 corr 0.215 0.000 inv 0.171 0.000 lag300 0.203 0.122
+one t 4 n 40 | const 0.000 0.000 indep 0.172 0.243 corr 0.214 0.000 inv 0.172 0.000 lag300 0.202 0.121
+one t 5 n 40 | const 0.000 0.000 indep 0.178 0.242 corr 0.214 0.000 inv 0.171 0.000 lag300 0.201 0.123
+one t 6 n 40 | const 0.000 0.000 indep 0.175 0.242 corr 0.212 0.000 inv 0.170 0.000 lag300 0.202 0.122
+one t 7 n 40 | const 0.000 0.000 indep 0.174 0.241 corr 0.212 0.000 inv 0.170 0.000 lag300 0.202 0.123
+one t 8 n 40 | const 0.000 0.000 indep 0.176 0.243 corr 0.212 0.000 inv 0.170 0.000 lag300 0.202 0.123
+one t 9 n 41 | const 0.000 0.000 indep 0.174 0.243 corr 0.213 0.000 inv 0.169 0.000 lag300 0.202 0.122
+one t 10 n 42 | const 0.000 0.000 indep 0.175 0.243 corr 0.212 0.000 inv 0.171 0.000 lag300 0.203 0.122
+one t 11 n 43 | const 0.000 0.000 indep 0.176 0.198 corr 0.212 0.000 inv 0.172 0.000 lag300 0.202 0.115
+one t 12 n 44 | const 0.000 0.000 indep 0.174 0.272 corr 0.213 0.106 inv 0.170 0.216 lag300 0.203 0.129
+one t 13 n 45 | const 0.000 0.000 indep 0.176 0.233 corr 0.213 0.108 inv 0.170 0.217 lag300 0.200 0.107
+one t 14 n 46 | const 0.000 0.000 indep 0.176 0.232 corr 0.213 0.109 inv 0.172 0.217 lag300 0.201 0.108
+one t 15 n 47 | const 0.000 0.000 indep 0.174 0.232 corr 0.213 0.108 inv 0.171 0.217 lag300 0.201 0.108
+one t 16 n 48 | const 0.000 0.000 indep 0.175 0.232 corr 0.213 0.109 inv 0.170 0.217 lag300 0.201 0.109
+one t 17 n 49 | const 0.000 0.000 indep 0.175 0.233 corr 0.212 0.110 inv 0.171 0.218 lag300 0.201 0.108
+one t 18 n 50 | const 0.000 0.000 indep 0.174 0.231 corr 0.213 0.107 inv 0.170 0.217 lag300 0.202 0.109
+one t 19 n 51 | const 0.000 0.000 indep 0.174 0.234 corr 0.211 0.108 inv 0.169 0.218 lag300 0.201 0.108
+one t 20 n 52 | const 0.000 0.000 indep 0.176 0.232 corr 0.214 0.109 inv 0.172 0.219 lag300 0.201 0.110
+one t 24 n 56 | const 0.000 0.000 indep 0.173 0.231 corr 0.213 0.109 inv 0.170 0.219 lag300 0.200 0.108
+one t 32 n 64 | const 0.000 0.000 indep 0.175 0.233 corr 0.213 0.108 inv 0.171 0.219 lag300 0.202 0.110
+one t 48 n 80 | const 0.000 0.000 indep 0.175 0.232 corr 0.213 0.108 inv 0.170 0.219 lag300 0.200 0.108
+one t 64 n 96 | const 0.000 0.000 indep 0.177 0.232 corr 0.213 0.107 inv 0.170 0.218 lag300 0.201 0.108
+one t 128 n 160 | const 0.000 0.000 indep 0.176 0.234 corr 0.213 0.107 inv 0.172 0.220 lag300 0.205 0.108
+one t 256 n 288 | const 0.000 0.000 indep 0.177 0.234 corr 0.215 0.112 inv 0.172 0.220 lag300 0.205 0.113
+
+===== RUN 3  label=o_nn  target=gamma  gem5_rc=0  wall=54s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+hist const: 52:4000
+hist const: 52:4000
+hist rand: 52:1965 57:1266 61:769
+thr 58
+one n 0 n 40 | const 0.000 0.000 indep 0.192 0.178 corr 0.226 0.000 inv 0.169 0.000 lag300 0.202 0.121
+one n 1 n 40 | const 0.000 0.000 indep 0.177 0.243 corr 0.212 0.000 inv 0.170 0.000 lag300 0.203 0.122
+one n 2 n 40 | const 0.000 0.000 indep 0.175 0.242 corr 0.213 0.000 inv 0.171 0.000 lag300 0.202 0.122
+one n 3 n 40 | const 0.000 0.000 indep 0.176 0.243 corr 0.215 0.000 inv 0.171 0.000 lag300 0.203 0.122
+one n 4 n 40 | const 0.000 0.000 indep 0.173 0.243 corr 0.212 0.000 inv 0.172 0.000 lag300 0.202 0.121
+one n 5 n 40 | const 0.000 0.000 indep 0.178 0.184 corr 0.213 0.000 inv 0.171 0.000 lag300 0.202 0.114
+one n 6 n 40 | const 0.000 0.000 indep 0.176 0.183 corr 0.212 0.000 inv 0.170 0.000 lag300 0.203 0.113
+one n 7 n 40 | const 0.000 0.000 indep 0.176 0.183 corr 0.213 0.000 inv 0.170 0.000 lag300 0.202 0.113
+one n 8 n 40 | const 0.000 0.000 indep 0.176 0.184 corr 0.212 0.000 inv 0.171 0.000 lag300 0.202 0.113
+one n 9 n 41 | const 0.000 0.000 indep 0.176 0.183 corr 0.213 0.000 inv 0.170 0.000 lag300 0.202 0.113
+one n 10 n 42 | const 0.000 0.000 indep 0.173 0.181 corr 0.213 0.000 inv 0.172 0.000 lag300 0.203 0.112
+one n 11 n 43 | const 0.000 0.000 indep 0.161 0.182 corr 0.212 0.000 inv 0.151 0.000 lag300 0.177 0.113
+one n 12 n 44 | const 0.000 0.000 indep 0.141 0.183 corr 0.139 0.000 inv 0.149 0.000 lag300 0.154 0.106
+one n 13 n 45 | const 0.000 0.000 indep 0.142 0.198 corr 0.140 0.120 inv 0.148 0.130 lag300 0.156 0.105
+one n 14 n 46 | const 0.000 0.000 indep 0.143 0.143 corr 0.140 0.105 inv 0.148 0.130 lag300 0.154 0.103
+one n 15 n 47 | const 0.000 0.000 indep 0.143 0.143 corr 0.140 0.104 inv 0.147 0.130 lag300 0.154 0.103
+one n 16 n 48 | const 0.000 0.000 indep 0.141 0.143 corr 0.141 0.107 inv 0.148 0.130 lag300 0.154 0.103
+one n 17 n 49 | const 0.000 0.000 indep 0.141 0.142 corr 0.139 0.104 inv 0.148 0.130 lag300 0.154 0.102
+one n 18 n 50 | const 0.000 0.000 indep 0.142 0.143 corr 0.140 0.103 inv 0.148 0.130 lag300 0.154 0.103
+one n 19 n 51 | const 0.000 0.000 indep 0.143 0.144 corr 0.141 0.106 inv 0.148 0.130 lag300 0.154 0.103
+one n 20 n 52 | const 0.000 0.000 indep 0.141 0.143 corr 0.139 0.106 inv 0.149 0.128 lag300 0.154 0.102
+one n 24 n 56 | const 0.000 0.000 indep 0.141 0.142 corr 0.140 0.100 inv 0.149 0.129 lag300 0.154 0.103
+one n 32 n 64 | const 0.000 0.000 indep 0.142 0.142 corr 0.140 0.100 inv 0.147 0.129 lag300 0.154 0.104
+one n 48 n 80 | const 0.000 0.000 indep 0.141 0.142 corr 0.139 0.099 inv 0.148 0.128 lag300 0.154 0.102
+one n 64 n 96 | const 0.000 0.000 indep 0.141 0.141 corr 0.139 0.098 inv 0.148 0.130 lag300 0.154 0.102
+one n 128 n 160 | const 0.000 0.000 indep 0.142 0.142 corr 0.140 0.099 inv 0.149 0.128 lag300 0.154 0.102
+one n 256 n 288 | const 0.000 0.000 indep 0.139 0.142 corr 0.140 0.099 inv 0.149 0.127 lag300 0.154 0.103
+
+===== RUN 4  label=o_jn  target=gamma  gem5_rc=0  wall=78s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+hist const: 52:4000
+hist const: 52:4000
+hist rand: 52:1965 57:1266 61:769
+thr 58
+one j 0 n 40 | const 0.000 0.000 indep 0.192 0.178 corr 0.226 0.000 inv 0.169 0.000 lag300 0.202 0.121
+one j 1 n 40 | const 0.000 0.000 indep 0.177 0.243 corr 0.212 0.000 inv 0.170 0.000 lag300 0.203 0.122
+one j 2 n 40 | const 0.000 0.000 indep 0.175 0.242 corr 0.213 0.000 inv 0.171 0.000 lag300 0.202 0.122
+one j 3 n 40 | const 0.000 0.000 indep 0.176 0.243 corr 0.215 0.000 inv 0.171 0.000 lag300 0.203 0.122
+one j 4 n 40 | const 0.000 0.000 indep 0.173 0.243 corr 0.212 0.000 inv 0.172 0.000 lag300 0.202 0.121
+one j 5 n 40 | const 0.000 0.000 indep 0.178 0.243 corr 0.213 0.000 inv 0.171 0.000 lag300 0.202 0.123
+one j 6 n 40 | const 0.000 0.000 indep 0.175 0.242 corr 0.212 0.000 inv 0.170 0.000 lag300 0.202 0.123
+one j 7 n 40 | const 0.000 0.000 indep 0.177 0.243 corr 0.212 0.000 inv 0.170 0.000 lag300 0.203 0.123
+one j 8 n 40 | const 0.000 0.000 indep 0.176 0.244 corr 0.213 0.000 inv 0.171 0.000 lag300 0.202 0.123
+one j 9 n 41 | const 0.000 0.000 indep 0.176 0.242 corr 0.214 0.000 inv 0.170 0.000 lag300 0.203 0.123
+one j 10 n 42 | const 0.000 0.000 indep 0.173 0.240 corr 0.212 0.000 inv 0.172 0.000 lag300 0.202 0.122
+one j 11 n 43 | const 0.000 0.000 indep 0.176 0.198 corr 0.212 0.000 inv 0.172 0.000 lag300 0.202 0.115
+one j 12 n 44 | const 0.000 0.000 indep 0.175 0.275 corr 0.213 0.120 inv 0.172 0.000 lag300 0.202 0.128
+one j 13 n 45 | const 0.000 0.000 indep 0.175 0.232 corr 0.215 0.108 inv 0.171 0.217 lag300 0.201 0.108
+one j 14 n 46 | const 0.000 0.000 indep 0.174 0.232 corr 0.213 0.108 inv 0.171 0.216 lag300 0.201 0.108
+one j 15 n 47 | const 0.000 0.000 indep 0.175 0.232 corr 0.212 0.110 inv 0.171 0.217 lag300 0.201 0.108
+one j 16 n 48 | const 0.000 0.000 indep 0.175 0.231 corr 0.212 0.108 inv 0.170 0.217 lag300 0.202 0.108
+one j 17 n 49 | const 0.000 0.000 indep 0.175 0.233 corr 0.212 0.110 inv 0.171 0.218 lag300 0.201 0.109
+one j 18 n 50 | const 0.000 0.000 indep 0.174 0.232 corr 0.213 0.108 inv 0.170 0.217 lag300 0.200 0.107
+one j 19 n 51 | const 0.000 0.000 indep 0.175 0.233 corr 0.213 0.108 inv 0.171 0.217 lag300 0.201 0.107
+one j 20 n 52 | const 0.000 0.000 indep 0.177 0.233 corr 0.212 0.110 inv 0.172 0.219 lag300 0.201 0.107
+one j 24 n 56 | const 0.000 0.000 indep 0.174 0.230 corr 0.213 0.108 inv 0.172 0.218 lag300 0.201 0.108
+one j 32 n 64 | const 0.000 0.000 indep 0.175 0.232 corr 0.213 0.108 inv 0.172 0.218 lag300 0.202 0.108
+one j 48 n 80 | const 0.000 0.000 indep 0.175 0.231 corr 0.211 0.108 inv 0.171 0.217 lag300 0.201 0.108
+one j 64 n 96 | const 0.000 0.000 indep 0.176 0.228 corr 0.215 0.107 inv 0.172 0.217 lag300 0.201 0.107
+one j 128 n 160 | const 0.000 0.000 indep 0.174 0.231 corr 0.214 0.107 inv 0.172 0.216 lag300 0.201 0.108
+one j 256 n 288 | const 0.000 0.000 indep 0.174 0.229 corr 0.214 0.106 inv 0.171 0.216 lag300 0.201 0.107
+
+===== RUN 5  label=o_pn  target=gamma  gem5_rc=0  wall=69s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+hist const: 52:4000
+hist const: 52:4000
+hist rand: 52:1961 57:1265 61:774
+thr 58
+one p 0 n 40 | const 0.000 0.000 indep 0.193 0.178 corr 0.225 0.000 inv 0.169 0.000 lag300 0.202 0.121
+one p 1 n 40 | const 0.000 0.000 indep 0.175 0.241 corr 0.212 0.000 inv 0.170 0.000 lag300 0.200 0.118
+one p 2 n 40 | const 0.000 0.000 indep 0.173 0.243 corr 0.212 0.000 inv 0.169 0.000 lag300 0.203 0.122
+one p 3 n 40 | const 0.000 0.000 indep 0.173 0.240 corr 0.215 0.000 inv 0.171 0.000 lag300 0.201 0.120
+one p 4 n 40 | const 0.000 0.000 indep 0.174 0.242 corr 0.212 0.000 inv 0.171 0.000 lag300 0.203 0.122
+one p 5 n 40 | const 0.000 0.000 indep 0.174 0.241 corr 0.214 0.000 inv 0.170 0.000 lag300 0.200 0.118
+one p 6 n 40 | const 0.000 0.000 indep 0.174 0.240 corr 0.212 0.000 inv 0.170 0.000 lag300 0.203 0.120
+one p 7 n 40 | const 0.000 0.000 indep 0.175 0.242 corr 0.213 0.000 inv 0.170 0.000 lag300 0.200 0.118
+one p 8 n 40 | const 0.000 0.000 indep 0.174 0.241 corr 0.213 0.000 inv 0.169 0.000 lag300 0.201 0.120
+one p 9 n 41 | const 0.000 0.000 indep 0.000 0.241 corr 0.000 0.000 inv 0.000 0.000 lag300 0.000 0.119
+one p 10 n 42 | const 0.000 0.000 indep 0.176 0.238 corr 0.212 0.000 inv 0.169 0.000 lag300 0.203 0.121
+one p 11 n 43 | const 0.000 0.000 indep 0.175 0.241 corr 0.213 0.000 inv 0.170 0.000 lag300 0.201 0.121
+one p 12 n 44 | const 0.000 0.000 indep 0.173 0.242 corr 0.213 0.000 inv 0.169 0.000 lag300 0.202 0.120
+one p 13 n 45 | const 0.000 0.000 indep 0.175 0.240 corr 0.211 0.000 inv 0.171 0.000 lag300 0.201 0.121
+one p 14 n 46 | const 0.000 0.000 indep 0.175 0.242 corr 0.212 0.000 inv 0.171 0.000 lag300 0.202 0.120
+one p 15 n 47 | const 0.000 0.000 indep 0.174 0.241 corr 0.213 0.000 inv 0.169 0.000 lag300 0.202 0.121
+one p 16 n 48 | const 0.000 0.000 indep 0.173 0.243 corr 0.214 0.000 inv 0.171 0.000 lag300 0.202 0.120
+one p 17 n 49 | const 0.000 0.000 indep 0.174 0.242 corr 0.214 0.000 inv 0.170 0.000 lag300 0.203 0.122
+one p 18 n 50 | const 0.000 0.000 indep 0.173 0.244 corr 0.212 0.000 inv 0.171 0.000 lag300 0.202 0.123
+one p 19 n 51 | const 0.000 0.000 indep 0.174 0.243 corr 0.215 0.000 inv 0.169 0.000 lag300 0.203 0.121
+one p 20 n 52 | const 0.000 0.000 indep 0.174 0.241 corr 0.214 0.000 inv 0.171 0.000 lag300 0.202 0.121
+one p 24 n 56 | const 0.000 0.000 indep 0.175 0.243 corr 0.211 0.000 inv 0.171 0.000 lag300 0.203 0.121
+one p 32 n 64 | const 0.000 0.000 indep 0.176 0.243 corr 0.212 0.000 inv 0.172 0.000 lag300 0.204 0.122
+one p 48 n 80 | const 0.000 0.000 indep 0.175 0.241 corr 0.213 0.000 inv 0.171 0.000 lag300 0.202 0.121
+one p 64 n 96 | const 0.000 0.000 indep 0.175 0.238 corr 0.214 0.000 inv 0.171 0.000 lag300 0.202 0.121
+one p 128 n 160 | const 0.000 0.000 indep 0.173 0.243 corr 0.213 0.000 inv 0.170 0.000 lag300 0.202 0.120
+one p 256 n 288 | const 0.000 0.000 indep 0.178 0.240 corr 0.213 0.000 inv 0.172 0.000 lag300 0.202 0.120
+
+===== RUN 6  label=o_nt_s2  target=gamma  gem5_rc=0  wall=177s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+hist const: 52:4000
+hist const: 52:4000
+hist rand: 52:1966 57:1274 61:760
+thr 58
+one n 0 t 40 | const 0.000 0.000 indep 0.164 0.176 corr 0.196 0.000 inv 0.161 0.000 lag300 0.184 0.120
+one n 1 t 40 | const 0.000 0.000 indep 0.159 0.230 corr 0.195 0.000 inv 0.159 0.000 lag300 0.182 0.120
+one n 2 t 40 | const 0.000 0.000 indep 0.160 0.230 corr 0.193 0.000 inv 0.159 0.000 lag300 0.181 0.119
+one n 3 t 40 | const 0.000 0.000 indep 0.158 0.230 corr 0.194 0.000 inv 0.158 0.000 lag300 0.182 0.119
+one n 4 t 40 | const 0.000 0.000 indep 0.158 0.233 corr 0.196 0.000 inv 0.157 0.000 lag300 0.183 0.118
+one n 5 t 40 | const 0.000 0.000 indep 0.159 0.231 corr 0.195 0.000 inv 0.158 0.000 lag300 0.183 0.118
+one n 6 t 40 | const 0.000 0.000 indep 0.158 0.232 corr 0.195 0.000 inv 0.158 0.000 lag300 0.183 0.119
+one n 7 t 40 | const 0.000 0.000 indep 0.161 0.232 corr 0.196 0.000 inv 0.159 0.000 lag300 0.183 0.117
+one n 8 t 40 | const 0.000 0.000 indep 0.160 0.232 corr 0.195 0.000 inv 0.158 0.000 lag300 0.183 0.118
+one n 9 t 41 | const 0.000 0.000 indep 0.159 0.230 corr 0.195 0.000 inv 0.159 0.000 lag300 0.183 0.117
+one n 10 t 42 | const 0.000 0.000 indep 0.158 0.232 corr 0.195 0.000 inv 0.156 0.000 lag300 0.182 0.117
+one n 11 t 43 | const 0.000 0.000 indep 0.161 0.262 corr 0.195 0.000 inv 0.159 0.000 lag300 0.185 0.126
+one n 12 t 44 | const 0.000 0.000 indep 0.159 0.267 corr 0.195 0.110 inv 0.160 0.000 lag300 0.185 0.118
+one n 13 t 45 | const 0.000 0.000 indep 0.163 0.230 corr 0.197 0.119 inv 0.157 0.228 lag300 0.185 0.108
+one n 14 t 46 | const 0.000 0.000 indep 0.158 0.217 corr 0.194 0.111 inv 0.158 0.227 lag300 0.183 0.110
+one n 15 t 47 | const 0.000 0.000 indep 0.157 0.218 corr 0.194 0.111 inv 0.158 0.225 lag300 0.183 0.108
+one n 16 t 48 | const 0.000 0.000 indep 0.159 0.217 corr 0.194 0.110 inv 0.158 0.225 lag300 0.184 0.108
+one n 17 t 49 | const 0.000 0.000 indep 0.158 0.217 corr 0.194 0.111 inv 0.158 0.226 lag300 0.185 0.107
+one n 18 t 50 | const 0.000 0.000 indep 0.158 0.216 corr 0.194 0.111 inv 0.158 0.226 lag300 0.184 0.107
+one n 19 t 51 | const 0.000 0.000 indep 0.159 0.218 corr 0.194 0.111 inv 0.157 0.226 lag300 0.185 0.106
+one n 20 t 52 | const 0.000 0.000 indep 0.159 0.216 corr 0.192 0.110 inv 0.157 0.225 lag300 0.184 0.107
+one n 24 t 56 | const 0.000 0.000 indep 0.159 0.219 corr 0.196 0.102 inv 0.158 0.227 lag300 0.185 0.106
+one n 32 t 64 | const 0.000 0.000 indep 0.160 0.216 corr 0.195 0.104 inv 0.161 0.227 lag300 0.186 0.108
+one n 48 t 80 | const 0.000 0.000 indep 0.160 0.221 corr 0.193 0.104 inv 0.161 0.227 lag300 0.188 0.108
+one n 64 t 96 | const 0.000 0.000 indep 0.162 0.222 corr 0.194 0.106 inv 0.161 0.230 lag300 0.186 0.109
+one n 128 t 160 | const 0.000 0.000 indep 0.159 0.215 corr 0.195 0.104 inv 0.162 0.229 lag300 0.189 0.110
+one n 256 t 288 | const 0.000 0.000 indep 0.166 0.216 corr 0.196 0.107 inv 0.167 0.226 lag300 0.189 0.110
+
+===== RUN 7  label=two  target=gamma  gem5_rc=0  wall=541s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+hist const: 57:4000
+hist const: 57:4000
+hist rand: 52:1934 57:2066
+thr 63
+two n n 4 t 24 delta 0x400 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x800 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x1000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x2000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x4000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x8000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x20000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x40000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x80000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10004 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10008 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10010 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10020 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10040 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10080 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10100 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10200 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10400 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x10800 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x11000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x12000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x14000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 4 t 24 delta 0x18000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x400 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x800 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x1000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x2000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x4000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x8000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x20000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x40000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x80000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10004 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10008 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10010 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10020 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10040 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10080 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10100 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10200 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10400 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x10800 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x11000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x12000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x14000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+two n n 8 t 24 delta 0x18000 | agree 0.000 0.000 0.000 0.000 oppose 0.000 0.000 0.000 0.000 r3 0.000 0.000 0.000 0.000
+
+runs=7

@@ -1,0 +1,7 @@
+o_nt gamma o_nt 1
+o_tn gamma o_tn 1
+o_nn gamma o_nn 1
+o_jn gamma o_jn 1
+o_pn gamma o_pn 1
+o_nt_s2 gamma o_nt 2
+two gamma two 3
