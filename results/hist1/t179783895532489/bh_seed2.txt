@@ -1,0 +1,147 @@
+# rdcycle/rdinstret usable: yes
+# perf_event group: yes (fds 3 4 5)
+
+# TEST1 correlation: A random; B = {const0, indep random, same as A, inverse A, A of prev iter}; K filler branches (T=taken, N=not-taken) between A and B
+# per-iteration medians of 5: cyc instr bmiss ns. derived mB = estimated B mispredict rate = 0.5*(X-const)/(indep-const) using cycles, and bmiss-based (bm-bm_const)
+fill  bdata        cyc     instr     bmiss        ns
+K0    const     12.061     8.515    0.5187     6.571
+K0    indep     16.112     9.015    1.0090     8.720
+K0    same      11.725     9.013    0.5165     6.346
+K0    inv       11.665     9.011    0.5146     6.331
+K0    lag1      11.730     9.010    0.5150     6.349
+K0    SUMMARY cyc-based mB: same=-0.042 inv=-0.049 lag1=-0.041 | bmiss-based (minus const): indep=0.4903 same=-0.0022 inv=-0.0041 lag1=-0.0038
+T1    const     15.229     9.517    0.5203     8.265
+T1    indep     18.248    10.026    1.0016     9.875
+T1    same      14.024    10.013    0.5100     7.590
+T1    inv       13.857    10.020    0.5009     7.658
+T1    lag1      13.947    10.012    0.5029     7.620
+T1    SUMMARY cyc-based mB: same=-0.200 inv=-0.227 lag1=-0.212 | bmiss-based (minus const): indep=0.4812 same=-0.0104 inv=-0.0195 lag1=-0.0174
+T2    const     16.183    10.515    0.5355     8.850
+T2    indep     19.780    11.015    1.0279    10.798
+T2    same      15.559    11.013    0.5179     8.507
+T2    inv       15.580    11.022    0.5069     8.432
+T2    lag1      19.440    11.013    0.9869    10.606
+T2    SUMMARY cyc-based mB: same=-0.087 inv=-0.084 lag1=0.453 | bmiss-based (minus const): indep=0.4924 same=-0.0176 inv=-0.0286 lag1=0.4514
+T4    const     21.152    12.527    0.5181    11.456
+T4    indep     24.284    13.025    1.0282    13.188
+T4    same      20.286    13.021    0.5486    10.989
+T4    inv       20.607    13.032    0.5855    11.152
+T4    lag1      12.410     7.989    0.5377    11.041
+T4    SUMMARY cyc-based mB: same=-0.138 inv=-0.087 lag1=-1.395 | bmiss-based (minus const): indep=0.5100 same=0.0304 inv=0.0674 lag1=0.0195
+T8    const     19.725    11.106    0.5198    15.856
+T8    indep     33.086    17.035    1.0663    17.909
+T8    same      30.324    17.036    0.7118    16.420
+T8    inv       20.445    11.785    0.6484    16.074
+T8    lag1      23.091    12.602    0.8294    16.914
+T8    SUMMARY cyc-based mB: same=0.397 inv=0.027 lag1=0.126 | bmiss-based (minus const): indep=0.5465 same=0.1920 inv=0.1286 lag1=0.3096
+T16   const     27.657    14.483    0.6110    25.523
+T16   indep     24.248    12.048    1.0938    27.347
+T16   same       9.317     4.835    0.8072    26.239
+T16   inv       49.048    25.072    0.9206    26.607
+T16   lag1      18.799     9.358    1.0991    27.338
+T16   SUMMARY cyc-based mB: same=2.690 inv=-3.137 lag1=1.299 | bmiss-based (minus const): indep=0.4827 same=0.1962 inv=0.3095 lag1=0.4881
+T32   const     51.400    25.222    0.6716    44.272
+T32   indep     57.701    26.705    1.6710    48.164
+T32   same      46.919    21.731    1.6755    48.284
+T32   inv       87.923    41.120    1.5327    47.747
+T32   lag1      31.443    14.632    1.5486    47.827
+T32   SUMMARY cyc-based mB: same=-0.356 inv=2.898 lag1=-1.583 | bmiss-based (minus const): indep=0.9993 same=1.0039 inv=0.8611 lag1=0.8770
+T64   const    148.092    71.857    0.4967    81.098
+T64   indep    155.358    73.200    1.4922    84.830
+T64   same     141.685    66.309    1.4846    84.930
+T64   inv      155.994    73.211    1.3981    84.564
+T64   lag1     156.600    73.240    1.4845    84.807
+T64   SUMMARY cyc-based mB: same=-0.441 inv=0.544 lag1=0.585 | bmiss-based (minus const): indep=0.9955 same=0.9878 inv=0.9013 lag1=0.9877
+T128  const     54.117    25.531    0.4988   155.753
+T128  indep    113.110    52.917    1.4933   159.286
+T128  same     293.749   137.404    1.4849   159.064
+T128  inv      138.755    64.998    1.5109   159.415
+T128  lag1     251.727   117.802    1.4852   159.142
+T128  SUMMARY cyc-based mB: same=2.031 inv=0.717 lag1=1.675 | bmiss-based (minus const): indep=0.9945 same=0.9861 inv=1.0121 lag1=0.9864
+T256  const    275.315   130.203    0.4986   304.703
+T256  indep    149.672    69.987    1.4946   308.350
+T256  same     115.929    54.299    1.4866   308.178
+T256  inv      198.537    92.591    1.5120   308.169
+T256  lag1     170.640    79.761    1.4861   308.030
+T256  SUMMARY cyc-based mB: same=0.634 inv=0.306 lag1=0.417 | bmiss-based (minus const): indep=0.9960 same=0.9880 inv=1.0134 lag1=0.9875
+N1    const     13.919    10.517    0.5017     7.610
+N1    indep     14.235     8.971    1.0019     9.462
+N1    same      12.971    11.012    0.4995     7.041
+N1    inv       12.865    11.011    0.5036     7.054
+N1    lag1      12.971    11.013    0.5019     7.020
+N1    SUMMARY cyc-based mB: same=-1.498 inv=-1.666 lag1=-1.498 | bmiss-based (minus const): indep=0.5002 same=-0.0022 inv=0.0019 lag1=0.0002
+N2    const     14.343    12.518    0.5385     7.772
+N2    indep     18.121    13.015    1.0107     9.838
+N2    same      13.705    13.012    0.4995     7.417
+N2    inv       13.702    13.021    0.5056     7.447
+N2    lag1      17.774    13.015    0.9632     9.619
+N2    SUMMARY cyc-based mB: same=-0.084 inv=-0.085 lag1=0.454 | bmiss-based (minus const): indep=0.4722 same=-0.0390 inv=-0.0329 lag1=0.4247
+N4    const     17.136    16.527    0.5005     9.274
+N4    indep     20.695    17.025    1.0131    11.221
+N4    same      17.118    17.012    0.6143     9.332
+N4    inv       16.287    17.022    0.5184     8.846
+N4    lag1      16.215    17.013    0.5024     8.831
+N4    SUMMARY cyc-based mB: same=-0.003 inv=-0.119 lag1=-0.130 | bmiss-based (minus const): indep=0.5126 same=0.1138 inv=0.0180 lag1=0.0019
+N8    const     19.999    24.527    0.5011    10.891
+N8    indep     24.530    25.037    1.0654    13.275
+N8    same      22.821    25.023    0.8686    12.367
+N8    inv       22.271    25.032    0.8187    12.052
+N8    lag1      22.084    25.022    0.7842    11.952
+N8    SUMMARY cyc-based mB: same=0.311 inv=0.251 lag1=0.230 | bmiss-based (minus const): indep=0.5642 same=0.3675 inv=0.3176 lag1=0.2831
+N16   const     28.837    39.549    0.6899    15.993
+N16   indep     18.677    23.805    1.0706    17.557
+N16   same      31.097    41.034    0.8962    16.829
+N16   inv       28.624    41.040    0.6246    15.570
+N16   lag1      32.061    41.033    1.0335    17.363
+N16   SUMMARY cyc-based mB: same=-0.111 inv=0.010 lag1=-0.159 | bmiss-based (minus const): indep=0.3807 same=0.2063 inv=-0.0653 lag1=0.3436
+N32   const     25.320    23.821    3.9720    40.114
+N32   indep     44.470    59.600    1.7653    29.668
+N32   same      53.011    71.384    1.7320    29.432
+N32   inv       15.190    19.832    1.8979    30.385
+N32   lag1      32.986    43.501    1.8426    29.930
+N32   SUMMARY cyc-based mB: same=0.723 inv=-0.264 lag1=0.200 | bmiss-based (minus const): indep=-2.2067 same=-2.2400 inv=-2.0742 lag1=-2.1294
+N64   const     97.188   136.641    3.0062    52.596
+N64   indep     92.917   137.121    2.4505    50.283
+N64   same      88.797   137.120    2.0145    48.055
+N64   inv       90.945   137.155    2.1390    49.234
+N64   lag1      90.207   137.140    2.1020    48.978
+N64   SUMMARY cyc-based mB: same=0.982 inv=0.731 lag1=0.817 | bmiss-based (minus const): indep=-0.5557 same=-0.9917 inv=-0.8672 lag1=-0.9042
+N128  const    128.602   210.240    2.1871    84.783
+N128  indep     87.174   147.107    2.1976    86.375
+N128  same     155.985   265.319    2.1959    84.414
+N128  inv      154.296   265.209    2.1033    84.081
+N128  lag1     153.689   265.198    2.0912    83.490
+N128  SUMMARY cyc-based mB: same=-0.330 inv=-0.310 lag1=-0.303 | bmiss-based (minus const): indep=0.0105 same=0.0087 inv=-0.0839 lag1=-0.0960
+N256  const    207.249   380.548    1.8499   152.726
+N256  indep     66.325   120.508    2.2160   154.279
+N256  same     186.812   343.693    2.2151   153.802
+N256  inv      126.028   228.348    2.4548   155.595
+N256  lag1     188.572   343.833    2.4397   155.306
+N256  SUMMARY cyc-based mB: same=0.073 inv=0.288 lag1=0.066 | bmiss-based (minus const): indep=0.3662 same=0.3652 inv=0.6050 lag1=0.5898
+
+# TEST2 single-branch periodic random pattern: A const 0, K=0, B = random pattern of period P
+P            cyc     instr     bmiss        ns   mB_cyc
+const      7.143     8.010    0.0001     3.866
+rand      11.262     8.510    0.5036     6.100
+2          6.703     8.511    0.0001     3.644   -0.053
+3          6.808     8.344    0.0001     3.694   -0.041
+4          6.908     8.261    0.0001     3.739   -0.029
+5          6.326     8.810    0.0001     3.424   -0.099
+6          6.648     8.510    0.0001     3.599   -0.060
+8          7.994     8.386    0.1269     4.358    0.103
+10         6.683     8.511    0.0001     3.617   -0.056
+12         8.859     8.511    0.2229     4.818    0.208
+16         9.622     8.449    0.3131     5.207    0.301
+20         7.878     8.411    0.1189     4.264    0.089
+24         7.566     8.428    0.0834     4.095    0.051
+32         8.197     8.636    0.1828     4.437    0.128
+48         9.187     8.513    0.2686     4.980    0.248
+64         8.965     8.355    0.2326     4.852    0.221
+96        10.480     8.521    0.4017     5.672    0.405
+128       10.813     8.534    0.4593     5.882    0.446
+256       11.410     8.512    0.5219     6.175    0.518
+512       11.143     8.477    0.4876     6.039    0.486
+1024      11.240     8.531    0.5017     6.083    0.497
+2048      11.367     8.502    0.5187     6.223    0.513
+4096      11.567     8.519    0.5055     6.260    0.537
+8192      11.290     8.523    0.5081     6.111    0.503
