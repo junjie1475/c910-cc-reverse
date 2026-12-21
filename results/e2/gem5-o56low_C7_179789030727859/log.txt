@@ -1,0 +1,298 @@
+===== RUN 1  label=edge  target=alpha  gem5_rc=0  wall=68s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c A   1792KB: 168.71 17.00 17.00 17.00 17.00
+ph2  T0 c B   1920KB: 162.35 17.00 17.00 17.00 17.00
+ph3  T0 c C   1984KB: 161.55 17.00 17.00 17.00 17.00
+ph4  T0 c D   2048KB: 161.83 17.12 17.13 17.13 17.13
+ph5  T0 c E   2064KB: 161.70 37.25 37.24 37.24 37.24
+ph6  T0 c F   2080KB: 161.90 56.48 56.51 56.52 56.54
+ph7  T0 c G   2112KB: 161.96 93.38 93.45 93.44 93.44
+ph8  T0 c H   2176KB: 162.05 162.17 162.06 162.17 162.06
+ph9  T0 c I   2304KB: 162.41 162.46 162.42 162.48 162.53
+ph10 T0 c J   2560KB: 162.67 162.67 162.70 162.70 162.70
+
+===== RUN 2  label=edge_t1  target=alpha  gem5_rc=0  wall=74s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T1 c A     32KB: 136.42 3.03 3.03 3.03
+ph2  T1 c B     64KB: 141.26 3.18 3.18 3.18
+ph3  T1 c C     72KB: 141.89 10.79 10.79 10.79
+ph4  T1 c D     80KB: 140.46 17.01 17.01 17.01
+ph5  T1 c E    128KB: 143.21 17.00 17.00 17.00
+ph6  T1 c F    512KB: 160.53 17.00 17.00 17.00
+ph7  T1 c G   1536KB: 165.55 17.00 17.00 17.00
+ph8  T1 c H   2048KB: 161.60 17.13 17.15 17.15
+ph9  T1 c I   2112KB: 161.76 93.43 93.43 93.48
+ph10 T1 c J   2304KB: 162.31 162.36 162.30 162.32
+ph11 T1 c K   3072KB: 160.72 160.69 160.82 160.71
+
+===== RUN 3  label=l1edge  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c A     60KB: 17.09 3.13 3.13 3.13
+ph2  T0 c B     64KB: 17.01 3.12 3.12 3.12
+ph3  T0 c C     66KB: 17.01 5.26 5.26 5.26
+ph4  T0 c D     68KB: 17.01 7.23 7.23 7.23
+ph5  T0 c E     72KB: 17.01 10.88 10.88 10.88
+ph6  T0 c F     80KB: 17.01 17.05 17.05 17.05
+
+===== RUN 4  label=pair  target=alpha  gem5_rc=0  wall=70s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c A    512KB: 177.46 17.00 17.00 17.00
+ph1  T1 c a    512KB: 177.13 17.00 17.00 17.00
+ph2  T0 c B    768KB: 174.51 17.00 17.00 17.00
+ph2  T1 c b    768KB: 174.43 17.00 17.00 17.00
+ph3  T0 c C    896KB: 167.15 17.00 17.00 17.00
+ph3  T1 c c    896KB: 167.10 17.00 17.00 17.00
+ph4  T0 c D   1024KB: 167.74 17.69 17.41 17.35
+ph4  T1 c d   1024KB: 167.73 17.70 17.28 17.28
+ph5  T0 c E   1088KB: 168.18 158.77 119.74 17.00
+ph5  T1 c e   1088KB: 168.14 105.43 17.41 17.00
+ph6  T0 c F   1152KB: 168.35 165.52 165.65 165.86
+ph6  T1 c f   1152KB: 168.31 165.59 165.29 165.09
+ph7  T0 c G   1280KB: 168.60 168.70 168.40 168.58
+ph7  T1 c g   1280KB: 168.55 168.74 168.50 168.54
+ph8  T0 c H   1536KB: 169.31 169.39 169.39 169.45
+ph8  T1 c h   1536KB: 169.38 169.42 169.36 169.36
+ph9  T0 c I   2048KB: 170.07 170.10 170.13 170.12
+ph9  T1 c i   2048KB: 170.05 170.13 170.10 170.16
+
+===== RUN 5  label=pair_same  target=alpha  gem5_rc=0  wall=30s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c A   1024KB: 166.52 17.07 17.02 17.01
+ph1  T1 c A   1024KB: 166.49 18.32 17.39 17.30
+ph2  T0 c B   1536KB: 165.27 18.04 17.25 17.20
+ph2  T1 c B   1536KB: 165.24 17.05 17.01 17.00
+ph3  T0 c C   1920KB: 161.47 17.89 17.19 17.16
+ph3  T1 c C   1920KB: 161.45 17.04 17.01 17.00
+ph4  T0 c D   2304KB: 162.07 162.19 162.19 162.19
+ph4  T1 c D   2304KB: 162.05 162.19 162.19 162.19
+
+===== RUN 6  label=evict_sweep  target=alpha  gem5_rc=0  wall=168s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c Z   8192KB: 166.80
+ph2  T0 c A   1024KB: 156.68 17.00 17.00
+ph3  T1 c a    256KB: 125.59 17.00 17.00
+ph4  T0 c A   1024KB: 17.00
+ph5  T0 c Z   8192KB: 165.42
+ph6  T0 c A   1024KB: 156.68 17.00 17.00
+ph7  T1 c b    768KB: 153.27 17.00 17.00
+ph8  T0 c A   1024KB: 17.11
+ph9  T0 c Z   8192KB: 165.41
+ph10 T0 c A   1024KB: 156.60 17.00 17.00
+ph11 T1 c c   1024KB: 156.87 17.00 17.00
+ph12 T0 c A   1024KB: 28.06
+ph13 T0 c Z   8192KB: 165.39
+ph14 T0 c A   1024KB: 156.69 17.00 17.00
+ph15 T1 c d   1280KB: 158.74 17.00 17.00
+ph16 T0 c A   1024KB: 149.00
+ph17 T0 c Z   8192KB: 165.38
+ph18 T0 c A   1024KB: 156.86 17.00 17.00
+ph19 T1 c e   1536KB: 160.14 17.00 17.00
+ph20 T0 c A   1024KB: 148.91
+ph21 T0 c Z   8192KB: 165.40
+ph22 T0 c A   1024KB: 156.61 17.00 17.00
+ph23 T1 c f   2048KB: 161.78 17.12 17.14
+ph24 T0 c A   1024KB: 156.86
+ph25 T0 c Z   8192KB: 165.40
+ph26 T0 c A   1024KB: 156.68 17.00 17.00
+ph27 T1 c g   3072KB: 163.41 163.38 163.43
+ph28 T0 c A   1024KB: 156.85
+
+===== RUN 7  label=evict_selfctl  target=alpha  gem5_rc=0  wall=77s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c Z   8192KB: 166.79
+ph2  T0 c A   1024KB: 156.66 17.00 17.00
+ph3  T0 c a    256KB: 125.69 17.00 17.00
+ph4  T0 c A   1024KB: 17.00
+ph5  T0 c Z   8192KB: 165.40
+ph6  T0 c A   1024KB: 156.71 17.00 17.00
+ph7  T0 c b    768KB: 153.53 17.00 17.00
+ph8  T0 c A   1024KB: 17.00
+ph9  T0 c Z   8192KB: 165.37
+ph10 T0 c A   1024KB: 156.63 17.00 17.00
+ph11 T0 c c   1024KB: 156.76 17.00 17.00
+ph12 T0 c A   1024KB: 28.05
+ph13 T0 c Z   8192KB: 165.37
+ph14 T0 c A   1024KB: 156.73 17.00 17.00
+ph15 T0 c d   1280KB: 158.67 17.00 17.00
+ph16 T0 c A   1024KB: 156.74
+ph17 T0 c Z   8192KB: 165.39
+ph18 T0 c A   1024KB: 156.72 17.00 17.00
+ph19 T0 c e   1536KB: 160.12 17.00 17.00
+ph20 T0 c A   1024KB: 156.65
+ph21 T0 c Z   8192KB: 165.41
+ph22 T0 c A   1024KB: 156.73 17.00 17.00
+ph23 T0 c f   2048KB: 161.81 17.12 17.14
+ph24 T0 c A   1024KB: 156.70
+ph25 T0 c Z   8192KB: 165.37
+ph26 T0 c A   1024KB: 156.63 17.00 17.00
+ph27 T0 c g   3072KB: 163.41 163.36 163.42
+ph28 T0 c A   1024KB: 156.73
+
+===== RUN 8  label=idlectl  target=alpha  gem5_rc=0  wall=13s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T1 b x      1KB: 4.03
+ph2  T0 c A   1024KB: 17.00 17.00 17.00
+ph3  T1 b x   1000KB: 4.00
+ph4  T0 c A   1024KB: 17.00
+ph5  T1 b x   1000KB: 4.00
+ph6  T0 c A   1024KB: 17.00
+
+===== RUN 9  label=l1priv  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c A     48KB: 17.14 3.02 3.02
+ph1  T1 c a     48KB: 17.04 3.02 3.02
+ph2  T0 c A     48KB: 3.73 3.02 3.02
+ph2  T1 c a     48KB: 3.02 3.02 3.02
+ph3  T0 c A     48KB: 3.57 3.02
+ph4  T1 c a     48KB: 3.02 3.02
+ph5  T1 w a     48KB: 2.17 2.01
+ph6  T0 c A     48KB: 3.62 3.02
+ph7  T1 c C     48KB: 17.02 3.02 3.02
+ph8  T0 c A     48KB: 3.73 3.02
+ph9  T0 c D     96KB: 16.72 17.01 17.01
+ph10 T0 c A     48KB: 17.02 3.02
+
+===== RUN 10  label=alu  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T1 b x      1KB: 4.03
+ph2  T0 g x     20KB: 3.00 3.00 3.00
+ph3  T1 g x     20KB: 3.00 3.00 3.00
+ph4  T0 g x     20KB: 3.00 3.00 3.00
+ph4  T1 g x     20KB: 3.00 3.00 3.00
+
+===== RUN 11  label=icache  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T1 b x      1KB: 4.03
+ph2  T0 i A      8KB: 18.13 4.17 4.17 4.17
+ph3  T0 i B     16KB: 17.08 4.08 4.08 4.08
+ph4  T0 i C     24KB: 17.05 4.05 4.05 4.05
+ph5  T0 i D     32KB: 17.06 4.77 4.77 4.77
+ph6  T0 i E     40KB: 17.05 17.10 17.10 17.10
+ph7  T0 i F     48KB: 17.04 17.04 17.04 17.04
+ph8  T0 i G     64KB: 17.03 17.03 17.03 17.03
+ph9  T0 i H     72KB: 17.03 17.03 17.03 17.03
+ph10 T0 i I     96KB: 17.02 17.02 17.02 17.02
+ph11 T0 i J    128KB: 17.01 17.01 17.01 17.01
+ph12 T0 i K    256KB: 15.44 15.44 15.44 15.44
+
+===== RUN 12  label=ipriv  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T1 b x      1KB: 4.03
+ph2  T0 i A     16KB: 17.46 4.08 4.08 4.08
+ph3  T0 i A     16KB: 11.32 4.05
+ph4  T1 i B    512KB: 17.00 17.00 17.00
+ph5  T0 i A     16KB: 11.38 4.05 4.05
+ph6  T0 i C    512KB: 16.22 16.22 16.22
+ph7  T0 i A     16KB: 17.08 4.08 4.08
+
+===== RUN 13  label=line  target=alpha  gem5_rc=0  wall=56s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+counters: dcyc 40189 dtime 201 dinst 50010
+ph1  T0 c Z   8192KB: 166.62
+ph2  T0 l A   1024KB: 142.30
+ph3  T0 c Z   8192KB: 165.38
+ph4  T0 l B   1024KB: 144.31
+ph5  T0 c Z   8192KB: 165.35
+ph6  T0 l C   1024KB: 146.40
+ph7  T0 c Z   8192KB: 165.36
+ph8  T0 l D   1024KB: 142.18
+ph9  T0 c Z   8192KB: 165.39
+ph10 T0 l E   1024KB: 252.73
+ph11 T0 c Z   8192KB: 165.38
+ph12 T0 l F   1024KB: 252.38
+ph13 T0 c Z   8192KB: 165.35
+ph14 T0 l G   1024KB: 252.17
+ph15 T0 c Z   8192KB: 165.36
+
+runs=13
