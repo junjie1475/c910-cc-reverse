@@ -1,0 +1,172 @@
+2
+kernel.perf_event_paranoid = -1
+# timer: rdcycle
+
+## E0 validation: f=[bne a0,x0,+8; nop; ret]; 20000 calls; per call: cycles, branch-misses, branches (user-mode perf)
+# perf fds: miss=3 br=4
+E0 const1         rep0 cyc/call=  20.10 miss/call= 0.0052 br/call=  3.018
+E0 const1         rep1 cyc/call=  19.61 miss/call= 0.0011 br/call=  3.018
+E0 const1         rep2 cyc/call=  19.51 miss/call= 0.0005 br/call=  3.018
+E0 const0         rep0 cyc/call=  19.66 miss/call= 0.0010 br/call=  4.018
+E0 const0         rep1 cyc/call=  19.42 miss/call= 0.0008 br/call=  4.018
+E0 const0         rep2 cyc/call=  19.43 miss/call= 0.0004 br/call=  4.018
+E0 rand_arr       rep0 cyc/call=  27.28 miss/call= 0.5042 br/call=  5.018
+E0 rand_arr       rep1 cyc/call=  27.40 miss/call= 0.5010 br/call=  5.018
+E0 rand_arr       rep2 cyc/call=  27.31 miss/call= 0.5004 br/call=  5.018
+E0 alt            rep0 cyc/call=  24.96 miss/call= 0.0010 br/call=  6.018
+E0 alt            rep1 cyc/call=  24.89 miss/call= 0.0004 br/call=  6.018
+E0 alt            rep2 cyc/call=  24.90 miss/call= 0.0001 br/call=  6.018
+E0 period4(1100)  rep0 cyc/call=  21.90 miss/call= 0.0010 br/call=  6.018
+E0 period4(1100)  rep1 cyc/call=  26.69 miss/call= 0.0123 br/call=  6.061
+E0 period4(1100)  rep2 cyc/call=  23.91 miss/call= 0.0080 br/call=  6.046
+
+## E6a low PC bits: inline units (fillers+test) at X and X+S (S=16384+d); loop{A(1);B(db)} misses/iter
+E6a S=     0 (=16K-16384) same=0.0109 opp=1.0209
+E6a S= 16384 (=16K+0) same=0.0624 opp=1.9383
+E6a S= 16386 (=16K+2) same=0.0697 opp=1.0272
+E6a S= 16388 (=16K+4) same=0.0095 opp=1.0005
+E6a S= 16390 (=16K+6) same=0.0412 opp=1.0003
+E6a S= 16392 (=16K+8) same=0.0058 opp=1.0003
+E6a S= 16396 (=16K+12) same=0.0226 opp=1.0002
+E6a S= 16400 (=16K+16) same=0.0088 opp=0.0182
+E6a S= 16416 (=16K+32) same=0.0006 opp=0.0051
+E6a S= 16448 (=16K+64) same=0.0002 opp=0.0066
+E6a S= 16512 (=16K+128) same=0.0140 opp=0.0063
+E6a S= 16640 (=16K+256) same=0.0003 opp=0.0225
+E6a S= 16896 (=16K+512) same=0.0005 opp=0.0037
+E6a S= 17408 (=16K+1024) same=0.0003 opp=0.0040
+E6a S= 18432 (=16K+2048) same=0.0001 opp=0.0284
+E6a S= 20480 (=16K+4096) same=0.0138 opp=0.0069
+E6a S= 24576 (=16K+8192) same=0.0003 opp=0.0003
+E6a S= 32768 (=16K+16384) same=0.0070 opp=1.0041
+E6a S= 49152 (=16K+32768) same=0.0004 opp=1.0036
+E6a S=  8192 (=16K-8192) same=0.0029 opp=0.0044
+E6a S= 12288 (=16K-4096) same=0.0004 opp=0.0075
+E6a S=  4096 (=16K-12288) same=0.0173 opp=0.0157
+E6a S=  6144 (=16K-10240) same=0.0438 opp=0.0069
+
+## E6b history x PC: A=call FILL_A then test at t; B=call FILL_B then test at t+64K+dPC.
+# FILL_B = FILL_A pattern with the j-th most recent filler inverted (j=0: identical). opp misses/iter (~1 = same entry, ~0 = different)
+E6b   j |  dPC=0    2^1    2^2    2^3    2^4    2^5    2^6    2^7    2^8    2^9    2^10   2^11   2^12   2^13  
+E6b   0 |  1.470  2.006  1.497  1.007  0.003  0.005  0.002  0.040  0.007  0.004  0.003  0.002  0.017  0.019
+E6b   1 |  1.003  1.005  1.002  1.105  1.046  1.003  1.003  1.290  1.222  1.012  1.007  1.062  1.013  1.442
+E6b   2 |  1.006  1.005  1.004  1.246  2.017  2.006  2.015  2.025  1.560  1.566  1.025  1.004  1.003  1.003
+E6b   3 |  1.005  1.270  2.004  2.004  1.712  1.765  2.815  2.007  1.452  1.478  1.005  1.002  1.002  1.293
+E6b   4 |  1.005  1.676  1.434  1.360  1.234  1.071  1.006  2.383  1.722  2.004  1.576  1.845  2.005  1.438
+E6b   5 |  1.196  1.004  1.003  1.487  2.011  2.008  1.010  1.663  1.972  1.394  1.253  1.155  1.149  1.187
+E6b   6 |  1.005  1.004  1.002  1.748  1.945  1.003  1.010  1.002  1.005  1.073  1.379  1.671  1.009  1.018
+E6b   7 |  1.007  1.202  1.005  1.013  1.030  1.176  1.155  1.450  1.370  1.215  1.971  1.379  1.008  1.014
+E6b   8 |  1.004  1.032  1.004  1.020  1.010  1.002  1.002  1.004  1.029  1.004  1.021  1.006  1.003  1.074
+E6b   9 |  1.003  1.003  1.002  1.001  1.001  1.017  1.999  1.254  1.015  1.003  1.002  1.844  1.005  1.001
+E6b  10 |  1.002  1.453  2.002  2.002  1.248  1.682  1.844  1.876  1.006  1.032  1.003  1.002  1.336  1.233
+E6b  11 |  1.006  1.955  1.015  1.015  1.004  1.002  1.002  1.004  1.531  2.024  1.002  1.002  1.119  1.250
+E6b  12 |  1.015  1.022  1.008  1.073  1.006  1.294  1.135  1.339  1.008  1.121  1.002  1.158  1.574  1.232
+E6b  13 |  1.752  1.028  1.015  1.014  1.399  2.006  1.317  1.006  1.005  1.003  1.002  1.002  1.002  1.004
+E6b  14 |  1.003  1.002  1.005  1.002  1.846  1.002  1.002  1.158  2.002  2.002  2.013  1.069  1.002  1.131
+E6b  15 |  2.002  2.002  2.002  2.002  1.003  1.002  1.026  1.017  2.392  2.009  2.004  1.344  1.304  2.002
+E6b  16 |  2.003  2.002  2.003  3.251  1.548  1.684  1.210  1.797  1.203  1.004  1.515  1.588  1.424  1.003
+E6b  17 |  1.267  1.395  1.002  1.883  1.002  1.011  1.004  1.208  1.258  1.247  1.274  1.005  1.015  1.002
+E6b  18 |  1.002  1.002  1.005  1.558  1.900  1.798  2.000  1.675  1.373  1.004  1.236  1.002  1.184  1.704
+E6b  19 |  1.224  1.089  1.312  1.196  1.446  1.229  1.002  1.385  1.872  1.281  1.206  1.103  1.395  1.649
+E6b  20 |  1.504  1.572  1.682  1.190  1.002  1.001  2.001  1.003  1.021  1.616  1.188  1.222  1.144  1.357
+E6b  21 |  0.011  0.004  0.003  0.003  0.004  0.002  0.021  0.004  0.005  0.007  0.011  0.123  0.030  0.009
+E6b  22 |  0.008  0.003  0.020  0.004  0.006  0.021  0.008  0.042  0.020  0.011  0.005  0.003  0.002  0.003
+E6b  23 |  1.148  1.713  1.003  1.356  0.003  0.004  0.009  0.022  0.006  0.008  0.004  0.005  0.003  0.004
+E6b  24 |  1.005  1.003  1.251  1.004  0.002  0.004  0.006  0.004  0.009  0.009  0.008  0.007  0.010  0.006
+E6b  26 |  1.674  1.008  1.475  1.004  0.015  0.005  0.003  0.004  0.004  0.003  0.003  0.003  0.002  0.002
+E6b  30 |  1.674  1.270  1.004  1.037  0.004  0.003  0.051  0.028  1.003  0.007  0.003  0.002  0.004  0.034
+
+## E6c what enters history: FILL_B = FILL_A + one extra instruction just before return; dPC=0 (B at t+64K); opp/same misses/iter
+E6c extra=none(identical)          same=0.0066 opp=1.5414
+E6c extra=jal x0,+4 (uncond jump)  same=0.0040 opp=1.0023
+E6c extra=nop (control)            same=0.0024 opp=1.7757
+E6c extra=beq taken +4             same=0.0082 opp=1.0992
+E6c extra=bne not-taken            same=0.0053 opp=0.0100
+
+## E2 same-core cross-context: trainer runs block R=4 times, then victim runs block(V) once (counted: victim user-mode misses)
+E2 H=40 N=32 inproc    V=1 trainer=idle         miss/trial mean=   1.08 median=  1 | cyc median=  2588
+E2 H=40 N=32 inproc    V=1 trainer=same         miss/trial mean=   1.96 median=  2 | cyc median=  2527
+E2 H=40 N=32 inproc    V=1 trainer=opp          miss/trial mean=  35.23 median= 35 | cyc median=  2751
+E2 H=40 N=32 inproc    V=1 trainer=opp@VA+2M    miss/trial mean=  33.12 median= 33 | cyc median=  4001
+E2 H=40 N=32 inproc    V=1 trainer=opp@VA+2M+8K miss/trial mean=  31.32 median= 31 | cyc median=  4131
+E2 H=40 N=32 inproc    V=0 trainer=idle         miss/trial mean=   1.01 median=  0 | cyc median=  2542
+E2 H=40 N=32 inproc    V=0 trainer=same         miss/trial mean=   1.40 median=  1 | cyc median=  2473
+E2 H=40 N=32 inproc    V=0 trainer=opp          miss/trial mean=  36.13 median= 36 | cyc median=  2784
+E2 H=40 N=32 inproc    V=0 trainer=opp@VA+2M    miss/trial mean=  35.95 median= 35 | cyc median=  4436
+E2 H=40 N=32 inproc    V=0 trainer=opp@VA+2M+8K miss/trial mean=  30.53 median= 29 | cyc median=  4400
+E2 H=40 N=32 thread    V=1 trainer=idle         miss/trial mean=  17.39 median= 16 | cyc median=  5155
+E2 H=40 N=32 thread    V=1 trainer=same         miss/trial mean=   7.77 median=  7 | cyc median=  4487
+E2 H=40 N=32 thread    V=1 trainer=opp          miss/trial mean=  40.26 median= 40 | cyc median=  4671
+E2 H=40 N=32 thread    V=1 trainer=opp@VA+2M    miss/trial mean=  41.98 median= 42 | cyc median=  6810
+E2 H=40 N=32 thread    V=1 trainer=opp@VA+2M+8K miss/trial mean=  41.33 median= 41 | cyc median=  7446
+E2 H=40 N=32 thread    V=0 trainer=idle         miss/trial mean=  18.02 median= 16 | cyc median=  4755
+E2 H=40 N=32 thread    V=0 trainer=same         miss/trial mean=   6.50 median=  6 | cyc median=  4767
+E2 H=40 N=32 thread    V=0 trainer=opp          miss/trial mean=  44.22 median= 44 | cyc median=  5146
+E2 H=40 N=32 thread    V=0 trainer=opp@VA+2M    miss/trial mean=  45.37 median= 45 | cyc median=  6963
+E2 H=40 N=32 thread    V=0 trainer=opp@VA+2M+8K miss/trial mean=  42.06 median= 42 | cyc median=  6234
+E2 H=40 N=32 fork      V=1 trainer=idle         miss/trial mean=  15.97 median= 16 | cyc median=  4626
+E2 H=40 N=32 fork      V=1 trainer=same         miss/trial mean=   5.39 median=  5 | cyc median=  4477
+E2 H=40 N=32 fork      V=1 trainer=opp          miss/trial mean=  40.72 median= 40 | cyc median=  4804
+E2 H=40 N=32 fork      V=1 trainer=opp@VA+2M    miss/trial mean=  40.71 median= 40 | cyc median=  6663
+E2 H=40 N=32 fork      V=1 trainer=opp@VA+2M+8K miss/trial mean=  39.63 median= 39 | cyc median=  5963
+E2 H=40 N=32 fork      V=0 trainer=idle         miss/trial mean=  15.95 median= 14 | cyc median=  4970
+E2 H=40 N=32 fork      V=0 trainer=same         miss/trial mean=   4.58 median=  4 | cyc median=  4457
+E2 H=40 N=32 fork      V=0 trainer=opp          miss/trial mean=  43.03 median= 43 | cyc median=  4808
+E2 H=40 N=32 fork      V=0 trainer=opp@VA+2M    miss/trial mean=  42.85 median= 42 | cyc median=  6679
+E2 H=40 N=32 fork      V=0 trainer=opp@VA+2M+8K miss/trial mean=  41.67 median= 41 | cyc median=  6038
+E2 H=40 N=32 forkNewPA V=1 trainer=idle         miss/trial mean=  15.45 median= 14 | cyc median=  4964
+E2 H=40 N=32 forkNewPA V=1 trainer=same         miss/trial mean=   8.62 median=  8 | cyc median=  6192
+E2 H=40 N=32 forkNewPA V=1 trainer=opp          miss/trial mean=  40.58 median= 40 | cyc median=  6350
+E2 H=40 N=32 forkNewPA V=1 trainer=opp@VA+2M    miss/trial mean=  42.49 median= 42 | cyc median=  6659
+E2 H=40 N=32 forkNewPA V=1 trainer=opp@VA+2M+8K miss/trial mean=  39.73 median= 39 | cyc median=  5971
+E2 H=40 N=32 forkNewPA V=0 trainer=idle         miss/trial mean=  16.16 median= 14 | cyc median=  4768
+E2 H=40 N=32 forkNewPA V=0 trainer=same         miss/trial mean=   7.09 median=  7 | cyc median=  5875
+E2 H=40 N=32 forkNewPA V=0 trainer=opp          miss/trial mean=  41.58 median= 41 | cyc median=  6452
+E2 H=40 N=32 forkNewPA V=0 trainer=opp@VA+2M    miss/trial mean=  42.16 median= 41 | cyc median=  7569
+E2 H=40 N=32 forkNewPA V=0 trainer=opp@VA+2M+8K miss/trial mean=  42.37 median= 42 | cyc median=  6268
+
+## E3 cross-core: victim on core0; aggressor on core1 (thread), cores1-3 (threads) or core1 (separate process); victim misses/call
+# no-aggressor controls: F const1 miss=0.447  F random miss=16.038 (N=32) | G const1 miss=1.002  G random miss=0.662
+E3 victim=F_const1 via=thr_c1   aggressor=none        : miss/call=0.0618 cyc/call=2383.8
+E3 victim=F_const1 via=thr_c1   aggressor=F const1 : miss/call=1.0679 cyc/call=2287.4
+E3 victim=F_const1 via=thr_c1   aggressor=F const0 : miss/call=0.2012 cyc/call=2422.1
+E3 victim=F_const1 via=thr_c1   aggressor=F random : miss/call=0.1309 cyc/call=2327.2
+E3 victim=F_const1 via=thr_c1   aggressor=G const1 : miss/call=0.1091 cyc/call=2302.6
+E3 victim=F_const1 via=thr_c1   aggressor=G const0 : miss/call=0.6327 cyc/call=2608.7
+E3 victim=F_const1 via=thr_c1   aggressor=G random : miss/call=0.1200 cyc/call=2303.9
+E3 victim=F_const1 via=thr_c123 aggressor=none        : miss/call=0.0982 cyc/call=2299.0
+E3 victim=F_const1 via=thr_c123 aggressor=F const1 : miss/call=0.3200 cyc/call=2403.2
+E3 victim=F_const1 via=thr_c123 aggressor=F const0 : miss/call=0.5455 cyc/call=2424.1
+E3 victim=F_const1 via=thr_c123 aggressor=F random : miss/call=1.5261 cyc/call=3034.3
+E3 victim=F_const1 via=thr_c123 aggressor=G const1 : miss/call=1.2000 cyc/call=2806.6
+E3 victim=F_const1 via=thr_c123 aggressor=G const0 : miss/call=0.1358 cyc/call=2319.2
+E3 victim=F_const1 via=thr_c123 aggressor=G random : miss/call=0.9115 cyc/call=2490.0
+E3 victim=F_const1 via=proc_c1  aggressor=none        : miss/call=0.0497 cyc/call=2311.7
+E3 victim=F_const1 via=proc_c1  aggressor=F const1 : miss/call=0.0885 cyc/call=2327.9
+E3 victim=F_const1 via=proc_c1  aggressor=F const0 : miss/call=0.1200 cyc/call=2324.6
+E3 victim=F_const1 via=proc_c1  aggressor=F random : miss/call=0.1018 cyc/call=2333.2
+E3 victim=F_const1 via=proc_c1  aggressor=G const1 : miss/call=0.5976 cyc/call=2420.9
+E3 victim=F_const1 via=proc_c1  aggressor=G const0 : miss/call=0.5758 cyc/call=2489.5
+E3 victim=F_const1 via=proc_c1  aggressor=G random : miss/call=0.1188 cyc/call=2299.7
+E3 victim=G_random via=thr_c1   aggressor=none        : miss/call=0.6535 cyc/call=109.1
+E3 victim=G_random via=thr_c1   aggressor=F const1 : miss/call=0.6567 cyc/call=107.6
+E3 victim=G_random via=thr_c1   aggressor=F const0 : miss/call=0.6437 cyc/call=105.5
+E3 victim=G_random via=thr_c1   aggressor=F random : miss/call=0.6459 cyc/call=105.5
+E3 victim=G_random via=thr_c1   aggressor=G const1 : miss/call=0.6472 cyc/call=105.6
+E3 victim=G_random via=thr_c1   aggressor=G const0 : miss/call=0.6449 cyc/call=105.5
+E3 victim=G_random via=thr_c1   aggressor=G random : miss/call=0.6477 cyc/call=105.7
+E3 victim=G_random via=thr_c123 aggressor=none        : miss/call=0.6396 cyc/call=105.1
+E3 victim=G_random via=thr_c123 aggressor=F const1 : miss/call=0.6473 cyc/call=105.4
+E3 victim=G_random via=thr_c123 aggressor=F const0 : miss/call=0.6446 cyc/call=105.5
+E3 victim=G_random via=thr_c123 aggressor=F random : miss/call=0.6548 cyc/call=107.5
+E3 victim=G_random via=thr_c123 aggressor=G const1 : miss/call=0.6465 cyc/call=105.4
+E3 victim=G_random via=thr_c123 aggressor=G const0 : miss/call=0.6741 cyc/call=112.7
+E3 victim=G_random via=thr_c123 aggressor=G random : miss/call=0.6633 cyc/call=109.7
+E3 victim=G_random via=proc_c1  aggressor=none        : miss/call=0.6806 cyc/call=109.4
+E3 victim=G_random via=proc_c1  aggressor=F const1 : miss/call=0.6440 cyc/call=105.5
+E3 victim=G_random via=proc_c1  aggressor=F const0 : miss/call=0.6593 cyc/call=109.6
+E3 victim=G_random via=proc_c1  aggressor=F random : miss/call=0.6636 cyc/call=110.6
+E3 victim=G_random via=proc_c1  aggressor=G const1 : miss/call=0.6445 cyc/call=105.7
+E3 victim=G_random via=proc_c1  aggressor=G const0 : miss/call=0.6447 cyc/call=105.6
+E3 victim=G_random via=proc_c1  aggressor=G random : miss/call=0.6552 cyc/call=106.6
+exit=0
