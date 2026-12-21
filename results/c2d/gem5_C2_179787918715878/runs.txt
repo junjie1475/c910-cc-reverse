@@ -1,0 +1,8 @@
+er4M alpha s er 4194304 120
+er256K alpha s er 262144 300
+pp16_128k alpha s pp 16 131072 0 600
+pp16_128k_ctl alpha s pp 16 131072 0x40 600
+pp15_128k alpha s pp 15 131072 0 600
+pp17_128k alpha s pp 17 131072 0 600
+pp32_64k alpha s pp 32 65536 0 600
+pp4_16k_x alpha s pp 4 16384 0 600

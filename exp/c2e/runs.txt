@@ -1,0 +1,2 @@
+share alpha u 0
+er alpha u 1
