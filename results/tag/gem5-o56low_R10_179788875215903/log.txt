@@ -1,0 +1,279 @@
+===== RUN 1  label=tagbits  target=alpha  gem5_rc=134  wall=4s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x5000010000000000 at pc (0x123457848=>0x12345784a).(0=>1): immediate = 0
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xaee74157f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xaee74157f814]
+----- program output
+
+===== RUN 2  label=tagrandom  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11800 A 0x4000000000000000
+BASE P=0x2a5a5a498 trained 27 27
+ unexpected cl0 mask 1b0a000012 t29 pre 26
+ unexpected cl0 mask 1bf000004e t29 pre 26
+ unexpected cl0 mask a8deaf09e t29 pre 26
+ unexpected cl0 mask 9479e175a t29 pre 26
+ unexpected cl0 mask 61fcf6a9c t29 pre 26
+ unexpected cl0 mask 72a0000c4 t29 pre 26
+ unexpected cl0 mask f20000124 t29 pre 26
+ unexpected cl0 mask 19c40f6b60 t29 pre 26
+ unexpected cl0 mask 1077dda612 t29 pre 26
+ unexpected cl0 mask 16b2fff51e t29 pre 26
+RANDOM rows=class(PC[8:1] differ / [8:1] same,[24:9] differ / [24:1] same,[36:25] differ) cols=(27 unaffected / 29 stale target / 35 miss)
+   1 149 0
+   0 0 150
+   0 150 0
+BASE P=0x123457498 trained 27 27
+ unexpected cl0 mask 155000012e t35 pre 27
+ unexpected cl0 mask 718000090 t29 pre 26
+ unexpected cl0 mask 1cbe0000e6 t29 pre 26
+ unexpected cl0 mask 6923318c6 t29 pre 26
+ unexpected cl0 mask 1b9a7696f0 t29 pre 26
+ unexpected cl0 mask 1c15983768 t29 pre 26
+ unexpected cl0 mask bf800014e t29 pre 26
+ unexpected cl0 mask 572000006 t29 pre 26
+ unexpected cl0 mask 36b0c4a56 t29 pre 26
+ unexpected cl0 mask 40173b1bc t29 pre 26
+RANDOM rows=class(PC[8:1] differ / [8:1] same,[24:9] differ / [24:1] same,[36:25] differ) cols=(27 unaffected / 29 stale target / 35 miss)
+   0 149 1
+   0 0 150
+   0 150 0
+BASE P=0x1f0f00498 trained 27 27
+ unexpected cl0 mask e1a0001be t35 pre 27
+ unexpected cl0 mask 132600010e t29 pre 26
+ unexpected cl0 mask 1d8c000180 t29 pre 26
+ unexpected cl0 mask 2987b42ec t29 pre 26
+ unexpected cl0 mask def3f1486 t29 pre 26
+ unexpected cl0 mask 120b610238 t29 pre 26
+ unexpected cl0 mask 10c40001d4 t29 pre 26
+ unexpected cl0 mask 1bc40000e6 t29 pre 26
+ unexpected cl0 mask d12096948 t29 pre 26
+ unexpected cl0 mask 178b09bf6a t29 pre 26
+RANDOM rows=class(PC[8:1] differ / [8:1] same,[24:9] differ / [24:1] same,[36:25] differ) cols=(27 unaffected / 29 stale target / 35 miss)
+   0 149 1
+   0 0 150
+   0 150 0
+
+===== RUN 3  label=unresolved  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11800 A 0x4000000000000000
+UNRES Q=nop           ndiv= 0 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=nop           ndiv= 0 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 0 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 0 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 4 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=nop           ndiv= 4 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 4 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 4 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 8 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=nop           ndiv= 8 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 8 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv= 8 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv=12 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=nop           ndiv=12 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv=12 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=nop           ndiv=12 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_alias       ndiv= 0 set0: 26/26 26/26 26/26 26/26 26/26 26/26 26/26 26/26
+UNRES Q=j_alias       ndiv= 0 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 0 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 0 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 4 set0: 26/26 26/26 26/26 26/26 26/26 26/26 26/26 26/26
+UNRES Q=j_alias       ndiv= 4 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 4 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 4 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 8 set0: 26/26 26/26 26/26 26/26 26/26 26/26 26/26 26/26
+UNRES Q=j_alias       ndiv= 8 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 8 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv= 8 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv=12 set0: 26/26 26/26 26/26 26/26 26/26 26/26 26/26 26/26
+UNRES Q=j_alias       ndiv=12 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv=12 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_alias       ndiv=12 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 0 set0: 26/17 26/17 26/17 26/17 26/17 26/17 26/17 26/17
+UNRES Q=beq_alias     ndiv= 0 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 0 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 0 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 4 set0: 26/17 26/17 26/17 26/17 26/17 26/17 26/17 26/17
+UNRES Q=beq_alias     ndiv= 4 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 4 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 4 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 8 set0: 26/17 26/17 26/17 26/17 26/17 26/17 26/17 26/17
+UNRES Q=beq_alias     ndiv= 8 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 8 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv= 8 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv=12 set0: 26/17 26/17 26/17 26/17 26/17 26/17 26/17 26/17
+UNRES Q=beq_alias     ndiv=12 set1: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv=12 set2: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=beq_alias     ndiv=12 set3: 21/13 21/13 21/13 21/13 21/13 21/13 21/13 21/13
+UNRES Q=j_other_set   ndiv= 0 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=j_other_set   ndiv= 0 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 0 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 0 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 4 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=j_other_set   ndiv= 4 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 4 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 4 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 8 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=j_other_set   ndiv= 8 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 8 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv= 8 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv=12 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=j_other_set   ndiv=12 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv=12 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=j_other_set   ndiv=12 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 0 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=beq_other_set ndiv= 0 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 0 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 0 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 4 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=beq_other_set ndiv= 4 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 4 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 4 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 8 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=beq_other_set ndiv= 8 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 8 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv= 8 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv=12 set0: 18/18 18/18 18/18 18/18 18/18 18/18 18/18 18/18
+UNRES Q=beq_other_set ndiv=12 set1: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv=12 set2: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+UNRES Q=beq_other_set ndiv=12 set3: 13/13 13/13 13/13 13/13 13/13 13/13 13/13 13/13
+
+===== RUN 4  label=lowidx  target=alpha  gem5_rc=0  wall=4s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+runops 0x11800 A 0x4000000000000000
+pass0 d9 evicting v: 0 (n=1)
+pass0 d10 evicting v: 0 (n=1)
+pass0 d11 evicting v: 0 (n=1)
+pass0 d12 evicting v: 0 (n=1)
+pass1 d9 evicting v: 0 (n=1)
+pass1 d10 evicting v: 0 (n=1)
+pass1 d11 evicting v: 0 (n=1)
+pass1 d12 evicting v: 0 (n=1)
+pass2 d9 evicting v: 0 (n=1)
+pass2 d10 evicting v: 0 (n=1)
+pass2 d11 evicting v: 0 (n=1)
+pass2 d12 evicting v: 0 (n=1)
+pass3 d9 evicting v: 0 (n=1)
+pass3 d10 evicting v: 0 (n=1)
+pass3 d11 evicting v: 0 (n=1)
+pass3 d12 evicting v: 0 (n=1)
+
+===== RUN 5  label=job2_repro  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+EV beq_taken     sameset :  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12
+EV beq_taken     diffset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV beq_nottaken  sameset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV beq_nottaken  diffset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV j             sameset :  14(12)17,12  12(12)17,12  12(12)17,12  14(12)17,12  12(12)17,12  12(12)17,12
+EV j             diffset :  14(12)17,12  12(12)17,12  12(12)17,12  14(12)17,12  12(12)17,12  12(12)12,12
+EV jal_t0        sameset :  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12
+EV jal_t0        diffset :  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12  12(12)17,12
+EV jr_a3         sameset :  12(17)17,12  12(17)17,12  12(17)17,12  14(17)17,12  12(17)17,12  12(17)17,12
+EV jr_a3         diffset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV jalr_t0_a3    sameset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV jalr_t0_a3    diffset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV nop           sameset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV nop           diffset :  14(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12
+EV ret_RASok     sameset :  12(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+EV ret_RASok     diffset :  14(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+EV ret_RASbad    sameset :  14(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+EV ret_RASbad    diffset :  14(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+REP beq_taken    : 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17
+REP beq_taken    : 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17
+REP beq_nottaken : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP beq_nottaken : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP j            : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP j            : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jal_t0       : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jal_t0       : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jr_a3        : 17/17 17/17 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP jr_a3        : 17/17 17/17 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP jalr_t0_a3   : 17/12 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP jalr_t0_a3   : 17/12 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP nop          : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP nop          : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP ret_RASok    : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+REP ret_RASok    : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+REP ret_RASbad   : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+REP ret_RASbad   : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+WARMREP beq_taken     P after 2,4,8,16 execs: 17 17 17 17
+WARMREP beq_nottaken  P after 2,4,8,16 execs: 17 17 17 17
+WARMREP j             P after 2,4,8,16 execs: 17 17 17 17
+WARMREP jal_t0        P after 2,4,8,16 execs: 17 17 17 17
+WARMREP jr_a3         P after 2,4,8,16 execs: 17 12 12 12
+WARMREP jalr_t0_a3    P after 2,4,8,16 execs: 12 12 12 12
+WARMREP nop           P after 2,4,8,16 execs: 12 12 12 12
+WARMREP ret_RASok     P after 2,4,8,16 execs: 12 12 12 12
+WARMREP ret_RASbad    P after 2,4,8,16 execs: 12 12 12 12
+
+===== RUN 6  label=job2_noj  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+EV beq_taken     sameset :  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12  12(17)17,12
+EV beq_taken     diffset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV beq_nottaken  sameset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV beq_nottaken  diffset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV nop           sameset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV nop           diffset :  14(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12
+EV nop           sameset :  12(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV nop           diffset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV jr_a3         sameset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV jr_a3         diffset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV jalr_t0_a3    sameset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV jalr_t0_a3    diffset :  14(17)12,12  12(17)12,12  12(17)12,12  14(17)12,12  12(17)12,12  12(17)12,12
+EV nop           sameset :  14(13)12,12  12(13)12,12  12(13)12,12  14(13)12,12  12(13)12,12  12(13)12,12
+EV nop           diffset :  14(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12  12(13)12,12
+EV ret_RASok     sameset :  12(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+EV ret_RASok     diffset :  14(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+EV ret_RASbad    sameset :  14(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+EV ret_RASbad    diffset :  14(0)12,12  12(0)12,12  12(0)12,12  14(0)12,12  12(0)12,12  12(0)12,12
+REP beq_taken    : 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17
+REP beq_taken    : 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17 17/17
+REP beq_nottaken : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP beq_nottaken : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP j            : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP j            : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jal_t0       : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jal_t0       : 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17 12/17
+REP jr_a3        : 17/17 17/17 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP jr_a3        : 17/17 17/17 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP jalr_t0_a3   : 17/12 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP jalr_t0_a3   : 17/12 17/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12 12/12
+REP nop          : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP nop          : 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12 13/12
+REP ret_RASok    : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+REP ret_RASok    : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+REP ret_RASbad   : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+REP ret_RASbad   : 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12 0/12
+WARMREP beq_taken     P after 2,4,8,16 execs: 17 17 17 17
+WARMREP beq_nottaken  P after 2,4,8,16 execs: 17 17 17 17
+WARMREP j             P after 2,4,8,16 execs: 17 17 17 17
+WARMREP jal_t0        P after 2,4,8,16 execs: 17 17 17 17
+WARMREP jr_a3         P after 2,4,8,16 execs: 17 12 12 12
+WARMREP jalr_t0_a3    P after 2,4,8,16 execs: 12 12 12 12
+WARMREP nop           P after 2,4,8,16 execs: 12 12 12 12
+WARMREP ret_RASok     P after 2,4,8,16 execs: 12 12 12 12
+WARMREP ret_RASbad    P after 2,4,8,16 execs: 12 12 12 12
+
+runs=6

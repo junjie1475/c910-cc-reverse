@@ -1,0 +1,6 @@
+single0 alpha tag2 1 0
+random0 alpha tag2 2 0
+single1 alpha tag2 1 1
+random1 alpha tag2 2 1
+single2 alpha tag2 1 2
+random2 alpha tag2 2 2
