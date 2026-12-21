@@ -1,0 +1,2 @@
+const alpha bp const
+rand alpha bp rand

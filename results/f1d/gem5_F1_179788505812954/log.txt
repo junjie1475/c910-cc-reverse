@@ -1,0 +1,71 @@
+===== RUN 1  label=const  target=alpha  gem5_rc=0  wall=33s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+nestR const D=1            cyc/it=   6.036 ins/it= 16.006 | cyc/it=   6.038 ins/it= 16.006 | cyc/it=   6.030 ins/it= 16.006 |
+nestJ const D=1            cyc/it=   6.043 ins/it= 16.006 | cyc/it=   6.051 ins/it= 16.006 | cyc/it=   6.031 ins/it= 16.006 |
+nestR const D=2            cyc/it=   8.029 ins/it= 25.006 | cyc/it=   8.037 ins/it= 25.006 | cyc/it=   8.028 ins/it= 25.006 |
+nestJ const D=2            cyc/it=   8.043 ins/it= 25.006 | cyc/it=   8.051 ins/it= 25.006 | cyc/it=   8.031 ins/it= 25.006 |
+nestR const D=3            cyc/it=  10.030 ins/it= 34.006 | cyc/it=  10.031 ins/it= 34.006 | cyc/it=  10.023 ins/it= 34.006 |
+nestJ const D=3            cyc/it=  10.043 ins/it= 34.006 | cyc/it=  10.045 ins/it= 34.006 | cyc/it=  10.025 ins/it= 34.006 |
+nestR const D=4            cyc/it=  12.030 ins/it= 43.006 | cyc/it=  12.037 ins/it= 43.006 | cyc/it=  12.029 ins/it= 43.006 |
+nestJ const D=4            cyc/it=  12.043 ins/it= 43.006 | cyc/it=  12.051 ins/it= 43.006 | cyc/it=  12.031 ins/it= 43.006 |
+nestR const D=5            cyc/it=  14.030 ins/it= 52.006 | cyc/it=  14.039 ins/it= 52.006 | cyc/it=  14.030 ins/it= 52.006 |
+nestJ const D=5            cyc/it=  14.044 ins/it= 52.006 | cyc/it=  14.052 ins/it= 52.006 | cyc/it=  14.032 ins/it= 52.006 |
+nestR const D=6            cyc/it=  16.044 ins/it= 61.006 | cyc/it=  16.042 ins/it= 61.006 | cyc/it=  16.034 ins/it= 61.006 |
+nestJ const D=6            cyc/it=  16.053 ins/it= 61.006 | cyc/it=  16.054 ins/it= 61.006 | cyc/it=  16.033 ins/it= 61.006 |
+nestR const D=7            cyc/it=  18.031 ins/it= 70.006 | cyc/it=  18.037 ins/it= 70.006 | cyc/it=  18.029 ins/it= 70.006 |
+nestJ const D=7            cyc/it=  18.046 ins/it= 70.006 | cyc/it=  18.051 ins/it= 70.006 | cyc/it=  18.029 ins/it= 70.006 |
+nestR const D=8            cyc/it=  20.033 ins/it= 79.006 | cyc/it=  20.041 ins/it= 79.006 | cyc/it=  20.033 ins/it= 79.006 |
+nestJ const D=8            cyc/it=  20.053 ins/it= 79.006 | cyc/it=  20.053 ins/it= 79.006 | cyc/it=  20.030 ins/it= 79.006 |
+nestR const D=9            cyc/it=  33.034 ins/it= 88.006 | cyc/it=  33.061 ins/it= 88.006 | cyc/it=  33.052 ins/it= 88.006 |
+nestJ const D=9            cyc/it=  22.047 ins/it= 88.006 | cyc/it=  22.061 ins/it= 88.006 | cyc/it=  22.038 ins/it= 88.006 |
+nestR const D=10           cyc/it=  52.032 ins/it= 97.006 | cyc/it=  52.059 ins/it= 97.006 | cyc/it=  52.051 ins/it= 97.006 |
+nestJ const D=10           cyc/it=  28.047 ins/it= 97.006 | cyc/it=  28.053 ins/it= 97.006 | cyc/it=  28.037 ins/it= 97.006 |
+nestR const D=11           cyc/it=  71.032 ins/it=106.006 | cyc/it=  71.042 ins/it=106.006 | cyc/it=  71.034 ins/it=106.006 |
+nestJ const D=11           cyc/it=  34.046 ins/it=106.006 | cyc/it=  34.055 ins/it=106.006 | cyc/it=  34.039 ins/it=106.006 |
+nestR const D=12           cyc/it=  90.032 ins/it=115.006 | cyc/it=  90.059 ins/it=115.006 | cyc/it=  90.051 ins/it=115.006 |
+nestJ const D=12           cyc/it=  40.045 ins/it=115.006 | cyc/it=  40.054 ins/it=115.006 | cyc/it=  40.038 ins/it=115.006 |
+nestR const D=14           cyc/it= 128.049 ins/it=133.006 | cyc/it= 128.056 ins/it=133.006 | cyc/it= 128.048 ins/it=133.006 |
+nestJ const D=14           cyc/it=  52.050 ins/it=133.006 | cyc/it=  52.051 ins/it=133.006 | cyc/it=  52.036 ins/it=133.006 |
+nestR const D=16           cyc/it= 166.031 ins/it=151.006 | cyc/it= 166.035 ins/it=151.006 | cyc/it= 166.027 ins/it=151.006 |
+nestJ const D=16           cyc/it=  64.042 ins/it=151.006 | cyc/it=  64.041 ins/it=151.006 | cyc/it=  64.027 ins/it=151.006 |
+nestR const D=20           cyc/it= 233.031 ins/it=187.006 | cyc/it= 233.049 ins/it=187.006 | cyc/it= 233.041 ins/it=187.006 |
+nestJ const D=20           cyc/it=  82.042 ins/it=187.006 | cyc/it=  82.045 ins/it=187.006 | cyc/it=  82.031 ins/it=187.006 |
+nestR const D=24           cyc/it= 306.031 ins/it=223.006 | cyc/it= 306.034 ins/it=223.006 | cyc/it= 306.025 ins/it=223.006 |
+nestJ const D=24           cyc/it= 107.042 ins/it=223.006 | cyc/it= 107.041 ins/it=223.006 | cyc/it= 107.026 ins/it=223.006 |
+
+===== RUN 2  label=rand  target=alpha  gem5_rc=0  wall=18s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+nestR rand2 D=1            cyc/it=  10.817 ins/it= 16.991 | cyc/it=  10.815 ins/it= 16.991 | cyc/it=  10.809 ins/it= 16.991 |
+nestJ rand2 D=1            cyc/it=  16.749 ins/it= 16.991 | cyc/it=  16.753 ins/it= 16.991 | cyc/it=  16.739 ins/it= 16.991 |
+nestR rand2 D=2            cyc/it=  13.313 ins/it= 25.991 | cyc/it=  13.320 ins/it= 25.991 | cyc/it=  13.312 ins/it= 25.991 |
+nestJ rand2 D=2            cyc/it=  13.325 ins/it= 25.991 | cyc/it=  13.334 ins/it= 25.991 | cyc/it=  13.314 ins/it= 25.991 |
+nestR rand2 D=3            cyc/it=  15.062 ins/it= 34.991 | cyc/it=  15.064 ins/it= 34.991 | cyc/it=  15.056 ins/it= 34.991 |
+nestJ rand2 D=3            cyc/it=  20.346 ins/it= 34.991 | cyc/it=  20.350 ins/it= 34.991 | cyc/it=  20.331 ins/it= 34.991 |
+nestR rand2 D=4            cyc/it=  17.062 ins/it= 43.991 | cyc/it=  17.070 ins/it= 43.991 | cyc/it=  17.062 ins/it= 43.991 |
+nestJ rand2 D=4            cyc/it=  23.005 ins/it= 43.991 | cyc/it=  23.019 ins/it= 43.991 | cyc/it=  22.993 ins/it= 43.991 |
+nestR rand2 D=5            cyc/it=  19.313 ins/it= 52.991 | cyc/it=  19.323 ins/it= 52.991 | cyc/it=  19.315 ins/it= 52.991 |
+nestJ rand2 D=5            cyc/it=  25.256 ins/it= 52.991 | cyc/it=  25.266 ins/it= 52.991 | cyc/it=  25.246 ins/it= 52.991 |
+nestR rand2 D=6            cyc/it=  21.327 ins/it= 61.991 | cyc/it=  21.327 ins/it= 61.991 | cyc/it=  21.319 ins/it= 61.991 |
+nestJ rand2 D=6            cyc/it=  27.262 ins/it= 61.991 | cyc/it=  27.267 ins/it= 61.991 | cyc/it=  27.247 ins/it= 61.991 |
+nestR rand2 D=7            cyc/it=  23.315 ins/it= 70.991 | cyc/it=  23.322 ins/it= 70.991 | cyc/it=  23.314 ins/it= 70.991 |
+nestJ rand2 D=7            cyc/it=  29.257 ins/it= 70.991 | cyc/it=  29.263 ins/it= 70.991 | cyc/it=  29.244 ins/it= 70.991 |
+nestR rand2 D=8            cyc/it=  25.317 ins/it= 79.991 | cyc/it=  25.325 ins/it= 79.991 | cyc/it=  25.318 ins/it= 79.991 |
+nestJ rand2 D=8            cyc/it=  31.257 ins/it= 79.991 | cyc/it=  31.264 ins/it= 79.991 | cyc/it=  31.245 ins/it= 79.991 |
+nestR rand2 D=9            cyc/it=  38.317 ins/it= 88.991 | cyc/it=  38.342 ins/it= 88.991 | cyc/it=  38.334 ins/it= 88.991 |
+nestJ rand2 D=9            cyc/it=  33.259 ins/it= 88.991 | cyc/it=  33.272 ins/it= 88.991 | cyc/it=  33.251 ins/it= 88.991 |
+nestR rand2 D=10           cyc/it=  55.807 ins/it= 97.991 | cyc/it=  55.835 ins/it= 97.991 | cyc/it=  55.827 ins/it= 97.991 |
+nestJ rand2 D=10           cyc/it=  37.769 ins/it= 97.991 | cyc/it=  37.775 ins/it= 97.991 | cyc/it=  37.759 ins/it= 97.991 |
+nestR rand2 D=11           cyc/it=  73.301 ins/it=106.991 | cyc/it=  73.312 ins/it=106.991 | cyc/it=  73.305 ins/it=106.991 |
+nestJ rand2 D=11           cyc/it=  42.411 ins/it=106.991 | cyc/it=  42.418 ins/it=106.991 | cyc/it=  42.397 ins/it=106.991 |
+nestR rand2 D=12           cyc/it=  92.301 ins/it=115.991 | cyc/it=  92.329 ins/it=115.991 | cyc/it=  92.321 ins/it=115.991 |
+nestJ rand2 D=12           cyc/it=  47.662 ins/it=115.991 | cyc/it=  47.670 ins/it=115.991 | cyc/it=  47.655 ins/it=115.991 |
+
+runs=2
