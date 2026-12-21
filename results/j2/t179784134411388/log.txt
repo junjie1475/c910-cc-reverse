@@ -1,0 +1,258 @@
++ uname -a
+Linux riscv-runner-35 5.10.113-scw1 #1 SMP PREEMPT Fri Jul 12 15:31:22 UTC 2024 riscv64 riscv64 riscv64 GNU/Linux
++ nproc
+4
++ gcc --version
++ head -1
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
++ cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
+performance
+1848000
++ gcc -O2 -o pred pred.c -lpthread
+pred.c: In function 'e2_run':
+pred.c:125:16: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  125 |         else { write(p2t[1], &c, 1); read(t2p[0], &c, 1); }
+      |                ^~~~~~~~~~~~~~~~~~~~
+pred.c:125:38: warning: ignoring return value of 'read' declared with attribute 'warn_unused_result' [-Wunused-result]
+  125 |         else { write(p2t[1], &c, 1); read(t2p[0], &c, 1); }
+      |                                      ^~~~~~~~~~~~~~~~~~~
+pred.c:129:38: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+  129 |       if (kind >= 1) { char c = 'q'; write(p2t[1], &c, 1); }
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+pred.c: In function 'trainer_thread':
+pred.c:95:73: warning: ignoring return value of 'write' declared with attribute 'warn_unused_result' [-Wunused-result]
+   95 |   while (read(p2t[0], &c, 1) == 1) { if (c == 'q') break; trainer_do(); write(t2p[1], &c, 1); }
+      |                                                                         ^~~~~~~~~~~~~~~~~~~~
++ set +x
+# timer: rdcycle
+# rdcycle MHz 1848.2, rdtime MHz 3.00
+
+## E1 history-length sweep: block of N units (H fillers + test branch), all tests in a call share dir d
+# cols: ft H N const1 const0 rand  delta/N=(rand-avg(const))/N  [cycles per call]
+E1 T   0 32      83.0      51.0      76.9    0.31
+E1 T   1 32     147.0     142.0     143.5   -0.03
+E1 T   2 32     211.0     205.0     206.8   -0.04
+E1 T   3 32     275.0     253.0     269.0    0.15
+E1 T   4 32     339.0     324.0     333.2    0.05
+E1 T   5 32     403.1     379.0     394.8    0.12
+E1 T   6 32     467.0     450.0     458.3   -0.01
+E1 T   8 32     595.0     578.0     586.6    0.00
+E1 T  10 32     723.0     699.0     710.9   -0.01
+E1 T  12 32     851.0     834.0     842.4   -0.00
+E1 T  14 32     979.0    1075.0    1113.8    2.71
+E1 T  16 32    1107.0    1089.0    1101.9    0.12
+E1 T  20 32    1365.7    1444.7    1397.0   -0.26
+E1 T  24 32    1664.0    1834.0    1759.3    0.32
+E1 T  28 32    1878.0    2090.5    2025.5    1.29
+E1 T  32 32    2209.3    2423.9    2386.9    2.20
+E1 T  40 32    3383.3    3635.9    3452.9   -1.77
+E1 T  48 32    4577.2    4581.2    4619.1    1.25
+E1 T  64 32    7031.9    6991.1    6789.5   -6.94
+E1 T  80 16    3345.9    3343.9    3284.7   -3.77
+E1 T  96 16    4447.2    4417.0    4486.5    3.40
+E1 T 128 16    6620.9    6567.9    6500.1   -5.89
+E1 T 160 16    9735.2    9693.4    9593.7   -7.54
+E1 T 192 16   12530.5   12803.5   12769.3    6.39
+E1 T 256 16   17273.1   17236.3   16754.0  -31.29
+E1 N   0 32      83.0      51.0      76.8    0.31
+E1 N   1 32     157.0      83.0     116.5   -0.11
+E1 N   2 32     168.0     144.0     155.0   -0.03
+E1 N   3 32     191.0     147.0     170.9    0.06
+E1 N   4 32     211.0     179.0     204.7    0.30
+E1 N   5 32     243.0     211.0     235.1    0.25
+E1 N   6 32     282.0     272.0     281.9    0.15
+E1 N   8 32     339.0     307.0     328.7    0.18
+E1 N  10 32     403.0     371.0     392.8    0.18
+E1 N  12 32     467.0     435.0     457.0    0.19
+E1 N  14 32     639.9     528.0     657.0    2.28
+E1 N  16 32     609.0     563.0     595.5    0.30
+E1 N  20 32     744.0     691.0     730.2    0.40
+E1 N  24 32    1080.4     819.0     958.5    0.27
+E1 N  28 32    1221.2     947.1    1088.5    0.14
+E1 N  32 32    1327.9    1075.2    1213.1    0.36
+E1 N  40 32    1583.5    1331.3    1472.4    0.47
+E1 N  48 32    1836.4    1642.2    1723.4   -0.50
+E1 N  64 32    2451.2    2186.8    2252.3   -2.09
+E1 N  80 16    1475.8    1344.1    1386.6   -1.46
+E1 N  96 16    1713.4    1601.3    1654.0   -0.21
+E1 N 128 16    2247.2    2129.1    2170.9   -1.08
+E1 N 160 16    2774.2    2633.4    2735.9    2.01
+E1 N 192 16    3308.4    3200.5    3281.5    1.69
+E1 N 256 16    4454.3    4203.2    4357.1    1.77
+
+## E2 same-core cross-context: victim runs block(V) once after trainer ran block R=4 times; victim cycles per call
+E2 H=64 N=64 inproc    V=1 trainer=idle       median= 16825 tmean= 16813.5 p10= 16797 p90= 16835
+E2 H=64 N=64 inproc    V=1 trainer=same       median= 16759 tmean= 16759.2 p10= 16757 p90= 16763
+E2 H=64 N=64 inproc    V=1 trainer=opp        median= 16759 tmean= 16761.3 p10= 16754 p90= 16917
+E2 H=64 N=64 inproc    V=1 trainer=oppOtherVA median= 17264 tmean= 17306.8 p10= 17225 p90= 17828
+E2 H=64 N=64 inproc    V=0 trainer=idle       median= 17220 tmean= 17212.8 p10= 17187 p90= 17262
+E2 H=64 N=64 inproc    V=0 trainer=same       median= 17134 tmean= 17140.3 p10= 17118 p90= 17356
+E2 H=64 N=64 inproc    V=0 trainer=opp        median= 17118 tmean= 17118.9 p10= 17109 p90= 17200
+E2 H=64 N=64 inproc    V=0 trainer=oppOtherVA median= 17646 tmean= 17675.9 p10= 17627 p90= 18087
+E2 H=64 N=64 thread    V=1 trainer=idle       median= 21836 tmean= 21812.2 p10= 20712 p90= 24652
+E2 H=64 N=64 thread    V=1 trainer=same       median= 21308 tmean= 21288.7 p10= 20296 p90= 23989
+E2 H=64 N=64 thread    V=1 trainer=opp        median= 21691 tmean= 21769.1 p10= 20415 p90= 25954
+E2 H=64 N=64 thread    V=1 trainer=oppOtherVA median= 31089 tmean= 31177.3 p10= 28551 p90= 39133
+E2 H=64 N=64 thread    V=0 trainer=idle       median= 22060 tmean= 22114.5 p10= 21123 p90= 25550
+E2 H=64 N=64 thread    V=0 trainer=same       median= 21993 tmean= 22029.0 p10= 20812 p90= 25169
+E2 H=64 N=64 thread    V=0 trainer=opp        median= 21717 tmean= 21712.1 p10= 20779 p90= 24076
+E2 H=64 N=64 thread    V=0 trainer=oppOtherVA median= 31979 tmean= 32031.2 p10= 29221 p90= 39924
+E2 H=64 N=64 fork      V=1 trainer=idle       median= 21280 tmean= 21363.2 p10= 20384 p90= 24732
+E2 H=64 N=64 fork      V=1 trainer=same       median= 21834 tmean= 21880.7 p10= 20281 p90= 25788
+E2 H=64 N=64 fork      V=1 trainer=opp        median= 21097 tmean= 21088.6 p10= 19757 p90= 24363
+E2 H=64 N=64 fork      V=1 trainer=oppOtherVA median= 26430 tmean= 26227.6 p10= 24084 p90= 31777
+E2 H=64 N=64 fork      V=0 trainer=idle       median= 20815 tmean= 21133.8 p10= 20463 p90= 23576
+E2 H=64 N=64 fork      V=0 trainer=same       median= 20445 tmean= 20819.8 p10= 19795 p90= 23749
+E2 H=64 N=64 fork      V=0 trainer=opp        median= 20373 tmean= 20744.0 p10= 19805 p90= 23626
+E2 H=64 N=64 fork      V=0 trainer=oppOtherVA median= 26997 tmean= 26900.8 p10= 24617 p90= 32613
+E2 H=64 N=64 forkNewPA V=1 trainer=idle       median= 20498 tmean= 20816.9 p10= 19987 p90= 23511
+E2 H=64 N=64 forkNewPA V=1 trainer=same       median= 25876 tmean= 25857.6 p10= 23959 p90= 30874
+E2 H=64 N=64 forkNewPA V=1 trainer=opp        median= 26386 tmean= 26313.0 p10= 24013 p90= 32681
+E2 H=64 N=64 forkNewPA V=1 trainer=oppOtherVA median= 26477 tmean= 26327.3 p10= 24157 p90= 32189
+E2 H=64 N=64 forkNewPA V=0 trainer=idle       median= 21741 tmean= 21872.4 p10= 20548 p90= 25857
+E2 H=64 N=64 forkNewPA V=0 trainer=same       median= 26811 tmean= 26679.9 p10= 24510 p90= 32957
+E2 H=64 N=64 forkNewPA V=0 trainer=opp        median= 26459 tmean= 26319.4 p10= 24402 p90= 31325
+E2 H=64 N=64 forkNewPA V=0 trainer=oppOtherVA median= 27022 tmean= 26802.4 p10= 24507 p90= 32563
+E2 H=256 N=16 inproc    V=1 trainer=idle       median= 16497 tmean= 16496.8 p10= 16496 p90= 16501
+E2 H=256 N=16 inproc    V=1 trainer=same       median= 16499 tmean= 16498.7 p10= 16496 p90= 16501
+E2 H=256 N=16 inproc    V=1 trainer=opp        median= 16497 tmean= 16497.3 p10= 16496 p90= 16500
+E2 H=256 N=16 inproc    V=1 trainer=oppOtherVA median= 16852 tmean= 16857.0 p10= 16784 p90= 17214
+E2 H=256 N=16 inproc    V=0 trainer=idle       median= 16573 tmean= 16577.2 p10= 16569 p90= 16614
+E2 H=256 N=16 inproc    V=0 trainer=same       median= 16579 tmean= 16578.2 p10= 16573 p90= 16593
+E2 H=256 N=16 inproc    V=0 trainer=opp        median= 16584 tmean= 16584.8 p10= 16584 p90= 16588
+E2 H=256 N=16 inproc    V=0 trainer=oppOtherVA median= 16963 tmean= 16998.9 p10= 16896 p90= 17531
+E2 H=256 N=16 thread    V=1 trainer=idle       median= 21255 tmean= 21301.4 p10= 20401 p90= 24053
+E2 H=256 N=16 thread    V=1 trainer=same       median= 20795 tmean= 20831.8 p10= 19816 p90= 23523
+E2 H=256 N=16 thread    V=1 trainer=opp        median= 20372 tmean= 20494.7 p10= 19344 p90= 23540
+E2 H=256 N=16 thread    V=1 trainer=oppOtherVA median= 28519 tmean= 28202.1 p10= 26058 p90= 33860
+E2 H=256 N=16 thread    V=0 trainer=idle       median= 20328 tmean= 20666.6 p10= 20035 p90= 23142
+E2 H=256 N=16 thread    V=0 trainer=same       median= 20687 tmean= 20744.3 p10= 19472 p90= 23642
+E2 H=256 N=16 thread    V=0 trainer=opp        median= 20114 tmean= 20374.2 p10= 19473 p90= 22857
+E2 H=256 N=16 thread    V=0 trainer=oppOtherVA median= 30467 tmean= 30421.0 p10= 27020 p90= 37308
+E2 H=256 N=16 fork      V=1 trainer=idle       median= 20293 tmean= 20664.6 p10= 19796 p90= 23581
+E2 H=256 N=16 fork      V=1 trainer=same       median= 19619 tmean= 20037.7 p10= 19081 p90= 22707
+E2 H=256 N=16 fork      V=1 trainer=opp        median= 19675 tmean= 20120.6 p10= 19091 p90= 23273
+E2 H=256 N=16 fork      V=1 trainer=oppOtherVA median= 26189 tmean= 26145.9 p10= 23762 p90= 33017
+E2 H=256 N=16 fork      V=0 trainer=idle       median= 20613 tmean= 20810.5 p10= 19900 p90= 23396
+E2 H=256 N=16 fork      V=0 trainer=same       median= 20665 tmean= 20622.6 p10= 19297 p90= 23584
+E2 H=256 N=16 fork      V=0 trainer=opp        median= 20057 tmean= 20268.2 p10= 19238 p90= 23059
+E2 H=256 N=16 fork      V=0 trainer=oppOtherVA median= 29501 tmean= 29534.1 p10= 26202 p90= 37179
+E2 H=256 N=16 forkNewPA V=1 trainer=idle       median= 20110 tmean= 20482.4 p10= 19726 p90= 23576
+E2 H=256 N=16 forkNewPA V=1 trainer=same       median= 26088 tmean= 25720.8 p10= 23704 p90= 30426
+E2 H=256 N=16 forkNewPA V=1 trainer=opp        median= 26528 tmean= 26387.5 p10= 23785 p90= 32193
+E2 H=256 N=16 forkNewPA V=1 trainer=oppOtherVA median= 26235 tmean= 25987.0 p10= 23877 p90= 30805
+E2 H=256 N=16 forkNewPA V=0 trainer=idle       median= 20656 tmean= 20947.1 p10= 19889 p90= 23589
+E2 H=256 N=16 forkNewPA V=0 trainer=same       median= 26437 tmean= 26296.6 p10= 24054 p90= 31915
+E2 H=256 N=16 forkNewPA V=0 trainer=opp        median= 26333 tmean= 26143.4 p10= 23782 p90= 31878
+E2 H=256 N=16 forkNewPA V=0 trainer=oppOtherVA median= 27073 tmean= 27050.1 p10= 24170 p90= 33509
+
+## E3 cross-core: victim pinned core0, aggressor on other core(s); victim cycles per call (median of 40 batches of 1000)
+# sensitivity controls (no aggressor): F const1 16901.7 const0 17239.2 random 17078.6 alternate 17084.4 | G const1 146.0 random 137.4
+E3 victim=F_const1 via=thr_c1   aggressor=none        : 16853.3
+E3 victim=F_const1 via=thr_c1   aggressor=F const1 : 16916.9
+E3 victim=F_const1 via=thr_c1   aggressor=F const0 : 16967.1
+E3 victim=F_const1 via=thr_c1   aggressor=F random : 16913.1
+E3 victim=F_const1 via=thr_c1   aggressor=G const1 : 16883.0
+E3 victim=F_const1 via=thr_c1   aggressor=G const0 : 16962.0
+E3 victim=F_const1 via=thr_c1   aggressor=G random : 16874.0
+E3 victim=F_const1 via=thr_c123 aggressor=none        : 16904.4
+E3 victim=F_const1 via=thr_c123 aggressor=F const1 : 16893.7
+E3 victim=F_const1 via=thr_c123 aggressor=F const0 : 17130.6
+E3 victim=F_const1 via=thr_c123 aggressor=F random : 17326.1
+E3 victim=F_const1 via=thr_c123 aggressor=G const1 : 23907.2
+E3 victim=F_const1 via=thr_c123 aggressor=G const0 : 16991.5
+E3 victim=F_const1 via=thr_c123 aggressor=G random : 18003.2
+E3 victim=F_const1 via=proc_c1  aggressor=none        : 16955.3
+E3 victim=F_const1 via=proc_c1  aggressor=F const1 : 16866.3
+E3 victim=F_const1 via=proc_c1  aggressor=F const0 : 16952.4
+E3 victim=F_const1 via=proc_c1  aggressor=F random : 16931.8
+E3 victim=F_const1 via=proc_c1  aggressor=G const1 : 16902.8
+E3 victim=F_const1 via=proc_c1  aggressor=G const0 : 16891.9
+E3 victim=F_const1 via=proc_c1  aggressor=G random : 16868.6
+E3 victim=G_random via=thr_c1   aggressor=none        : 137.2
+E3 victim=G_random via=thr_c1   aggressor=F const1 : 137.3
+E3 victim=G_random via=thr_c1   aggressor=F const0 : 142.9
+E3 victim=G_random via=thr_c1   aggressor=F random : 137.4
+E3 victim=G_random via=thr_c1   aggressor=G const1 : 137.0
+E3 victim=G_random via=thr_c1   aggressor=G const0 : 143.1
+E3 victim=G_random via=thr_c1   aggressor=G random : 137.1
+E3 victim=G_random via=thr_c123 aggressor=none        : 137.1
+E3 victim=G_random via=thr_c123 aggressor=F const1 : 137.1
+E3 victim=G_random via=thr_c123 aggressor=F const0 : 137.0
+E3 victim=G_random via=thr_c123 aggressor=F random : 137.1
+E3 victim=G_random via=thr_c123 aggressor=G const1 : 143.1
+E3 victim=G_random via=thr_c123 aggressor=G const0 : 137.1
+E3 victim=G_random via=thr_c123 aggressor=G random : 143.0
+E3 victim=G_random via=proc_c1  aggressor=none        : 137.2
+E3 victim=G_random via=proc_c1  aggressor=F const1 : 137.3
+E3 victim=G_random via=proc_c1  aggressor=F const0 : 137.1
+E3 victim=G_random via=proc_c1  aggressor=F random : 143.1
+E3 victim=G_random via=proc_c1  aggressor=G const1 : 143.2
+E3 victim=G_random via=proc_c1  aggressor=G const0 : 143.2
+E3 victim=G_random via=proc_c1  aggressor=G random : 137.0
+
+## E4 alias stride: test branch A at X, B at X+S, identical filler history; loop{A(1);B(db)}; cycles/iter
+# cols: mode H S same(db=1) opp(db=0) delta
+E4 inline H= 64 S=        0 same=   292.6 opp=   296.0 delta=    7.8 (self-alternation control)
+E4 inline H= 64 S=     1024 same=   297.1 opp=   290.6 delta=   -6.4
+E4 inline H= 64 S=     2048 same=   294.6 opp=   292.6 delta=   -1.9
+E4 inline H= 64 S=     4096 same=   292.8 opp=   290.1 delta=   -2.6
+E4 inline H= 64 S=     8192 same=   549.7 opp=   548.4 delta=   -1.3
+E4 inline H= 64 S=    16384 same=   557.8 opp=   558.6 delta=    0.9
+E4 inline H= 64 S=    32768 same=   554.8 opp=   556.0 delta=    1.2
+E4 inline H= 64 S=    65536 same=   554.1 opp=   558.2 delta=    4.1
+E4 inline H= 64 S=   131072 same=   554.6 opp=   557.6 delta=    3.0
+E4 inline H= 64 S=   262144 same=   553.6 opp=   558.3 delta=    4.7
+E4 inline H= 64 S=   524288 same=   555.7 opp=   558.1 delta=    2.4
+E4 inline H= 64 S=  1048576 same=   553.5 opp=   558.4 delta=    4.9
+E4 inline H= 64 S=  2097152 same=   292.0 opp=   301.1 delta=    9.1
+E4 inline H= 64 S=  4194304 same=   292.0 opp=   299.0 delta=    7.0
+E4 inline H= 64 S=  8388608 same=   294.3 opp=   299.0 delta=    4.7
+E4 inline H= 64 S= 16777216 same=   292.1 opp=   299.0 delta=    6.9
+E4 inline H= 64 S= 33554432 same=   294.5 opp=   298.1 delta=    3.7
+E4 shared H= 64 S=        0 same=   306.4 opp=   312.0 delta=    8.3 (self-alternation control)
+E4 shared H= 64 S=       32 same=   308.0 opp=   316.3 delta=    8.3
+E4 shared H= 64 S=       64 same=   308.0 opp=   316.8 delta=    8.8
+E4 shared H= 64 S=      128 same=   308.0 opp=   316.8 delta=    8.8
+E4 shared H= 64 S=      256 same=   308.0 opp=   314.0 delta=    6.0
+E4 shared H= 64 S=      512 same=   305.0 opp=   303.0 delta=   -2.0
+E4 shared H= 64 S=     1024 same=   305.1 opp=   303.0 delta=   -2.1
+E4 shared H= 64 S=     2048 same=   307.7 opp=   303.0 delta=   -4.7
+E4 shared H= 64 S=     4096 same=   307.0 opp=   315.0 delta=    8.0
+E4 shared H= 64 S=     8192 same=   310.0 opp=   316.0 delta=    6.0
+E4 shared H= 64 S=    16384 same=   312.7 opp=   316.0 delta=    3.3
+E4 shared H= 64 S=    32768 same=   417.4 opp=   423.3 delta=    5.9
+E4 shared H= 64 S=    65536 same=   415.9 opp=   424.6 delta=    8.6
+E4 shared H= 64 S=   131072 same=   425.7 opp=   420.1 delta=   -5.6
+E4 shared H= 64 S=   262144 same=   416.2 opp=   420.6 delta=    4.5
+E4 inline H=256 S=        0 same=  1063.7 opp=  1069.3 delta=    6.4 (self-alternation control)
+E4 inline H=256 S=     4096 same=  1070.2 opp=  1071.5 delta=    1.3
+E4 inline H=256 S=     8192 same=  2102.8 opp=  2096.8 delta=   -5.9
+E4 inline H=256 S=    16384 same=  2106.0 opp=  2108.4 delta=    2.4
+E4 inline H=256 S=    32768 same=  2103.0 opp=  2110.4 delta=    7.3
+E4 inline H=256 S=    65536 same=  2103.2 opp=  2113.3 delta=   10.1
+E4 inline H=256 S=   131072 same=  2105.3 opp=  2107.7 delta=    2.4
+E4 inline H=256 S=   262144 same=  2106.3 opp=  2105.9 delta=   -0.4
+E4 inline H=256 S=   524288 same=  2106.0 opp=  2113.8 delta=    7.8
+E4 inline H=256 S=  1048576 same=  2109.8 opp=  2107.1 delta=   -2.7
+E4 inline H=256 S=  2097152 same=  1066.2 opp=  1076.2 delta=   10.0
+E4 inline H=256 S=  4194304 same=  1067.0 opp=  1074.8 delta=    7.8
+E4 inline H=256 S=  8388608 same=  1073.6 opp=  1074.7 delta=    1.1
+E4 inline H=256 S= 16777216 same=  1067.9 opp=  1076.3 delta=    8.4
+E4 inline H=256 S= 33554432 same=  1069.0 opp=  1077.5 delta=    8.5
+E4 shared H=256 S=        0 same=  1088.0 opp=  1093.3 delta=    5.9 (self-alternation control)
+E4 shared H=256 S=       32 same=  1091.8 opp=  1095.0 delta=    3.2
+E4 shared H=256 S=       64 same=  1091.9 opp=  1094.9 delta=    3.0
+E4 shared H=256 S=      128 same=  1089.9 opp=  1094.8 delta=    4.9
+E4 shared H=256 S=      256 same=  1090.2 opp=  1096.9 delta=    6.7
+E4 shared H=256 S=      512 same=  1089.7 opp=  1095.0 delta=    5.3
+E4 shared H=256 S=     1024 same=  1091.5 opp=  1094.5 delta=    2.9
+E4 shared H=256 S=     2048 same=  1085.5 opp=  1083.4 delta=   -2.1
+E4 shared H=256 S=     4096 same=  1087.2 opp=  1091.6 delta=    4.5
+E4 shared H=256 S=     8192 same=  1092.4 opp=  1097.1 delta=    4.7
+E4 shared H=256 S=    16384 same=  1092.0 opp=  1096.1 delta=    4.0
+E4 shared H=256 S=    32768 same=  1210.3 opp=  1201.8 delta=   -8.5
+E4 shared H=256 S=    65536 same=  1200.0 opp=  1200.5 delta=    0.5
+E4 shared H=256 S=   131072 same=  1200.2 opp=  1201.9 delta=    1.7
+E4 shared H=256 S=   262144 same=  1196.3 opp=  1205.6 delta=    9.3
+exit=0
