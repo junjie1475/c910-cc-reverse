@@ -1,0 +1,112 @@
+ 07:17:53 up 6 days, 11:47,  0 user,  load average: 1.45, 1.70, 1.86
+    PID %CPU COMMAND
+    270  116 Runner.Worker
+    414  100 ps
+    249 70.1 Runner.Listener
+     22  2.4 dockerd
+     21  1.1 containerd
+      1  0.3 docker-init
+     17  0.0 sudo
+4096
+== A. chase size sweep alone on cpu0 & cpu3, mmap vs malloc (cyc/load, median of 5; 3 seeds) ==
+cpu0    4K  mmap: 3.16 3.11 3.09  malloc: 3.12 3.11 3.10
+cpu0    8K  mmap: 3.10 3.10 3.12  malloc: 3.11 3.28 3.11
+cpu0   16K  mmap: 3.13 3.14 3.12  malloc: 3.12 3.18 3.16
+cpu0   24K  mmap: 26.22 25.53 24.89  malloc: 3.12 3.17 3.21
+cpu0   32K  mmap: 21.46 21.04 21.54  malloc: 3.44 3.43 3.61
+cpu0   40K  mmap: 3.62 3.43 3.48  malloc: 3.40 3.63 3.49
+cpu0   48K  mmap: 14.82 14.56 14.30  malloc: 26.26 25.63 24.62
+cpu0   56K  mmap: 31.55 31.39 30.81  malloc: 31.88 30.46 31.51
+cpu0   64K  mmap: 32.42 31.72 31.88  malloc: 31.36 31.20 30.54
+cpu0   80K  mmap: 39.65 39.30 38.64  malloc: 43.10 43.47 43.00
+cpu0   96K  mmap: 36.21 35.92 37.26  malloc: 41.82 41.14 41.15
+cpu0  128K  mmap: 50.93 49.90 49.43  malloc: 49.20 49.21 53.71
+cpu0  256K  mmap: 57.21 70.00 71.46  malloc: 55.44 54.57 54.97
+cpu0  512K  mmap: 59.16 57.79 57.42  malloc: 57.81 57.91 57.92
+cpu3    4K  mmap: 3.09 3.01 3.02  malloc: 3.03 3.01 3.02
+cpu3    8K  mmap: 3.01 3.14 3.01  malloc: 3.02 3.04 3.05
+cpu3   16K  mmap: 35.55 35.11 34.49  malloc: 3.05 3.06 3.08
+cpu3   24K  mmap: 46.41 42.74 43.39  malloc: 3.02 3.04 3.02
+cpu3   32K  mmap: 33.00 32.69 32.69  malloc: 3.02 3.01 3.04
+cpu3   40K  mmap: 27.40 26.76 27.11  malloc: 3.02 3.01 3.03
+cpu3   48K  mmap: 33.98 34.10 34.68  malloc: 24.26 24.19 24.65
+cpu3   56K  mmap: 29.90 29.75 29.90  malloc: 31.99 31.74 32.09
+cpu3   64K  mmap: 31.98 31.39 29.61  malloc: 30.84 31.01 31.10
+cpu3   80K  mmap: 40.88 40.87 41.04  malloc: 39.91 38.81 39.06
+cpu3   96K  mmap: 42.37 42.34 42.24  malloc: 41.79 41.43 42.12
+cpu3  128K  mmap: 50.66 57.41 53.61  malloc: 49.92 50.86 49.47
+cpu3  256K  mmap: 55.99 54.81 54.58  malloc: 55.99 55.89 54.53
+cpu3  512K  mmap: 57.04 58.79 97.66  malloc: 56.86 61.70 59.46
+== B. positive control: 2 threads on SAME cpu (time-sliced) ==
+alu16     0K cpus=0,0     | c0 cyc/op 1.049 [1.022..1.124] wall 181.7ms | c0 cyc/op 1.050 [0.974..1.097] wall 181.9ms
+alu16     0K cpus=0       | c0 cyc/op 0.534 [0.534..0.536] wall 92.4ms
+== C. co-run: alu16 and mix12 ==
+alu16     0K cpus=0       | c0 cyc/op 0.536 [0.534..0.539] wall 92.8ms
+alu16     0K cpus=1       | c1 cyc/op 0.540 [0.537..0.543] wall 93.5ms
+alu16     0K cpus=2       | c2 cyc/op 0.537 [0.534..0.601] wall 92.9ms
+alu16     0K cpus=3       | c3 cyc/op 0.537 [0.536..0.541] wall 93.0ms
+alu16     0K cpus=0,1     | c0 cyc/op 0.539 [0.535..0.547] wall 93.3ms | c1 cyc/op 0.545 [0.536..0.554] wall 94.4ms
+alu16     0K cpus=0,2     | c0 cyc/op 0.541 [0.536..0.548] wall 93.7ms | c2 cyc/op 0.540 [0.538..0.560] wall 93.6ms
+alu16     0K cpus=0,3     | c0 cyc/op 0.542 [0.534..0.577] wall 93.9ms | c3 cyc/op 0.550 [0.537..0.563] wall 95.3ms
+alu16     0K cpus=1,2     | c1 cyc/op 0.550 [0.540..0.641] wall 95.3ms | c2 cyc/op 0.542 [0.537..0.549] wall 93.9ms
+alu16     0K cpus=1,3     | c1 cyc/op 0.542 [0.540..0.594] wall 93.9ms | c3 cyc/op 0.534 [0.534..0.540] wall 92.5ms
+alu16     0K cpus=2,3     | c2 cyc/op 0.540 [0.537..0.543] wall 93.5ms | c3 cyc/op 0.534 [0.534..0.534] wall 92.5ms
+alu16     0K cpus=0,1,2,3 | c0 cyc/op 0.562 [0.541..0.634] wall 97.3ms | c1 cyc/op 0.607 [0.543..0.935] wall 105.0ms | c2 cyc/op 0.551 [0.539..1.236] wall 95.4ms | c3 cyc/op 0.536 [0.534..0.653] wall 92.8ms
+mix12     0K cpus=0       | c0 cyc/op 0.429 [0.422..0.434] wall 27.8ms
+mix12     0K cpus=1       | c1 cyc/op 0.426 [0.421..0.461] wall 27.6ms
+mix12     0K cpus=2       | c2 cyc/op 0.419 [0.418..0.424] wall 27.2ms
+mix12     0K cpus=3       | c3 cyc/op 0.419 [0.418..0.427] wall 27.2ms
+mix12     0K cpus=0,1     | c0 cyc/op 0.427 [0.420..0.506] wall 27.7ms | c1 cyc/op 0.424 [0.420..0.523] wall 27.5ms
+mix12     0K cpus=0,2     | c0 cyc/op 0.424 [0.419..0.450] wall 27.5ms | c2 cyc/op 0.420 [0.419..0.424] wall 27.3ms
+mix12     0K cpus=0,3     | c0 cyc/op 0.420 [0.419..0.427] wall 27.2ms | c3 cyc/op 0.418 [0.418..0.419] wall 27.2ms
+mix12     0K cpus=1,2     | c1 cyc/op 0.426 [0.418..0.448] wall 27.6ms | c2 cyc/op 0.425 [0.420..0.525] wall 27.6ms
+mix12     0K cpus=1,3     | c1 cyc/op 0.420 [0.418..0.551] wall 27.3ms | c3 cyc/op 0.420 [0.419..0.460] wall 27.3ms
+mix12     0K cpus=2,3     | c2 cyc/op 0.421 [0.418..0.424] wall 27.4ms | c3 cyc/op 0.419 [0.418..0.422] wall 27.2ms
+mix12     0K cpus=0,1,2,3 | c0 cyc/op 0.420 [0.418..0.429] wall 27.3ms | c1 cyc/op 0.418 [0.418..0.422] wall 27.2ms | c2 cyc/op 0.423 [0.418..0.430] wall 27.5ms | c3 cyc/op 0.419 [0.419..0.426] wall 27.2ms
+== D. co-run chase (mmap), per-thread private buffers ==
+chase    16K cpus=0       | c0 cyc/op 38.553 [38.189..40.910] wall 103.5ms
+chase    16K cpus=1       | c1 cyc/op 3.028 [3.026..3.216] wall 8.2ms
+chase    16K cpus=2       | c2 cyc/op 3.021 [3.013..3.162] wall 8.3ms
+chase    16K cpus=3       | c3 cyc/op 3.021 [3.007..3.043] wall 8.2ms
+chase    16K cpus=0,1     | c0 cyc/op 38.332 [36.975..38.748] wall 103.9ms | c1 cyc/op 3.034 [3.019..3.103] wall 8.3ms
+chase    16K cpus=0,2     | c0 cyc/op 36.037 [35.666..43.785] wall 98.1ms | c2 cyc/op 3.024 [3.013..3.374] wall 8.3ms
+chase    16K cpus=0,3     | c0 cyc/op 37.071 [35.928..37.726] wall 101.4ms | c3 cyc/op 3.027 [3.022..3.050] wall 8.3ms
+chase    16K cpus=1,2     | c1 cyc/op 3.110 [3.020..3.341] wall 8.4ms | c2 cyc/op 3.041 [3.027..3.096] wall 8.3ms
+chase    16K cpus=1,3     | c1 cyc/op 3.036 [3.015..3.125] wall 8.5ms | c3 cyc/op 3.028 [3.021..3.035] wall 8.3ms
+chase    16K cpus=2,3     | c2 cyc/op 3.033 [3.024..3.160] wall 8.4ms | c3 cyc/op 3.027 [3.011..3.058] wall 8.3ms
+chase    16K cpus=0,1,2,3 | c0 cyc/op 37.637 [36.529..39.067] wall 101.9ms | c1 cyc/op 3.054 [3.025..3.318] wall 8.6ms | c2 cyc/op 3.043 [3.031..3.169] wall 8.4ms | c3 cyc/op 3.036 [3.027..3.075] wall 8.4ms
+chase    24K cpus=0       | c0 cyc/op 37.910 [3.350..40.925] wall 103.3ms
+chase    24K cpus=1       | c1 cyc/op 3.104 [3.092..3.566] wall 8.4ms
+chase    24K cpus=2       | c2 cyc/op 3.094 [3.079..3.330] wall 8.4ms
+chase    24K cpus=3       | c3 cyc/op 3.076 [3.048..3.318] wall 8.4ms
+chase    24K cpus=0,1     | c0 cyc/op 3.089 [3.062..9.956] wall 8.4ms | c1 cyc/op 3.131 [3.084..3.464] wall 8.5ms
+chase    24K cpus=0,2     | c0 cyc/op 3.277 [3.089..11.006] wall 8.8ms | c2 cyc/op 3.523 [3.193..7.683] wall 10.1ms
+chase    24K cpus=0,3     | c0 cyc/op 3.100 [3.070..5.588] wall 8.5ms | c3 cyc/op 3.069 [3.067..3.229] wall 8.5ms
+chase    24K cpus=1,2     | c1 cyc/op 3.080 [3.044..3.480] wall 8.5ms | c2 cyc/op 3.212 [3.037..32.779] wall 8.7ms
+chase    24K cpus=1,3     | c1 cyc/op 26.917 [26.520..28.665] wall 72.8ms | c3 cyc/op 3.049 [3.023..3.322] wall 8.3ms
+chase    24K cpus=2,3     | c2 cyc/op 3.026 [3.016..3.037] wall 8.3ms | c3 cyc/op 3.025 [3.011..3.225] wall 8.4ms
+chase    24K cpus=0,1,2,3 | c0 cyc/op 3.058 [3.022..3.180] wall 8.5ms | c1 cyc/op 26.891 [26.689..29.161] wall 72.8ms | c2 cyc/op 3.033 [3.023..3.141] wall 8.4ms | c3 cyc/op 3.046 [3.028..3.112] wall 8.5ms
+chase    32K cpus=0       | c0 cyc/op 3.263 [3.044..21.026] wall 8.8ms
+chase    32K cpus=1       | c1 cyc/op 3.275 [3.035..7.692] wall 8.9ms
+chase    32K cpus=2       | c2 cyc/op 36.391 [35.741..36.658] wall 99.0ms
+chase    32K cpus=3       | c3 cyc/op 3.031 [3.010..3.189] wall 8.3ms
+chase    32K cpus=0,1     | c0 cyc/op 20.697 [19.405..21.047] wall 55.8ms | c1 cyc/op 3.028 [3.013..3.142] wall 8.3ms
+chase    32K cpus=0,2     | c0 cyc/op 20.608 [20.011..21.870] wall 55.9ms | c2 cyc/op 27.157 [27.130..28.218] wall 75.0ms
+chase    32K cpus=0,3     | c0 cyc/op 3.081 [3.030..20.927] wall 8.5ms | c3 cyc/op 3.029 [3.013..3.039] wall 8.4ms
+chase    32K cpus=1,2     | c1 cyc/op 3.040 [3.036..3.065] wall 8.3ms | c2 cyc/op 20.114 [19.019..20.435] wall 54.7ms
+chase    32K cpus=1,3     | c1 cyc/op 3.029 [3.024..3.077] wall 8.3ms | c3 cyc/op 3.024 [3.012..3.148] wall 8.4ms
+chase    32K cpus=2,3     | c2 cyc/op 19.988 [19.197..20.266] wall 54.2ms | c3 cyc/op 3.029 [3.027..3.207] wall 8.3ms
+chase    32K cpus=0,1,2,3 | c0 cyc/op 22.105 [21.460..27.507] wall 61.1ms | c1 cyc/op 5.518 [3.029..27.216] wall 13.7ms | c2 cyc/op 3.235 [3.038..19.684] wall 9.8ms | c3 cyc/op 3.047 [3.031..3.238] wall 8.5ms
+chase    48K cpus=0       | c0 cyc/op 15.132 [14.613..16.207] wall 41.4ms
+chase    48K cpus=1       | c1 cyc/op 18.921 [18.823..19.026] wall 51.3ms
+chase    48K cpus=2       | c2 cyc/op 34.940 [34.615..37.496] wall 94.8ms
+chase    48K cpus=3       | c3 cyc/op 19.202 [18.880..19.909] wall 51.9ms
+chase    48K cpus=0,1     | c0 cyc/op 19.461 [19.155..20.870] wall 52.8ms | c1 cyc/op 19.617 [19.581..21.552] wall 53.3ms
+chase    48K cpus=0,2     | c0 cyc/op 19.472 [19.200..19.638] wall 52.6ms | c2 cyc/op 23.216 [23.135..23.278] wall 62.9ms
+chase    48K cpus=0,3     | c0 cyc/op 19.489 [19.214..20.692] wall 52.8ms | c3 cyc/op 19.610 [19.434..20.180] wall 52.9ms
+chase    48K cpus=1,2     | c1 cyc/op 23.602 [23.307..24.607] wall 64.1ms | c2 cyc/op 23.324 [23.219..23.901] wall 63.3ms
+chase    48K cpus=1,3     | c1 cyc/op 23.669 [21.355..29.387] wall 64.0ms | c3 cyc/op 21.005 [19.247..25.061] wall 56.8ms
+chase    48K cpus=2,3     | c2 cyc/op 3.156 [3.140..18.714] wall 8.6ms | c3 cyc/op 21.109 [20.474..22.309] wall 57.5ms
+chase    48K cpus=0,1,2,3 | c0 cyc/op 29.701 [27.138..36.714] wall 103.1ms | c1 cyc/op 31.064 [27.055..35.223] wall 82.5ms | c2 cyc/op 15.288 [14.900..26.159] wall 42.1ms | c3 cyc/op 21.655 [21.173..23.735] wall 59.0ms
+ 07:19:38 up 6 days, 11:49,  0 user,  load average: 1.60, 1.66, 1.82
+exit=0
