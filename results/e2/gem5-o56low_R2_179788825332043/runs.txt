@@ -1,0 +1,18 @@
+kindpad alpha tp kind
+nat alpha tp nat
+mapU0pad alpha tp map 0 0 20 1 32
+mapU64pad alpha tp map 64 0 20 1 32
+mapU5pad alpha tp map 5 0 12 1 24
+start_0_0_0_0 alpha s_0_0_0_0 start
+start_0_0_6_0 alpha s_0_0_6_0 start
+start_0_3_0_0 alpha s_0_3_0_0 start
+start_0_3_6_0 alpha s_0_3_6_0 start
+start_0_9_0_0 alpha s_0_9_0_0 start
+start_0_20_6_0 alpha s_0_20_6_0 start
+start_1_0_0_0 alpha s_1_0_0_0 start
+start_1_0_6_0 alpha s_1_0_6_0 start
+start_1_1_0_0 alpha s_1_1_0_0 start
+start_1_1_6_0 alpha s_1_1_6_0 start
+start_1_8_0_0 alpha s_1_8_0_0 start
+start_0_0_6_1 alpha s_0_0_6_1 start
+start_0_0_0_1 alpha s_0_0_0_1 start

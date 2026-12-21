@@ -1,0 +1,477 @@
+===== RUN 1  label=kindpad  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+rep0
+ ctl dummy-base:-
+ ctl jr trained T1:T1
+ ctl bne trained NT:SL
+ U0 N64 M0: trainedT1:B63 cold:B63 T1x4,T2x1:B63 hist0(last=T2,ctx=T1):B63 hist1(last=T1,ctx=T2):B63
+ U0 N64 M3: trainedT1:B60 cold:B60 T1x4,T2x1:B60 hist0(last=T2,ctx=T1):B60 hist1(last=T1,ctx=T2):B60
+ U0 N64 M40: trainedT1:B63 cold:B63 T1x4,T2x1:B63 hist0(last=T2,ctx=T1):B63 hist1(last=T1,ctx=T2):B63
+ U0 N64 M100: trainedT1:B59 cold:B59 T1x4,T2x1:B59 hist0(last=T2,ctx=T1):B59 hist1(last=T1,ctx=T2):B59
+ U64 N0 M0: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N2 M2: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N4 M3: trainedT1:B60 cold:B60 T1x4,T2x1:B60 hist0(last=T2,ctx=T1):B60 hist1(last=T1,ctx=T2):B60
+ U64 N4 M4: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N40 M60: trainedT1:B59 cold:B59 T1x4,T2x1:B59 hist0(last=T2,ctx=T1):B59 hist1(last=T1,ctx=T2):B59
+rep1
+ ctl dummy-base:-
+ ctl jr trained T1:T1
+ ctl bne trained NT:SL
+ U0 N64 M0: trainedT1:B63 cold:B63 T1x4,T2x1:B63 hist0(last=T2,ctx=T1):B63 hist1(last=T1,ctx=T2):B63
+ U0 N64 M3: trainedT1:B60 cold:B60 T1x4,T2x1:B60 hist0(last=T2,ctx=T1):B60 hist1(last=T1,ctx=T2):B60
+ U0 N64 M40: trainedT1:B63 cold:B63 T1x4,T2x1:B63 hist0(last=T2,ctx=T1):B63 hist1(last=T1,ctx=T2):B63
+ U0 N64 M100: trainedT1:B59 cold:B59 T1x4,T2x1:B59 hist0(last=T2,ctx=T1):B59 hist1(last=T1,ctx=T2):B59
+ U64 N0 M0: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N2 M2: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N4 M3: trainedT1:B60 cold:B60 T1x4,T2x1:B60 hist0(last=T2,ctx=T1):B60 hist1(last=T1,ctx=T2):B60
+ U64 N4 M4: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N40 M60: trainedT1:B59 cold:B59 T1x4,T2x1:B59 hist0(last=T2,ctx=T1):B59 hist1(last=T1,ctx=T2):B59
+rep2
+ ctl dummy-base:-
+ ctl jr trained T1:T1
+ ctl bne trained NT:SL
+ U0 N64 M0: trainedT1:B63 cold:B63 T1x4,T2x1:B63 hist0(last=T2,ctx=T1):B63 hist1(last=T1,ctx=T2):B63
+ U0 N64 M3: trainedT1:B60 cold:B60 T1x4,T2x1:B60 hist0(last=T2,ctx=T1):B60 hist1(last=T1,ctx=T2):B60
+ U0 N64 M40: trainedT1:B63 cold:B63 T1x4,T2x1:B63 hist0(last=T2,ctx=T1):B63 hist1(last=T1,ctx=T2):B63
+ U0 N64 M100: trainedT1:B59 cold:B59 T1x4,T2x1:B59 hist0(last=T2,ctx=T1):B59 hist1(last=T1,ctx=T2):B59
+ U64 N0 M0: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N2 M2: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N4 M3: trainedT1:B60 cold:B60 T1x4,T2x1:B60 hist0(last=T2,ctx=T1):B60 hist1(last=T1,ctx=T2):B60
+ U64 N4 M4: trainedT1:A63 cold:A63 T1x4,T2x1:A63 hist0(last=T2,ctx=T1):A63 hist1(last=T1,ctx=T2):A63
+ U64 N40 M60: trainedT1:B59 cold:B59 T1x4,T2x1:B59 hist0(last=T2,ctx=T1):B59 hist1(last=T1,ctx=T2):B59
+max hit lat 21 min miss lat 130
+
+===== RUN 2  label=nat  target=alpha  gem5_rc=0  wall=26s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+D=1 siteA=6.7 siteB=6.6 alt=10.7 jr_nonret=6.9
+D=2 siteA=9.8 siteB=9.4 alt=22.6 jr_nonret=8.4
+D=3 siteA=12.8 siteB=12.4 alt=30.1 jr_nonret=10.3
+D=4 siteA=15.8 siteB=15.4 alt=37.6 jr_nonret=12.1
+D=5 siteA=18.8 siteB=18.4 alt=45.1 jr_nonret=14.2
+D=6 siteA=21.8 siteB=21.4 alt=52.6 jr_nonret=16.3
+D=7 siteA=24.8 siteB=24.4 alt=60.1 jr_nonret=18.4
+D=8 siteA=38.8 siteB=38.4 alt=78.6 jr_nonret=20.4
+D=9 siteA=74.8 siteB=74.4 alt=113.5 jr_nonret=26.3
+D=10 siteA=100.8 siteB=110.4 alt=138.0 jr_nonret=32.2
+D=11 siteA=126.8 siteB=146.3 alt=168.5 jr_nonret=38.3
+D=12 siteA=152.8 siteB=182.3 alt=199.0 jr_nonret=44.3
+D=13 siteA=177.8 siteB=218.4 alt=229.5 jr_nonret=50.1
+D=14 siteA=203.6 siteB=254.3 alt=260.0 jr_nonret=56.3
+D=15 siteA=229.6 siteB=290.3 alt=290.5 jr_nonret=62.3
+D=16 siteA=255.7 siteB=326.3 alt=321.0 jr_nonret=68.1
+D=17 siteA=275.6 siteB=351.4 alt=343.5 jr_nonret=72.1
+D=18 siteA=295.6 siteB=376.4 alt=361.0 jr_nonret=76.0
+D=19 siteA=315.7 siteB=401.4 alt=383.5 jr_nonret=80.3
+D=20 siteA=335.6 siteB=426.4 alt=406.0 jr_nonret=84.2
+D=21 siteA=355.8 siteB=451.4 alt=428.5 jr_nonret=89.3
+D=22 siteA=375.8 siteB=476.4 alt=451.0 jr_nonret=92.2
+D=23 siteA=395.6 siteB=501.4 alt=473.5 jr_nonret=96.2
+D=24 siteA=415.8 siteB=526.4 alt=496.0 jr_nonret=100.1
+D=25 siteA=435.6 siteB=551.4 alt=518.5 jr_nonret=105.3
+D=26 siteA=455.7 siteB=576.4 alt=541.0 jr_nonret=108.1
+D=27 siteA=475.7 siteB=601.4 alt=563.5 jr_nonret=112.3
+D=28 siteA=495.8 siteB=626.4 alt=586.0 jr_nonret=116.3
+D=29 siteA=515.8 siteB=651.4 alt=608.5 jr_nonret=121.1
+D=30 siteA=535.7 siteB=676.4 alt=631.0 jr_nonret=124.3
+D=31 siteA=555.6 siteB=701.4 alt=653.5 jr_nonret=128.3
+D=32 siteA=575.8 siteB=726.4 alt=676.0 jr_nonret=132.1
+D=33 siteA=595.6 siteB=751.3 alt=700.0 jr_nonret=137.2
+D=34 siteA=615.6 siteB=776.3 alt=722.5 jr_nonret=140.3
+D=35 siteA=635.8 siteB=801.3 alt=741.0 jr_nonret=144.1
+D=36 siteA=655.8 siteB=826.3 alt=759.0 jr_nonret=148.3
+D=37 siteA=675.7 siteB=851.3 alt=777.5 jr_nonret=153.2
+D=38 siteA=695.8 siteB=876.3 alt=796.0 jr_nonret=156.3
+D=39 siteA=715.7 siteB=901.3 alt=816.0 jr_nonret=161.3
+D=40 siteA=735.7 siteB=926.3 alt=835.5 jr_nonret=164.3
+D=41 siteA=755.6 siteB=951.3 alt=858.0 jr_nonret=169.1
+D=42 siteA=775.7 siteB=976.3 alt=880.5 jr_nonret=172.1
+D=43 siteA=795.7 siteB=1001.3 alt=903.0 jr_nonret=176.3
+D=44 siteA=815.8 siteB=1026.3 alt=925.5 jr_nonret=180.1
+D=45 siteA=835.8 siteB=1051.3 alt=948.0 jr_nonret=185.3
+D=46 siteA=855.7 siteB=1076.3 alt=970.5 jr_nonret=188.3
+D=47 siteA=875.7 siteB=1101.3 alt=993.0 jr_nonret=192.3
+D=48 siteA=895.6 siteB=1126.3 alt=1015.5 jr_nonret=196.3
+D=1 siteA=6.8 siteB=6.5 alt=10.8 jr_nonret=6.3
+D=2 siteA=9.8 siteB=9.2 alt=22.6 jr_nonret=7.9
+D=3 siteA=12.8 siteB=12.2 alt=30.1 jr_nonret=10.4
+D=4 siteA=15.8 siteB=15.2 alt=37.7 jr_nonret=12.1
+D=5 siteA=18.8 siteB=18.1 alt=45.1 jr_nonret=14.2
+D=6 siteA=21.9 siteB=21.1 alt=52.4 jr_nonret=16.4
+D=7 siteA=24.8 siteB=24.1 alt=60.1 jr_nonret=18.2
+D=8 siteA=38.8 siteB=38.2 alt=78.6 jr_nonret=20.2
+D=9 siteA=74.8 siteB=74.3 alt=113.6 jr_nonret=27.2
+D=10 siteA=100.8 siteB=110.3 alt=138.1 jr_nonret=32.3
+D=11 siteA=126.8 siteB=146.3 alt=168.5 jr_nonret=38.3
+D=12 siteA=152.8 siteB=182.3 alt=199.1 jr_nonret=44.1
+D=13 siteA=177.8 siteB=218.4 alt=229.5 jr_nonret=51.3
+D=14 siteA=203.6 siteB=254.3 alt=259.9 jr_nonret=56.1
+D=15 siteA=229.6 siteB=290.3 alt=290.5 jr_nonret=62.3
+D=16 siteA=255.7 siteB=326.3 alt=320.9 jr_nonret=68.0
+D=17 siteA=275.6 siteB=351.3 alt=343.5 jr_nonret=73.2
+D=18 siteA=295.6 siteB=376.3 alt=360.9 jr_nonret=76.0
+D=19 siteA=315.7 siteB=401.3 alt=383.5 jr_nonret=80.3
+D=20 siteA=335.6 siteB=426.3 alt=406.0 jr_nonret=84.3
+D=21 siteA=355.8 siteB=451.3 alt=428.5 jr_nonret=89.3
+D=22 siteA=375.8 siteB=476.3 alt=450.9 jr_nonret=92.3
+D=23 siteA=395.6 siteB=501.3 alt=473.5 jr_nonret=96.4
+D=24 siteA=415.7 siteB=526.3 alt=495.9 jr_nonret=100.2
+D=25 siteA=435.6 siteB=551.3 alt=518.5 jr_nonret=105.3
+D=26 siteA=455.6 siteB=576.3 alt=541.0 jr_nonret=108.3
+D=27 siteA=475.8 siteB=601.3 alt=563.5 jr_nonret=112.3
+D=28 siteA=495.8 siteB=626.3 alt=585.9 jr_nonret=116.3
+D=29 siteA=515.8 siteB=651.3 alt=608.4 jr_nonret=121.1
+D=30 siteA=535.7 siteB=676.3 alt=630.9 jr_nonret=124.3
+D=31 siteA=555.6 siteB=701.3 alt=653.4 jr_nonret=128.3
+D=32 siteA=575.8 siteB=726.3 alt=676.0 jr_nonret=132.1
+D=33 siteA=595.6 siteB=751.3 alt=699.9 jr_nonret=137.3
+D=34 siteA=615.6 siteB=776.3 alt=722.5 jr_nonret=140.3
+D=35 siteA=635.8 siteB=801.3 alt=740.9 jr_nonret=144.1
+D=36 siteA=655.8 siteB=826.3 alt=758.9 jr_nonret=148.1
+D=37 siteA=675.7 siteB=851.3 alt=777.4 jr_nonret=153.3
+D=38 siteA=695.8 siteB=876.3 alt=795.9 jr_nonret=156.3
+D=39 siteA=715.6 siteB=901.3 alt=815.9 jr_nonret=161.3
+D=40 siteA=735.6 siteB=926.3 alt=835.4 jr_nonret=164.3
+D=41 siteA=755.6 siteB=951.3 alt=857.9 jr_nonret=169.3
+D=42 siteA=775.7 siteB=976.3 alt=880.4 jr_nonret=172.3
+D=43 siteA=795.7 siteB=1001.3 alt=902.9 jr_nonret=176.3
+D=44 siteA=815.8 siteB=1026.3 alt=925.4 jr_nonret=180.1
+D=45 siteA=835.8 siteB=1051.3 alt=947.9 jr_nonret=185.2
+D=46 siteA=855.7 siteB=1076.3 alt=970.5 jr_nonret=188.2
+D=47 siteA=875.6 siteB=1101.3 alt=992.9 jr_nonret=192.0
+D=48 siteA=895.6 siteB=1126.3 alt=1015.4 jr_nonret=196.1
+max hit lat 0 min miss lat 1000000000
+
+===== RUN 3  label=mapU0pad  target=alpha  gem5_rc=0  wall=17s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+map A=64 U=0 trainT1; row N(B pushes) col M(prior pops)
+N=0: A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63
+N=1: B63 A63 A62 A61 A60 A59 A58 A57 B63 A63 A62 A61 A60 A59 A58 A57 B63 A63 A62 A61 A60 A59 A58 A57 B63 A63 A62 A61 A60 A59 A58 A57 B63
+N=2: B63 B62 A63 A62 A61 A60 A59 A58 B63 B62 A63 A62 A61 A60 A59 A58 B63 B62 A63 A62 A61 A60 A59 A58 B63 B62 A63 A62 A61 A60 A59 A58 B63
+N=3: B63 B62 B61 A63 A62 A61 A60 A59 B63 B62 B61 A63 A62 A61 A60 A59 B63 B62 B61 A63 A62 A61 A60 A59 B63 B62 B61 A63 A62 A61 A60 A59 B63
+N=4: B63 B62 B61 B60 A63 A62 A61 A60 B63 B62 B61 B60 A63 A62 A61 A60 B63 B62 B61 B60 A63 A62 A61 A60 B63 B62 B61 B60 A63 A62 A61 A60 B63
+N=5: B63 B62 B61 B60 B59 A63 A62 A61 B63 B62 B61 B60 B59 A63 A62 A61 B63 B62 B61 B60 B59 A63 A62 A61 B63 B62 B61 B60 B59 A63 A62 A61 B63
+N=6: B63 B62 B61 B60 B59 B58 A63 A62 B63 B62 B61 B60 B59 B58 A63 A62 B63 B62 B61 B60 B59 B58 A63 A62 B63 B62 B61 B60 B59 B58 A63 A62 B63
+N=7: B63 B62 B61 B60 B59 B58 B57 A63 B63 B62 B61 B60 B59 B58 B57 A63 B63 B62 B61 B60 B59 B58 B57 A63 B63 B62 B61 B60 B59 B58 B57 A63 B63
+N=8: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=9: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=10: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=11: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=12: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=13: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=14: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=15: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=16: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=17: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=18: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=19: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=20: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+max hit lat 22 min miss lat 130
+
+===== RUN 4  label=mapU64pad  target=alpha  gem5_rc=0  wall=20s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+map A=64 U=64 trainT1; row N(B pushes) col M(prior pops)
+N=0: A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63
+N=1: B63 A63 A62 A61 A60 A59 A58 A57 B63 A63 A62 A61 A60 A59 A58 A57 B63 A63 A62 A61 A60 A59 A58 A57 B63 A63 A62 A61 A60 A59 A58 A57 B63
+N=2: B63 B62 A63 A62 A61 A60 A59 A58 B63 B62 A63 A62 A61 A60 A59 A58 B63 B62 A63 A62 A61 A60 A59 A58 B63 B62 A63 A62 A61 A60 A59 A58 B63
+N=3: B63 B62 B61 A63 A62 A61 A60 A59 B63 B62 B61 A63 A62 A61 A60 A59 B63 B62 B61 A63 A62 A61 A60 A59 B63 B62 B61 A63 A62 A61 A60 A59 B63
+N=4: B63 B62 B61 B60 A63 A62 A61 A60 B63 B62 B61 B60 A63 A62 A61 A60 B63 B62 B61 B60 A63 A62 A61 A60 B63 B62 B61 B60 A63 A62 A61 A60 B63
+N=5: B63 B62 B61 B60 B59 A63 A62 A61 B63 B62 B61 B60 B59 A63 A62 A61 B63 B62 B61 B60 B59 A63 A62 A61 B63 B62 B61 B60 B59 A63 A62 A61 B63
+N=6: B63 B62 B61 B60 B59 B58 A63 A62 B63 B62 B61 B60 B59 B58 A63 A62 B63 B62 B61 B60 B59 B58 A63 A62 B63 B62 B61 B60 B59 B58 A63 A62 B63
+N=7: B63 B62 B61 B60 B59 B58 B57 A63 B63 B62 B61 B60 B59 B58 B57 A63 B63 B62 B61 B60 B59 B58 B57 A63 B63 B62 B61 B60 B59 B58 B57 A63 B63
+N=8: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=9: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=10: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=11: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=12: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=13: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=14: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=15: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=16: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=17: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=18: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=19: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=20: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+max hit lat 22 min miss lat 130
+
+===== RUN 5  label=mapU5pad  target=alpha  gem5_rc=0  wall=11s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+map A=64 U=5 trainT1; row N(B pushes) col M(prior pops)
+N=0: A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58 A57 A56 A63 A62 A61 A60 A59 A58
+N=1: B63 A58 A57 A56 A63 A62 A61 A60 B63 A58 A57 A56 A63 A62 A61 A60 B63 A58 A57 A56 A63 A62 A61 A60 B63
+N=2: B63 B62 A58 A57 A56 A63 A62 A61 B63 B62 A58 A57 A56 A63 A62 A61 B63 B62 A58 A57 A56 A63 A62 A61 B63
+N=3: B63 B62 B61 A58 A57 A56 A63 A62 B63 B62 B61 A58 A57 A56 A63 A62 B63 B62 B61 A58 A57 A56 A63 A62 B63
+N=4: B63 B62 B61 B60 A58 A57 A56 A63 B63 B62 B61 B60 A58 A57 A56 A63 B63 B62 B61 B60 A58 A57 A56 A63 B63
+N=5: B63 B62 B61 B60 B59 A58 A57 A56 B63 B62 B61 B60 B59 A58 A57 A56 B63 B62 B61 B60 B59 A58 A57 A56 B63
+N=6: B63 B62 B61 B60 B59 B58 A58 A57 B63 B62 B61 B60 B59 B58 A58 A57 B63 B62 B61 B60 B59 B58 A58 A57 B63
+N=7: B63 B62 B61 B60 B59 B58 B57 A58 B63 B62 B61 B60 B59 B58 B57 A58 B63 B62 B61 B60 B59 B58 B57 A58 B63
+N=8: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=9: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=10: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=11: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+N=12: B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63 B62 B61 B60 B59 B58 B57 B56 B63
+max hit lat 22 min miss lat 130
+
+===== RUN 6  label=start_0_0_0_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 7  label=start_0_0_6_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 366 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=6 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 8  label=start_0_3_0_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=3 VTRAIN=0 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 9  label=start_0_3_6_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 811 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=3 VTRAIN=6 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 10  label=start_0_9_0_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 829 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=9 VTRAIN=0 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 11  label=start_0_20_6_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=20 VTRAIN=6 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 12  label=start_1_0_0_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=0 VTRAIN=0 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 13  label=start_1_0_6_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=0 VTRAIN=6 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 14  label=start_1_1_0_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 680 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=1 VTRAIN=0 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 15  label=start_1_1_6_0  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 254 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=1 VTRAIN=6 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 16  label=start_1_8_0_0  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=1 VPRE=8 VTRAIN=0 VJR=0 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 17  label=start_0_0_6_1  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 502 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=6 VJR=1 touched: -
+max hit lat 0 min miss lat 130
+
+===== RUN 18  label=start_0_0_0_1  target=alpha  gem5_rc=0  wall=6s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+cal miss 130 hit 21
+cal miss 159 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+cal miss 130 hit 21
+maxhit 21 minmiss 130 thr 75
+VPUSH=0 VPRE=0 VTRAIN=0 VJR=1 touched: -
+max hit lat 0 min miss lat 130
+
+runs=18

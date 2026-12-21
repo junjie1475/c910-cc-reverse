@@ -1,0 +1,62 @@
+000000000001fd00 <mystart>:
+   1fd00:	00010d13          	mv	s10,sp
+   1fd04:	00050d93          	mv	s11,a0
+   1fd08:	00074497          	auipc	s1,0x74
+   1fd0c:	e604b483          	ld	s1,-416(s1) # 93b68 <_GLOBAL_OFFSET_TABLE_+0x850>
+   1fd10:	00048f13          	mv	t5,s1
+   1fd14:	00900313          	li	t1,9
+   1fd18:	000013b7          	lui	t2,0x1
+   1fd1c:	007f3023          	sd	t2,0(t5)
+   1fd20:	007f0f33          	add	t5,t5,t2
+   1fd24:	fff30313          	addi	t1,t1,-1
+   1fd28:	fe031ae3          	bnez	t1,1fd1c <mystart+0x1c>
+   1fd2c:	00074997          	auipc	s3,0x74
+   1fd30:	df49b983          	ld	s3,-524(s3) # 93b20 <_GLOBAL_OFFSET_TABLE_+0x808>
+   1fd34:	00048a13          	mv	s4,s1
+   1fd38:	00098493          	mv	s1,s3
+   1fd3c:	00600a93          	li	s5,6
+   1fd40:	00300b13          	li	s6,3
+   1fd44:	0ff0000f          	fence
+
+000000000001fd48 <again>:
+   1fd48:	000b0b93          	mv	s7,s6
+   1fd4c:	020b8a63          	beqz	s7,1fd80 <again+0x38>
+   1fd50:	fffb8b93          	addi	s7,s7,-1
+   1fd54:	00074097          	auipc	ra,0x74
+   1fd58:	de40b083          	ld	ra,-540(ra) # 93b38 <_GLOBAL_OFFSET_TABLE_+0x820>
+   1fd5c:	00008067          	ret
+   1fd60:	00008337          	lui	t1,0x8
+   1fd64:	3803031b          	addiw	t1,t1,896 # 8380 <__libc_dlerror_result+0x8330>
+   1fd68:	00930333          	add	t1,t1,s1
+   1fd6c:	00033303          	ld	t1,0(t1)
+   1fd70:	0000006f          	j	1fd70 <again+0x28>
+   1fd74:	ffdff06f          	j	1fd70 <again+0x28>
+   1fd78:	00000013          	nop
+   1fd7c:	00000013          	nop
+   1fd80:	00074c17          	auipc	s8,0x74
+   1fd84:	da8c3c03          	ld	s8,-600(s8) # 93b28 <_GLOBAL_OFFSET_TABLE_+0x810>
+   1fd88:	000a9863          	bnez	s5,1fd98 <again+0x50>
+   1fd8c:	00074c17          	auipc	s8,0x74
+   1fd90:	da4c3c03          	ld	s8,-604(s8) # 93b30 <_GLOBAL_OFFSET_TABLE_+0x818>
+   1fd94:	000a0493          	mv	s1,s4
+   1fd98:	00100393          	li	t2,1
+   1fd9c:	000c0093          	mv	ra,s8
+   1fda0:	0270c0b3          	div	ra,ra,t2
+   1fda4:	0270c0b3          	div	ra,ra,t2
+   1fda8:	0270c0b3          	div	ra,ra,t2
+   1fdac:	0270c0b3          	div	ra,ra,t2
+   1fdb0:	0270c0b3          	div	ra,ra,t2
+   1fdb4:	0270c0b3          	div	ra,ra,t2
+   1fdb8:	0270c0b3          	div	ra,ra,t2
+   1fdbc:	0270c0b3          	div	ra,ra,t2
+   1fdc0:	0270c0b3          	div	ra,ra,t2
+   1fdc4:	0270c0b3          	div	ra,ra,t2
+   1fdc8:	0270c0b3          	div	ra,ra,t2
+   1fdcc:	0270c0b3          	div	ra,ra,t2
+   1fdd0:	0270c0b3          	div	ra,ra,t2
+   1fdd4:	0270c0b3          	div	ra,ra,t2
+   1fdd8:	0270c0b3          	div	ra,ra,t2
+   1fddc:	0270c0b3          	div	ra,ra,t2
+   1fde0:	0270c0b3          	div	ra,ra,t2
+   1fde4:	0270c0b3          	div	ra,ra,t2
+build_rc=0
