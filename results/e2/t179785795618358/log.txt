@@ -1,0 +1,102 @@
+kernel.perf_event_paranoid = -1
+ 13:00:08 up 6 days, 18:08,  0 user,  load average: 2.17, 2.45, 2.12
+WP A train-NT, evict, test-taken(mispredict): Fcall=350  J pass1=45 [45-45] pass2=39
+WP B train-NT, evict, no test              : Fcall=32  J pass1=91 [91-93] pass2=41
+WP C train-NT, evict, test-NT (J on correct path): Fcall=375  J pass1=45 [45-45] pass2=52
+WP D train-T, evict, test-T (no wrong path)  : Fcall=351  J pass1=92 [91-105] pass2=41
+WP A' as A + icache evict (sled) after evict: Fcall=1053  J pass1=461 [300-569] pass2=51
+WP B' as B + icache evict (sled)           : Fcall=307  J pass1=539 [482-711] pass2=51
+WP D' as D + icache evict (sled)           : Fcall=1013  J pass1=550 [474-715] pass2=51
+WP perf br-miss per test call (train NT, test taken): 7.66  (empty-read baseline 0.24)
+WP perf br-miss per test call (train T, test taken): 2.02  (empty-read baseline 0.04)
+STALE K=8 P->Q (new targets), no evict: passes  471   55   55   55   55   55   55   55  steady(500-1000)=55 [min 51 max 55]
+STALE K=8 P->Q, BTB evicted         : passes  480   51   39   39   39   39   39   39  steady(500-1000)=39 [min 39 max 41]
+STALE K=8 P->P rewrite same targets  : passes  357   39   39   39   39   39   39   39  steady(500-1000)=39 [min 39 max 53]
+STALE K=32 P->Q (new targets), no evict: passes 1611  151  151  151  151  151  151  151  steady(500-1000)=151 [min 87 max 151]
+STALE K=32 P->Q, BTB evicted         : passes 2176  147   87   87   87   87   87   87  steady(500-1000)=87 [min 87 max 87]
+STALE K=32 P->P rewrite same targets  : passes 1052   87   87   87   87   87   87   87  steady(500-1000)=87 [min 87 max 87]
+STALE detail K=32 P->Q no evict, steady per rep: 151 151 151 151 151 151 151 151 151 151 151 151 151 151 151
+NT nNT=0 bne-NT  NTs same set : 27
+NT nNT=0 bne-NT  NTs other set: 27
+NT nNT=0 nop-ctl NTs same set : 27
+NT nNT=0 nop-ctl NTs other set: 27
+NT nNT=2 bne-NT  NTs same set : 62
+NT nNT=2 bne-NT  NTs other set: 64
+NT nNT=2 nop-ctl NTs same set : 64
+NT nNT=2 nop-ctl NTs other set: 64
+NT nNT=4 bne-NT  NTs same set : 153
+NT nNT=4 bne-NT  NTs other set: 153
+NT nNT=4 nop-ctl NTs same set : 155
+NT nNT=4 nop-ctl NTs other set: 155
+NT nNT=6 bne-NT  NTs same set : 313
+NT nNT=6 bne-NT  NTs other set: 312
+NT nNT=6 nop-ctl NTs same set : 314
+NT nNT=6 nop-ctl NTs other set: 314
+NT2 2taken+0NT consecutive bne-NT : 27
+NT2 2taken+0NT consecutive nop-ctl: 27
+NT2 2taken+2NT consecutive bne-NT : 59
+NT2 2taken+2NT consecutive nop-ctl: 61
+NT2 2taken+4NT consecutive bne-NT : 160
+NT2 2taken+4NT consecutive nop-ctl: 156
+IDX sameset K=2 S=4096: 27
+IDX sameset K=3 S=4096: 29
+IDX sameset K=4 S=4096: 38
+IDX sameset K=5 S=4096: 41
+IDX sameset K=6 S=4096: 46
+IDX sameset K=7 S=4096: 53
+IDX sameset K=8 S=4096: 54
+IDX sameset K=2 S=8192: 27
+IDX sameset K=3 S=8192: 31
+IDX sameset K=4 S=8192: 36
+IDX sameset K=5 S=8192: 43
+IDX sameset K=6 S=8192: 48
+IDX sameset K=7 S=8192: 51
+IDX sameset K=8 S=8192: 56
+IDX diffset K=1 S=4160: 26
+IDX diffset K=2 S=4160: 27
+IDX diffset K=3 S=4160: 29
+IDX diffset K=4 S=4160: 37
+IDX diffset K=5 S=4160: 43
+IDX diffset K=6 S=4160: 45
+IDX diffset K=7 S=4160: 52
+IDX diffset K=8 S=4160: 55
+IDX K=4 S=4096 toggle(k>=2): b0=36 b1=37 b2=37 b3=37 b4=37 b5=37 b6=37 b7=37 b8=37 b9=37 b10=37 b11=37 b12=37   (b0 = no toggle)
+IDX K=4 S=4096 toggle(k odd): b0=37 b1=36 b2=36 b3=36 b4=36 b5=36 b6=36 b7=36 b8=36 b9=36 b10=36 b11=36 b12=31   (b0 = no toggle)
+IDX K=8 S=4096 toggles {3,0,0}: 60
+IDX K=8 S=4096 toggles {6,0,0}: 58
+IDX K=8 S=4096 toggles {3,4,0}: 58
+IDX K=8 S=4096 toggles {5,6,0}: 60
+IDX K=8 S=4096 toggles {6,7,0}: 56
+IDX K=8 S=4096 toggles {8,9,0}: 60
+IDX K=8 S=4096 toggles {9,10,0}: 56
+IDX K=8 S=4096 toggles {3,4,5}: 55
+IDX K=8 S=4096 toggles {6,7,8}: 55
+IDX K=8 S=4096 toggles {2,3,4}: 52
+IDX ref L0 K=1 S=64: 26
+IDX ref L0 K=2 S=64: 27
+IDX ref L0 K=3 S=64: 29
+IDX ref L0 K=4 S=64: 31
+IDX ref L0 K=5 S=64: 33
+IDX ref L0 K=6 S=64: 35
+IDX ref L0 K=7 S=64: 37
+IDX ref L0 K=8 S=64: 39
+LAT K=1 cold T(N): N1=56 N2=63 N3=70 N4=75 N5=80 N6=85 N7=90 N8=95 N9=100 N10=105 N12=115 N16=135 N24=185 N32=221
+LAT K=1 warm T(N): N1=45 N2=50 N3=55 N4=60 N5=65 N6=78 N7=75 N8=80 N9=93 N10=98 N12=100 N16=128 N24=168 N32=208
+LAT K=2 cold T(N): N1=60 N2=69 N3=78 N4=85 N5=92 N6=99 N7=106 N8=113 N9=120 N10=127 N12=141 N16=169 N24=235 N32=287
+LAT K=2 warm T(N): N1=47 N2=54 N3=61 N4=68 N5=75 N6=90 N7=89 N8=96 N9=111 N10=118 N12=124 N16=160 N24=216 N32=272
+LAT K=4 cold T(N): N1=68 N2=81 N3=94 N4=105 N5=116 N6=127 N7=138 N8=149 N9=160 N10=171 N12=193 N16=237 N24=335 N32=419
+LAT K=4 warm T(N): N1=51 N2=62 N3=73 N4=84 N5=95 N6=114 N7=117 N8=128 N9=147 N10=158 N12=172 N16=224 N24=312 N32=400
+LAT K=8 cold T(N): N1=117 N2=140 N3=161 N4=180 N5=199 N6=218 N7=237 N8=256 N9=275 N10=294 N12=332 N16=408 N24=570 N32=718
+LAT K=8 warm T(N): N1=59 N2=78 N3=97 N4=116 N5=135 N6=162 N7=173 N8=192 N9=219 N10=238 N12=268 N16=352 N24=504 N32=656
+LAT K=32 cold T(N): N1=247 N2=323 N3=391 N4=455 N5=523 N6=590 N7=658 N8=724 N9=792 N10=859 N12=992 N16=1261 N24=1807 N32=2338
+LAT K=32 warm T(N): N1=107 N2=174 N3=241 N4=308 N5=375 N6=450 N7=509 N8=576 N9=651 N10=718 N12=844 N16=1120 N24=1656 N32=2192
+SWEEPEV S=   64: K1=26 K2=27 K3=29 K4=31 K5=33 K6=35 K7=37 K8=39 K10=43 K12=47 K14=51 K16=55 K20=63 K24=71 K32=87
+SWEEPEV S=  256: K1=26 K2=27 K3=29 K4=31 K5=33 K6=35 K7=37 K8=39 K10=43 K12=47 K14=51 K16=55 K20=63 K24=71 K32=87
+SWEEPEV S=  512: K1=26 K2=27 K3=29 K4=31 K5=33 K6=35 K7=37 K8=39 K10=43 K12=47 K14=51 K16=55 K20=73 K24=89 K32=126
+SWEEPEV S= 1024: K1=26 K2=27 K3=29 K4=31 K5=33 K6=35 K7=37 K8=39 K10=49 K12=57 K14=69 K16=78 K20=90 K24=116 K32=150
+SWEEPEV S= 2048: K1=26 K2=27 K3=29 K4=31 K5=37 K6=37 K7=42 K8=50 K10=54 K12=68 K14=76 K16=87 K20=104 K24=125 K32=158
+SWEEPEV S= 4096: K1=26 K2=27 K3=29 K4=36 K5=41 K6=50 K7=54 K8=60 K10=70 K12=79 K14=86 K16=96 K20=530 K24=950 K32=1305
+SWEEPEV S= 8192: K1=26 K2=27 K3=31 K4=36 K5=41 K6=46 K7=51 K8=56 K10=287 K12=495 K14=569 K16=652 K20=858 K24=1018 K32=1363
+SWEEPEV S=16384: K1=26 K2=29 K3=31 K4=36 K5=170 K6=275 K7=308 K8=340 K10=416 K12=512 K14=571 K16=655 K20=814 K24=986 K32=1343
+done
+exit=0
