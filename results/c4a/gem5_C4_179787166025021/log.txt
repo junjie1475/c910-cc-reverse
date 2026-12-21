@@ -1,0 +1,58 @@
+===== RUN 1  label=info  target=alpha  gem5_rc=0  wall=8s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+affinity ret=8 mask: 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+getcpu main=0
+lat n=100000: cy=1600536 instret=1800080 ns=800020
+ilp n=100000: cy=300154 instret=1800087 ns=150035
+lat n=100000: cy=1600126 instret=1800080 ns=800022
+ilp n=100000: cy=300158 instret=1800087 ns=150039
+lat n=100000: cy=1600126 instret=1800080 ns=800021
+ilp n=100000: cy=300158 instret=1800087 ns=150039
+
+===== RUN 2  label=rdtime  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+rdtime delta=8000
+
+===== RUN 3  label=alive  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+creating thread 1 (total threads would be 2)
+creating thread 2 (total threads would be 3)
+pthread_create failed at 2: Resource temporarily unavailable
+alive: created 1 extra threads (2 total)
+joined
+
+===== RUN 4  label=m2ilp  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+----- program output
+R solo t0 cpu0 ns=30174 cy=60433
+R solo t1 cpu1 ns=30081 cy=60250
+R pair t0,t1 cpu0,1 ns=30058,30050 cy=60181,60157 overlap_ns=30050
+R solo t0 cpu0 ns=30056 cy=60169
+R solo t1 cpu1 ns=30049 cy=60155
+done
+
+runs=4
