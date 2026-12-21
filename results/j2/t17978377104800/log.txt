@@ -1,0 +1,92 @@
+ 07:22:45 up 6 days, 10:02,  0 user,  load average: 2.38, 1.84, 1.81
+pool 32768 pages, pagemap failures 0, phys-contiguous successors 97, vcol==pcol 1038
+pcol histogram: 989 989 1022 1038 1018 945 1074 1007 1054 1032 1031 1055 1072 948 1045 988 1047 984 987 1061 1060 1039 1026 1028 1048 1014 969 1096 1066 1004 1011 1021
+# L1D k-sweep, same in-page offset 0x200; A: PA bits12-16 equal, VA distinct; B: VA equal, PA distinct; C: both equal; D: both distinct. cyc/access
+D_k   k     A       B       C       D
+D_k   1    3.02    3.03    3.00    3.00
+D_k   2    3.05    3.04    3.04    3.05
+D_k   3   54.57    3.00   55.27    3.03
+D_k   4   54.25    3.00   56.05    3.00
+D_k   5   51.36    3.00   56.83    3.00
+D_k   6   54.56    3.01   55.38    3.00
+D_k   7   55.05    3.00   55.41    3.00
+D_k   8   54.99    3.01   55.04    3.00
+D_k   9   51.60    3.00   51.82    3.00
+D_k  10   51.87    3.00   54.81    3.01
+D_k  11   55.24    3.00   55.97    3.00
+D_k  12   55.50    3.01   55.26    3.01
+D_k  13   56.18    3.01   55.01    3.00
+D_k  14   54.74    3.01   56.52    3.01
+D_k  15   55.12    3.01   56.95    3.01
+D_k  16   58.51    3.00   59.99    3.00
+# L1D way-size test: k=3/4 lines, matched domain bits[12,m) equal, rest distinct; cyc/access
+D_way dom=PA m=12 (match bits 12..11) k3    3.00 k4    3.00
+D_way dom=PA m=13 (match bits 12..12) k3    3.00 k4    3.00
+D_way dom=PA m=14 (match bits 12..13) k3    3.00 k4    3.00
+D_way dom=PA m=15 (match bits 12..14) k3   54.04 k4   51.38
+D_way dom=PA m=16 (match bits 12..15) k3   51.33 k4   52.18
+D_way dom=PA m=17 (match bits 12..16) k3   51.29 k4   52.02
+D_way dom=VA m=12 (match bits 12..11) k3    3.00 k4    3.00
+D_way dom=VA m=13 (match bits 12..12) k3    3.00 k4    3.00
+D_way dom=VA m=14 (match bits 12..13) k3    3.00 k4    3.00
+D_way dom=VA m=15 (match bits 12..14) k3    3.00 k4    3.00
+D_way dom=VA m=16 (match bits 12..15) k3    3.00 k4    3.00
+D_way dom=VA m=17 (match bits 12..16) k3    3.00 k4    3.00
+# L1D line-size conflict test: chain P0+0 -> P1+0 -> P2+d, P0..P2 VA&PA congruent; cyc/access
+D_line d=  0   51.58
+D_line d=  8   52.12
+D_line d= 16   51.57
+D_line d= 24   51.69
+D_line d= 32   51.57
+D_line d= 40   51.58
+D_line d= 48   51.48
+D_line d= 56   51.41
+D_line d= 64    3.00
+D_line d= 72    3.00
+D_line d= 80    3.00
+D_line d= 88    3.00
+D_line d= 96    3.00
+D_line d=104    3.00
+D_line d=112    3.00
+D_line d=120    3.00
+D_line d=128    3.00
+D_line d=136    3.00
+D_line d=144    3.00
+D_line d=152    3.00
+D_line d=160    3.00
+# L1D replacement sequences (lines in one set, VA&PA congruent pages); cyc/access, 3 independent page sets
+D_repl set0 AB         3.00  per-iter    6.00
+D_repl set0 ABC       51.36  per-iter  154.07
+D_repl set0 ABCD      51.70  per-iter  206.79
+D_repl set0 ABAC      39.58  per-iter  158.30
+D_repl set0 ABCB      39.96  per-iter  159.82
+D_repl set0 ABACAD    39.30  per-iter  235.77
+D_repl set0 ABACBC    27.32  per-iter  163.93
+D_repl set0 ABCBA     32.15  per-iter  160.76
+D_repl set0 ABBC      39.45  per-iter  157.78
+D_repl set0 AABBCC    27.23  per-iter  163.38
+D_repl set0 ABCAB     32.15  per-iter  160.77
+D_repl set1 AB         3.00  per-iter    6.00
+D_repl set1 ABC       51.71  per-iter  155.14
+D_repl set1 ABCD      53.79  per-iter  215.17
+D_repl set1 ABAC      39.51  per-iter  158.04
+D_repl set1 ABCB      39.61  per-iter  158.43
+D_repl set1 ABACAD    40.08  per-iter  240.49
+D_repl set1 ABACBC    27.17  per-iter  163.01
+D_repl set1 ABCBA     32.10  per-iter  160.51
+D_repl set1 ABBC      39.65  per-iter  158.61
+D_repl set1 AABBCC    27.77  per-iter  166.60
+D_repl set1 ABCAB     32.23  per-iter  161.15
+D_repl set2 AB         3.00  per-iter    6.00
+D_repl set2 ABC       51.56  per-iter  154.69
+D_repl set2 ABCD      52.20  per-iter  208.79
+D_repl set2 ABAC      39.32  per-iter  157.28
+D_repl set2 ABCB      39.32  per-iter  157.28
+D_repl set2 ABACAD    39.40  per-iter  236.42
+D_repl set2 ABACBC    27.33  per-iter  164.01
+D_repl set2 ABCBA     32.88  per-iter  164.42
+D_repl set2 ABBC      39.27  per-iter  157.10
+D_repl set2 AABBCC    27.13  per-iter  162.79
+D_repl set2 ABCAB     32.00  per-iter  159.98
+# L1D alias test: one physical page mapped a./run.sh: line 5:   427 Illegal instruction     sudo ./j2 2
+exit=132
