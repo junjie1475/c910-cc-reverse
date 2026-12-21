@@ -1,0 +1,48 @@
+DT_cold1 alpha t D T 0 1
+DT_cold4 alpha t D T 0 4
+DT_cold8 alpha t D T 0 8
+DT_cold16 alpha t D T 0 16
+DT_cold32 alpha t D T 0 32
+DT_cold64 alpha t D T 0 64
+DT_cold128 alpha t D T 0 128
+DN_cold1 alpha t D N 0 1
+DN_cold4 alpha t D N 0 4
+DN_cold8 alpha t D N 0 8
+DN_cold16 alpha t D N 0 16
+DN_cold32 alpha t D N 0 32
+DN_cold64 alpha t D N 0 64
+DN_cold128 alpha t D N 0 128
+DR_cold1 alpha t D R 0 1
+DR_cold4 alpha t D R 0 4
+DR_cold8 alpha t D R 0 8
+DR_cold16 alpha t D R 0 16
+DR_cold32 alpha t D R 0 32
+DR_cold64 alpha t D R 0 64
+DR_cold128 alpha t D R 0 128
+Jx_cold1 alpha t J x 0 1
+Jx_cold4 alpha t J x 0 4
+Jx_cold8 alpha t J x 0 8
+Jx_cold16 alpha t J x 0 16
+Jx_cold32 alpha t J x 0 32
+Jx_cold64 alpha t J x 0 64
+Jx_cold128 alpha t J x 0 128
+Ix_cold1 alpha t I x 0 1
+Ix_cold4 alpha t I x 0 4
+Ix_cold8 alpha t I x 0 8
+Ix_cold16 alpha t I x 0 16
+Ix_cold32 alpha t I x 0 32
+Ix_cold64 alpha t I x 0 64
+Ix_cold128 alpha t I x 0 128
+DT_m16 alpha t D T 7 16
+DN_m16 alpha t D N 7 16
+DR_m16 alpha t D R 7 16
+Jx_m16 alpha t J x 7 16
+Ix_m16 alpha t I x 7 16
+Nx_m16 alpha t N x 7 16
+Hx_m16 alpha t H x 7 16
+Rx_m16 alpha t R x 7 16
+act_yield1 alpha t D T 3 16 yield1
+act_flushic1 alpha t D T 3 16 flushic1
+act_thread alpha t D T 3 16 thread
+act_mmap alpha t D T 3 16 mmap
+act_write0 alpha t D T 3 16 write0
