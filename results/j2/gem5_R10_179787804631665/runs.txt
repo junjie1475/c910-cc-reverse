@@ -1,0 +1,8 @@
+cal alpha btb cal
+capC4 alpha btb cap C 4 32768
+capJ8 alpha btb cap J 8 32768
+capJ16 alpha btb cap J 16 16384
+capJ64 alpha btb cap J 64 8192
+capB8 alpha btb cap B 8 16384
+strJa alpha btb str J 2 4 8 16 32
+strJb alpha btb str J 64 256 1024

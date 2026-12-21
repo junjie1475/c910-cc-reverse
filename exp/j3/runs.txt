@@ -1,0 +1,4 @@
+idx alpha b2 idx
+tag alpha b2 tag
+ins alpha b2 ins
+upd alpha b2 upd

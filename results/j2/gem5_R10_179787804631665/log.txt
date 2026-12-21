@@ -1,0 +1,355 @@
+===== RUN 1  label=cal  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+cal addchain x=200000 cyc=200469 ins=204017 time=1002 ns=100146
+cal indep4 cyc=50317 ins=204007
+calJ1 n=1 it=10000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=2.000
+calJ1 n=1 it=10000 cyc/br min=1.000 med=1.000 max=1.002 ins/br=2.000
+calJ1 n=1 it=10000 cyc/br min=1.000 med=1.000 max=1.001 ins/br=2.000
+calJ4 n=4 it=4000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.400
+calJ4 n=4 it=20000 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.400
+
+===== RUN 2  label=capC4  target=alpha  gem5_rc=0  wall=24s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+cap C S=4 n=1 it=10000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=2.000
+cap C S=4 n=2 it=6666 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.667
+cap C S=4 n=3 it=5000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.500
+cap C S=4 n=4 it=4000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.400
+cap C S=4 n=6 it=2857 cyc/br min=1.000 med=1.000 max=1.002 ins/br=1.286
+cap C S=4 n=8 it=2222 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.223
+cap C S=4 n=12 it=1538 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.154
+cap C S=4 n=16 it=1176 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.118
+cap C S=4 n=24 it=800 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.080
+cap C S=4 n=32 it=606 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.061
+cap C S=4 n=48 it=408 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.041
+cap C S=4 n=64 it=307 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.031
+cap C S=4 n=96 it=206 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.021
+cap C S=4 n=128 it=155 cyc/br min=1.040 med=1.040 max=1.040 ins/br=1.016
+cap C S=4 n=192 it=103 cyc/br min=2.649 med=2.649 max=2.649 ins/br=1.011
+cap C S=4 n=256 it=77 cyc/br min=3.445 med=3.445 max=3.445 ins/br=1.008
+cap C S=4 n=384 it=51 cyc/br min=3.443 med=3.443 max=3.443 ins/br=1.006
+cap C S=4 n=512 it=38 cyc/br min=3.442 med=3.442 max=3.442 ins/br=1.004
+cap C S=4 n=768 it=26 cyc/br min=3.441 med=3.441 max=3.441 ins/br=1.003
+cap C S=4 n=1024 it=19 cyc/br min=3.440 med=3.440 max=3.440 ins/br=1.002
+cap C S=4 n=1536 it=13 cyc/br min=3.440 med=3.440 max=3.440 ins/br=1.002
+cap C S=4 n=2048 it=9 cyc/br min=3.440 med=3.440 max=3.440 ins/br=1.001
+cap C S=4 n=3072 it=6 cyc/br min=3.439 med=3.439 max=3.439 ins/br=1.001
+cap C S=4 n=4096 it=4 cyc/br min=3.439 med=3.439 max=3.439 ins/br=1.001
+cap C S=4 n=5120 it=3 cyc/br min=3.439 med=3.439 max=3.439 ins/br=1.001
+cap C S=4 n=6144 it=3 cyc/br min=3.439 med=3.439 max=3.439 ins/br=1.001
+cap C S=4 n=8192 it=3 cyc/br min=3.441 med=3.441 max=3.441 ins/br=1.001
+cap C S=4 n=12288 it=3 cyc/br min=3.440 med=3.440 max=3.440 ins/br=1.000
+cap C S=4 n=16384 it=3 cyc/br min=3.439 med=3.439 max=3.439 ins/br=1.000
+cap C S=4 n=24576 it=3 cyc/br min=3.439 med=3.439 max=3.439 ins/br=1.000
+cap C S=4 n=32768 it=3 cyc/br min=3.438 med=3.438 max=3.438 ins/br=1.000
+cap C S=4 n=8 it=2222 cyc/br min=1.000 med=1.001 max=1.001 ins/br=1.223
+
+===== RUN 3  label=capJ8  target=alpha  gem5_rc=0  wall=25s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+cap J S=8 n=1 it=10000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=2.000
+cap J S=8 n=2 it=6666 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.667
+cap J S=8 n=3 it=5000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.500
+cap J S=8 n=4 it=4000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.400
+cap J S=8 n=6 it=2857 cyc/br min=1.000 med=1.000 max=1.002 ins/br=1.286
+cap J S=8 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+cap J S=8 n=12 it=1538 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.154
+cap J S=8 n=16 it=1176 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.118
+cap J S=8 n=24 it=800 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.080
+cap J S=8 n=32 it=606 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.061
+cap J S=8 n=48 it=408 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.041
+cap J S=8 n=64 it=307 cyc/br min=1.078 med=1.078 max=1.078 ins/br=1.031
+cap J S=8 n=96 it=206 cyc/br min=2.713 med=2.713 max=2.713 ins/br=1.021
+cap J S=8 n=128 it=155 cyc/br min=3.513 med=3.513 max=3.513 ins/br=1.016
+cap J S=8 n=192 it=103 cyc/br min=3.509 med=3.509 max=3.509 ins/br=1.011
+cap J S=8 n=256 it=77 cyc/br min=3.507 med=3.507 max=3.507 ins/br=1.008
+cap J S=8 n=384 it=51 cyc/br min=3.505 med=3.505 max=3.505 ins/br=1.006
+cap J S=8 n=512 it=38 cyc/br min=3.504 med=3.504 max=3.504 ins/br=1.004
+cap J S=8 n=768 it=26 cyc/br min=3.503 med=3.503 max=3.503 ins/br=1.003
+cap J S=8 n=1024 it=19 cyc/br min=3.503 med=3.503 max=3.503 ins/br=1.002
+cap J S=8 n=1536 it=13 cyc/br min=3.502 med=3.502 max=3.502 ins/br=1.002
+cap J S=8 n=2048 it=9 cyc/br min=3.502 med=3.502 max=3.502 ins/br=1.001
+cap J S=8 n=3072 it=6 cyc/br min=3.502 med=3.502 max=3.502 ins/br=1.001
+cap J S=8 n=4096 it=4 cyc/br min=3.506 med=3.506 max=3.506 ins/br=1.001
+cap J S=8 n=5120 it=3 cyc/br min=3.505 med=3.505 max=3.505 ins/br=1.001
+cap J S=8 n=6144 it=3 cyc/br min=3.504 med=3.504 max=3.505 ins/br=1.001
+cap J S=8 n=8192 it=3 cyc/br min=3.503 med=3.503 max=3.503 ins/br=1.001
+cap J S=8 n=12288 it=3 cyc/br min=3.502 med=3.502 max=3.502 ins/br=1.000
+cap J S=8 n=16384 it=3 cyc/br min=3.502 med=3.502 max=3.502 ins/br=1.000
+cap J S=8 n=24576 it=3 cyc/br min=3.501 med=3.501 max=3.501 ins/br=1.000
+cap J S=8 n=32768 it=3 cyc/br min=3.501 med=3.501 max=3.501 ins/br=1.000
+cap J S=8 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+
+===== RUN 4  label=capJ16  target=alpha  gem5_rc=0  wall=18s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+cap J S=16 n=1 it=10000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=2.000
+cap J S=16 n=2 it=6666 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.667
+cap J S=16 n=3 it=5000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.500
+cap J S=16 n=4 it=4000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.400
+cap J S=16 n=6 it=2857 cyc/br min=1.000 med=1.000 max=1.002 ins/br=1.286
+cap J S=16 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+cap J S=16 n=12 it=1538 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.154
+cap J S=16 n=16 it=1176 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.118
+cap J S=16 n=24 it=800 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.080
+cap J S=16 n=32 it=606 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.061
+cap J S=16 n=48 it=408 cyc/br min=2.471 med=2.471 max=2.471 ins/br=1.041
+cap J S=16 n=64 it=307 cyc/br min=3.217 med=3.217 max=3.217 ins/br=1.031
+cap J S=16 n=96 it=206 cyc/br min=3.228 med=3.228 max=3.228 ins/br=1.021
+cap J S=16 n=128 it=155 cyc/br min=3.234 med=3.234 max=3.234 ins/br=1.016
+cap J S=16 n=192 it=103 cyc/br min=3.240 med=3.240 max=3.240 ins/br=1.011
+cap J S=16 n=256 it=77 cyc/br min=3.243 med=3.243 max=3.243 ins/br=1.008
+cap J S=16 n=384 it=51 cyc/br min=3.245 med=3.245 max=3.246 ins/br=1.006
+cap J S=16 n=512 it=38 cyc/br min=3.247 med=3.247 max=3.247 ins/br=1.004
+cap J S=16 n=768 it=26 cyc/br min=3.248 med=3.248 max=3.248 ins/br=1.003
+cap J S=16 n=1024 it=19 cyc/br min=3.249 med=3.249 max=3.249 ins/br=1.002
+cap J S=16 n=1536 it=13 cyc/br min=3.250 med=3.250 max=3.250 ins/br=1.002
+cap J S=16 n=2048 it=9 cyc/br min=3.270 med=3.271 max=3.272 ins/br=1.001
+cap J S=16 n=3072 it=6 cyc/br min=4.262 med=4.266 max=4.266 ins/br=1.001
+cap J S=16 n=4096 it=4 cyc/br min=4.509 med=4.512 max=4.512 ins/br=1.001
+cap J S=16 n=5120 it=3 cyc/br min=4.755 med=4.758 max=4.758 ins/br=1.001
+cap J S=16 n=6144 it=3 cyc/br min=4.812 med=4.814 max=4.814 ins/br=1.001
+cap J S=16 n=8192 it=3 cyc/br min=4.986 med=4.987 max=4.987 ins/br=1.001
+cap J S=16 n=12288 it=3 cyc/br min=5.167 med=5.168 max=5.168 ins/br=1.000
+cap J S=16 n=16384 it=3 cyc/br min=5.254 med=5.254 max=5.254 ins/br=1.000
+cap J S=16 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+
+===== RUN 5  label=capJ64  target=alpha  gem5_rc=0  wall=20s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+cap J S=64 n=1 it=10000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=2.000
+cap J S=64 n=2 it=6666 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.667
+cap J S=64 n=3 it=5000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.500
+cap J S=64 n=4 it=4000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.400
+cap J S=64 n=6 it=2857 cyc/br min=1.000 med=1.000 max=1.002 ins/br=1.286
+cap J S=64 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+cap J S=64 n=12 it=1538 cyc/br min=2.847 med=2.847 max=2.847 ins/br=1.154
+cap J S=64 n=16 it=1176 cyc/br min=3.825 med=3.825 max=3.825 ins/br=1.118
+cap J S=64 n=24 it=800 cyc/br min=3.881 med=3.881 max=3.881 ins/br=1.080
+cap J S=64 n=32 it=606 cyc/br min=3.910 med=3.910 max=3.910 ins/br=1.061
+cap J S=64 n=48 it=408 cyc/br min=3.940 med=3.940 max=3.940 ins/br=1.041
+cap J S=64 n=64 it=307 cyc/br min=3.955 med=3.955 max=3.955 ins/br=1.031
+cap J S=64 n=96 it=206 cyc/br min=3.970 med=3.970 max=3.970 ins/br=1.021
+cap J S=64 n=128 it=155 cyc/br min=3.978 med=3.978 max=3.978 ins/br=1.016
+cap J S=64 n=192 it=103 cyc/br min=3.986 med=3.986 max=3.986 ins/br=1.011
+cap J S=64 n=256 it=77 cyc/br min=3.989 med=3.989 max=3.990 ins/br=1.008
+cap J S=64 n=384 it=51 cyc/br min=3.993 med=3.993 max=3.993 ins/br=1.006
+cap J S=64 n=512 it=38 cyc/br min=4.097 med=4.098 max=4.099 ins/br=1.004
+cap J S=64 n=768 it=26 cyc/br min=9.020 med=9.020 max=9.021 ins/br=1.003
+cap J S=64 n=1024 it=19 cyc/br min=9.927 med=9.941 max=9.942 ins/br=1.002
+cap J S=64 n=1536 it=13 cyc/br min=12.408 med=12.418 max=12.418 ins/br=1.002
+cap J S=64 n=2048 it=9 cyc/br min=13.474 med=13.481 max=13.481 ins/br=1.001
+cap J S=64 n=3072 it=6 cyc/br min=14.636 med=14.640 max=14.641 ins/br=1.001
+cap J S=64 n=4096 it=4 cyc/br min=15.256 med=15.259 max=15.260 ins/br=1.001
+cap J S=64 n=5120 it=3 cyc/br min=15.582 med=15.584 max=15.584 ins/br=1.001
+cap J S=64 n=6144 it=3 cyc/br min=15.838 med=15.839 max=15.840 ins/br=1.001
+cap J S=64 n=8192 it=3 cyc/br min=16.131 med=16.133 max=16.133 ins/br=1.001
+cap J S=64 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+
+===== RUN 6  label=capB8  target=alpha  gem5_rc=0  wall=39s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+cap B S=8 n=1 it=10000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=2.000
+cap B S=8 n=2 it=6666 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.667
+cap B S=8 n=3 it=5000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.500
+cap B S=8 n=4 it=4000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.400
+cap B S=8 n=6 it=2857 cyc/br min=1.000 med=1.000 max=1.002 ins/br=1.286
+cap B S=8 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+cap B S=8 n=12 it=1538 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.154
+cap B S=8 n=16 it=1176 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.118
+cap B S=8 n=24 it=800 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.080
+cap B S=8 n=32 it=606 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.061
+cap B S=8 n=48 it=408 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.041
+cap B S=8 n=64 it=307 cyc/br min=1.170 med=1.170 max=1.170 ins/br=1.031
+cap B S=8 n=96 it=206 cyc/br min=6.383 med=6.383 max=6.383 ins/br=1.021
+cap B S=8 n=128 it=155 cyc/br min=8.963 med=8.963 max=8.963 ins/br=1.016
+cap B S=8 n=192 it=103 cyc/br min=8.975 med=8.976 max=8.976 ins/br=1.011
+cap B S=8 n=256 it=77 cyc/br min=8.982 med=8.982 max=8.982 ins/br=1.008
+cap B S=8 n=384 it=51 cyc/br min=8.988 med=8.988 max=8.988 ins/br=1.006
+cap B S=8 n=512 it=38 cyc/br min=8.992 med=8.992 max=8.992 ins/br=1.004
+cap B S=8 n=768 it=26 cyc/br min=8.995 med=8.995 max=8.995 ins/br=1.003
+cap B S=8 n=1024 it=19 cyc/br min=8.996 med=8.997 max=8.997 ins/br=1.002
+cap B S=8 n=1536 it=13 cyc/br min=8.998 med=8.998 max=8.998 ins/br=1.002
+cap B S=8 n=2048 it=9 cyc/br min=8.999 med=8.999 max=8.999 ins/br=1.001
+cap B S=8 n=3072 it=6 cyc/br min=9.000 med=9.000 max=9.000 ins/br=1.001
+cap B S=8 n=4096 it=4 cyc/br min=9.003 med=9.003 max=9.003 ins/br=1.001
+cap B S=8 n=5120 it=3 cyc/br min=9.002 med=9.003 max=9.003 ins/br=1.001
+cap B S=8 n=6144 it=3 cyc/br min=9.002 med=9.002 max=9.002 ins/br=1.001
+cap B S=8 n=8192 it=3 cyc/br min=9.002 med=9.002 max=9.002 ins/br=1.001
+cap B S=8 n=12288 it=3 cyc/br min=9.001 med=9.001 max=9.001 ins/br=1.000
+cap B S=8 n=16384 it=3 cyc/br min=9.001 med=9.001 max=9.001 ins/br=1.000
+cap B S=8 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+
+===== RUN 7  label=strJa  target=alpha  gem5_rc=0  wall=56s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+str J S=8 n=2 it=6666 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.667
+str J S=16 n=2 it=6666 cyc/br min=1.000 med=1.000 max=1.001 ins/br=1.667
+str J S=32 n=2 it=6666 cyc/br min=1.000 med=1.000 max=1.001 ins/br=1.667
+str J S=64 n=2 it=6666 cyc/br min=1.000 med=1.000 max=1.001 ins/br=1.667
+str J S=128 n=2 it=6666 cyc/br min=1.000 med=1.000 max=1.001 ins/br=1.667
+str J S=256 n=2 it=6666 cyc/br min=1.000 med=1.000 max=1.001 ins/br=1.667
+str J S=512 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=1024 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=2048 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=4096 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=8192 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=16384 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=32768 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=65536 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=131072 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=262144 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=524288 n=2 it=6666 cyc/br min=3.001 med=3.002 max=3.002 ins/br=1.667
+str J S=1048576 n=2 BUILD-FAIL
+str J S=8 n=4 it=4000 cyc/br min=1.000 med=1.002 max=1.002 ins/br=1.400
+str J S=16 n=4 it=4000 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.400
+str J S=32 n=4 it=4000 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.400
+str J S=64 n=4 it=4000 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.400
+str J S=128 n=4 it=4000 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.400
+str J S=256 n=4 it=4000 cyc/br min=3.401 med=3.401 max=3.401 ins/br=1.400
+str J S=512 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=1024 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=2048 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=4096 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=8192 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=16384 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=32768 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=65536 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=131072 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=262144 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=524288 n=4 it=4000 cyc/br min=3.401 med=3.402 max=3.402 ins/br=1.400
+str J S=1048576 n=4 BUILD-FAIL
+str J S=8 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.002 ins/br=1.223
+str J S=16 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+str J S=32 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+str J S=64 n=8 it=2222 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.223
+str J S=128 n=8 it=2222 cyc/br min=3.668 med=3.668 max=3.668 ins/br=1.223
+str J S=256 n=8 it=2222 cyc/br min=3.668 med=3.668 max=3.668 ins/br=1.223
+str J S=512 n=8 it=2222 cyc/br min=3.668 med=3.668 max=3.668 ins/br=1.223
+str J S=1024 n=8 it=2222 cyc/br min=3.668 med=3.668 max=3.668 ins/br=1.223
+str J S=2048 n=8 it=2222 cyc/br min=3.668 med=3.668 max=3.668 ins/br=1.223
+str J S=4096 n=8 it=2222 cyc/br min=6.446 med=6.446 max=6.446 ins/br=1.223
+str J S=8192 n=8 it=2222 cyc/br min=7.001 med=7.001 max=7.002 ins/br=1.223
+str J S=16384 n=8 it=2222 cyc/br min=9.334 med=9.334 max=9.334 ins/br=1.223
+str J S=32768 n=8 it=2222 cyc/br min=10.222 med=10.222 max=10.223 ins/br=1.223
+str J S=65536 n=8 it=2222 cyc/br min=10.222 med=10.222 max=10.223 ins/br=1.223
+str J S=131072 n=8 it=2222 cyc/br min=10.222 med=10.222 max=10.223 ins/br=1.223
+str J S=262144 n=8 it=2222 cyc/br min=8.778 med=8.778 max=8.779 ins/br=1.223
+str J S=524288 n=8 it=2222 cyc/br min=8.779 med=8.779 max=8.779 ins/br=1.223
+str J S=1048576 n=8 BUILD-FAIL
+str J S=8 n=16 it=1176 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.118
+str J S=16 n=16 it=1176 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.118
+str J S=32 n=16 it=1176 cyc/br min=1.000 med=1.000 max=1.000 ins/br=1.118
+str J S=64 n=16 it=1176 cyc/br min=3.825 med=3.825 max=3.825 ins/br=1.118
+str J S=128 n=16 it=1176 cyc/br min=3.825 med=3.825 max=3.825 ins/br=1.118
+str J S=256 n=16 it=1176 cyc/br min=3.825 med=3.825 max=3.825 ins/br=1.118
+str J S=512 n=16 it=1176 cyc/br min=3.825 med=3.825 max=3.825 ins/br=1.118
+str J S=1024 n=16 it=1176 cyc/br min=3.825 med=3.825 max=3.825 ins/br=1.118
+str J S=2048 n=16 it=1176 cyc/br min=6.766 med=6.766 max=6.766 ins/br=1.118
+str J S=4096 n=16 it=1176 cyc/br min=9.471 med=9.471 max=9.472 ins/br=1.118
+str J S=8192 n=16 it=1176 cyc/br min=10.766 med=10.766 max=10.766 ins/br=1.118
+str J S=16384 n=16 it=1176 cyc/br min=12.942 med=12.942 max=12.942 ins/br=1.118
+str J S=32768 n=16 it=1176 cyc/br min=13.412 med=13.412 max=13.413 ins/br=1.118
+str J S=65536 n=16 it=1176 cyc/br min=13.412 med=13.412 max=13.413 ins/br=1.118
+str J S=131072 n=16 it=1176 cyc/br min=11.118 med=11.118 max=11.118 ins/br=1.118
+str J S=262144 n=16 it=1176 cyc/br min=11.118 med=11.118 max=11.118 ins/br=1.118
+str J S=524288 n=16 it=1176 cyc/br min=10.883 med=10.883 max=10.884 ins/br=1.118
+str J S=1048576 n=16 BUILD-FAIL
+str J S=8 n=32 it=606 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.061
+str J S=16 n=32 it=606 cyc/br min=0.999 med=0.999 max=1.000 ins/br=1.061
+str J S=32 n=32 it=606 cyc/br min=2.941 med=2.941 max=2.941 ins/br=1.061
+str J S=64 n=32 it=606 cyc/br min=3.910 med=3.910 max=3.910 ins/br=1.061
+str J S=128 n=32 it=606 cyc/br min=3.910 med=3.910 max=3.910 ins/br=1.061
+str J S=256 n=32 it=606 cyc/br min=3.910 med=3.910 max=3.910 ins/br=1.061
+str J S=512 n=32 it=606 cyc/br min=3.911 med=3.911 max=3.911 ins/br=1.061
+str J S=1024 n=32 it=606 cyc/br min=6.940 med=6.941 max=6.941 ins/br=1.061
+str J S=2048 n=32 it=606 cyc/br min=9.485 med=9.485 max=9.486 ins/br=1.061
+str J S=4096 n=32 it=606 cyc/br min=12.879 med=12.879 max=12.880 ins/br=1.061
+str J S=8192 n=32 it=606 cyc/br min=13.789 med=13.789 max=13.789 ins/br=1.061
+str J S=16384 n=32 it=606 cyc/br min=14.909 med=14.909 max=14.910 ins/br=1.061
+str J S=32768 n=32 it=606 cyc/br min=15.151 med=15.151 max=15.152 ins/br=1.061
+str J S=65536 n=32 it=606 cyc/br min=14.334 med=14.334 max=14.335 ins/br=1.061
+str J S=131072 n=32 it=606 cyc/br min=36.879 med=36.879 max=36.880 ins/br=1.061
+str J S=262144 n=32 it=606 cyc/br min=12.879 med=12.879 max=12.880 ins/br=1.061
+str J S=524288 n=32 it=606 cyc/br min=12.879 med=12.879 max=12.880 ins/br=1.061
+
+===== RUN 8  label=strJb  target=alpha  gem5_rc=0  wall=51s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+str J S=8 n=64 it=307 cyc/br min=1.078 med=1.079 max=1.079 ins/br=1.031
+str J S=16 n=64 it=307 cyc/br min=3.217 med=3.217 max=3.217 ins/br=1.031
+str J S=32 n=64 it=307 cyc/br min=2.971 med=2.971 max=2.971 ins/br=1.031
+str J S=64 n=64 it=307 cyc/br min=3.955 med=3.955 max=3.955 ins/br=1.031
+str J S=128 n=64 it=307 cyc/br min=3.955 med=3.955 max=3.955 ins/br=1.031
+str J S=256 n=64 it=307 cyc/br min=3.955 med=3.955 max=3.955 ins/br=1.031
+str J S=512 n=64 it=307 cyc/br min=3.955 med=3.956 max=3.956 ins/br=1.031
+str J S=1024 n=64 it=307 cyc/br min=9.124 med=9.124 max=9.124 ins/br=1.031
+str J S=2048 n=64 it=307 cyc/br min=12.939 med=12.939 max=12.939 ins/br=1.031
+str J S=4096 n=64 it=307 cyc/br min=14.908 med=14.908 max=14.909 ins/br=1.031
+str J S=8192 n=64 it=307 cyc/br min=14.908 med=14.908 max=14.909 ins/br=1.031
+str J S=16384 n=64 it=307 cyc/br min=14.908 med=14.908 max=14.909 ins/br=1.031
+str J S=32768 n=64 it=307 cyc/br min=14.908 med=14.908 max=14.909 ins/br=1.031
+str J S=65536 n=64 it=307 cyc/br min=14.908 med=14.908 max=14.909 ins/br=1.031
+str J S=131072 n=64 it=307 cyc/br min=14.908 med=14.908 max=14.909 ins/br=1.031
+str J S=262144 n=64 it=307 cyc/br min=14.908 med=14.908 max=14.909 ins/br=1.031
+str J S=8 n=256 it=77 cyc/br min=3.507 med=3.507 max=3.507 ins/br=1.008
+str J S=16 n=256 it=77 cyc/br min=3.243 med=3.243 max=3.243 ins/br=1.008
+str J S=32 n=256 it=77 cyc/br min=2.994 med=2.994 max=2.994 ins/br=1.008
+str J S=64 n=256 it=77 cyc/br min=3.989 med=3.989 max=3.990 ins/br=1.008
+str J S=128 n=256 it=77 cyc/br min=3.990 med=3.990 max=3.992 ins/br=1.008
+str J S=256 n=256 it=77 cyc/br min=9.312 med=9.312 max=9.312 ins/br=1.008
+str J S=512 n=256 it=77 cyc/br min=13.047 med=13.047 max=13.048 ins/br=1.008
+str J S=1024 n=256 it=77 cyc/br min=15.008 med=15.008 max=15.009 ins/br=1.008
+str J S=2048 n=256 it=77 cyc/br min=15.973 med=15.973 max=15.974 ins/br=1.008
+str J S=4096 n=256 it=77 cyc/br min=16.471 med=16.471 max=16.472 ins/br=1.008
+str J S=8192 n=256 it=77 cyc/br min=16.471 med=16.471 max=16.472 ins/br=1.008
+str J S=16384 n=256 it=77 cyc/br min=16.471 med=16.471 max=16.472 ins/br=1.008
+str J S=32768 n=256 it=77 cyc/br min=16.471 med=16.471 max=16.472 ins/br=1.008
+str J S=65536 n=256 it=77 cyc/br min=16.471 med=16.471 max=16.472 ins/br=1.008
+str J S=8 n=1024 it=19 cyc/br min=3.503 med=3.503 max=3.503 ins/br=1.002
+str J S=16 n=1024 it=19 cyc/br min=3.249 med=3.249 max=3.249 ins/br=1.002
+str J S=32 n=1024 it=19 cyc/br min=3.033 med=3.034 max=3.035 ins/br=1.002
+str J S=64 n=1024 it=19 cyc/br min=9.927 med=9.941 max=9.941 ins/br=1.002
+str J S=128 n=1024 it=19 cyc/br min=13.286 med=13.293 max=13.293 ins/br=1.002
+str J S=256 n=1024 it=19 cyc/br min=15.080 med=15.080 max=15.081 ins/br=1.002
+str J S=512 n=1024 it=19 cyc/br min=16.017 med=16.017 max=16.018 ins/br=1.002
+str J S=1024 n=1024 it=19 cyc/br min=16.508 med=16.508 max=16.509 ins/br=1.002
+str J S=2048 n=1024 it=19 cyc/br min=16.743 med=16.781 max=16.781 ins/br=1.002
+str J S=4096 n=1024 it=19 cyc/br min=132.344 med=132.382 max=132.420 ins/br=1.002
+str J S=8192 n=1024 it=19 cyc/br min=154.433 med=154.445 max=154.449 ins/br=1.002
+str J S=16384 n=1024 it=19 cyc/br min=154.938 med=154.988 max=155.108 ins/br=1.002
+
+runs=8
