@@ -1,0 +1,267 @@
+===== RUN 1  label=ctl_none  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[ctl] no CSR access, addchain 1e5
+DONE ctl_none
+
+===== RUN 2  label=ctl_mcycle  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100b0002673 at pc (0x10884=>0x10888).(0=>1): mcycle is not accessible in 0
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb0bf23eaf3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb0bf23eaf814]
+----- program output
+[ctl] reading mcycle (M-mode CSR) from U-mode
+
+===== RUN 3  label=cyc  target=alpha  gem5_rc=0  wall=25s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[cycle] about to read
+[cycle] first=131409 last=133041
+[cycle] deltas: 19 15 15 15 15 124 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 124 15 15 15 15 15 15 15 153 15 15 15 15 15 15 15 15 15
+[cycle] nonmono=0 zerodeltas=0
+[cycle] scan200k: nonmono=0 zero=0 mindelta=13 maxdelta=143
+[cycle] rep0 addchain n=1000 (insts~10000) delta=8024
+[cycle] rep0 addchain n=10000 (insts~100000) delta=80012
+[cycle] rep0 addchain n=100000 (insts~1000000) delta=800012
+[cycle] rep0 addchain n=1000000 (insts~10000000) delta=8000012
+[cycle] rep1 addchain n=1000 (insts~10000) delta=8016
+[cycle] rep1 addchain n=10000 (insts~100000) delta=80012
+[cycle] rep1 addchain n=100000 (insts~1000000) delta=800012
+[cycle] rep1 addchain n=1000000 (insts~10000000) delta=8000012
+[cycle] rep0 divchain n=1000 (insts~6000) delta=80016
+[cycle] rep0 divchain n=10000 (insts~60000) delta=800012
+[cycle] rep0 divchain n=100000 (insts~600000) delta=8000016
+[cycle] rep1 divchain n=1000 (insts~6000) delta=80012
+[cycle] rep1 divchain n=10000 (insts~60000) delta=800016
+[cycle] rep1 divchain n=100000 (insts~600000) delta=8000016
+DONE cyc
+
+===== RUN 4  label=tim  target=alpha  gem5_rc=0  wall=26s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[time] about to read
+[time] first=658 last=666
+[time] deltas: 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0
+[time] nonmono=0 zerodeltas=55
+[time] scan200k: nonmono=0 zero=185124 mindelta=0 maxdelta=1
+[time] rep0 addchain n=1000 (insts~10000) delta=40
+[time] rep0 addchain n=10000 (insts~100000) delta=400
+[time] rep0 addchain n=100000 (insts~1000000) delta=4000
+[time] rep0 addchain n=1000000 (insts~10000000) delta=40000
+[time] rep1 addchain n=1000 (insts~10000) delta=40
+[time] rep1 addchain n=10000 (insts~100000) delta=400
+[time] rep1 addchain n=100000 (insts~1000000) delta=4000
+[time] rep1 addchain n=1000000 (insts~10000000) delta=40000
+[time] rep0 divchain n=1000 (insts~6000) delta=400
+[time] rep0 divchain n=10000 (insts~60000) delta=4000
+[time] rep0 divchain n=100000 (insts~600000) delta=40000
+[time] rep1 divchain n=1000 (insts~6000) delta=400
+[time] rep1 divchain n=10000 (insts~60000) delta=4000
+[time] rep1 divchain n=100000 (insts~600000) delta=40000
+DONE tim
+
+===== RUN 5  label=ins  target=alpha  gem5_rc=0  wall=26s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[instret] about to read
+[instret] first=115892 last=116207
+[instret] deltas: 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+[instret] nonmono=0 zerodeltas=0
+[instret] scan200k: nonmono=0 zero=0 mindelta=11 maxdelta=14
+[instret] rep0 addchain n=1000 (insts~10000) delta=10005
+[instret] rep0 addchain n=10000 (insts~100000) delta=100005
+[instret] rep0 addchain n=100000 (insts~1000000) delta=1000005
+[instret] rep0 addchain n=1000000 (insts~10000000) delta=10000005
+[instret] rep1 addchain n=1000 (insts~10000) delta=10005
+[instret] rep1 addchain n=10000 (insts~100000) delta=100005
+[instret] rep1 addchain n=100000 (insts~1000000) delta=1000005
+[instret] rep1 addchain n=1000000 (insts~10000000) delta=10000005
+[instret] rep0 divchain n=1000 (insts~6000) delta=6006
+[instret] rep0 divchain n=10000 (insts~60000) delta=60006
+[instret] rep0 divchain n=100000 (insts~600000) delta=600006
+[instret] rep1 divchain n=1000 (insts~6000) delta=6006
+[instret] rep1 divchain n=10000 (insts~60000) delta=60006
+[instret] rep1 divchain n=100000 (insts~600000) delta=600006
+DONE ins
+
+===== RUN 6  label=clk  target=alpha  gem5_rc=0  wall=105s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+[clk REALTIME] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.000060892
+[clk REALTIME] b2b deltas ns: 7168 128 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0 0
+[clk REALTIME] scan5k: nonmono=0 zero=3984 min=0 max=128
+[clk REALTIME] addchain n=1000 dns=3968
+[clk REALTIME] addchain n=10000 dns=40064
+[clk REALTIME] addchain n=100000 dns=400000
+[clk REALTIME] addchain n=1000000 dns=4000000
+[clk REALTIME] divchain n=1000 dns=40064
+[clk REALTIME] divchain n=10000 dns=400000
+[clk REALTIME] divchain n=100000 dns=4000128
+[clk MONOTONIC] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.009112864
+[clk MONOTONIC] b2b deltas ns: 1152 128 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0
+[clk MONOTONIC] scan5k: nonmono=0 zero=3985 min=0 max=128
+[clk MONOTONIC] addchain n=1000 dns=4096
+[clk MONOTONIC] addchain n=10000 dns=40064
+[clk MONOTONIC] addchain n=100000 dns=400000
+[clk MONOTONIC] addchain n=1000000 dns=4000000
+[clk MONOTONIC] divchain n=1000 dns=40064
+[clk MONOTONIC] divchain n=10000 dns=400000
+[clk MONOTONIC] divchain n=100000 dns=4000000
+[clk MONOTONIC_RAW] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.018153245
+[clk MONOTONIC_RAW] b2b deltas ns: 1152 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0
+[clk MONOTONIC_RAW] scan5k: nonmono=0 zero=3984 min=0 max=128
+[clk MONOTONIC_RAW] addchain n=1000 dns=4096
+[clk MONOTONIC_RAW] addchain n=10000 dns=40064
+[clk MONOTONIC_RAW] addchain n=100000 dns=400000
+[clk MONOTONIC_RAW] addchain n=1000000 dns=4000000
+[clk MONOTONIC_RAW] divchain n=1000 dns=40064
+[clk MONOTONIC_RAW] divchain n=10000 dns=400000
+[clk MONOTONIC_RAW] divchain n=100000 dns=4000000
+[clk PROCESS_CPUTIME] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.027193775
+[clk PROCESS_CPUTIME] b2b deltas ns: 1152 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0
+[clk PROCESS_CPUTIME] scan5k: nonmono=0 zero=3984 min=0 max=128
+[clk PROCESS_CPUTIME] addchain n=1000 dns=4096
+[clk PROCESS_CPUTIME] addchain n=10000 dns=40064
+[clk PROCESS_CPUTIME] addchain n=100000 dns=400000
+[clk PROCESS_CPUTIME] addchain n=1000000 dns=4000000
+[clk PROCESS_CPUTIME] divchain n=1000 dns=40064
+[clk PROCESS_CPUTIME] divchain n=10000 dns=400000
+[clk PROCESS_CPUTIME] divchain n=100000 dns=4000000
+[clk THREAD_CPUTIME] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.036234285
+[clk THREAD_CPUTIME] b2b deltas ns: 1280 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0 0 0 128 0
+[clk THREAD_CPUTIME] scan5k: nonmono=0 zero=3985 min=0 max=128
+[clk THREAD_CPUTIME] addchain n=1000 dns=4096
+[clk THREAD_CPUTIME] addchain n=10000 dns=40064
+[clk THREAD_CPUTIME] addchain n=100000 dns=400128
+[clk THREAD_CPUTIME] addchain n=1000000 dns=4000000
+[clk THREAD_CPUTIME] divchain n=1000 dns=40064
+[clk THREAD_CPUTIME] divchain n=10000 dns=400000
+[clk THREAD_CPUTIME] divchain n=100000 dns=4000000
+[clk BOOTTIME] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.045274923
+[clk BOOTTIME] b2b deltas ns: 1152 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0
+[clk BOOTTIME] scan5k: nonmono=0 zero=3985 min=0 max=128
+[clk BOOTTIME] addchain n=1000 dns=3968
+[clk BOOTTIME] addchain n=10000 dns=39936
+[clk BOOTTIME] addchain n=100000 dns=400000
+[clk BOOTTIME] addchain n=1000000 dns=4000000
+[clk BOOTTIME] divchain n=1000 dns=40064
+[clk BOOTTIME] divchain n=10000 dns=400128
+[clk BOOTTIME] divchain n=100000 dns=4000000
+[clk REALTIME_COARSE] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.054315318
+[clk REALTIME_COARSE] b2b deltas ns: 1152 0 128 0 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0
+[clk REALTIME_COARSE] scan5k: nonmono=0 zero=3984 min=0 max=128
+[clk REALTIME_COARSE] addchain n=1000 dns=4096
+[clk REALTIME_COARSE] addchain n=10000 dns=40064
+[clk REALTIME_COARSE] addchain n=100000 dns=400000
+[clk REALTIME_COARSE] addchain n=1000000 dns=4000000
+[clk REALTIME_COARSE] divchain n=1000 dns=40064
+[clk REALTIME_COARSE] divchain n=10000 dns=400000
+[clk REALTIME_COARSE] divchain n=100000 dns=4000128
+[clk MONOTONIC_COARSE] getres rc=0 res=0.000000001 gettime rc=0 val=1000000000.063355839
+[clk MONOTONIC_COARSE] b2b deltas ns: 1280 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0 0 128 0 0 0 0 0 128 0 0 0 0 0
+[clk MONOTONIC_COARSE] scan5k: nonmono=0 zero=3984 min=0 max=128
+[clk MONOTONIC_COARSE] addchain n=1000 dns=3968
+[clk MONOTONIC_COARSE] addchain n=10000 dns=40064
+[clk MONOTONIC_COARSE] addchain n=100000 dns=400000
+[clk MONOTONIC_COARSE] addchain n=1000000 dns=4000000
+[clk MONOTONIC_COARSE] divchain n=1000 dns=39936
+[clk MONOTONIC_COARSE] divchain n=10000 dns=400000
+[clk MONOTONIC_COARSE] divchain n=100000 dns=4000000
+[gtod] t0=1000000000.072396 addchain1e6 dus=4000
+[time] time()=1000000000
+[rawsys] rc=0 mono=1000000000.076397455
+DONE clk
+
+===== RUN 7  label=x  target=alpha  gem5_rc=1  wall=35s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:79: fatal: syscall clock_nanosleep (#115) unimplemented.
+----- program output
+[x] rep0 add n=10000 cyc=80038 time=401 inst=100007 mono_ns=40192
+[x] rep0 div n=1000 cyc=80028 time=400 inst=6009 mono_ns=40064
+[x] rep0 add n=100000 cyc=800032 time=4000 inst=1000007 mono_ns=400128
+[x] rep0 div n=10000 cyc=800028 time=4001 inst=60009 mono_ns=400128
+[x] rep0 add n=1000000 cyc=8000032 time=40000 inst=10000007 mono_ns=4000000
+[x] rep0 div n=100000 cyc=8000028 time=40000 inst=600009 mono_ns=4000128
+[x] rep1 add n=10000 cyc=80032 time=400 inst=100007 mono_ns=40064
+[x] rep1 div n=1000 cyc=80028 time=400 inst=6009 mono_ns=40064
+[x] rep1 add n=100000 cyc=800032 time=4000 inst=1000007 mono_ns=400128
+[x] rep1 div n=10000 cyc=800028 time=4000 inst=60009 mono_ns=400128
+[x] rep1 add n=1000000 cyc=8000032 time=40000 inst=10000007 mono_ns=4000128
+[x] rep1 div n=100000 cyc=8000028 time=40000 inst=600009 mono_ns=4000000
+[x] rep2 add n=10000 cyc=80032 time=401 inst=100007 mono_ns=40064
+[x] rep2 div n=1000 cyc=80028 time=401 inst=6009 mono_ns=40064
+[x] rep2 add n=100000 cyc=800032 time=4000 inst=1000007 mono_ns=400128
+[x] rep2 div n=10000 cyc=800028 time=4000 inst=60009 mono_ns=400128
+[x] rep2 add n=1000000 cyc=8000032 time=40000 inst=10000007 mono_ns=4000128
+[x] rep2 div n=100000 cyc=8000028 time=40000 inst=600009 mono_ns=4000000
+
+===== RUN 8  label=hpm3_31  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0302573 at pc (0x10ab4=>0x10ab8).(0=>1): Counter HPMCOUNTER03 is disabled from mcounteren bit 3
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc3f2c1e9f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc3f2c1e9f814]
+----- program output
+[hpm3] about to read
+
+===== RUN 9  label=hpm3  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0302573 at pc (0x10ab4=>0x10ab8).(0=>1): Counter HPMCOUNTER03 is disabled from mcounteren bit 3
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb3d3b062f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb3d3b062f814]
+----- program output
+[hpm3] about to read
+
+===== RUN 10  label=hpm4  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c0402573 at pc (0x10aae=>0x10ab2).(0=>1): Counter HPMCOUNTER04 is disabled from mcounteren bit 4
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xad384670f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xad384670f814]
+----- program output
+[hpm4] about to read
+
+===== RUN 11  label=hpm17  target=alpha  gem5_rc=134  wall=2s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1102573 at pc (0x10a60=>0x10a64).(0=>1): Counter HPMCOUNTER17 is disabled from mcounteren bit 17
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb3318c60f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb3318c60f814]
+----- program output
+[hpm17] about to read
+
+===== RUN 12  label=hpm31  target=alpha  gem5_rc=134  wall=3s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x50000100c1f02573 at pc (0x10aba=>0x10abe).(0=>1): Counter HPMCOUNTER31 is disabled from mcounteren bit 31
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xb30a07b8f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb30a07b8f814]
+----- program output
+[hpm31] about to read
+
+runs=12
