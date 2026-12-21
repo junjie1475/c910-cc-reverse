@@ -1,0 +1,51 @@
+===== RUN 1  label=timer  target=alpha  gem5_rc=1  wall=1s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/syscall_emul.cc:79: fatal: syscall clock_nanosleep (#115) unimplemented.
+----- program output
+
+===== RUN 2  label=wait  target=alpha  gem5_rc=0  wall=130s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+pattern P not-taken count=117
+WAIT sel=0 w=0 r=0 M=1 | t0=5605 t1=1477 t14=1107 t15=1107 MEAS=1107 nt=117 | slot_pre=196644 slot_base=196644
+WAIT sel=1 w=0 r=0 M=1 | t0=1312 t1=1129 t14=1107 t15=1107 MEAS=2572 nt=139 | slot_pre=196644 slot_base=196644
+WAIT sel=2 w=0 r=0 M=1 | t0=1841 t1=1140 t14=1107 t15=1107 MEAS=2112 nt=119 | slot_pre=196644 slot_base=196644
+WAIT sel=0 w=1 r=0 M=1 | t0=1464 t1=1140 t14=1107 t15=1107 MEAS=1126 nt=117 | slot_pre=3405360 slot_base=196644
+WAIT sel=1 w=1 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=2337 nt=139 | slot_pre=1114165 slot_base=196644
+WAIT sel=2 w=1 r=0 M=1 | t0=1868 t1=1140 t14=1107 t15=1107 MEAS=1727 nt=119 | slot_pre=1114165 slot_base=196644
+WAIT sel=0 w=2 r=0 M=1 | t0=1491 t1=1140 t14=1107 t15=1107 MEAS=5646 nt=117 | slot_pre=10726999 slot_base=196644
+WAIT sel=1 w=2 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=5633 nt=139 | slot_pre=10728442 slot_base=196644
+WAIT sel=2 w=2 r=0 M=1 | t0=2250 t1=1140 t14=1107 t15=1107 MEAS=5632 nt=119 | slot_pre=10730545 slot_base=196644
+WAIT sel=0 w=0 r=0 M=1 | t0=1875 t1=1140 t14=1107 t15=1107 MEAS=1107 nt=117 | slot_pre=196644 slot_base=196644
+WAIT sel=1 w=0 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=2680 nt=139 | slot_pre=196644 slot_base=196644
+WAIT sel=2 w=0 r=0 M=1 | t0=1841 t1=1140 t14=1107 t15=1107 MEAS=1709 nt=119 | slot_pre=196644 slot_base=196644
+WAIT sel=0 w=1 r=0 M=1 | t0=1464 t1=1140 t14=1107 t15=1107 MEAS=1126 nt=117 | slot_pre=3405855 slot_base=196644
+WAIT sel=1 w=1 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=2337 nt=139 | slot_pre=1114165 slot_base=196644
+WAIT sel=2 w=1 r=0 M=1 | t0=1868 t1=1140 t14=1107 t15=1107 MEAS=1727 nt=119 | slot_pre=1114165 slot_base=196644
+WAIT sel=0 w=2 r=0 M=1 | t0=1491 t1=1140 t14=1107 t15=1107 MEAS=5646 nt=117 | slot_pre=10728165 slot_base=196644
+WAIT sel=1 w=2 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=5633 nt=139 | slot_pre=10728442 slot_base=196644
+WAIT sel=2 w=2 r=0 M=1 | t0=2250 t1=1140 t14=1107 t15=1107 MEAS=5632 nt=119 | slot_pre=10730545 slot_base=196644
+WAIT sel=0 w=0 r=0 M=1 | t0=1875 t1=1140 t14=1107 t15=1107 MEAS=1107 nt=117 | slot_pre=196644 slot_base=196644
+WAIT sel=1 w=0 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=2680 nt=139 | slot_pre=196644 slot_base=196644
+WAIT sel=2 w=0 r=0 M=1 | t0=1841 t1=1140 t14=1107 t15=1107 MEAS=1709 nt=119 | slot_pre=196644 slot_base=196644
+WAIT sel=0 w=1 r=0 M=1 | t0=1464 t1=1140 t14=1107 t15=1107 MEAS=1126 nt=117 | slot_pre=3406251 slot_base=196644
+WAIT sel=1 w=1 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=2337 nt=139 | slot_pre=1114165 slot_base=196644
+WAIT sel=2 w=1 r=0 M=1 | t0=1868 t1=1140 t14=1107 t15=1107 MEAS=1727 nt=119 | slot_pre=1114165 slot_base=196644
+WAIT sel=0 w=2 r=0 M=1 | t0=1491 t1=1140 t14=1107 t15=1107 MEAS=5646 nt=117 | slot_pre=10728446 slot_base=196644
+WAIT sel=1 w=2 r=0 M=1 | t0=1276 t1=1140 t14=1107 t15=1107 MEAS=5633 nt=139 | slot_pre=10728385 slot_base=196644
+WAIT sel=2 w=2 r=0 M=1 | t0=2250 t1=1140 t14=1107 t15=1107 MEAS=5632 nt=119 | slot_pre=10730580 slot_base=196644
+
+===== RUN 3  label=intf  target=alpha  gem5_rc=134  wall=47s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/faults.cc:103: panic: panic condition !handled && !tc->getSystemPtr()->trapToGdb(GDBSignal::SEGV, tc->contextId()) occurred: Page table fault when accessing virtual address 0x100010100000048
+[sim] /g5/gem5.fast(_ZN4gem521GenericPageTableFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x138)[0xaf26e42c3398]
+----- program output
+
+runs=3

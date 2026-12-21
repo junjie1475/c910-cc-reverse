@@ -1,0 +1,54 @@
+    .option norvc
+    .text
+    .globl probe_block
+    .balign 4096
+probe_block:
+    li a1,0
+    .rept 256
+    lbu t0,0(a0)
+    addi a0,a0,1
+    bnez t0,1f
+    addi a1,a1,1
+1:
+    .endr
+    mv a0,a1
+    ret
+probe_end:
+
+# rewarm: straight-line loads over probe_block code and pats data (no branches)
+    .globl rewarm
+    .balign 64
+rewarm:
+    la t1, probe_block
+    .rept 72
+    ld t2,0(t1)
+    addi t1,t1,64
+    .endr
+    la t1, pats
+    .rept 40
+    ld t2,0(t1)
+    addi t1,t1,64
+    .endr
+    ret
+
+    .globl wait_chain
+    .balign 4096
+wait_chain:
+    .rept WAITN
+    ld a0,0(a0)
+    .endr
+    ret
+
+    .globl interf_base
+    .balign 4096
+interf_base:
+    li a1,0
+    .rept 16384
+    lbu t0,0(a0)
+    addi a0,a0,1
+    bnez t0,1f
+    addi a1,a1,1
+1:
+    .endr
+    mv a0,a1
+    ret
