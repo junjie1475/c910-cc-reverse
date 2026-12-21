@@ -1,0 +1,242 @@
+===== RUN 1  label=t0  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer mode 0: reading...
+back-to-back: 2572403 2572433 2572463 2572493 deltas 30 30 30
+loop n=100000 (3n insns) delta=100046 per-iter=1.000
+loop n=200000 (3n insns) delta=200037 per-iter=1.000
+loop n=400000 (3n insns) delta=400037 per-iter=1.000
+
+===== RUN 2  label=t1  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer mode 1: reading...
+back-to-back: 12861 12861 12861 12861 deltas 0 0 0
+loop n=100000 (3n insns) delta=501 per-iter=0.005
+loop n=200000 (3n insns) delta=1000 per-iter=0.005
+loop n=400000 (3n insns) delta=2000 per-iter=0.005
+
+===== RUN 3  label=t2  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer mode 2: reading...
+back-to-back: 770355 770381 770407 770433 deltas 26 26 26
+loop n=100000 (3n insns) delta=300028 per-iter=3.000
+loop n=200000 (3n insns) delta=600028 per-iter=3.000
+loop n=400000 (3n insns) delta=1200028 per-iter=3.000
+
+===== RUN 4  label=t3  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+timer mode 3: reading...
+back-to-back: 1000000000001286254 1000000000001286277 1000000000001286300 1000000000001286325 deltas 23 23 25
+loop n=100000 (3n insns) delta=50033 per-iter=0.500
+loop n=200000 (3n insns) delta=100030 per-iter=0.500
+loop n=400000 (3n insns) delta=200030 per-iter=0.500
+
+===== RUN 5  label=i_flush  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn cbo.flush: before (p=0x40000000000030c0)
+insn cbo.flush: after; p[0]=0x5a
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFFxFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 6  label=i_clean  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn cbo.clean: before (p=0x40000000000030c0)
+insn cbo.clean: after; p[0]=0x5a
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFFxFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 7  label=i_inval  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn cbo.inval: before (p=0x40000000000030c0)
+insn cbo.inval: after; p[0]=0x01
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFFxxxxxxxxFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 8  label=i_zero  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn cbo.zero: before (p=0x40000000000030c0)
+insn cbo.zero: after; p[0]=0x00
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFF00000000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 9  label=i_civa  target=alpha  gem5_rc=134  wall=4s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:290: panic: Unknown instruction 0x50000100027a000b at pc (0x10a0a=>0x10a0e).(0=>1)
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16UnknownInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x9c)[0xb3d9f8a4f28c]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xb3d9f8a4f814]
+----- program output
+insn th.dcache.civa: before (p=0x40000000000030c0)
+
+===== RUN 10  label=i_call  target=alpha  gem5_rc=134  wall=4s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:290: panic: Unknown instruction 0x500001000010000b at pc (0x10aa2=>0x10aa6).(0=>1)
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16UnknownInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x9c)[0xad5cd80ff28c]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xad5cd80ff814]
+----- program output
+insn th.dcache.call: before (p=0x40000000000030c0)
+
+===== RUN 11  label=i_prefr  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn prefetch.r: before (p=0x40000000000030c0)
+insn prefetch.r: after; p[0]=0x5a
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFFxFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 12  label=i_prefw  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn prefetch.w: before (p=0x40000000000030c0)
+insn prefetch.w: after; p[0]=0x5a
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFFxFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 13  label=i_fencei  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn fence.i: before (p=0x40000000000030c0)
+insn fence.i: after; p[0]=0x5a
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFFxFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 14  label=i_fence  target=alpha  gem5_rc=0  wall=3s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+insn fence: before (p=0x40000000000030c0)
+insn fence: after; p[0]=0x5a
+zero map (8B granules, region starts at p-192):FFFFFFFFFFFFFFFFFFFFFFFFxFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+
+===== RUN 15  label=i_sfence  target=alpha  gem5_rc=134  wall=3s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/arch/riscv/faults.cc:299: panic: Illegal instruction 0x5000010012000073 at pc (0x10a8a=>0x10a8e).(0=>1): sfence in user mode or TVM enabled
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA16IllegalInstFault8invokeSEEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x118)[0xc9f150a6f3a8]
+[sim] /g5/gem5.fast(_ZN4gem58RiscvISA10RiscvFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x324)[0xc9f150a6f814]
+----- program output
+insn sfence.vma: before (p=0x40000000000030c0)
+
+===== RUN 16  label=fr_c_flush  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+FR timer=0 op=cbo.flush
+cached                       n=200 min=28 p10=28 med=28 p90=28 max=28
+cbo.flush                    n=200 min=137 p10=137 med=137 p90=137 max=880
+chase64 warm (total)         n=20 min=235 p10=235 med=235 p90=235 max=243
+chase64 after op (total)     n=20 min=4571 p10=4571 med=4716 p90=5418 max=5526
+
+===== RUN 17  label=fr_c_clean  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+FR timer=0 op=cbo.clean
+cached                       n=200 min=28 p10=28 med=28 p90=28 max=28
+cbo.clean                    n=200 min=28 p10=28 med=28 p90=28 max=28
+chase64 warm (total)         n=20 min=235 p10=235 med=235 p90=235 max=243
+chase64 after op (total)     n=20 min=235 p10=235 med=235 p90=235 max=236
+
+===== RUN 18  label=fr_c_inval  target=alpha  gem5_rc=134  wall=3s
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+[sim] src/sim/faults.cc:103: panic: panic condition !handled && !tc->getSystemPtr()->trapToGdb(GDBSignal::SEGV, tc->contextId()) occurred: Page table fault when accessing virtual address 0x101010101010101
+[sim] /g5/gem5.fast(_ZN4gem521GenericPageTableFault6invokeEPNS_13ThreadContextERKNS_14RefCountingPtrINS_10StaticInstEEE+0x138)[0xc09b6de23398]
+----- program output
+FR timer=0 op=cbo.inval
+cached                       n=200 min=28 p10=28 med=28 p90=28 max=28
+cbo.inval                    n=200 min=137 p10=137 med=137 p90=137 max=880
+
+===== RUN 19  label=fr_c_ctrl  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+FR timer=0 op=flush-other(ctrl)
+cached                       n=200 min=28 p10=28 med=28 p90=28 max=28
+flush-other(ctrl)            n=200 min=28 p10=28 med=28 p90=28 max=28
+chase64 warm (total)         n=20 min=235 p10=235 med=235 p90=235 max=243
+chase64 after op (total)     n=20 min=235 p10=235 med=235 p90=235 max=236
+
+===== RUN 20  label=fr_c_none  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+FR timer=0 op=none
+cached                       n=200 min=28 p10=28 med=28 p90=28 max=28
+none                         n=200 min=28 p10=28 med=28 p90=28 max=28
+chase64 warm (total)         n=20 min=235 p10=235 med=235 p90=235 max=243
+chase64 after op (total)     n=20 min=235 p10=235 med=235 p90=235 max=236
+
+===== RUN 21  label=fr_c_evict  target=alpha  gem5_rc=0  wall=101s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+FR timer=0 op=evict32MB
+cached                       n=10 min=28 p10=28 med=28 p90=28 max=28
+evict32MB                    n=10 min=166 p10=166 med=166 p90=166 max=166
+chase64 warm (total)         n=3 min=235 p10=235 med=235 p90=243 max=243
+chase64 after op (total)     n=3 min=7806 p10=7806 med=7806 p90=8922 max=8922
+
+===== RUN 22  label=fr_g_flush  target=alpha  gem5_rc=0  wall=2s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+FR timer=3 op=cbo.flush
+cached                       n=200 min=30 p10=30 med=30 p90=31 max=40
+cbo.flush                    n=200 min=85 p10=85 med=85 p90=85 max=447
+chase64 warm (total)         n=20 min=127 p10=127 med=127 p90=127 max=131
+chase64 after op (total)     n=20 min=2625 p10=2625 med=2770 p90=3114 max=3243
+
+runs=22
