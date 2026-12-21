@@ -1,0 +1,129 @@
+===== RUN 1  label=u4J  target=alpha  gem5_rc=0  wall=50s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+u4 b=J g=0 m=0 P=128 ALIAS         cyc/it min=33.007 med=33.012 max=33.014 ins/it=140.00
+u4 b=J g=0 m=0 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=140.00
+u4 b=J g=0 m=1 P=128 ALIAS         cyc/it min=33.007 med=33.007 max=33.008 ins/it=141.00
+u4 b=J g=0 m=1 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=141.00
+u4 b=J g=0 m=2 P=128 ALIAS         cyc/it min=33.007 med=33.007 max=33.008 ins/it=142.00
+u4 b=J g=0 m=2 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=142.00
+u4 b=J g=0 m=3 P=128 ALIAS         cyc/it min=33.007 med=33.007 max=33.008 ins/it=143.00
+u4 b=J g=0 m=3 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=143.00
+u4 b=J g=0 m=4 P=128 ALIAS         cyc/it min=33.007 med=33.007 max=33.008 ins/it=144.00
+u4 b=J g=0 m=4 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=144.00
+u4 b=J g=0 m=5 P=128 ALIAS         cyc/it min=34.007 med=34.007 max=34.007 ins/it=145.00
+u4 b=J g=0 m=5 P=128 ctrl          cyc/it min=28.008 med=28.008 max=28.009 ins/it=145.00
+u4 b=J g=0 m=6 P=128 ALIAS         cyc/it min=34.007 med=34.007 max=34.007 ins/it=146.00
+u4 b=J g=0 m=6 P=128 ctrl          cyc/it min=28.008 med=28.008 max=28.009 ins/it=146.00
+u4 b=J g=0 m=8 P=128 ALIAS         cyc/it min=34.007 med=34.007 max=34.008 ins/it=148.00
+u4 b=J g=0 m=8 P=128 ctrl          cyc/it min=28.009 med=28.009 max=28.010 ins/it=148.00
+u4 b=J g=0 m=10 P=128 ALIAS        cyc/it min=34.009 med=34.009 max=34.009 ins/it=150.00
+u4 b=J g=0 m=10 P=128 ctrl         cyc/it min=28.012 med=28.012 max=28.012 ins/it=150.00
+u4 b=J g=0 m=12 P=128 ALIAS        cyc/it min=34.012 med=34.012 max=34.012 ins/it=152.00
+u4 b=J g=0 m=12 P=128 ctrl         cyc/it min=28.515 med=28.515 max=28.515 ins/it=152.00
+u4 b=J g=16 m=0 P=128 ALIAS        cyc/it min=35.007 med=35.007 max=35.008 ins/it=156.00
+u4 b=J g=16 m=0 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=156.00
+u4 b=J g=16 m=1 P=128 ALIAS        cyc/it min=35.007 med=35.007 max=35.008 ins/it=157.00
+u4 b=J g=16 m=1 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=157.00
+u4 b=J g=16 m=2 P=128 ALIAS        cyc/it min=35.007 med=35.007 max=35.008 ins/it=158.00
+u4 b=J g=16 m=2 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=158.00
+u4 b=J g=16 m=3 P=128 ALIAS        cyc/it min=35.007 med=35.007 max=35.008 ins/it=159.00
+u4 b=J g=16 m=3 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=159.00
+u4 b=J g=16 m=4 P=128 ALIAS        cyc/it min=35.007 med=35.007 max=35.008 ins/it=160.00
+u4 b=J g=16 m=4 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=160.00
+u4 b=J g=16 m=5 P=128 ALIAS        cyc/it min=36.007 med=36.007 max=36.007 ins/it=161.00
+u4 b=J g=16 m=5 P=128 ctrl         cyc/it min=30.008 med=30.008 max=30.009 ins/it=161.00
+u4 b=J g=16 m=6 P=128 ALIAS        cyc/it min=36.007 med=36.007 max=36.007 ins/it=162.00
+u4 b=J g=16 m=6 P=128 ctrl         cyc/it min=30.008 med=30.008 max=30.009 ins/it=162.00
+u4 b=J g=16 m=8 P=128 ALIAS        cyc/it min=36.007 med=36.007 max=36.008 ins/it=164.00
+u4 b=J g=16 m=8 P=128 ctrl         cyc/it min=30.009 med=30.009 max=30.010 ins/it=164.00
+u4 b=J g=16 m=10 P=128 ALIAS       cyc/it min=36.009 med=36.009 max=36.009 ins/it=166.00
+u4 b=J g=16 m=10 P=128 ctrl        cyc/it min=30.012 med=30.012 max=30.012 ins/it=166.00
+u4 b=J g=16 m=12 P=128 ALIAS       cyc/it min=36.012 med=36.012 max=36.012 ins/it=168.00
+u4 b=J g=16 m=12 P=128 ctrl        cyc/it min=31.015 med=31.015 max=31.015 ins/it=168.00
+u4 b=J g=0 m=0 P=0 ALIAS           cyc/it min=17.007 med=17.007 max=17.008 ins/it=12.00
+u4 b=J g=0 m=0 P=0 ctrl            cyc/it min=11.000 med=11.000 max=11.003 ins/it=12.00
+u4 b=J g=0 m=8 P=0 ALIAS           cyc/it min=18.007 med=18.007 max=18.007 ins/it=20.00
+u4 b=J g=0 m=8 P=0 ctrl            cyc/it min=12.005 med=12.006 max=12.006 ins/it=20.00
+
+===== RUN 2  label=u4B  target=alpha  gem5_rc=0  wall=53s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+u4 b=B g=0 m=0 P=128 ALIAS         cyc/it min=38.010 med=38.013 max=38.015 ins/it=140.00
+u4 b=B g=0 m=0 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=140.00
+u4 b=B g=0 m=1 P=128 ALIAS         cyc/it min=38.010 med=38.010 max=38.011 ins/it=141.00
+u4 b=B g=0 m=1 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=141.00
+u4 b=B g=0 m=2 P=128 ALIAS         cyc/it min=38.010 med=38.010 max=38.011 ins/it=142.00
+u4 b=B g=0 m=2 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=142.00
+u4 b=B g=0 m=3 P=128 ALIAS         cyc/it min=38.010 med=38.010 max=38.011 ins/it=143.00
+u4 b=B g=0 m=3 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=143.00
+u4 b=B g=0 m=4 P=128 ALIAS         cyc/it min=38.010 med=38.010 max=38.011 ins/it=144.00
+u4 b=B g=0 m=4 P=128 ctrl          cyc/it min=27.009 med=27.009 max=27.009 ins/it=144.00
+u4 b=B g=0 m=5 P=128 ALIAS         cyc/it min=39.010 med=39.010 max=39.010 ins/it=145.00
+u4 b=B g=0 m=5 P=128 ctrl          cyc/it min=28.008 med=28.008 max=28.009 ins/it=145.00
+u4 b=B g=0 m=6 P=128 ALIAS         cyc/it min=39.010 med=39.010 max=39.010 ins/it=146.00
+u4 b=B g=0 m=6 P=128 ctrl          cyc/it min=28.008 med=28.008 max=28.009 ins/it=146.00
+u4 b=B g=0 m=8 P=128 ALIAS         cyc/it min=39.010 med=39.010 max=39.010 ins/it=148.00
+u4 b=B g=0 m=8 P=128 ctrl          cyc/it min=28.009 med=28.009 max=28.010 ins/it=148.00
+u4 b=B g=0 m=10 P=128 ALIAS        cyc/it min=39.010 med=39.010 max=39.010 ins/it=150.00
+u4 b=B g=0 m=10 P=128 ctrl         cyc/it min=28.012 med=28.012 max=28.012 ins/it=150.00
+u4 b=B g=0 m=12 P=128 ALIAS        cyc/it min=39.012 med=39.012 max=39.012 ins/it=152.00
+u4 b=B g=0 m=12 P=128 ctrl         cyc/it min=28.515 med=28.515 max=28.515 ins/it=152.00
+u4 b=B g=16 m=0 P=128 ALIAS        cyc/it min=40.010 med=40.010 max=40.011 ins/it=156.00
+u4 b=B g=16 m=0 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=156.00
+u4 b=B g=16 m=1 P=128 ALIAS        cyc/it min=40.010 med=40.010 max=40.011 ins/it=157.00
+u4 b=B g=16 m=1 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=157.00
+u4 b=B g=16 m=2 P=128 ALIAS        cyc/it min=40.010 med=40.010 max=40.011 ins/it=158.00
+u4 b=B g=16 m=2 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=158.00
+u4 b=B g=16 m=3 P=128 ALIAS        cyc/it min=40.010 med=40.010 max=40.011 ins/it=159.00
+u4 b=B g=16 m=3 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=159.00
+u4 b=B g=16 m=4 P=128 ALIAS        cyc/it min=40.010 med=40.010 max=40.011 ins/it=160.00
+u4 b=B g=16 m=4 P=128 ctrl         cyc/it min=29.009 med=29.009 max=29.009 ins/it=160.00
+u4 b=B g=16 m=5 P=128 ALIAS        cyc/it min=41.010 med=41.010 max=41.010 ins/it=161.00
+u4 b=B g=16 m=5 P=128 ctrl         cyc/it min=30.008 med=30.008 max=30.009 ins/it=161.00
+u4 b=B g=16 m=6 P=128 ALIAS        cyc/it min=41.010 med=41.010 max=41.010 ins/it=162.00
+u4 b=B g=16 m=6 P=128 ctrl         cyc/it min=30.008 med=30.008 max=30.009 ins/it=162.00
+u4 b=B g=16 m=8 P=128 ALIAS        cyc/it min=41.010 med=41.010 max=41.011 ins/it=164.00
+u4 b=B g=16 m=8 P=128 ctrl         cyc/it min=30.009 med=30.009 max=30.010 ins/it=164.00
+u4 b=B g=16 m=10 P=128 ALIAS       cyc/it min=41.010 med=41.010 max=41.011 ins/it=166.00
+u4 b=B g=16 m=10 P=128 ctrl        cyc/it min=30.012 med=30.012 max=30.012 ins/it=166.00
+u4 b=B g=16 m=12 P=128 ALIAS       cyc/it min=41.012 med=41.012 max=41.012 ins/it=168.00
+u4 b=B g=16 m=12 P=128 ctrl        cyc/it min=31.015 med=31.015 max=31.015 ins/it=168.00
+u4 b=B g=0 m=0 P=0 ALIAS           cyc/it min=22.010 med=22.010 max=22.011 ins/it=12.00
+u4 b=B g=0 m=0 P=0 ctrl            cyc/it min=11.000 med=11.000 max=11.003 ins/it=12.00
+u4 b=B g=0 m=8 P=0 ALIAS           cyc/it min=23.010 med=23.010 max=23.010 ins/it=20.00
+u4 b=B g=0 m=8 P=0 ctrl            cyc/it min=12.005 med=12.006 max=12.006 ins/it=20.00
+
+===== RUN 3  label=wp  target=alpha  gem5_rc=0  wall=5s
+exit: exiting with last active thread context code=0
+[sim] src/sim/syscall_emul.cc:97: warn: ignoring syscall set_robust_list(...)
+[sim] src/sim/syscall_emul.hh:1127: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+[sim] src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+----- program output
+region 0x4000000000000000
+wp W=none wrongpath ALIAS          cyc/it min=15.010 med=15.013 max=15.014 ins/it=8.00
+wp W=none wrongpath ctrl           cyc/it min=15.010 med=15.011 max=15.013 ins/it=8.00
+wp W=none correctpath ALIAS        cyc/it min=6.005 med=6.005 max=6.006 ins/it=12.00
+wp W=none correctpath ctrl         cyc/it min=6.006 med=6.011 max=6.011 ins/it=12.00
+wp W=jal wrongpath ALIAS           cyc/it min=18.009 med=18.009 max=18.010 ins/it=8.00
+wp W=jal wrongpath ctrl            cyc/it min=14.011 med=14.011 max=14.011 ins/it=8.00
+wp W=jal correctpath ALIAS         cyc/it min=13.009 med=13.009 max=13.014 ins/it=13.00
+wp W=jal correctpath ctrl          cyc/it min=7.007 med=7.011 max=7.011 ins/it=13.00
+wp W=none wrongpath ALIAS          cyc/it min=15.010 med=15.010 max=15.010 ins/it=8.00
+wp W=none wrongpath ctrl           cyc/it min=15.010 med=15.011 max=15.011 ins/it=8.00
+wp W=none correctpath ALIAS        cyc/it min=6.005 med=6.005 max=6.006 ins/it=12.00
+wp W=none correctpath ctrl         cyc/it min=6.006 med=6.011 max=6.011 ins/it=12.00
+wp W=jal wrongpath ALIAS           cyc/it min=18.009 med=18.009 max=18.010 ins/it=8.00
+wp W=jal wrongpath ctrl            cyc/it min=14.011 med=14.011 max=14.011 ins/it=8.00
+wp W=jal correctpath ALIAS         cyc/it min=13.009 med=13.009 max=13.009 ins/it=13.00
+wp W=jal correctpath ctrl          cyc/it min=7.007 med=7.011 max=7.011 ins/it=13.00
+
+runs=3
